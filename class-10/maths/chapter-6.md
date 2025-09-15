@@ -18,6 +18,8 @@ Figures with the same shape but not necessarily the same size are called **simil
 - All squares are similar.
 - All equilateral triangles are similar.
 
+<img src="/svgs/similar-shapes.svg" alt="Similar Shapes" width="50%" />
+
 <span style="color:#16a085;"><b>Similarity of polygons:</b></span> Two polygons of the same number of sides are similar if:
 - Their corresponding angles are equal.
 - Their corresponding sides are in the same ratio (scale factor).
@@ -45,8 +47,23 @@ Two triangles are similar if their corresponding angles are equal and their corr
 **<span style="color:#2874A6;">Criteria:</span>**
 
 - <span style="color:#b9770e;"><b>AAA (or AA):</b></span> If two angles of one triangle are equal to two angles of another, the triangles are similar.
+<img src="/svgs/aaa-smilar-triangle.svg" alt="Similar Shapes" width="50%" /> 
+$\triangle ABC \sim \triangle BDC$
+$\because \angle ABC = \angle BDC$ and $\angle ACB = \angle BCD$ 
+
 - <span style="color:#b9770e;"><b>SSS:</b></span> If the sides of two triangles are in the same ratio, the triangles are similar.
+
+<img src="/svgs/sss-symmetery-triangle.svg" alt="Similar Shapes" width="50%" /> 
+
+$\triangle ABC \sim \triangle BDC$
+$\because$  $AB \over AD$ = $AC \over AE$ = $BC \over DE$ 
+
 - <span style="color:#b9770e;"><b>SAS:</b></span> If two sides are in the same ratio and the included angle is equal, the triangles are similar.
+
+<img src="/svgs/sas-symmetry.svg" alt="Similar Shapes" width="50%" /> 
+
+$\triangle ABC \sim \triangle BDC$
+$\because$  $AB \over AD$ = $AC \over AE$ and $ \angle DAE$ is common for both triangles.
 
 <span style="color:#16a085;"><b>Notation:</b></span> $\triangle ABC \sim \triangle DEF$ means triangle $ABC$ is similar to triangle $DEF$.
 
@@ -60,17 +77,6 @@ Two triangles are similar if their corresponding angles are equal and their corr
 - Indirect measurement of heights and distances (e.g., mountains, moon).
 - Proof of Pythagoras Theorem using similarity.
 - Maps and scale drawings use similarity (scale factor).
-
----
-
-
-## <span style="color:#196F3D;">Summary Notes</span>
-
-- Similar figures have the same shape, not necessarily the same size.
-- All congruent figures are similar, but not vice versa.
-- Triangles are similar if their corresponding angles are equal and sides are proportional.
-- Basic Proportionality Theorem and its converse are key results.
-- AAA, SSS, and SAS are criteria for triangle similarity.
 
 ---
 

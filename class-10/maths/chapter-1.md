@@ -50,13 +50,12 @@ $$a = bq + r, \quad 0 \leq r < b$$
 >
 > HCF $= 2$, LCM $= 2^2 \times 3 \times 5 = 60$
 
+> **<span style="color:#e67e22;">Theorem:</span>**
+>
+> If $p$ (a prime number) divides $a^2$, then $p$ also divides $a$, where $a$ is a positive integer.
 
 **<span style="color:#CA6F1E;">Practice Questions:</span>**
 
 
 1. Express each number as a product of its prime factors: 140, 156, 3825, 5005, 7429
-2. Find the <span style="color:#2980b9;">LCM</span> and <span style="color:#c0392b;">HCF</span> of the following pairs and verify $\text{LCM} \times \text{HCF} =$ product of the numbers: (i) 26, 91 (ii) 510, 92 (iii) 336, 54
-3. Prove that $\sqrt{5}$ is irrational.
-4. Sonia takes 18 min and Ravi 12 min to complete a round of a field. After how many minutes will they meet again at the starting point?
-
-> **<span style="color:#7D3C98;">Tip:</span>** Always write numbers in their prime factorised form for HCF/LCM problems and use proof by contradiction for irrationality proofs.
+2. Find the <span style="color:#2980b9;">LCM</span> and <span style="color:#c0392b;">HCF</span> of the following pairs and verify $\text{LCM} \times \text{HCF} =$ of the numbers: (i) 26, 91 (ii) 510, 92 (iii) 336, 54

@@ -35,14 +35,57 @@ Compare ratios $\frac{a_1}{a_2}$, $\frac{b_1}{b_2}$, $\frac{c_1}{c_2}$ to determ
 - **Elimination Method:** Add or subtract equations to eliminate one variable.
 
 **Example (Substitution):**
-7x - 15y = 2  
-x + 2y = 3  
+$7x - 15y = 2$  
+$x + 2y = 3$  
 Solve $x = 3 - 2y$, substitute in first equation.
 
 **Example (Elimination):**
-9x - 4y = 2000  
-7x - 3y = 2000  
+$9x - 4y = 2000$
+$7x - 3y = 2000$
 Multiply and subtract to eliminate $y$.
+
+\[
+\begin{align*}
+9x - 4y &= 2000 \\
+7x - 3y &= 2000
+\end{align*}
+\]
+
+Multiply the first equation by $3$ and the second by $4$ to make the coefficients of $y$ equal:
+
+\[
+\begin{align*}
+3 \times (9x - 4y) &= 3 \times 2000 \\
+4 \times (7x - 3y) &= 4 \times 2000 \\
+27x - 12y &= 6000 \\
+28x - 12y &= 8000
+\end{align*}
+\]
+
+Subtract the first from the second:
+
+\[
+\begin{align*}
+(28x - 12y) - (27x - 12y) &= 8000 - 6000 \\
+x &= 2000
+\end{align*}
+\]
+
+Substitute $x = 2000$ into the first equation:
+
+\[
+\begin{align*}
+9x - 4y &= 2000 \\
+9 \times 2000 - 4y &= 2000 \\
+18000 - 4y &= 2000 \\
+-4y &= 2000 - 18000 = -16000 \\
+y &= 4000
+\end{align*}
+\]
+
+\[
+\boxed{x = 2000,\quad y = 4000}
+\]
 
 ---
 
@@ -54,23 +97,3 @@ Multiply and subtract to eliminate $y$.
     - If $\frac{a_1}{a_2} = \frac{b_1}{b_2} = \frac{c_1}{c_2}$: Infinitely many solutions (coincident lines)
 
 ---
-
-**<span style="color:#196F3D;">Summary Notes:</span>**
-
-- Linear equations in two variables can be solved graphically or algebraically.
-- Graphical method: intersection, parallelism, or coincidence of lines.
-- Algebraic methods: substitution and elimination.
-- Check ratios of coefficients to determine the nature of solutions.
-
----
-
-**<span style="color:#CA6F1E;">Practice Questions:</span>**
-
-1. Form and solve pairs of linear equations from real-life problems (e.g., quiz participants, cost of pencils and pens).
-2. Use graphical and algebraic methods to solve given pairs of equations.
-3. Check consistency and type of solutions using ratios of coefficients.
-4. Apply substitution and elimination methods to word problems.
-
----
-
-> **<span style="color:#7D3C98;">Tip:</span>** Always check the ratios of coefficients before solving. Use the method (graphical, substitution, or elimination) that best fits the problem.

@@ -14,8 +14,6 @@ An equation of the form $ax^2 + bx + c = 0$, where $a \neq 0$, is called a quadr
 - $2x^2 + x - 300 = 0$
 - $x^2 - 45x + 324 = 0$
 
-**<span style="color:#16a085;">Applications:</span>**
-Quadratic equations arise in area, age, speed, and product problems.
 
 
 ## <span style="color:#B9770E;">4.2 Identifying Quadratic Equations</span>
@@ -25,9 +23,11 @@ Quadratic equations arise in area, age, speed, and product problems.
 Simplify the equation to see if it can be written as $ax^2 + bx + c = 0$ with $a \neq 0$.
 
 **<span style="color:#b9770e;">Examples:</span>**
-- $(x - 2)^2 + 1 = 2x - 3 \implies x^2 - 6x + 8 = 0$ (Quadratic)
-- $x(x + 1) + 8 = (x + 2)(x - 2) \implies x + 12 = 0$ (Not quadratic)
-- $(x + 2)^3 = x^3 - 4 \implies x^2 + 2x + 2 = 0$ (Quadratic)
+- $(x - 2)^2 + 1 = 2x - 3$
+  $\implies x^2 - 6x + 8 = 0$ (Quadratic)
+- $x(x + 1) + 8 = (x + 2)(x - 2)$  $\implies x + 12 = 0$ (Not quadratic)
+- $(x + 2)^3 = x^3 - 4$
+  $\implies x^2 + 2x + 2 = 0$ (Quadratic)
 
 
 ## <span style="color:#2874A6;">4.3 Solving Quadratic Equations by Factorisation</span>
@@ -63,23 +63,15 @@ $D = b^2 - 4ac$
 
 **<span style="color:#b9770e;">Example:</span>**
 
-$2x^2 - 4x + 3 = 0 \implies D = -8 < 0$ (No real roots)
-
-
-## <span style="color:#196F3D;">Summary Notes</span>
-
-- Quadratic equation: $ax^2 + bx + c = 0$, $a \neq 0$
-- Roots are values of $x$ that satisfy the equation
-- Factorisation and quadratic formula are main solution methods
-- Discriminant $D = b^2 - 4ac$ determines the nature of roots
+$2x^2 - 4x + 3 = 0$
+$\implies D = -8 < 0$ (No real roots)
 
 
 ## <span style="color:#CA6F1E;">Practice Questions</span>
 
 1. Check whether the following are quadratic equations: $(x + 1)^3 = 2(x - 3)$, $(x - 2)(x + 1) = (x - 1)(x + 3)$, etc.
-2. Represent real-life problems as quadratic equations and solve them.
-3. Find the roots of quadratic equations by factorisation.
-4. Use the quadratic formula to find the nature and value of roots.
+2. Find the roots of quadratic equations by factorisation.
+3. Use the quadratic formula to find the nature and value of roots.
 
 
 
