@@ -3,34 +3,34 @@
 ## 1. Classification, numbering and aromaticity
 
 - **Heterocycle:** ring with ≥1 non-carbon atom, commonly N, O or S.
-- Classify by ring size, number/type of heteroatoms, saturation, and monocyclic vs fused (condensed) rings.
+- Classify by ring size, heteroatom number/type, saturation, monocyclic/fused structure.
 - **Conventional numbering:**
   - Pyrrole / furan / thiophene: heteroatom = 1; adjacent carbons = 2/5 (α), then 3/4 (β).
   - Pyridine: N = 1; adjacent carbons = 2/6, then 3/5, then 4.
-- **Hantzsch–Widman numbering:** number the highest-priority heteroatom first (`O > S > N`), then choose the lowest set of numbers for all heteroatoms.
-  - Number substituents after that.
+- **Hantzsch–Widman numbering:** highest-priority heteroatom first (`O > S > N`); lowest locant set for all heteroatoms.
+  - Number substituents afterwards.
 - **Common names:** pyrrole, furan, thiophene, pyridine, indole, quinoline, isoquinoline.
   - Replacement prefixes: `oxa` (O), `thia` (S), `aza` (N).
-  - Systematic names supplement, not replace, common exam names.
+  - Know common and systematic names.
 - **Heteroatom-position examples:**
   - `1,3-oxazole`: O at 1, N at 3; retained name = oxazole.
   - `1,2-oxazole`: adjacent O/N; retained name = isoxazole.
-  - `1,3-thiazole` differs from `1,2-thiazole` (isothiazole); locants identify the arrangement.
-  - Use the lower heteroatom locant set to guide numbering.
-- **Fused-ring numbering:** establish the parent before assigning a reaction site.
+  - `1,3-thiazole` vs `1,2-thiazole` (isothiazole): locants identify heteroatom positions.
+  - Choose lower heteroatom locant set.
+- **Fused-ring numbering:** identify parent before assigning reaction site.
   - Indole N = 1; C2/C3 are in the pyrrole ring.
   - Quinoline N = 1; isoquinoline N = 2.
   - `1-benzofuran` is a simple fusion-name example; complex polycyclic names need dedicated IUPAC rules and are outside these examples.
-- Aromaticity needs a cyclic, approximately planar, continuously conjugated system and `4n+2` π electrons. A lone pair counts only if it occupies a p orbital perpendicular to the ring.
+- Aromaticity: cyclic, near-planar, continuously conjugated, `4n+2` π electrons. Count lone pair only in perpendicular p orbital.
 
 ![Pyrrole, furan, thiophene and pyridine orbital/lone-pair comparison](images/15_heterocycle_orbitals.svg)
 
 | Ring | π-electron count | Heteroatom lone pair in π system? | Main consequence |
 |---|---:|---|---|
-| Pyrrole | 4 C electrons + 2 from N lone pair = 6 | N lone pair occupies the perpendicular p orbital | N lone pair is weakly basic; ring is π-rich and strongly activated to EAS. |
+| Pyrrole | 4 C electrons + 2 from N lone pair = 6 | N lone pair occupies the perpendicular p orbital | N lone pair weakly basic; ring π-rich, strongly EAS-activated. |
 | Furan | 4 C + 2 from one O lone pair = 6 | One O lone pair contributes; the other lies in-plane | Aromatic but less resonance-stabilized than benzene; EAS at C2. |
 | Thiophene | 4 C + 2 from one S lone pair = 6 | One S lone pair contributes; the other lies in-plane | Aromatic; EAS at C2; less reactive than pyrrole/furan. |
-| Pyridine | 5 C + 1 electron from N p orbital = 6 | N lone pair is in an in-plane `sp²` orbital, outside π sextet | Lone pair is available for protonation. The ring is electron-poor, so it resists EAS but can undergo NAS. |
+| Pyridine | 5 C + 1 electron from N p orbital = 6 | N lone pair is in an in-plane `sp²` orbital, outside π sextet | Lone pair available for protonation; electron-poor ring resists EAS, permits NAS. |
 
 ## 2. Pyrrole, furan and thiophene
 
@@ -46,16 +46,16 @@
 
 ### Electrophilic aromatic substitution (EAS)
 
-1. A mild electrophile adds to an electron-rich ring carbon. A resonance-stabilized **σ-complex** forms, and the ring briefly loses aromaticity.
-2. A base removes H from the attacked carbon, restoring aromaticity.
-3. Attack at C2 (α) is usually favored over C3 (β). The σ-complex can spread its positive charge across more resonance forms, including onto the heteroatom. C2 is usually the faster-formed product site.
+1. Mild electrophile adds to electron-rich ring C → resonance-stabilized **σ-complex**; aromaticity temporarily lost.
+2. Base removes H from attacked C → aromaticity restored.
+3. C2 (α) usually faster than C3 (β): σ-complex has more resonance contributors, including positive charge on heteroatom.
 
-- Approximate reactivity: `pyrrole > furan > thiophene > benzene >> pyridine` (conditions and substitution can change observed rates).
-- Pyrrole/furan are acid-sensitive; strong mineral acid can cause polymerization/resinification. Use mild electrophiles/conditions.
-- Typical products: bromination/nitration/sulfonation/acylation at C2. For strongly activated pyrrole, excess reagent can produce multiple substitution.
-- **Vilsmeier–Haack:** `DMF + POCl₃` makes a chloroiminium electrophile. Pyrrole, furan and thiophene usually form a C2 aldehyde after hydrolysis.
-- Mechanism cue: make or activate `E⁺` → ring π bond attacks at C2 → draw the σ-complex resonance forms → remove C2–H to restore aromaticity.
-  - Avoid strong acid because it protonates the heterocycle and can cause polymerization.
+- Approximate reactivity: `pyrrole > furan > thiophene > benzene >> pyridine` (conditions/substitution may alter rates).
+- Pyrrole/furan: acid-sensitive; strong mineral acid may cause polymerization/resinification. Use mild electrophiles/conditions.
+- Typical products: bromination/nitration/sulfonation/acylation at C2. Strongly activated pyrrole + excess reagent → possible multiple substitution.
+- **Vilsmeier–Haack:** `DMF + POCl₃` → chloroiminium electrophile; pyrrole/furan/thiophene → C2 aldehyde after hydrolysis.
+- Mechanism cue: generate `E⁺` → ring π attack at C2 → σ-complex resonance → remove C2–H, restore aromaticity.
+  - Strong acid protonates heterocycle and may cause polymerization.
 
 ## 3. Pyridine: EAS, NAS and basicity
 
@@ -63,79 +63,79 @@
 
 - Pyridine: aromatic 6π system; N lone pair in `sp²` orbital, outside π sextet.
 - **Basicity:**
-  - Pyridine accepts H⁺ using its N lone pair.
+  - Pyridine accepts H⁺ via N lone pair.
   - `sp²` N holds that pair more tightly than piperidine's `sp³` N, so pyridine is less basic.
-  - Pyrrole is much less basic because its lone pair is part of the aromatic sextet.
+  - Pyrrole much less basic: lone pair in aromatic sextet.
 - **EAS:** slow; requires harsh conditions and favours C3.
-  - C2/C4 attack gives σ-complex contributors with positive charge on electronegative N, which are especially destabilized.
-  - Friedel–Crafts often fails because pyridine N binds Lewis acid.
-- **NAS:** C2/C4 are activated. Addition gives an anionic σ-complex whose negative charge spreads onto N. The leaving group then departs.
-- **Pyridine EAS:** activate electrophile (e.g. nitronium for nitration) → attack mainly at C3 → σ-complex → deprotonation restores aromaticity.
-  - C2/C4 attack places positive charge on N by resonance and is less favourable.
+  - C2/C4 attack → especially unstable σ-complex contributors with positive charge on electronegative N.
+  - Friedel–Crafts often fails: pyridine N binds Lewis acid.
+- **NAS:** C2/C4 activated: addition → anionic σ-complex, negative charge delocalized onto N → leaving-group loss.
+- **Pyridine EAS:** activate electrophile (e.g. nitronium) → C3 attack → σ-complex → deprotonation restores aromaticity.
+  - C2/C4 attack → positive N resonance contributor, less favourable.
 - **Pyridine `S_NAr`:**
-  1. `Nu⁻` adds at C2/C4 of an activated halopyridine.
-  2. An anionic σ-complex forms; N stabilizes its charge.
-  3. `X⁻` leaves and aromaticity returns.
-  - Chichibabin replaces H: `NH₂⁻` adds at C2, then hydride is expelled (often followed by proton transfer / work-up) to give 2-aminopyridine.
+  1. `Nu⁻` adds at C2/C4 of activated halopyridine.
+  2. Anionic σ-complex; N stabilizes charge.
+  3. `X⁻` leaves → aromaticity restored.
+  - Chichibabin replaces H: `NH₂⁻` adds at C2 → hydride loss → proton transfer/work-up → 2-aminopyridine.
 
 ### Named reactions and comparisons
 
-- **Chichibabin amination:** the amide ion (`NH₂⁻`) attacks C2; hydride loss gives 2-aminopyridine.
+- **Chichibabin amination:** `NH₂⁻` attacks C2; hydride loss → 2-aminopyridine.
   - Net in liquid ammonia: `C₅H₅N + NH₃ → C₅H₆N₂ + H₂`.
   - NaNH₂ initiates / mediates: `C₅H₅N + NaNH₂ → C₅H₆N₂ + NaH`; then `NaH + NH₃ → NaNH₂ + H₂`.
-  - If C2/C6 are blocked, C4 substitution may occur.
+  - C2/C6 blocked → possible C4 substitution.
 
 ![Pyridine C3 electrophilic substitution, activated 2-halopyridine SNAr and Chichibabin amination mechanisms](images/15_pyridine_eas_nas.svg)
 
-- 2- or 4-halopyridines undergo addition–elimination NAS more readily than 3-halopyridines. Strong base can produce pyridyne pathways in less activated positions.
-- **Hantzsch pyridine synthesis:** aldehyde + 2 β-ketoester equivalents + ammonia → 1,4-dihydropyridine; oxidation gives substituted pyridine.
+- 2-/4-halopyridines: faster addition–elimination NAS than 3-halopyridines. Strong base may produce pyridyne at less activated positions.
+- **Hantzsch pyridine synthesis:** aldehyde + 2 β-ketoester + NH₃ → 1,4-dihydropyridine → oxidation → substituted pyridine.
 - **Basicity order:** `piperidine > pyridine >> pyrrole`.
-  - Piperidine: N lone pair is in an `sp³` orbital.
-  - Pyridine: N lone pair is in an `sp²` orbital.
-  - Pyrrole: N lone pair supplies two electrons to aromaticity.
+  - Piperidine: N lone pair in `sp³` orbital.
+  - Pyridine: N lone pair in `sp²` orbital.
+  - Pyrrole: N lone pair supplies 2 aromatic electrons.
 
 ## 4. Fused heterocycles and syllabus syntheses
 
 - **Indole**
-  - **Principal synthesis in syllabus:** **Fischer indole:** arylhydrazine + aldehyde/ketone → hydrazone; acid/heat
-  - **Mechanism / regioselectivity cue:** Hydrazone changes into enehydrazine → `[3,3]` rearrangement → ring closure → loss of ammonia and aromatization. EAS usually occurs at C3 because the σ-complex keeps the fused benzene ring aromatic.
+  - **Synthesis:** **Fischer indole:** arylhydrazine + aldehyde/ketone → hydrazone; acid/heat
+  - **Mechanism / site:** Hydrazone → enehydrazine → `[3,3]` rearrangement → ring closure → NH₃ loss/aromatization. EAS usually C3: σ-complex retains benzene aromaticity.
 - **Quinoline**
-  - **Principal synthesis in syllabus:** **Skraup:** aniline + glycerol + conc. `H₂SO₄`, oxidant (e.g. nitrobenzene)
-  - **Mechanism / regioselectivity cue:** Glycerol loses water to make acrolein.
-    - Aniline adds, then the chain closes into a ring.
-    - Further loss of water gives dihydroquinoline, and oxidation gives quinoline. EAS usually occurs at C5/C8; NAS at C2/C4 of the N-containing ring.
+  - **Synthesis:** **Skraup:** aniline + glycerol + conc. `H₂SO₄`, oxidant (e.g. nitrobenzene)
+  - **Mechanism / site:** Glycerol dehydration → acrolein.
+    - Aniline adds → ring closure.
+    - Further dehydration → dihydroquinoline → oxidation → quinoline. EAS usually C5/C8; NAS C2/C4 of N-containing ring.
 - **Isoquinoline**
-  - **Principal synthesis in syllabus:** **Bischler–Napieralski:** β-phenethylamide + `POCl₃`/`P₂O₅` → dihydroisoquinoline → oxidation
-  - **Mechanism / regioselectivity cue:** Amide activation and loss of water close the ring, forming a cyclic iminium/nitrilium-like intermediate.
-    - Dehydrogenation gives isoquinoline. EAS is mainly on the benzenoid ring; NAS favors C1 of the pyridine-like ring.
+  - **Synthesis:** **Bischler–Napieralski:** β-phenethylamide + `POCl₃`/`P₂O₅` → dihydroisoquinoline → oxidation
+  - **Mechanism / site:** Amide activation/dehydration → cyclic iminium/nitrilium-like intermediate.
+    - Dehydrogenation → isoquinoline. EAS mainly benzenoid ring; NAS favours C1 of pyridine-like ring.
 
 - Indole:
   - Fused 10π aromatic system; pyrrolic N lone pair contributes to aromaticity.
   - Electrophile generally attacks C3.
-  - N-protection can be needed to control reaction conditions.
+  - N-protection may be needed.
 - Quinoline and isoquinoline: fused benzene + pyridine-like rings; N withdraws electron density, affecting basicity/orientation.
-  - Do not assume benzene-like reactivity in the N-containing ring.
+  - N-containing ring differs from benzene in reactivity.
 - **Fused-ring EAS:**
-  - Indole attacks mainly at C3; its σ-complex delocalizes through the pyrrole part while the benzenoid ring stays aromatic.
-  - Strong-acid quinoline / isoquinoline nitration protonates N first; C5/C8 benzenoid attack gives a dicationic σ-complex.
-  - For illustrative C5 attack, charge appears at C6, C8 and C4a.
-  - C6⁺ / C8⁺ contributors retain pyridinium aromaticity; C4a⁺ disrupts it and is less favourable.
+  - Indole: mainly C3 attack; σ-complex delocalizes in pyrrole part, benzenoid ring stays aromatic.
+  - Strong-acid quinoline/isoquinoline nitration: N protonation → C5/C8 benzenoid attack → dicationic σ-complex.
+  - C5 attack: charge at C6, C8, C4a.
+  - C6⁺/C8⁺ contributors retain pyridinium aromaticity; C4a⁺ disrupts it, less favourable.
 - **Observed regioselectivity:**
   - Local Morsch §24.9: quinoline nitration gives roughly comparable C5/C8 products; isoquinoline favours C5 with a smaller C8 product.
-  - Keep this qualitative: substituents, electrophile and conditions change the ratio.
-  - The pyridine-like ring remains deactivated toward EAS.
+  - Qualitative: substituents, electrophile and conditions alter ratio.
+  - Pyridine-like ring remains EAS-deactivated.
 - Numbering cue: indole N is 1, C2 α and C3 β; quinoline N is 1; isoquinoline N is 2. Use a numbered structure before assigning a locant.
 
 ### Fused-ring EAS versus NAS: where does the charge go?
 
-- **Indole:** C3 attack gives a σ-complex with positive charge delocalized through C2 / N while fused benzene stays aromatic.
-  - C2 attack sacrifices more favourable delocalization; C3 deprotonation restores the pyrrole ring.
+- **Indole:** C3 attack → σ-complex, positive charge delocalized through C2/N; fused benzene stays aromatic.
+  - C2 attack loses favourable delocalization; C3 deprotonation restores pyrrole ring.
 - **Quinoline C2:**
-  - EAS on the N-containing ring is disfavoured; EAS occurs mainly at benzenoid C5 / C8.
-  - `Nu⁻` attack at C2 can place negative charge on N.
-  - With C2–X, `X⁻` leaves to restore aromaticity; with C2–H, Chichibabin amination expels hydride after `NH₂⁻` addition.
-  - Do not imply `X⁻` leaves from unsubstituted quinoline.
-- **Isoquinoline:** N is at C2; EAS mainly on benzenoid positions, while C1 is a favored site for nucleophilic addition/substitution in suitable substrates.
+  - EAS disfavoured on N-containing ring; mainly benzenoid C5/C8.
+  - `Nu⁻` attack at C2 may place negative charge on N.
+  - C2–X: `X⁻` loss restores aromaticity; C2–H: Chichibabin `NH₂⁻` addition → hydride loss.
+  - Unsubstituted quinoline has no `X⁻` to lose.
+- **Isoquinoline:** N at C2; EAS mainly benzenoid, nucleophilic addition/substitution favoured at C1 in suitable substrates.
 
 ![Indole C3 electrophilic attack and quinoline C2 electrophilic versus nucleophilic charge pathways](images/15_heterocycle_mechanisms.svg)
 
@@ -147,10 +147,10 @@
 
 - **Aqueous basicity:** `piperidine ≫ pyridine ≫ pyrrole`.
   - Approximate conjugate-acid pKa: piperidinium 11.2; pyridinium 5.2; pyrrolium very low (around 0; source / solvent varies).
-  - Piperidine N is `sp³`; its lone pair is available.
-  - Pyridine N lone pair is available but in an `sp²` orbital.
-  - Pyrrole N lone pair supplies the aromatic sextet; N-protonation costs aromatic stabilization.
-  - Do not compare pKaH across solvents without a stated scale.
+  - Piperidine N: `sp³`, available lone pair.
+  - Pyridine N: available `sp²` lone pair.
+  - Pyrrole N lone pair supplies aromatic sextet; N protonation loses aromatic stabilization.
+  - Compare pKaH on a stated solvent scale.
 
 ### Named fused-ring syntheses: substrate → closure → position
 

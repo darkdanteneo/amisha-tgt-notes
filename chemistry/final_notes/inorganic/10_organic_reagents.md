@@ -1,6 +1,6 @@
 # 10. Organic reagents in inorganic chemistry
 
-**Final exam notes:** each reagent is summarized by its donor atoms, chelate stability and analytical use. The syllabus also asks about medical use. Separate approved medical use from experimental research.
+**Focus:** donor atoms, chelate stability, analytical use; distinguish approved medical use from research.
 
 ## Analytical organic reagents
 
@@ -10,9 +10,8 @@
 
 *Gold labels mark representative donor atoms. Thiosemicarbazone/dithizone binding depends on protonation, tautomer and metal; the plate identifies possible donors, not a fixed complex geometry.*
 
-- Chelation occurs when a multidentate ligand forms rings with a metal.
-- The chelate effect often favors a complex with one multidentate ligand over one with similar monodentate ligands.
-  - Releasing several particles into solution often increases entropy.
+- Chelation: multidentate ligand forms metal-containing rings.
+- Chelate effect: multidentate complex often favoured over similar monodentate complexes; release of multiple particles often increases entropy.
 
 ## Ligand structures and stability essentials
 
@@ -25,80 +24,47 @@
 | Thiosemicarbazones | Variable N/S donor combinations; neutral or deprotonated forms | Metal binding and stoichiometry depend on parent aldehyde/ketone, substituent and pH. |
 | Dithizone (H2Dz) | N/S donor ligand; tautomerism/deprotonation varies with medium | Coloured, often extractable metal dithizonates; selectivity is pH- and solvent-dependent. |
 
-- For `M + L ⇌ ML`, `Kf=[ML]/([M][L])`; a multistep chelator has stepwise constants `K1, K2,…` and overall constant `βn=K1K2…Kn`.
-- If some ligand is protonated, use the conditional formation constant `Kf′`.
-  - It accounts for the fraction of ligand in a form that can bind.
-- A large thermodynamic formation constant does not mean rapid formation: kinetic inertness is a separate property.
+- $M+L\rightleftharpoons ML$: $K_f=\frac{[ML]}{[M][L]}$; stepwise constants $K_1,K_2,\ldots$ → $\beta_n=\prod_{i=1}^n K_i$.
+- Ligand protonation: conditional $K_f'$ accounts for binding-available ligand fraction.
+- High thermodynamic $K_f$ does not imply fast formation; kinetic inertness is separate.
 
 ### Stability factors
 
 - **Ring size/geometry:**
-  - 5- and 6-membered chelate rings are often favorable because strain and bite angle are reasonable.
-  - Smaller rings can be strained; larger flexible rings lose preorganization.
-  - This is a trend, not a rule.
-  - Count ring atoms by tracing the metal–donor–ligand path; state whether the metal is included.
-- **Metal oxidation state:** for the same metal and ligand, a higher positive charge often strengthens attraction to negative donor atoms.
-  - Ionic radius, d configuration, ligand-field stabilization and redox conditions can change this trend.
-- **Coordination number:**
-  - Metal size and preferred geometry must match the ligand donor spacing and denticity.
-  - EDTA can leave sites unoccupied or bind less than hexadentate for some metal/condition combinations.
-- **Conditions:** pH changes protonation. Other ions, reagents, solvent, ionic strength, temperature and precipitation/extraction can change selectivity.
-  - Masking agents bind selected interfering ions.
-  - Compare conditional constants at the working pH.
-- **Chelate effect:** one multidentate ligand can replace several monodentate ligands.
-  - Releasing several particles into solution often increases entropy.
-  - Compare balanced reactions and `ΔG = ΔH − TΔS`. Entropy is not the only cause.
+  - 5-/6-membered rings often favoured: reasonable strain and bite angle. Smaller rings may be strained; larger flexible rings lose preorganisation. Trend, not rule.
+  - Count ring atoms along metal–donor–ligand path; state whether metal is included.
+- **Metal oxidation state:** for same metal/ligand, higher positive charge often strengthens attraction to negative donors; radius, d configuration, ligand field and redox conditions can alter trend.
+- **Coordination number:** metal size/geometry must match donor spacing/denticity; EDTA can bind below hexadentate or leave sites open depending on metal/conditions.
+- **Conditions:** pH changes protonation; competing ions/reagents, solvent, ionic strength, temperature, precipitation/extraction affect selectivity. Mask interfering ions; compare conditional constants at working pH.
+- **Chelate effect:** multidentate ligand may replace several monodentates; released particles often increase entropy. Compare balanced reactions and $\Delta G=\Delta H-T\Delta S$; entropy is not the only contribution.
 
 ## Analytical uses by reagent
 
-- **DMG:** In mildly ammoniacal buffered solution, Ni2+ forms a bright-red precipitate.
-  - Filter, wash and dry to constant mass for gravimetry; contamination/coprecipitation and pH affect the result.
-  - Pd2+ and other ions may interfere, so use prescribed separation/masking and confirm with an independent test.
+- **DMG:** Ni²⁺ in mildly ammoniacal buffer → bright-red precipitate. Gravimetry: filter, wash, dry to constant mass; pH, contamination/coprecipitation affect result. Pd²⁺ and others interfere → prescribed separation/masking + independent confirmation.
 - **EDTA titration formats:**
-  - **Direct:** titrate with EDTA using a metallochromic indicator.
-  - **Back:** add excess standardized EDTA, then titrate the excess with a second metal.
-  - **Displacement:** use a metal–EDTA complex when the analyte forms a more stable complex.
-  - **Indirect:** measure an anion after adding a known excess metal.
-  - All formats rely on known stoichiometry and controlled pH.
+  - **Direct:** EDTA + metallochromic indicator.
+  - **Back:** excess standard EDTA → titrate excess with second metal.
+  - **Displacement:** analyte forms more stable complex than metal–EDTA reagent.
+  - **Indirect:** determine anion after adding known excess metal.
+  - All require known stoichiometry and controlled pH.
   - **Worked back titration:**
-    - Add 25.00 mL of 0.0100 M EDTA to a metal sample: `0.250 mmol` EDTA.
-    - A 1:1 back titrant at 0.0100 M uses 7.50 mL: `0.075 mmol` excess EDTA.
-    - Bound EDTA = `0.250 − 0.075 = 0.175 mmol`.
-    - Metal in sample = `0.175 mmol`.
-- **Oxine:**
-  - Metal oxinates can be precipitated or solvent-extracted for gravimetric/separation methods.
-  - Control selectivity with pH and masking. Many metals respond, so oxine is not intrinsically specific to Al.
-- **Phenanthroline:**
-  - Fe2+ forms orange-red `[Fe(phen)3]2+` (ferroin), measured spectrophotometrically.
-  - For total iron, first reduce Fe3+ quantitatively. Control pH and use blanks.
-  - The Fe2+/Fe3+ couple also makes ferroin useful as a redox indicator.
-- **Thiosemicarbazones:**
-  - N/S donor chelators can form coloured complexes with selected metal ions; they are studied as analytical/bioinorganic ligands.
-  - Selectivity depends on the derivative, solvent, pH and competing ions. There is no universal metal response for the whole class.
-- **Dithizone:**
-  - Extracts coloured complexes of Pb, Zn, Cd, Hg and other metals into organic solvent at selected pH.
-  - Use reagent blanks, controlled extraction pH and masking agents. Colour alone cannot distinguish mixtures.
+    - Added EDTA: `25.00 mL × 0.0100 M = 0.250 mmol`; 1:1 back titrant `7.50 mL × 0.0100 M = 0.075 mmol` excess.
+    - Bound EDTA = sample metal = `0.250 − 0.075 = 0.175 mmol`.
+- **Oxine:** precipitate/extract metal oxinates for gravimetry/separation; pH + masking control selectivity. Many metals respond; not Al-specific.
+- **Phenanthroline:** Fe²⁺ → orange-red `[Fe(phen)₃]²⁺` (ferroin), spectrophotometry; total Fe: first reduce Fe³⁺ quantitatively, control pH, use blanks. Fe²⁺/Fe³⁺ couple → redox indicator.
+- **Thiosemicarbazones:** N/S chelators form coloured complexes with selected metals; analytical/bioinorganic research. Selectivity depends on derivative, solvent, pH, competing ions; no universal class response.
+- **Dithizone:** extracts coloured Pb/Zn/Cd/Hg and other complexes into organic solvent at selected pH; use blanks, controlled pH, masking. Colour alone cannot distinguish mixtures.
 
 ## Chemotherapy context: what the syllabus wording means
 
-- Chelation therapy uses a chosen ligand to bind a specific toxic or excess metal.
-  - It can help remove or redistribute that metal.
-  - The correct ligand depends on the metal and requires clinical supervision.
-  - An analytical chelator is not automatically a medicine.
-- **EDTA:** calcium disodium edetate is approved for specific cases of lead poisoning.
-  - Disodium edetate is a different salt. It can bind calcium dangerously.
-  - These salts are not interchangeable.
-  - Other chelators are selected for other metals.
-  - This is an educational distinction, not treatment guidance.
+- Chelation therapy: selected ligand binds toxic/excess metal → removal or redistribution; choice depends on metal and needs clinical supervision. Analytical chelator ≠ automatically a medicine.
+- **EDTA:** calcium disodium edetate approved for specific lead-poisoning cases. Disodium edetate is a different, non-interchangeable salt and can dangerously bind calcium; other metals need other chelators. Educational distinction, not treatment guidance.
   - See the [current DailyMed/FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22).
-- **8-Hydroxyquinoline:** oxine and some derivatives have antiseptic or biological uses.
-  - Some metal-binding derivatives have been studied as medicines.
-  - Metal-complex formation alone does not show that a compound is an approved cancer treatment.
-- **1,10-Phenanthroline:** principally an analytical ligand and laboratory metal chelator; phenanthroline derivatives have biological/medicinal research, but the parent reagent is not a standard chemotherapy agent.
-- **Thiosemicarbazones:** researchers study some derivatives and their metal complexes for antimicrobial or anticancer activity.
-  - These findings apply to specific compounds. They do not show that the class is an approved chemotherapy.
-- **Dithizone:** primarily an analytical extraction reagent and toxic-metal complexant; the syllabus association with chemotherapy should be framed as chelation/biological context, not as an established cancer treatment.
-- **DMG:** chiefly the analytical nickel reagent in this syllabus; do not imply a therapeutic use.
+- **8-Hydroxyquinoline:** oxine/some derivatives have antiseptic or biological uses; some metal-binding derivatives studied as medicines. Complex formation alone does not establish approved cancer treatment.
+- **1,10-Phenanthroline:** analytical/laboratory chelator; derivatives studied biologically/medicinally, parent not standard chemotherapy.
+- **Thiosemicarbazones:** selected derivatives/metal complexes studied for antimicrobial/anticancer activity; findings are compound-specific, not class-wide approval.
+- **Dithizone:** analytical extraction reagent / toxic-metal complexant; chemotherapy link is chelation/biological context, not established cancer treatment.
+- **DMG:** chiefly analytical Ni reagent; no implied therapeutic use.
 
 ### Exam comparison and common traps
 

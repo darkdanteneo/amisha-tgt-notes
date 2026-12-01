@@ -1,15 +1,15 @@
 # 05. Transition elements
 
-**Final exam notes:** emphasis is on 3d-series trends, the syllabus compounds, redox equations and Latimer-diagram reasoning.
+**Focus:** 3d trends, named compounds, redox equations, Latimer diagrams.
 
 ## First transition series
 
 - Similar 4s and 3d energies → several transition-metal oxidation states.
 - Cation formation: remove 4s electrons first. For Fe: `3d⁶4s² → Fe²⁺ 3d⁶ → Fe³⁺ 3d⁵`.
-- Common states include Cr(II/III/VI), Fe(II/III), Co(II/III), Ni(II) and Cu(I/II); ligand, solvent and pH affect their stability.
+- Common states: Cr(II/III/VI), Fe(II/III), Co(II/III), Ni(II), Cu(I/II); stability depends on ligand, solvent and pH.
 - Colour: d–d or charge-transfer transitions.
-- Many ions paramagnetic; d⁰ or d¹⁰ ions may still be coloured by charge transfer.
-- Spin-only estimate: μ ≈ √[n(n+2)] BM for n unpaired electrons; orbital and spin–orbit contributions can matter.
+- Many ions paramagnetic; d⁰ / d¹⁰ ions can be coloured by charge transfer.
+- Spin-only magnetic moment: $\mu\approx\sqrt{n(n+2)}\ \mathrm{BM}$; $n$ = unpaired electrons. Orbital / spin–orbit contributions may matter.
 - Catalysis: variable oxidation states and adsorption at metal surfaces.
 - Complex formation is common.
 
@@ -29,39 +29,36 @@
 | Zn | [Ar]3d10 4s2 | +2 | d10; not a transition element by the strict incomplete-d criterion |
 
 - Transition-metal cations: remove 4s electrons before 3d.
-- Across the series, atomic radii contract modestly, oxidation states vary as 3d/4s energies are close, and complex formation is common.
-- Colour may arise from d–d or charge-transfer transitions; magnetism tracks unpaired electrons, while spin–orbit/orbital effects can alter spin-only predictions.
+- Across series: modest atomic-radius contraction; close 3d/4s energies → variable oxidation states; complexes common.
+- Colour: d–d / charge transfer; magnetism: unpaired electrons, with possible orbital / spin–orbit effects.
 
 ## Potassium dichromate from chromite
 
-- NCERT's route uses oxidative roasting of chromite FeCr2O4 with sodium carbonate in air to form soluble yellow sodium chromate, then acidification and potassium salt crystallization ([Class XII d/f block, PDF pp. 17–18](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf)):
+- NCERT route: oxidative roasting of FeCr₂O₄ with Na₂CO₃ in air → soluble yellow Na₂CrO₄ → acidification → potassium salt crystallisation ([Class XII d/f block, pp. 17–18](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf)):
 
 1. `4 FeCr2O4 + 8 Na2CO3 + 7 O2 → 8 Na2CrO4 + 2 Fe2O3 + 8 CO2`.
-2. `2 CrO4²− + 2 H+ ⇌ Cr2O7²− + H2O` turns the chromate equilibrium toward orange dichromate as acid is added.
-3. `Na2Cr2O7 + 2 KCl → K2Cr2O7 + 2 NaCl`; relatively less soluble K2Cr2O7 crystallizes under suitable conditions.
+2. `2 CrO4²− + 2 H+ ⇌ Cr2O7²− + H2O`; acid favours orange dichromate.
+3. `Na2Cr2O7 + 2 KCl → K2Cr2O7 + 2 NaCl`; relatively less soluble K₂Cr₂O₇ crystallises under suitable conditions.
 
 - Cr: +6 in both anions. Chromate: tetrahedral; dichromate: two corner-sharing tetrahedra.
-- In acid the reduction half-equation is `Cr2O7²− + 14H+ + 6e− → 2Cr3+ + 7H2O`.
-- Combine it with `Fe2+ → Fe3+ + e−` to obtain `Cr2O7²− + 14H+ + 6Fe2+ → 2Cr3+ + 7H2O + 6Fe3+`.
-- Under these conditions: 6 mol Fe2+ per 1 mol dichromate.
-- The strong color change is useful but an appropriate endpoint method is still needed in a titration.
+- Acid reduction: `Cr2O7²− + 14H+ + 6e− → 2Cr3+ + 7H2O`.
+- With `Fe2+ → Fe3+ + e−`: `Cr2O7²− + 14H+ + 6Fe2+ → 2Cr3+ + 7H2O + 6Fe3+`; 6 mol Fe²⁺ per mol dichromate.
+- Colour change useful; titration still requires an appropriate endpoint method.
 
 - **Chromium peroxide:**
-  - Acidified Cr(VI) with hydrogen peroxide forms transient blue `CrO₅`.
-  - Its characteristic blue colour after ether extraction has historically served as a qualitative observation.
-- The formulation reflects one oxo and two peroxo groups; stability and actual extraction conditions matter.
+  - Acidified Cr(VI) + H₂O₂ → transient blue `CrO₅` (one oxo + two peroxo groups).
+  - Blue colour after ether extraction: historical qualitative observation; stability and extraction conditions matter.
 
 ## Potassium permanganate from pyrolusite
 
-NCERT [Class XII d/f block, PDF pp. 18–20](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf) outlines formation of green manganate from MnO2 and alkali in an oxidizing environment:
+NCERT [Class XII d/f block, pp. 18–20](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf): MnO₂ + alkali under oxidising conditions → green manganate:
 
 `2 MnO2 + 4 KOH + O2 → 2 K2MnO4 + 2 H2O`.
 
-- Conversion to permanganate can proceed by electrolytic oxidation of manganate in alkaline solution or by controlled disproportionation.
+- Manganate → permanganate: electrolytic oxidation in alkali or controlled disproportionation.
 - In acidified conditions: `3 MnO4²− + 4 H+ → 2 MnO4− + MnO2 + 2 H2O`.
-- Each Mn(VI) species is both oxidized and reduced in the overall disproportionation.
-- Manganate(VI) is green and d¹; permanganate(VII) is purple, tetrahedral and d⁰.
-- Its intense color is associated with charge-transfer transitions rather than a d–d transition.
+- Mn(VI) disproportionates: oxidation + reduction.
+- Manganate(VI): green, d¹; permanganate(VII): purple, tetrahedral, d⁰; intense colour from charge transfer, not d–d.
 
 Compare reduction products by medium:
 
@@ -71,14 +68,9 @@ Compare reduction products by medium:
 | Formation of MnO2 | `MnO4− + 4H+ + 3e− → MnO2 + 2H2O` | 3 |
 | Strong alkaline conditions | `MnO4− + e− → MnO4²−` | 1 |
 
-- The `MnO₂` half-reaction below uses acidic notation for balancing.
-  - To write it in neutral or basic notation, add `OH⁻` to both sides.
-  - This notation does not mean `MnO₂` is always the final product in strongly acidic solution.
-- An acidic oxalate equation is `2MnO4− + 5C2O4²− + 16H+ → 2Mn2+ + 10CO2 + 8H2O`.
-- Stoichiometry is 2:5 permanganate:oxalate.
-- **Permanganate titration:**
-  - HCl is inappropriate as the acid because chloride can be oxidized.
-  - Use conditions specified in a validated method.
+- `MnO₂` half-reaction above uses acidic balancing notation; add `OH⁻` to both sides for neutral / basic notation. This does not imply MnO₂ is always the strongly acidic product.
+- Acid oxalate: `2MnO4− + 5C2O4²− + 16H+ → 2Mn2+ + 10CO2 + 8H2O`; permanganate:oxalate = 2:5.
+- Permanganate titration: HCl unsuitable (Cl⁻ can oxidise); use validated-method conditions.
 
 ### Permanganate: conditions, products and balanced checks
 
@@ -89,23 +81,20 @@ Compare reduction products by medium:
 | Heat solid `KMnO₄` above about `240 °C` | Thermal decomposition; manganate, `MnO₂` and oxygen form | `2KMnO₄(s) → K₂MnO₄ + MnO₂(s) + O₂(g)` |
 | `Cl⁻` present in acidified permanganate | Chloride can be oxidized to `Cl₂`, consuming titrant and biasing a redox analysis | `2MnO₄⁻ + 16H⁺ + 10Cl⁻ → 2Mn²⁺ + 8H₂O + 5Cl₂(g)` |
 
-- Q22 asks you to match each condition to its reaction.
-  - Separate the alkaline product from thermal decomposition.
-  - Check for the unwanted chloride side reaction.
-  - For routine acid permanganate work, use the method's non-chloride acid, often dilute `H₂SO₄`.
+- Q22 condition matching: distinguish alkaline product / thermal decomposition; check chloride side reaction. Acid titration: method-specified non-chloride acid, often dilute `H₂SO₄`.
 
 ## Preparation, properties and reaction cues for the named compounds
 
 ### Balanced preparation summaries
 
-- Potassium ferrocyanide: FeSO₄·7H₂O + 6KCN → K₄[Fe(CN)₆]·3H₂O + K₂SO₄ + 4H₂O. Cyanide is tightly coordinated in the product; this is a reaction summary, not a laboratory procedure.
-- Sodium nitroprusside: nitrosation of sodium ferrocyanide; an idealized net equation is Na₄[Fe(CN)₆] + NaNO₂ + 3H₂O → Na₂[Fe(CN)₅(NO)]·2H₂O + 2NaOH + NaCN. The nitrosyl is non-innocent.
+- Potassium ferrocyanide: FeSO₄·7H₂O + 6KCN → K₄[Fe(CN)₆]·3H₂O + K₂SO₄ + 4H₂O. Product cyanide is tightly coordinated; reaction summary, not procedure.
+- Sodium nitroprusside: ferrocyanide nitrosation; idealised net: Na₄[Fe(CN)₆] + NaNO₂ + 3H₂O → Na₂[Fe(CN)₅(NO)]·2H₂O + 2NaOH + NaCN. Nitrosyl is non-innocent.
 - Hexaamminecobalt(III) chloride: oxidation of Co(II) in ammonia/ammonium chloride:
   4CoCl₂ + 4NH₄Cl + 20NH₃ + O₂ → 4[Co(NH₃)₆]Cl₃ + 2H₂O.
 - Sodium hexanitritocobaltate(III): oxidation/complexation in nitrite solution. Balanced net ionic form:
   4Co²⁺ + 24NO₂⁻ + O₂ + 4H⁺ → 4[Co(NO₂)₆]³⁻ + 2H₂O.
-- Chromium peroxide: acidified dichromate plus hydrogen peroxide gives a transient blue species:
-  Cr₂O₇²⁻ + 4H₂O₂ + 2H⁺ → 2CrO₅ + 5H₂O. CrO₅ has one oxo and two peroxo groups; it changes/decomposes under different conditions.
+- Chromium peroxide: acid dichromate + H₂O₂ → transient blue species:
+  Cr₂O₇²⁻ + 4H₂O₂ + 2H⁺ → 2CrO₅ + 5H₂O. CrO₅: one oxo + two peroxo groups; changes/decomposes depending on conditions.
 
 ![Preparation pathways for dichromate and permanganate](images/p05_transition_routes.svg)
 
@@ -129,36 +118,30 @@ Compare reduction products by medium:
 | `Cr³⁺` | +3, d³ | Common, relatively stable aqueous state; distinct d count and chemistry from both Cr(II) and Cr(VI). |
 | `CrO₄²⁻` / `Cr₂O₇²⁻` | Cr(VI), d⁰ | Strong oxidants in acid; `Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O`. Chromate/dichromate interconversion changes speciation, not oxidation state. |
 
-- Chromium's `3d` and `4s` levels are close in energy, so several electrons can take part in bonding.
-- The resulting oxidation states differ in CFSE, bond energy and redox stability. Redox stability also depends on the medium.
-- Do not say that all d electrons are equally available.
+- Cr: close `3d` / `4s` energies → several electrons can bond; not all d electrons equally available.
+- Oxidation states differ in CFSE, bond energy, redox stability; redox stability also depends on medium.
 
-- The preparation equations are balanced study summaries, not laboratory instructions; source methods specify reagent order and isolation conditions.
+- Balanced preparation summaries; source methods specify reagent order / isolation conditions.
 - See [NCERT, d- and f-block elements](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf), the [local compound-preparation reference](../../extracted_reference/01_inorganic_chemistry/08_compound_preparations_and_redox.md), and [eGyanKosh, coordination compounds](https://egyankosh.ac.in/bitstream/123456789/83052/3/Block-1.pdf).
 
 ### Redox and stability links
 
 - **Chromium:**
   - `Cr2O7²− + 14H+ + 6e− → 2Cr3+ + 7H2O`.
-  - Acid dichromate is a strong oxidant.
-  - Chromate/dichromate interconversion is an acid–base equilibrium; Cr oxidation state does not change.
-- **Manganese:** reduction products of `MnO4−` depend on medium:
+  - Acid dichromate: strong oxidant. Chromate/dichromate interconversion: acid–base equilibrium, unchanged Cr oxidation state.
+- **Manganese:** `MnO4−` reduction products depend on medium:
   - Acid: `Mn2+`.
   - Near-neutral conditions: `MnO2`.
   - Strong alkali: `MnO4²−`.
-  - Use standard potentials that match the stated pH in a Latimer chain.
+  - Latimer chain: use standard potentials matching stated pH.
 - **Iron stability:**
-  - Fe(III) is stabilized by many hard-donor/oxygen environments.
-  - Fe(II) is favored under reducing conditions.
-  - Cyanide strongly stabilizes low-spin iron complexes.
-  - For adjacent Fe oxidation states, compare the labeled reduction potentials in that medium rather than asserting a universal stability order.
-- **Copper:** Cu(I) is d¹⁰. Soft ligands or insoluble CuI can stabilize it.
-- In water, Cu(I) can disproportionate: `2Cu+ → Cu2+ + Cu(s)`, when `Eright > Eleft` for the relevant standard potentials.
-- Cu(II) is commonly stable in water with oxygen-donor ligands.
+  - Fe(III): stabilised by many hard-donor / oxygen environments; Fe(II): favoured under reducing conditions.
+  - CN⁻ strongly stabilises low-spin iron complexes; compare adjacent-state reduction potentials in the stated medium rather than assuming a universal stability order.
+- **Copper:** Cu(I), d¹⁰, stabilised by soft ligands or insoluble CuI; aqueous Cu(II) commonly stable with oxygen donors.
+- Aqueous Cu(I) disproportionation: `2Cu+ → Cu2+ + Cu(s)` when relevant standard potentials satisfy `Eright > Eleft`.
 - **Latimer shortcut:** for `A --E1,n1--> B --E2,n2--> C`,
   - `E°(A/C)=(n1E1+n2E2)/(n1+n2)`.
-  - B tends to disproportionate if the potential on its right is larger than the potential on its left.
-  - It tends to comproportionate when the inequality is reversed.
+  - B tends to disproportionate if `Eright > Eleft`; reverse inequality favours comproportionation.
 
 ### Representative Latimer diagrams (25 °C; reduction potentials in V)
 
@@ -168,18 +151,16 @@ Compare reduction products by medium:
 
 `MnO4− (+7) —+0.56→ MnO4²− (+6) —+2.26→ MnO2(s) (+4) —+0.95→ Mn3+ (+3) —+1.51→ Mn2+ (+2) —−1.18→ Mn(s) (0)`
 
-- Values refer to acidic aqueous conditions (about 1 M acid) and the written species; MnO4³− is omitted here because its stability/speciation is condition-dependent.
-- In acid, Mn(VI) manganate tends to disproportionate because `Eright (+2.26) > Eleft (+0.56)`.
-- Mn(III) also tends to disproportionate because `+1.51 > +0.95`.
-- For Mn³⁺: `2Mn3+ + 2H2O → Mn2+ + MnO2(s) + 4H+`.
-- A partial iron diagram for common aqueous/metal species is `Fe3+ (+3) —+0.77→ Fe2+ (+2) —−0.44→ Fe(s) (0)`.
-  - Fe2+ is not predicted to disproportionate by this pair because −0.44 is not greater than +0.77.
-  - Ferrate(VI) is a powerful oxidant, but its potential depends on the balanced reaction and acid speciation; do not state a potential without naming the conditions.
-- Copper Latimer diagram: `Cu2+ (+2) —+0.15→ Cu+ (+1) —+0.52→ Cu(s) (0)`.
-- Since `+0.52 > +0.15`, Cu⁺ tends to disproportionate: `2Cu+ → Cu2+ + Cu(s)`.
-  - `E°cell≈+0.37 V` under standard aqueous conditions.
-  - Complexing or precipitating Cu⁺ can stabilize it by changing its conditional potential.
-- The numerical labels are standard reduction potentials; only `nE°` (equivalently ΔG°) is additive. These diagrams predict thermodynamic tendencies, not reaction rates.
+- Acidic aqueous values (≈1 M acid), written species; MnO₄³⁻ omitted because stability/speciation depends on conditions.
+- Acid manganate(VI): `Eright (+2.26) > Eleft (+0.56)` → disproportionation tendency.
+- Mn(III): `+1.51 > +0.95` → disproportionation: `2Mn3+ + 2H2O → Mn2+ + MnO2(s) + 4H+`.
+- Partial aqueous/metal Fe diagram: `Fe3+ (+3) —+0.77→ Fe2+ (+2) —−0.44→ Fe(s) (0)`.
+  - Fe²⁺ disproportionation not predicted: −0.44 < +0.77.
+  - Ferrate(VI): strong oxidant; potential depends on balanced reaction and acid speciation. State conditions with potential.
+- Copper: `Cu2+ (+2) —+0.15→ Cu+ (+1) —+0.52→ Cu(s) (0)`.
+  - `+0.52 > +0.15` → Cu⁺ disproportionation: `2Cu+ → Cu2+ + Cu(s)`; standard aqueous `E°cell≈+0.37 V`.
+  - Cu⁺ complexation / precipitation changes conditional potential and can stabilise Cu⁺.
+- Labels: standard reduction potentials; only `nE°` (equivalently ΔG°) is additive. Diagrams predict thermodynamic tendencies, not rates.
 
 ### Coverage check
 

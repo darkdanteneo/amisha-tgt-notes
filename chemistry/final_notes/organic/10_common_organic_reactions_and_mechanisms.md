@@ -5,86 +5,86 @@
 ![Named reactions grouped by their bond-forming pattern](images/10_named_reaction_map.svg)
 
 - **Perkin condensation**
-  - **Starting pattern → product pattern:** Aromatic aldehyde + acid anhydride with α-H → α,β-unsaturated aromatic acid
-  - **Reagents / key mechanism:** Alkali carboxylate; the anhydride enolate adds to the aldehyde, then loses water and is hydrolysed
-  - **Short example or exam cue:** `PhCHO + (CH₃CO)₂O —NaOAc, Δ; H₃O⁺→ PhCH=CHCO₂H` (cinnamic acid); salicylaldehyde gives an o-hydroxycinnamic-acid intermediate that can close into coumarin.
+  - **Transformation:** Aromatic aldehyde + acid anhydride with α-H → α,β-unsaturated aromatic acid
+  - **Reagents / mechanism:** Alkali carboxylate; anhydride enolate + aldehyde → dehydration → hydrolysis
+  - **Example / cue:** `PhCHO + (CH₃CO)₂O —NaOAc, Δ; H₃O⁺→ PhCH=CHCO₂H` (cinnamic acid); salicylaldehyde → o-hydroxycinnamic acid → possible coumarin closure.
 - **Michael addition**
-  - **Starting pattern → product pattern:** Enolate/carbanion donor + α,β-unsaturated carbonyl → 1,4-addition product (often 1,5-dicarbonyl)
-  - **Reagents / key mechanism:** Base makes a stabilized nucleophile; it attacks the β-carbon, then gains H⁺
-  - **Short example or exam cue:** Diethyl malonate + methyl vinyl ketone gives a 1,5-dicarbonyl product. A “hard” nucleophile often adds at the carbonyl carbon (1,2); a stabilized enolate often adds at the β-carbon (1,4).
+  - **Transformation:** Enolate/carbanion donor + α,β-unsaturated carbonyl → 1,4-addition product (often 1,5-dicarbonyl)
+  - **Reagents / mechanism:** Base → stabilized nucleophile → β-C attack → H⁺ addition
+  - **Example / cue:** Diethyl malonate + methyl vinyl ketone → 1,5-dicarbonyl. Hard nucleophile: often 1,2-carbonyl attack; stabilized enolate: often 1,4-β-C attack.
 - **Robinson annulation**
-  - **Starting pattern → product pattern:** Enolate donor + enone → cyclohexenone ring
-  - **Reagents / key mechanism:** Michael addition → ring-closing aldol reaction within the same molecule → loss of water
-  - **Short example or exam cue:** Cyclohexanone + methyl vinyl ketone/base → fused enone. Identify the Michael donor and acceptor before drawing the ring closure.
+  - **Transformation:** Enolate donor + enone → cyclohexenone ring
+  - **Reagents / mechanism:** Michael addition → intramolecular aldol ring closure → dehydration
+  - **Example / cue:** Cyclohexanone + methyl vinyl ketone/base → fused enone. Identify Michael donor/acceptor before ring closure.
 - **Dieckmann condensation**
-  - **Starting pattern → product pattern:** α,ω-diester → cyclic β-ketoester
-  - **Reagents / key mechanism:** Intramolecular Claisen with matching alkoxide; product enolate drives equilibrium; acid work-up
-  - **Short example or exam cue:** Diethyl adipate `NaOEt/EtOH`, then `H₃O⁺` → 5-membered β-ketoester. Five- and six-membered closures are common.
+  - **Transformation:** α,ω-diester → cyclic β-ketoester
+  - **Reagents / mechanism:** Intramolecular Claisen, matching alkoxide; product enolate drives equilibrium; acid work-up
+  - **Example / cue:** Diethyl adipate `NaOEt/EtOH`, then `H₃O⁺` → 5-membered β-ketoester. Five-/six-membered closures common.
 - **Stobbe condensation**
-  - **Starting pattern → product pattern:** Aldehyde/ketone + dialkyl succinate → alkylidene-succinic acid half-ester
-  - **Reagents / key mechanism:** Strong base forms succinate enolate; C–C addition, cyclization/cleavage, protonation
-  - **Short example or exam cue:** Benzaldehyde + diethyl succinate/alkoxide → benzylidene succinate half-ester after work-up; one ester group remains as acid.
+  - **Transformation:** Aldehyde/ketone + dialkyl succinate → alkylidene-succinic acid half-ester
+  - **Reagents / mechanism:** Strong base → succinate enolate → C–C addition → cyclization/cleavage → protonation
+  - **Example / cue:** Benzaldehyde + diethyl succinate/alkoxide → benzylidene succinate half-ester after work-up; one ester becomes acid.
 - **Mannich reaction**
-  - **Starting pattern → product pattern:** Enolizable carbonyl + formaldehyde + amine → β-aminocarbonyl (Mannich base)
-  - **Reagents / key mechanism:** Amine + `CH₂O` forms an iminium ion; the carbonyl enol/enolate attacks its carbon
-  - **Short example or exam cue:** `RCOCH₃ + CH₂O + HNR₂ → RCOCH₂CH₂NR₂` (schematic). The iminium ion accepts the electron pair.
+  - **Transformation:** Enolizable carbonyl + formaldehyde + amine → β-aminocarbonyl (Mannich base)
+  - **Reagents / mechanism:** Amine + `CH₂O` → iminium; carbonyl enol/enolate attacks iminium C
+  - **Example / cue:** `RCOCH₃ + CH₂O + HNR₂ → RCOCH₂CH₂NR₂` (schematic). Iminium: electron-pair acceptor.
 - **Knoevenagel condensation**
-  - **Starting pattern → product pattern:** Aldehyde/ketone + active-methylene compound (a `CH₂` between electron-withdrawing groups) → alkene
-  - **Reagents / key mechanism:** Weak amine/base; carbanion adds, then water is lost
-  - **Short example or exam cue:** `PhCHO + CH₂(CN)₂ —piperidine→ PhCH=C(CN)₂ + H₂O`. Examples of active-methylene compounds: malonates, cyanoacetates and malononitrile.
+  - **Transformation:** Aldehyde/ketone + active methylene (`CH₂` between EWGs) → alkene
+  - **Reagents / mechanism:** Weak amine/base → carbanion addition → dehydration
+  - **Example / cue:** `PhCHO + CH₂(CN)₂ —piperidine→ PhCH=C(CN)₂ + H₂O`. Active methylene: malonates, cyanoacetates, malononitrile.
 - **Benzoin condensation**
-  - **Starting pattern → product pattern:** Two aromatic aldehydes without α-H → α-hydroxy ketone
-  - **Reagents / key mechanism:** `CN⁻`, thiamine or N-heterocyclic carbene catalyst; reverses the usual carbonyl polarity of one aldehyde (**umpolung**)
-  - **Short example or exam cue:** `2 PhCHO —CN⁻→ PhCOCH(OH)Ph` (benzoin). The catalyst makes one aldehyde carbon act like a nucleophile.
+  - **Transformation:** Two aromatic aldehydes without α-H → α-hydroxy ketone
+  - **Reagents / mechanism:** `CN⁻`, thiamine or N-heterocyclic carbene catalyst; aldehyde carbonyl polarity reversal (**umpolung**)
+  - **Example / cue:** `2 PhCHO —CN⁻→ PhCOCH(OH)Ph` (benzoin). Catalyst makes one aldehyde C nucleophilic.
 - **Wittig reaction**
-  - **Starting pattern → product pattern:** Aldehyde/ketone + phosphonium ylide → alkene + `Ph₃P=O`
-  - **Reagents / key mechanism:** Ylide adds to carbonyl; oxaphosphetane collapses
-  - **Short example or exam cue:** `R₂C=O + Ph₃P=CHR′ → R₂C=CHR′ + Ph₃P=O`. Stabilized ylides often favor E; non-stabilized often favor Z, but substrate/conditions matter.
+  - **Transformation:** Aldehyde/ketone + phosphonium ylide → alkene + `Ph₃P=O`
+  - **Reagents / mechanism:** Ylide + carbonyl → oxaphosphetane → collapse
+  - **Example / cue:** `R₂C=O + Ph₃P=CHR′ → R₂C=CHR′ + Ph₃P=O`. Stabilized ylides often favour E; unstabilized often favour Z; substrate/conditions matter.
 - **Hydroboration–oxidation**
-  - **Starting pattern → product pattern:** Alkene → alcohol; alkyne → carbonyl after tautomerization
-  - **Reagents / key mechanism:** Alkene: `BH₃·THF` or 9-BBN; alkyne: bulky borane (e.g. 9-BBN or `Sia₂BH`), then `H₂O₂, OH⁻`.
-    - Syn H/B addition; oxidation replaces C–B by C–O with retention.
-  - **Short example or exam cue:** Terminal alkene → anti-Markovnikov alcohol; terminal alkyne → aldehyde (enol tautomerizes), internal alkyne usually → ketone mixture.
-    - Bulky borane helps limit alkyne over-addition.
+  - **Transformation:** Alkene → alcohol; alkyne → carbonyl after tautomerization
+  - **Reagents / mechanism:** Alkene: `BH₃·THF` or 9-BBN; alkyne: bulky borane (e.g. 9-BBN or `Sia₂BH`), then `H₂O₂, OH⁻`.
+    - Syn H/B addition; oxidation: C–B → C–O with retention.
+  - **Example / cue:** Terminal alkene → anti-Markovnikov alcohol; terminal alkyne → enol → aldehyde; internal alkyne usually → ketone mixture.
+    - Bulky borane limits alkyne over-addition.
 - **Hydrocarboxylation**
-  - **Starting pattern → product pattern:** Alkene/alkyne + `CO` + `H₂O` → carboxylic acid
-  - **Reagents / key mechanism:** The Koch–Haaf acid/carbocation route can give a branched acid.
-    - Reppe/metal-catalysed routes depend on the catalyst and ligand for the product position.
-  - **Short example or exam cue:** Adds `CO₂H` and H overall. **Not hydroformylation** (`CO + H₂` gives an aldehyde).
+  - **Transformation:** Alkene/alkyne + `CO` + `H₂O` → carboxylic acid
+  - **Reagents / mechanism:** Koch–Haaf acid/carbocation route may give branched acid.
+    - Reppe/metal catalysis: regioselectivity depends on catalyst/ligand.
+  - **Example / cue:** Net addition: `CO₂H` + H. **Not hydroformylation** (`CO + H₂` gives an aldehyde).
 - **Ester hydrolysis**
-  - **Starting pattern → product pattern:** `RCO₂R′ + H₂O → RCO₂H + R′OH`
-  - **Reagents / key mechanism:** Acid: reversible `A_AC2` addition–elimination; excess water drives hydrolysis.
+  - **Transformation:** `RCO₂R′ + H₂O → RCO₂H + R′OH`
+  - **Reagents / mechanism:** Acid: reversible `A_AC2` addition–elimination; excess water favours hydrolysis.
     - Base: `B_AC2` saponification, tetrahedral intermediate then carboxylate formation
-  - **Short example or exam cue:** `RCO₂R′ + OH⁻ → RCO₂⁻ + R′OH`; acid work-up gives `RCO₂H`. Base hydrolysis is effectively irreversible because carboxylate is formed.
+  - **Example / cue:** `RCO₂R′ + OH⁻ → RCO₂⁻ + R′OH`; acid work-up gives `RCO₂H`. Base hydrolysis effectively irreversible: carboxylate formation.
 - **Epoxidation**
-  - **Starting pattern → product pattern:** Alkene → three-membered cyclic ether
-  - **Reagents / key mechanism:** Peracid (`mCPBA`) transfers O concertedly; alternatively Sharpless `Ti(OiPr)₄/(±)-DET/TBHP` for allylic alcohols
-  - **Short example or exam cue:** Peracid epoxidation is stereospecific: cis alkene → cis epoxide; trans → trans.
-    - Enones can undergo nucleophilic `HOO⁻` epoxidation by conjugate addition/cyclization.
+  - **Transformation:** Alkene → three-membered cyclic ether
+  - **Reagents / mechanism:** Peracid (`mCPBA`) transfers O concertedly; alternatively Sharpless `Ti(OiPr)₄/(±)-DET/TBHP` for allylic alcohols
+  - **Example / cue:** Peracid epoxidation stereospecific: cis alkene → cis epoxide; trans → trans.
+    - Enones: nucleophilic `HOO⁻` epoxidation via conjugate addition/cyclization.
 
 ## Mechanism snapshots
 
 ### Michael versus direct carbonyl addition
 
-- α,β-Unsaturated carbonyl `O=C–Cα=Cβ`: resonance makes carbonyl carbon and β-carbon electron-poor; both can accept an electron pair.
-- **1,2-addition:** the nucleophile attacks the carbonyl carbon. Strong, basic organolithium and Grignard reagents often react this way.
-- **1,4-addition:** a stabilized enolate/carbanion attacks the β-carbon. Proton transfer and tautomerization then restore the carbonyl.
-- Draw the new bond and show where the π bond moves. “Conjugate addition” means attack at the β-carbon.
+- α,β-Unsaturated carbonyl `O=C–Cα=Cβ`: resonance → electrophilic carbonyl C and β-C.
+- **1,2-addition:** Nu attacks carbonyl C; strong basic organolithium/Grignard reagents often favour this.
+- **1,4-addition:** stabilized enolate/carbanion attacks β-C → proton transfer/tautomerization restores carbonyl.
+- Conjugate addition: β-C attack; track new bond and π-bond movement.
 
 ### Robinson annulation sequence
 
-1. Form enolate from ketone donor.
+1. Ketone donor → enolate.
 2. Michael 1,4-addition to an enone → 1,5-dicarbonyl.
-3. Enolize the appropriate carbon and close intramolecular aldol ring (commonly six-membered).
-4. Dehydrate the β-hydroxy carbonyl → conjugated cyclohexenone.
+3. Enolize appropriate C → intramolecular aldol ring (commonly six-membered).
+4. β-Hydroxy carbonyl → dehydration → conjugated cyclohexenone.
 
 ### Dieckmann sequence and base equivalent
 
-- Alkoxide deprotonates an ester α-carbon → enolate attacks the second ester intramolecularly → tetrahedral intermediate expels `RO⁻` → cyclic β-ketoester.
+- Alkoxide removes ester α-H → enolate attacks second ester intramolecularly → tetrahedral intermediate → `RO⁻` loss → cyclic β-ketoester.
 - β-Ketoester formation:
-  - The product α-H is much more acidic. Product deprotonation pulls the equilibrium forward.
-  - Use an alkoxide matching the ester `OR` group to minimize transesterification.
-  - Acid work-up reprotonates the product.
+  - Product α-H more acidic; product deprotonation drives equilibrium.
+  - Match alkoxide to ester `OR` to minimize transesterification.
+  - Acid work-up → reprotonation.
 
 ### Wittig product logic
 
@@ -94,46 +94,46 @@
 ### Perkin exam cue: salicylaldehyde to coumarin
 
 - `o-HOC₆H₄CHO + (CH₃CO)₂O —NaOAc, Δ→ o-HOC₆H₄CH=CHCO₂H` after hydrolysis (o-hydroxycinnamic acid).
-- Acid work-up promotes intramolecular lactonization to coumarin.
-  - The phenolic OH becomes part of the lactone.
-  - The open-chain intermediate can give a positive neutral-FeCl₃ test; coumarin does not.
+- Acid work-up → intramolecular lactonization → coumarin.
+  - Phenolic OH becomes part of lactone.
+  - Open-chain intermediate: possible positive neutral-FeCl₃; coumarin: negative.
 - This is a useful product-sequence cue in the indexed 26018 paper (Q16; different post code); the index is a practice prompt, not an authenticated answer key.
 
 ![Salicylaldehyde Perkin sequence: open-chain intermediate, lactonization and ferric-chloride cue](images/10_perkin_coumarin_sequence.svg)
 
 - **FeCl₃ interpretation:**
-  - Open-chain o-hydroxycinnamic acid retains free phenolic `OH` and may form a coloured Fe(III) complex.
-  - During lactonization, that O becomes the coumarin ring ether.
-  - The final lactone has no free phenolic `OH`, so the phenolic colour test is lost.
-  - The test reports available functional groups, not the carbon skeleton.
+  - Open-chain o-hydroxycinnamic acid: free phenolic `OH` → possible coloured Fe(III) complex.
+  - Lactonization: that O becomes coumarin ring ether.
+  - Final lactone: no free phenolic `OH` → no phenolic colour test.
+  - Test detects available functional groups, not carbon skeleton.
 
 ### Tetrahedral intermediate in ester hydrolysis
 
 - **Base route:**
-  1. `OH⁻` attacks the ester carbonyl carbon; `C=O` π electrons move to O.
-  2. Tetrahedral oxyanion `[R–C(O⁻)(OH)(OR′)]` forms.
+  1. `OH⁻` attacks ester carbonyl C; `C=O` π electrons → O.
+  2. Tetrahedral oxyanion `[R–C(O⁻)(OH)(OR′)]`.
   3. Oxyanion reforms `C=O` as `R′O⁻` leaves; proton transfer gives `RCO₂⁻ + R′OH`.
 - **Acid route:**
-  1. Protonate carbonyl O; water adds to form a tetrahedral intermediate.
+  1. Carbonyl O protonation; water addition → tetrahedral intermediate.
   2. Proton transfer turns `OR′` into a leaving group; it leaves as `R′OH`.
-  3. Loss of H⁺ gives the acid. The reaction is reversible; excess water drives hydrolysis.
-- **Exam check:** at the intermediate acyl carbon has four σ bonds; the former carbonyl oxygen bears negative charge and the attacking nucleophile is attached.
-  - Base hydrolysis is pulled forward by carboxylate formation.
+  3. H⁺ loss → acid. Reversible; excess water favours hydrolysis.
+- **Exam check:** intermediate acyl C: four σ bonds; former carbonyl O negative; nucleophile attached.
+  - Carboxylate formation drives base hydrolysis.
 
 ![Addition–elimination steps and tetrahedral intermediate in base-promoted ester hydrolysis](images/10_ester_hydrolysis.svg)
 
 ### Hydroboration stereochemistry/regiochemistry
 
-- Four-centred transition state adds H and B to the same face (**syn**); B generally goes to the less substituted carbon (**anti-Markovnikov**).
-- Oxidation with alkaline peroxide replaces C–B by C–OH with retention; net addition of H and OH is syn.
+- Four-centred TS: H/B add **syn**; B generally to less substituted C (**anti-Markovnikov**).
+- Alkaline peroxide: C–B → C–OH with retention; net H/OH addition syn.
 - Example: `CH₃CH=CH₂ →[1. BH₃·THF; 2. H₂O₂/OH⁻] CH₃CH₂CH₂OH`.
-- For a terminal alkyne, use a bulky borane such as 9-BBN or disiamylborane (`Sia₂BH`) to favor one hydroboration; peroxide work-up gives an enol that tautomerizes to an aldehyde.
+- Terminal alkyne: bulky 9-BBN/`Sia₂BH` favours single hydroboration; peroxide → enol → aldehyde.
 
 ### Epoxide-forming routes
 
-- **Prilezhaev:** alkene + peroxyacid → epoxide + carboxylic acid; concerted, alkene geometry retained.
-- **Sharpless asymmetric epoxidation:** allylic alcohol + `Ti(OiPr)₄`, chiral diethyl tartrate (DET), `t-BuOOH` → enantioenriched epoxy alcohol; requires allylic OH for coordination/delivery control.
-- **Enone epoxidation:** `HOO⁻` adds 1,4 to electron-poor enone; enolate cyclizes to epoxide. It is stepwise, so do not infer peracid-like stereospecificity.
+- **Prilezhaev:** alkene + peroxyacid → epoxide + carboxylic acid; concerted, geometry retained.
+- **Sharpless asymmetric epoxidation:** allylic alcohol + `Ti(OiPr)₄`, chiral DET, `t-BuOOH` → enantioenriched epoxy alcohol; allylic OH required for coordination/delivery control.
+- **Enone epoxidation:** `HOO⁻` 1,4-addition to electron-poor enone → enolate → epoxide. Stepwise: peracid-like stereospecificity not implied.
 
 ## Common exam traps
 

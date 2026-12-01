@@ -1,125 +1,85 @@
 # 11. Atomic spectroscopy and electronic spectra
 
-**Final exam notes:** atomic term symbols and microstates lead into ligand-field splitting, selection rules, correlation diagrams, Orgel/Tanabe–Sugano interpretation and Racah parameters.
+**Focus:** terms/microstates, ligand-field splitting, selection rules, Orgel/Tanabe–Sugano diagrams, Racah parameters.
 
 ## Angular momentum and term symbols
 
 - **Single-electron angular momenta:**
-  - `l = 0, 1, 2, 3` denotes s, p, d, f.
-  - Orbital projections: `m_l = −l, …, +l`.
-  - Spin projections: `m_s = ±½`.
-- **LS (Russell–Saunders) coupling:** add the individual orbital angular momenta to get total `L`.
-  - Add the electron spins to get total `S`.
-  - Allowed total angular momenta: `J = |L−S|, |L−S|+1, …, L+S`.
-- **Term symbol:** `$^{2S+1}L_J$`.
-  - Orbital labels `S, P, D, F, G, H, I` represent `L = 0, 1, 2, 3, 4, 5, 6`.
-  - The leading multiplicity is `2S+1`.
-  - In the multiplicity, `S` means total spin; it is distinct from the orbital term letter `S`.
-- **Spin–orbit coupling:** the interaction between spin and orbital motion splits a term into levels with different `J`.
-  - A level with specified `J` has `2J+1` magnetic substates.
+  - $l=0,1,2,3\leftrightarrow s,p,d,f$; $m_l=-l,\ldots,+l$; $m_s=\pm\tfrac12$.
+- **LS coupling:** combine orbital momenta → $L$, spins → $S$; $J=|L-S|,|L-S|+1,\ldots,L+S$.
+- **Term:** $^{2S+1}L_J$; orbital $L=0,1,2,3,4,5,6\leftrightarrow S,P,D,F,G,H,I$. Multiplicity $2S+1$ uses total spin $S$, distinct from orbital letter S.
+- **Spin–orbit coupling:** splits term into different $J$ levels; each level has $2J+1$ magnetic substates.
 
-- **Closed subshell:** paired projections give total `L=0`, `S=0` and term `¹S₀`.
+- **Closed subshell:** paired projections → $L=S=0$, term `¹S₀`.
 - **Microstate counts:**
-  - A d subshell has `5` spatial orbitals × `2` spins = `10` spin orbitals.
-  - For dⁿ, count microstates with `C(10,n) = 10!/[n!(10−n)!]`.
-  - Thus d² has `45`, d³ has `120` and d⁸ has `45` microstates.
-  - A p subshell has six spin orbitals; p² has `C(6,2) = 15` microstates.
-- **Hole analogy:**
-  - A configuration with `n` holes has the same allowed `L,S` terms as the corresponding n-electron configuration.
-  - Energy ordering can differ, including spin–orbit `J` order.
+  - d subshell: $5\times2=10$ spin orbitals; dⁿ microstates $=\binom{10}{n}=\frac{10!}{n!(10-n)!}$. d²: 45; d³: 120; d⁸: 45.
+  - p subshell: 6 spin orbitals; p²: $\binom62=15$.
+- **Hole analogy:** n holes and n electrons have same allowed $L,S$ terms; energy / spin–orbit $J$ ordering can differ.
 
 ### Worked term counting
 
-- For p², antisymmetry permits `³P`, `¹D` and `¹S`.
-- **State-count rule:** each term has `(2S+1)(2L+1)` states.
-  - `³P`: `3×3 = 9`.
-  - `¹D`: `1×5 = 5`.
-  - `¹S`: `1×1 = 1`.
-  - Total: `15`, the number of independent p² microstates.
-- The `³P` term splits into levels with `J=0, 1, 2`.
-  - The `J=0`, `J=1` and `J=2` levels have `1`, `3` and `5` states, in that order.
-- **Hund's rules for a free-ion ground term:** favor maximum `S`, then maximum `L` among terms with the same `S`.
+- p² antisymmetric terms: `³P`, `¹D`, `¹S`.
+- Term-state count $(2S+1)(2L+1)$: `³P` 3×3=9; `¹D` 1×5=5; `¹S` 1×1=1; total 15 p² microstates.
+- `³P`: $J=0,1,2$ → 1, 3, 5 states respectively.
+- **Hund's free-ion ground rules:** maximise $S$, then $L$ among equal-$S$ terms.
   - Less than half-filled shell: lowest `J=|L−S|`.
   - More than half-filled shell: lowest `J=L+S`.
-  - Thus p² has free-ion ground level `³P₀`; the p⁴ hole counterpart has ground level `³P₂` in the simple LS scheme.
-  - These ordering rules apply to the specified atomic situation, not every ligand-field ground state.
+  - p² ground `³P₀`; p⁴ hole counterpart `³P₂` (simple LS). Atomic rules do not apply to every ligand-field ground state.
 
-- **Spin–orbit spacing for p²:** within a single LS term, `E(J) = (A/2)[J(J+1) − L(L+1) − S(S+1)]`.
+- **p² spin–orbit spacing:** single LS term $E(J)=\frac A2[J(J+1)-L(L+1)-S(S+1)]$.
   - For `³P` (`L=S=1`): `E0=−2A`, `E1=−A`, `E2=+A`.
-  - Adjacent spacings follow Landé's interval rule: `E(J)−E(J−1)=AJ`.
-  - If `A=40 cm⁻¹`, the illustrative levels are −80, −40 and +40 cm⁻¹, with gaps of 40 and 80 cm⁻¹.
-  - This is a model example, not an assigned atomic measurement.
-  - For the more-than-half-filled p⁴ shell, the sign/order convention reverses.
+  - Landé interval rule: $E(J)-E(J-1)=AJ$.
+  - Illustrative $A=40\ \mathrm{cm^{-1}}$: levels −80, −40, +40 cm⁻¹; gaps 40, 80 cm⁻¹. Model, not assigned measurement; p⁴ (> half-filled) reverses sign/order convention.
 
 #### d² term derivation from microstates
 
-- Choose 2 of the 10 d spin-orbitals. Sum their individual `m_l` and `m_s` values.
-- Read the determinant count for each total projection. `±k` means equal counts at `+k` and `−k`.
+- Choose 2 of 10 d spin orbitals; sum $m_l,m_s$. Table gives determinant counts for each total projection; `±k` = equal counts at +k and −k.
 
 | `|M_L|` | 0 | 1 | 2 | 3 | 4 |
 |---:|---:|---:|---:|---:|---:|
 | `M_S=+1` | 2 | 2 | 1 | 1 | 0 |
 | `M_S=0` | 5 | 4 | 3 | 2 | 1 |
 
-- In the `M_S=+1` row, one state for each `M_L=−3…+3` gives `³F`; the extra states at `−1, 0, +1` give `³P`.
-- **For the `M_S=0` row:**
-  - Subtract triplet states: `³F` contributes once across `−3…+3`, and `³P` once across `−1…+1`.
-  - Residual counts give `¹G` across `−4…+4` and `¹D` across `−2…+2`.
-  - The final `M_L=0` state gives `¹S`.
+- `M_S=+1`: one state per `M_L=−3…+3` → `³F`; extras at −1, 0, +1 → `³P`.
+- `M_S=0`: subtract triplets (`³F`: −3…+3; `³P`: −1…+1) → `¹G` (−4…+4), `¹D` (−2…+2), final `M_L=0` → `¹S`.
 - **d² result:**
   - Allowed terms: `³F, ³P, ¹G, ¹D, ¹S`.
   - Degeneracies: `21+9+9+5+1=45`, matching `C(10,2)=45`.
   - Hund's rules give the free-ion ground level `³F₂` for d².
   - For the corresponding d⁸ hole case, `³F₄` is the lowest J level in the LS approximation.
 
-- **Dimension audit when deriving terms:** the d² count is not just the number of terms.
-  - Include spin multiplicity and orbital degeneracy: `³F=3×7=21`, `³P=3×3=9`, `¹G=1×9=9`, `¹D=1×5=5`, `¹S=1×1=1`; total `45`.
-  - In a field, the cubic-component dimensions must also sum to `2L+1` for each orbital term (see the S–I table below).
-  - This catches lost or duplicated states.
+- **Dimension check:** `³F=3×7=21`, `³P=3×3=9`, `¹G=1×9=9`, `¹D=1×5=5`, `¹S=1×1=1`; total 45. Cubic-component dimensions must sum to $2L+1$ per orbital term; catches missing/duplicate states.
 
 ## From free ions to ligand fields
 
-- In a cubic field, free-ion orbital terms reduce to cubic symmetry components.
-- The complete S–I decomposition and dimension checks appear below; add the appropriate `g` parity label for an octahedral d-electron configuration, but not for `T_d`.
+- Cubic field: free-ion orbital terms → cubic symmetry components (S–I table below); add appropriate octahedral d-electron `g` parity, not for `T_d`.
 
-- For a simple octahedral d¹ ion, `t2g¹` gives ground `²T2g` and excited `eg¹` gives `²Eg`; the spin-allowed transition is approximately Δo in the simplest model.
-- A tetrahedral d¹ field has the reversed one-electron order, e lower than t2.
-- Hole analogies connect some dⁿ and d¹⁰⁻ⁿ cases, but geometry and signs must be treated correctly.
-- For d² through d⁸, electron repulsion produces multiple terms; one-electron CFSE alone cannot predict all band energies.
+- Simple octahedral d¹: ground `t2g¹ ²T2g` → excited `eg¹ ²Eg`, spin-allowed gap ≈ Δo. Tetrahedral d¹: reversed order, e below t2.
+- Hole analogy connects some dⁿ / d¹⁰⁻ⁿ cases; check geometry and signs. d²–d⁸ electron repulsion gives multiple terms; one-electron CFSE cannot predict all band energies.
 
 - **Selection rules:**
-  - Spin selection favors `ΔS = 0`.
-  - Laporte selection forbids g→g electric-dipole transitions in an ideal centrosymmetric complex.
-  - Vibrations and distortions can relax the Laporte rule. Octahedral d–d bands are often weak rather than necessarily absent.
-  - Tetrahedral complexes lack an inversion center and often show more intense d–d bands.
-  - Charge-transfer transitions are often much stronger and do not obey the same simple d–d interpretation.
-- Absorbed energy and frequency are related by `ΔE = hν = hc/λ`; in wavenumbers, `ν̃(cm−1) = 10^7/λ(nm)`.
+  - Spin: $\Delta S=0$ favoured. Laporte: g→g electric-dipole transition forbidden in ideal centrosymmetric complex.
+  - Vibrations/distortion relax Laporte → octahedral d–d bands often weak, not necessarily absent. Tetrahedral lacks inversion → d–d often stronger. Charge-transfer bands often much stronger; different interpretation.
+- $\Delta E=h\nu=hc/\lambda$; $\tilde\nu(\mathrm{cm^{-1}})=10^7/\lambda(\mathrm{nm})$.
 
 ## Orgel and Tanabe–Sugano diagrams
 
 ![Simplified Orgel-type correlation for a free-ion D term](images/p11_orgel_d_term.svg)
 
-- Correlation diagrams connect free-ion terms to crystal-field terms of the same symmetry as field strength changes.
-- Avoid crossing states of the same symmetry when interaction is allowed; interpret each plot for its stated geometry and d count.
-- Orgel diagrams give a qualitative picture. They are mainly for high-spin, weak-field cases and show spin-allowed transitions.
-- They do not reliably furnish spin-forbidden states or the full high-spin/low-spin crossover.
+- Correlation diagrams: free-ion → same-symmetry crystal-field terms as field changes; avoid crossing same-symmetry states where interaction allowed. Use stated geometry/d count.
+- Orgel: qualitative, mainly weak-field/high-spin, spin-allowed transitions; does not reliably show spin-forbidden states or full HS/LS crossover.
 
-- Tanabe–Sugano (TS) diagrams plot energy divided by Racah `B` against `Δ/B`.
-  - Each chart is for a specific d-electron count and geometry.
-  - A chart can show competing spin states.
-- The worked d² example below shows the full ratio → `Δ/B` → `B` → `Δo` read.
-- Racah B and C quantify interelectronic repulsion; the nephelauxetic ratio `β = Bcomplex/Bfree ion` is often below 1 and is an empirical comparison, not a direct percentage covalent character.
+- Tanabe–Sugano (TS): $E/B$ vs $\Delta/B$; chart specific to d count and geometry; can show competing spin states. Worked d²: band ratio → $\Delta/B$ → $B$ → $\Delta_o$.
+- Racah B/C: interelectronic repulsion; nephelauxetic ratio $\beta=B_{\rm complex}/B_{\rm free\ ion}$ often <1; empirical comparison, not direct covalency percentage.
 
-- A high-spin/low-spin crossover can occur when the two states have similar energies.
-- For octahedral 3d `d⁴–d⁷`, `Δo` competes with pairing energy `P`; temperature, pressure, light, magnetic field, ligand substitution and crystal packing can shift spin-state populations.
-- Tetrahedral 3d complexes usually remain high spin because `Δt` is small.
-- A regular octahedral d⁸ ion has no ordinary HS/LS pair; reported Ni(II) d⁸ cases involve distortion or distinct geometries.
+- Similar HS/LS energies → possible crossover. Octahedral 3d d⁴–d⁷: Δo competes with pairing energy P; temperature, pressure, light, magnetic field, ligand substitution, crystal packing can shift populations.
+- Tetrahedral 3d: usually high spin (small Δt). Regular octahedral d⁸ has no ordinary HS/LS pair; reported Ni(II) d⁸ cases involve distortion or different geometries.
 
 ![Gradual, abrupt-with-hysteresis and two-step spin-transition curves](images/p11_spin_transition_curves.png)
 
 *Source: e-PG Pathshala P07 module 32, PDF p. 6. The vertical axis is high-spin fraction `γHS`; the horizontal axis is temperature. The three curves are schematic.*
 
-- `γHS = [Fe]HS / ([Fe]HS + [Fe]LS)`; if 3 of 10 metal centres are HS, `γHS = 0.30`.
+- $\gamma_{HS}=[\mathrm{Fe}]_{HS}/([\mathrm{Fe}]_{HS}+[\mathrm{Fe}]_{LS})$; 3 HS centres of 10 → $\gamma_{HS}=0.30$.
 - **Spin-transition curves:**
   - Gradual: transition spans a broad temperature range.
   - Abrupt: cooperative switching; hysteresis may occur.
@@ -128,7 +88,7 @@
   - Weak-field `[FeF₆]⁴⁻`: `t2g⁴eg²`, `⁵T2g`, `S=2` (4 unpaired).
   - Strong-field `[Fe(CN)₆]⁴⁻`: `t2g⁶`, `¹A1g`, `S=0` (0 unpaired).
   - Near crossover, both populations can coexist; magnetic susceptibility changes with temperature.
-- In `[Fe(phen)₂(NCS)₂]`, the local source reports a sharp magnetic-moment drop near 175 K as the high-spin population falls. HS→LS contraction shortens metal–ligand bonds; magnetism and visible absorption also change.
+- `[Fe(phen)₂(NCS)₂]`: source reports sharp moment drop near 175 K as HS fraction falls. HS→LS contraction shortens metal–ligand bonds; magnetism and visible absorption change.
 
 ## Local sources
 
@@ -139,8 +99,7 @@
 
 ## Octahedral configurations and useful ground terms
 
-- Assume an ideal octahedral field. The table shows weak-field ground terms and d⁴–d⁷ strong-field terms where spin changes.
-- Distortion, strong spin–orbit coupling and unusual ligands can alter the labels.
+- Ideal octahedral field: table gives weak-field ground terms and d⁴–d⁷ strong-field terms where spin changes. Distortion, strong spin–orbit coupling or unusual ligands can change labels.
 
 | d count | Weak-field electron distribution; unpaired | Weak-field ground term | Strong-field distribution; unpaired / ground term |
 |---|---|---|---|
@@ -154,20 +113,14 @@
 | d⁸ | t2g⁶eg²; 2 | ³A2g(F) | t2g⁶eg²; 2 / ³A2g(F) |
 | d⁹ | t2g⁶eg³; 1 | ²Eg | t2g⁶eg³; 1 / ²Eg |
 
-- Example: [Mn(H2O)6]2+ is high-spin d5.
-- Its ⁶A1g ground state has no excited sextet within the d5 configuration, so d–d transitions are spin-forbidden as well as Laporte-forbidden in ideal Oh symmetry.
-- That explains weak bands and a pale color without asserting zero absorption.
+- `[Mn(H₂O)₆]²⁺`: HS d⁵, `⁶A1g` ground; no excited sextet within d⁵ → d–d spin- and Laporte-forbidden in ideal Oₕ → weak bands, pale colour, not necessarily zero absorption.
 - The e-PG treatment gives this example on [module 16, PDF pp. 5–6](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/16_M-16._Electronic_spectra_of_coordination_complexes_-_VIII.pdf>).
 
-- For [Cr(H2O)6]3+, chromium(III) is d³.
-- The simple first spin-allowed transition is ⁴A2g(F) → ⁴T2g(F), often approximated as Δo.
-- For `[Ni(H₂O)₆]²⁺`, Ni(II) is d⁸; ideal Oₕ has `³A2g(F)` ground state and normally three spin-allowed d–d excitations to `³T2g(F)`, `³T1g(F)` and `³T1g(P)`.
-- Real bands may overlap, mix with charge transfer or split by distortion; a visual peak count need not equal the theoretical number of transitions.
-- For octahedral Cu(II), d⁹ gives the parent transition `²Eg → ²T2g`; Jahn–Teller distortion can broaden or split its envelope.
+- `[Cr(H₂O)₆]³⁺`: Cr(III) d³; first spin-allowed `⁴A2g(F) → ⁴T2g(F)` ≈ Δo.
+- `[Ni(H₂O)₆]²⁺`: d⁸; ideal Oₕ `³A2g(F)` ground → normally three spin-allowed excitations: `³T2g(F)`, `³T1g(F)`, `³T1g(P)`.
+- Real bands can overlap, mix with charge transfer, split by distortion; peak count need not equal theoretical transition count. Octahedral Cu(II) d⁹: `²Eg → ²T2g`; Jahn–Teller distortion can broaden/split envelope.
 
-- For a tetrahedral complex, orbital ordering changes and inversion symmetry is absent.
-- Correspondences based on a reversed sign of splitting and electron–hole analogy are useful, but do not copy an octahedral diagram with g subscripts into Td.
-- Tetrahedral d–d transitions are often stronger because Laporte's centrosymmetric restriction does not apply, though the spin rule still matters.
+- Tetrahedral: reversed orbital order, no inversion; electron–hole analogy useful but omit octahedral g subscripts. d–d bands often stronger (no centrosymmetric Laporte restriction); spin rule remains.
 
 ![Source Tanabe–Sugano and absorption-spectrum example for octahedral d¹](images/p07_spectra15-05.png)
 
@@ -220,9 +173,7 @@
 | d⁸ | e⁴t₂⁴; 2 | ³T₁(F) | d²: ³T₁g(F) |
 | d⁹ | e⁴t₂⁵; 1 | ²T₂ | d¹: ²T₂g |
 
-- For Tᵈ `dⁿ`, e-PG module 18 recommends the corresponding Oₕ `d¹⁰⁻ⁿ` correlation diagram as a qualitative state map (e.g. Tᵈ d³ ↔ Oₕ d⁷); translate geometry labels and omit `g/u`.
-- This does **not** make the Oₕ `Δo/B` axis a Tᵈ `Δt/B` axis.
-- The local sources do not provide complete, quantitative Tᵈ TS charts for d¹–d⁹.
+- Tᵈ dⁿ ↔ Oₕ d¹⁰⁻ⁿ correlation: qualitative state map (e.g. Tᵈ d³ ↔ Oₕ d⁷); translate geometry labels, omit `g/u`. Oₕ `Δo/B` axis is not Tᵈ `Δt/B`; local sources lack complete quantitative Tᵈ d¹–d⁹ TS charts.
 - [eGyanKosh, Unit 14, Table 14.6](https://egyankosh.ac.in/bitstream/123456789/104604/1/Unit-14.pdf).
 
 ### Tetrahedral correlation example and chart limit
@@ -262,10 +213,8 @@
   - [e-PG module 16, PDF pp. 4–10](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/16_M-16._Electronic_spectra_of_coordination_complexes_-_VIII.pdf>).
   - [Landskron's electronic-spectra chapter](<../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/09_8_Coordination_Chemistry_IV_-_Electronic_Spectra.md>).
 
-- For free-ion and complex values `Bfree = 1000 cm−1` and `Bcomplex = 800 cm−1`, the illustrative nephelauxetic ratio is β = 0.80.
-- These numbers illustrate the calculation and are not experimental values for a particular ion.
-- Racah B and C parameterize electron–electron repulsion; two bands do not always uniquely determine Δ, B and C.
-- Use additional transitions or explicitly assume the C/B ratio.
+- Illustrative $B_{free}=1000$, $B_{complex}=800\ \mathrm{cm^{-1}}$ → $\beta=0.80$; not measured values for a specific ion.
+- Racah B/C: electron–electron repulsion; two bands do not always determine Δ, B, C uniquely. Use additional transitions or a stated C/B assumption.
 
 ![Source d2 band-ratio plot for estimating Δo/B](images/p07_spectra15-08.png)
 
@@ -274,9 +223,7 @@
 
 ## Cubic-field splitting of free-ion orbital terms
 
-- The following are orbital-symmetry reductions for cubic fields.
-- For octahedral complexes, attach parity (`g`/`u`) according to the electronic configuration; tetrahedral complexes have no inversion centre and omit parity.
-- A term's dimension is conserved.
+- Cubic orbital-symmetry reductions conserve term dimension; add Oₕ parity (`g/u`) per configuration; Tᵈ lacks inversion and parity labels.
 
 | Free-ion orbital term | Oh reduction (without parity suffix) | Dimension check |
 |---|---|---:|
@@ -288,14 +235,11 @@
 | H (L=5) | E + 2T1 + T2 | 2+6+3=11 |
 | I (L=6) | A1 + A2 + E + T1 + 2T2 | 1+1+2+3+6=13 |
 
-- In Td, the same cubic orbital irreducible representations occur but there are no g/u labels.
-- Reduction gives allowed symmetry components, not their energy order; an actual correlation/energy diagram is needed to identify the lowest component for a given configuration and field.
+- Tᵈ has same cubic orbital representations without g/u. Reduction gives allowed components, not energy order; use a correlation/energy diagram for the ground component.
 
 ### Free-ion to cubic-field ground-state crosswalk, d¹–d⁹
 
-- The orbital term gives the set of cubic components; Hund/spin filling and geometry-specific energy correlations select the ground component.
-- The component set is shared by Oₕ and Tᵈ, but the lowest component can differ.
-- This is a label/filling check, not a substitute for full excited-state curves.
+- Orbital term → cubic component set; Hund/spin filling and geometry-specific correlation select ground component. Oₕ/Tᵈ share component set but may differ in lowest; not a substitute for excited-state curves.
 
 | dⁿ | Free-ion ground term | Cubic components of its orbital term | Weak-field Oₕ ground | Weak-field Tᵈ ground |
 |---:|---|---|---|---|
@@ -314,40 +258,29 @@
 
 ## Weak-field, strong-field and spin-state map
 
-- For an octahedral field, `t2g` is lower and `eg` higher.
-- Weak field favors maximum spin; strong field favors additional pairing when `Δo` exceeds the pairing cost.
-- Tetrahedral ordering reverses (`e` lower, `t2` higher), and `Δt` is usually too small to produce low-spin 3d complexes.
+- Oₕ: `t2g` lower, `eg` higher; weak field favours maximum spin, strong field favours pairing when Δo exceeds pairing cost.
+- Tᵈ: `e` lower, `t2` higher; Δt usually too small for low-spin 3d complexes.
 
 - The preceding octahedral table consolidates d¹–d⁹ occupancies, unpaired-electron counts and weak-/strong-field ground terms.
-- In `T_d`, fill lower `e` before higher `t₂`; because `Δ_t` is usually small, 3d complexes are generally high spin.
-- Examples: d³ = `e²t₂¹` (3 unpaired), d⁵ = `e²t₂³` (5), and d⁸ = `e⁴t₂⁴` (2).
-- Tetrahedral fields lack inversion symmetry, so d–d bands are often more intense; the spin rule still applies.
+- Tᵈ high-spin examples: d³ `e²t₂¹` (3 unpaired), d⁵ `e²t₂³` (5), d⁸ `e⁴t₂⁴` (2). No inversion → d–d bands often stronger; spin rule still applies.
 
 
 ### Two transition examples
 
-- Octahedral d1: free-ion ²D splits to ²T2g (lower) + ²Eg (upper) in the simple field model; one spin-allowed absorption is approximately `Δo`. Td d1 reverses the one-electron order, e lower then t2.
-- Octahedral d9 is one hole in a d shell and has analogous one-electron orbital splitting, but electron–electron interactions and distortion matter.
-  - Its uneven eg occupancy leads to common Jahn–Teller elongation.
-  - d¹ and d⁹ are useful edge cases; d²–d⁸ contain multiple interacting terms and require full correlation/Tanabe–Sugano charts.
+- Octahedral d¹: ²D → ²T2g (lower) + ²Eg (upper); spin-allowed absorption ≈ Δo. Tᵈ d¹ reverses order: e < t2.
+- Octahedral d⁹: one d hole, analogous one-electron splitting; interactions and distortion matter. Uneven eg occupancy commonly causes Jahn–Teller elongation. d²–d⁸ have multiple interacting terms → full correlation/TS charts.
 
 ## Selection rules and spectra calculations
 
-- Spin selection: electric-dipole transitions usually require `ΔS=0`; spin-forbidden bands are weak, not mathematically impossible when spin–orbit mixing occurs.
-- Laporte selection: in a centrosymmetric complex, `g↔g` and `u↔u` are forbidden; octahedral d–d transitions are therefore weak. Vibrational coupling/distortion relaxes the rule. Td has no inversion center, so d–d bands are often more intense. Charge-transfer bands are generally stronger.
-- Energy conversion: `ΔE=hν=hc/λ`; `ν̃(cm−1)=10^7/λ(nm)`. For a band at 500 nm, `ν̃=20,000 cm−1`; `1 cm−1 = 1.23984×10−4 eV` approximately.
-- **Worked d¹ field estimate:** a single broad band at 500 nm gives `ν̃ = 10^7/500 = 20,000 cm⁻¹` and `ΔE ≈ 2.48 eV`.
-  - For an ideal octahedral d¹ ion, `²T2g → ²Eg` is the one-electron `t2g → eg` transition, so this first band estimates `Δo ≈ 20,000 cm⁻¹`.
-  - Real spectra can include vibronic structure, distortion and charge transfer, so treat the estimate as a model assignment, not an automatic peak label.
-- Racah B and C quantify interelectronic repulsion in a free ion/complex. The nephelauxetic ratio `β=Bcomplex/Bfree-ion`; typically β<1 when the electron cloud expands/delocalizes through metal–ligand covalency. Lower B alone is not a unique numerical covalency measure.
-- The worked d² example uses band ratios to find `Δo/B`.
-  - The `E/B` value then gives `B`, and therefore `Δo`.
-  - Finding both `B` and `C` needs enough independent spectral data and a stated model.
-  - One transition is not enough.
+- Spin selection: usually ΔS=0; spin–orbit mixing can permit weak spin-forbidden bands.
+- Laporte: centrosymmetric `g↔g`, `u↔u` forbidden; vibrations/distortion relax rule. Oₕ d–d weak; Tᵈ lacks inversion → often stronger; charge-transfer generally stronger.
+- $\Delta E=h\nu=hc/\lambda$; $\tilde\nu(\mathrm{cm^{-1}})=10^7/\lambda(\mathrm{nm})$; $1\ \mathrm{cm^{-1}}\approx1.23984\times10^{-4}\ \mathrm{eV}$.
+- **d¹ estimate:** 500 nm → $\tilde\nu=20{,}000\ \mathrm{cm^{-1}}$, $\Delta E\approx2.48$ eV. Ideal Oₕ d¹ `²T2g → ²Eg` → Δo ≈ 20,000 cm⁻¹; vibronic structure, distortion and charge transfer mean this is a model assignment, not automatic peak label.
+- Racah B/C: interelectronic repulsion; $\beta=B_{complex}/B_{free-ion}$ typically <1 for cloud expansion/delocalisation via covalency. Lower B alone does not give unique numerical covalency.
+- d² band ratios → Δo/B; E/B → B → Δo. Both B and C require sufficient independent spectral data and stated model; one transition insufficient.
 - **How C enters a d² free-ion term fit:** in the simple Racah model, `E(³F)=A−8B`, `E(³P)=A+7B`, and `E(¹D)=A−3B+2C`.
-  - Hence `B=[E(³P)−E(³F)]/15` and `C={E(¹D)−E(³F)−5B}/2`.
-  - Example: fitted term separations of 12,000 and 10,400 cm⁻¹ give `B=800 cm⁻¹` and `C=3,200 cm⁻¹` (`C/B=4`).
-  - These are illustrative free-ion data; for complex spectra, model/remove field splitting and term mixing before using these differences.
+  - $B=[E(^3P)-E(^3F)]/15$; $C=[E(^1D)-E(^3F)-5B]/2$.
+  - Illustrative free-ion separations 12,000 and 10,400 cm⁻¹ → B=800, C=3,200 cm⁻¹; C/B=4. For complex spectra, model/remove field splitting and term mixing first.
   - See [MIT's Wulfsberg Racah-parameter notes](https://web.mit.edu/5.03/www/readings/tanabe_sugano/racah_notes.pdf).
 - Orgel charts are qualitative weak-field/high-spin correlation guides, usually showing spin-allowed transitions. They do not replace TS charts for strong-field/low-spin states or quantitative B/C extraction.
 

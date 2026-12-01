@@ -10,50 +10,50 @@
 ## 1. Laws of thermodynamics
 
 - **Zeroth law:**
-  - If A and B are each in thermal equilibrium with C, they are in equilibrium with each other.
-  - It defines temperature and supports thermometry.
-- **First law:** energy is conserved.
-  - IUPAC chemistry convention: $\Delta U=q+w$, with work done *on* the system positive.
-  - For $PV$ work, $\delta w=-P_{ext}dV$; reversible expansion has $\delta w_{rev}=-P dV$.
-  - $U$ is a state function; heat and work depend on path.
+  - A and B each in thermal equilibrium with C → A and B in thermal equilibrium.
+  - Defines temperature; basis of thermometry.
+- **First law:** energy conservation.
+  - IUPAC convention: $\Delta U=q+w$; work *on* system positive.
+  - $PV$ work: $\delta w=-P_{ext}dV$; reversible expansion: $\delta w_{rev}=-P dV$.
+  - $U$: state function; heat/work: path-dependent.
 - **Enthalpy:** $H=U+PV$.
-  - With only $PV$ work: $q_P=\Delta H$ at constant pressure; $q_V=\Delta U$ at constant volume.
+  - Only $PV$ work: constant $P$, $q_P=\Delta H$; constant $V$, $q_V=\Delta U$.
   - Ideal-gas reaction at one $T$: $\Delta H=\Delta U+\Delta n_gRT$.
 - **Second law:** for an isolated universe, $\Delta S_{univ}\ge0$.
   - Reversible: $dS=\delta q_{rev}/T$.
-  - Spontaneous irreversible process: $\Delta S_{univ}>0$; equilibrium: $\Delta S_{univ}=0$.
+  - Spontaneous irreversible: $\Delta S_{univ}>0$; equilibrium: $\Delta S_{univ}=0$.
   - Ideal-gas isothermal expansion: $\Delta S=nR\ln(V_2/V_1)$.
 - **Third law:**
-  - A perfect crystal has $S(0\,K)=0$.
+  - Perfect crystal: $S(0\,K)=0$.
   - Absolute entropy: $S(T)=\int_0^T(C_P/T)dT+\sum(\Delta H_{tr}/T_{tr})$.
-  - Residual disorder may leave $S(0)>0$ in a disordered crystal.
-- A thermodynamic equilibrium is a stable extremum of the potential appropriate to the imposed constraints; no spontaneous change remains.
+  - Residual disorder may give $S(0)>0$.
+- Thermodynamic equilibrium: stable extremum of potential under imposed constraints; no spontaneous change.
 
 ## 2. Gibbs and Helmholtz free energies
 
-- Helmholtz $A=U-TS$; Gibbs $G=H-TS=U+PV-TS$. Energies are J; molar values are J mol$^{-1}$.
-- For a closed simple compressible system with only $PV$ work:
+- Helmholtz $A=U-TS$; Gibbs $G=H-TS=U+PV-TS$. Energy: J; molar energy: J mol$^{-1}$.
+- Closed simple compressible system, only $PV$ work:
   $$dU=T\,dS-P\,dV,\quad dA=-S\,dT-P\,dV,$$
   $$dH=T\,dS+V\,dP,\quad dG=-S\,dT+V\,dP.$$
-- **Maxwell relations** follow from equality of mixed second derivatives of $U(S,V)$, $H(S,P)$, $A(T,V)$ and $G(T,P)$:
+- **Maxwell relations:** mixed second derivatives of $U(S,V)$, $H(S,P)$, $A(T,V)$, $G(T,P)$:
   $$\left(\frac{\partial T}{\partial V}\right)_S=-\left(\frac{\partial P}{\partial S}\right)_V,\quad
   \left(\frac{\partial T}{\partial P}\right)_S=\left(\frac{\partial V}{\partial S}\right)_P,$$
   $$\left(\frac{\partial S}{\partial V}\right)_T=\left(\frac{\partial P}{\partial T}\right)_V,\quad
   \left(\frac{\partial S}{\partial P}\right)_T=-\left(\frac{\partial V}{\partial T}\right)_P.$$
   **Application (ideal gas):**
   - $(\partial P/\partial T)_V=nR/V$.
-  - Therefore $(\partial S/\partial V)_T=nR/V$.
-  - Integrating for an isothermal volume change gives $\Delta S=nR\ln(V_2/V_1)$.
+  - Hence $(\partial S/\partial V)_T=nR/V$.
+  - Isothermal volume change: integrate → $\Delta S=nR\ln(V_2/V_1)$.
   ![Thermodynamic potentials, natural variables and their Maxwell relations](images/08_maxwell_relations.svg)
 - **Significance:**
-  - At fixed $T,V$, spontaneous change has $\Delta A<0$; equilibrium has $\Delta A=0$.
-  - At fixed $T,P$ with no other work, spontaneous change has $\Delta G<0$; equilibrium has $\Delta G=0$.
-  - Maximum total work at constant $T,V$ is $-\Delta A$.
-  - Maximum useful non-expansion work at constant $T,P$ is $-\Delta G$.
+  - Fixed $T,V$: spontaneous $\Delta A<0$; equilibrium $\Delta A=0$.
+  - Fixed $T,P$, no other work: spontaneous $\Delta G<0$; equilibrium $\Delta G=0$.
+  - Fixed $T,V$: maximum total work $=-\Delta A$.
+  - Fixed $T,P$: maximum useful non-expansion work $=-\Delta G$.
 - Reaction free energy at fixed $T,P$: $\Delta_rG=\Delta_rH-T\Delta_rS$.
-  - If $\Delta H<0,\Delta S>0$, reaction is favorable at all $T$.
-  - If $\Delta H>0,\Delta S<0$, reaction is unfavorable at all $T$.
-  - Like signs give crossover $T^*=\Delta H/\Delta S$ when positive.
+  - $\Delta H<0,\Delta S>0$: favorable at all $T$.
+  - $\Delta H>0,\Delta S<0$: unfavorable at all $T$.
+  - Like signs: crossover $T^*=\Delta H/\Delta S$ when positive.
 
 ## 3. Gibbs–Helmholtz and thermodynamic equilibrium
 
@@ -61,31 +61,31 @@
   $$\left(\frac{\partial(G/T)}{\partial T}\right)_P
   =\frac{T(\partial G/\partial T)_P-G}{T^2}
   =\frac{-TS-G}{T^2}=-\frac{H}{T^2}.$$
-  The reaction form replaces $G,H$ with $\Delta_rG,\Delta_rH$. Units are J mol$^{-1}$ K$^{-2}$.
+  Reaction form: $G,H\to\Delta_rG,\Delta_rH$; units J mol$^{-1}$ K$^{-2}$.
 - Since $\Delta_rG^\circ=-RT\ln K$, Gibbs–Helmholtz gives van ’t Hoff:
   $$\frac{d\ln K}{dT}=\frac{\Delta_rH^\circ}{RT^2},\qquad
   \ln\frac{K_2}{K_1}=-\frac{\Delta_rH^\circ}{R}
   \left(\frac1{T_2}-\frac1{T_1}\right),$$
-  if $\Delta_rH^\circ$ is nearly constant. Endothermic reactions generally have larger $K$ at higher $T$.
+  for nearly constant $\Delta_rH^\circ$. Endothermic reaction: generally $K$ rises with $T$.
 - **Reaction isotherm:** $\Delta_rG=\Delta_rG^\circ+RT\ln Q=RT\ln(Q/K)$.
-  - $Q<K$: forward reaction is spontaneous.
-  - $Q>K$: reverse reaction is spontaneous.
+  - $Q<K$: forward spontaneous.
+  - $Q>K$: reverse spontaneous.
   - $Q=K$: equilibrium.
 - **Example:** at 298 K, $\Delta_rG^\circ=-5.71$ kJ mol$^{-1}$. $K=\exp(5710/(8.314\times298))=10.0$ (dimensionless standard-state equilibrium constant).
 
 ## 4. Phase equilibrium: Clapeyron and Clausius–Clapeyron
 
-- At coexistence, chemical potentials match: $\mu_\alpha=\mu_\beta$. Along the phase boundary $d\mu=-S_m dT+V_m dP$ is equal for each phase:
+- Coexistence: $\mu_\alpha=\mu_\beta$; along boundary, equal $d\mu=-S_m dT+V_m dP$ for each phase:
   $$\boxed{\frac{dP}{dT}=\frac{\Delta_{tr}S_m}{\Delta_{tr}V_m}
   =\frac{\Delta_{tr}H_m}{T\Delta_{tr}V_m}}\quad\text{(Clapeyron)}.$$
-  Applies to any first-order transition. For ice fusion, $\Delta V<0$, so pressure lowers the melting point.
-- **Clausius–Clapeyron approximation:** applies to liquid–vapour or solid–vapour equilibrium under these assumptions:
-  - Vapour is ideal; condensed-phase volume is small enough to ignore.
-  - $\Delta H_{vap}$ is nearly constant.
-  - Then $d\ln P/dT=\Delta H_{vap}/(RT^2)$. Integrating gives:
+  Any first-order transition. Ice fusion: $\Delta V<0$ → pressure lowers melting point.
+- **Clausius–Clapeyron:** liquid–vapour or solid–vapour equilibrium; assumptions:
+  - Ideal vapour; negligible condensed-phase volume.
+  - $\Delta H_{vap}$ nearly constant.
+  - Then $d\ln P/dT=\Delta H_{vap}/(RT^2)$; integrate:
   $$\boxed{\ln(P_2/P_1)=-\frac{\Delta H_{vap}}R
   \left(\frac1{T_2}-\frac1{T_1}\right)}.$$
-  Use $T$ in K, consistent pressure units, $\Delta H$ in J mol$^{-1}$. Plot $\ln P$ vs $1/T$: slope $=-\Delta H_{vap}/R$.
+  $T$: K; consistent pressure units; $\Delta H$: J mol$^{-1}$. $\ln P$ vs $1/T$: slope $=-\Delta H_{vap}/R$.
 - **Example:** water, $\Delta H_{vap}\approx40.7$ kJ mol$^{-1}$; starting at 1 atm, 373.15 K, estimate $P$ at 363.15 K: equation gives about 0.70 atm.
 
 ![Phase-boundary and vapour-pressure relations](images/08_phase_equilibrium.svg)
@@ -95,30 +95,30 @@
 - **Assumptions:**
   - Dilute ideal solution.
   - Nonvolatile solute.
-  - Solvent activity is approximated by its mole fraction.
+  - Solvent activity ≈ mole fraction.
   - For electrolytes, use van ’t Hoff factor $i$ for the effective number of dissolved particles.
 
-- Solvent chemical potential in solution: $\mu_1^{soln}=\mu_1^*(T,P)+RT\ln x_1$. Since $x_1<1$, solvent chemical potential and vapour pressure fall.
-- **Boiling elevation:** at boiling, solution vapour pressure equals external pressure. Combine $\ln x_1\approx-x_2$ with Clausius–Clapeyron and $x_2\approx n_2/n_1$:
+- Solvent: $\mu_1^{soln}=\mu_1^*(T,P)+RT\ln x_1$. $x_1<1$ → lower solvent chemical potential and vapour pressure.
+- **Boiling elevation:** boiling: solution vapour pressure = external pressure. Combine $\ln x_1\approx-x_2$, Clausius–Clapeyron and $x_2\approx n_2/n_1$:
   $$\Delta T_b=\frac{RT_b^2M_1}{1000\Delta H_{vap}}m=K_bm,\qquad
   K_b=\frac{RT_b^2M_1}{1000\Delta H_{vap}}.$$
-- **Freezing depression:** at freezing, chemical potential of solid solvent equals that of solvent in liquid solution. Linearizing the liquid/solid chemical-potential difference near pure-solvent $T_f$ gives
+- **Freezing depression:** freezing: solid solvent and solution solvent chemical potentials equal. Linearize liquid/solid difference near pure-solvent $T_f$:
   $$\Delta T_f=\frac{RT_f^2M_1}{1000\Delta H_{fus}}m=K_fm,\qquad
   K_f=\frac{RT_f^2M_1}{1000\Delta H_{fus}}.$$
-  $M_1$ is solvent molar mass in g mol$^{-1}$; with $\Delta H$ in J mol$^{-1}$, $K_b,K_f$ are K kg mol$^{-1}$. For electrolytes, $\Delta T=iKm$.
+  $M_1$: solvent molar mass (g mol$^{-1}$); $\Delta H$: J mol$^{-1}$; $K_b,K_f$: K kg mol$^{-1}$. Electrolytes: $\Delta T=iKm$.
 - **Osmotic pressure:** semipermeable-membrane equilibrium:
   $$\mu_1^*(T,P)=\mu_1^*(T,P+\pi)+RT\ln x_1.$$
-  - For an incompressible solvent, $\mu_1^*(P+\pi)-\mu_1^*(P)\approx V_{m,1}\pi$.
+  - Incompressible solvent: $\mu_1^*(P+\pi)-\mu_1^*(P)\approx V_{m,1}\pi$.
   - Thus $\pi=-RT\ln x_1/V_{m,1}\approx RTc_2$ (van ’t Hoff’s law).
-  - If $c_2$ is in mol m$^{-3}$, $\pi$ is in Pa.
+  - $c_2$: mol m$^{-3}$ → $\pi$: Pa.
 - **Connect osmotic pressure and temperature shifts:** in the dilute limit, $\pi\approx RTx_2/V_{m,1}$, $\Delta T_b\approx RT_b^2x_2/\Delta H_{vap}$, $\Delta T_f\approx RT_f^2x_2/\Delta H_{fus}$. Therefore
   $$\pi\approx\frac{\Delta H_{vap}}{V_{m,1}T_b}\Delta T_b,\qquad
   \pi\approx\frac{\Delta H_{fus}}{V_{m,1}T_f}\Delta T_f.$$
-  Use solvent molar volume at the relevant transition; these are dilute-limit relations.
+  Use solvent molar volume at relevant transition; dilute-limit relations.
 - **Boiling-point example:** $m=0.20$ mol kg$^{-1}$ in water; $K_b=0.512$ K kg mol$^{-1}$.
   - Non-electrolyte: $\Delta T_b=0.102$ K.
   - Ideal 1:1 electrolyte with $i\approx2$: $\Delta T_b=0.205$ K.
-  - Real solutions show concentration-dependent $i$.
+  - Real solutions: $i$ concentration-dependent.
 
 ![Boiling, freezing and osmotic effects in dilute solutions](images/08_colligative.svg)
 ![Chemical-potential diagram for freezing-point depression](images/08_freezing.svg)

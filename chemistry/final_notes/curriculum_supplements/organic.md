@@ -2,42 +2,42 @@
 
 **Scope**
 
-- The 15 main Organic Chemistry chapters remain the HPRCA core.
-- This supplement fills selected gaps from HPBOSE foundations, historical HPU B.Sc. topics and HPU M.Sc. extensions. It does not replace those full curricula.
-- Labels distinguish **[HPBOSE]**, **[B.Sc. core 2018–19]**, **[optional SEC/DSE]** and **[M.Sc. core]**.
-- Optional or degree-only material is extra study unless the target syllabus or a PYQ requires it.
+- 15 main organic chapters: HPRCA core.
+- Supplement: selected HPBOSE foundations, historical HPU B.Sc. and HPU M.Sc. gaps; not full curricula.
+- Labels: **[HPBOSE]**, **[B.Sc. core 2018–19]**, **[optional SEC/DSE]**, **[M.Sc. core]**.
+- Optional/degree-only: extra unless target syllabus or PYQ requires it.
 
 ## 1. Organic analysis and purification [HPBOSE XI]
 
 ### 1.1 Select a separation method
 
 - Recrystallization
-  - **Principle / when to choose:** The desired solid dissolves much better in hot solvent than in cold solvent. Impurities either stay dissolved or do not dissolve.
-  - **Practical cue:** Choose a solvent that does not react with the sample.
-    - Use the least hot solvent needed.
-    - Hot-filter, cool slowly, collect crystals, wash with cold solvent and dry.
+  - **Principle / use:** Desired solid: much more soluble hot than cold. Impurities remain dissolved or insoluble.
+  - **Cue:** Use nonreactive solvent.
+    - Use minimum hot solvent.
+    - Hot-filter → slow cooling → collect crystals → cold-solvent wash → dry.
 - Sublimation
-  - **Principle / when to choose:** A volatile solid forms vapour, then deposits again as a solid
-  - **Practical cue:** Separates solids such as naphthalene or camphor from material that does not evaporate.
+  - **Principle / use:** Volatile solid → vapour → solid deposit
+  - **Cue:** Separates volatile solids (naphthalene/camphor) from nonvolatile material.
 - Simple distillation
-  - **Principle / when to choose:** The boiling points are far apart, or one component does not evaporate
-  - **Practical cue:** Collect vapour from the liquid that boils more easily. Place the thermometer bulb in the vapour path.
+  - **Principle / use:** Widely separated b.p. or one nonvolatile component
+  - **Cue:** Collect lower-b.p. component; thermometer bulb in vapour path.
 - Fractional distillation
-  - **Principle / when to choose:** The liquids have similar boiling points
-  - **Practical cue:** The column repeats evaporation and condensation. Collect the separated liquids in narrow fractions.
+  - **Principle / use:** Liquids with close b.p.
+  - **Cue:** Column: repeated evaporation/condensation; collect narrow fractions.
 - Steam distillation
-  - **Principle / when to choose:** The compound is steam-volatile (it evaporates with steam), water-immiscible (does not mix with water) and heat-sensitive
-  - **Practical cue:** The combined vapour pressures let the mixture boil below the compound's normal boiling point.
+  - **Principle / use:** Steam-volatile, water-immiscible, heat-sensitive compound
+  - **Cue:** The combined vapour pressures let the mixture boil below the compound's normal boiling point.
 - Reduced-pressure distillation
-  - **Principle / when to choose:** The liquid has a high boiling point or breaks down when heated
-  - **Practical cue:** Lower pressure lowers the boiling temperature. Use suitable vacuum apparatus and prevent bumping.
+  - **Principle / use:** High-b.p. or heat-sensitive liquid
+  - **Cue:** Lower pressure → lower b.p.; suitable vacuum apparatus, prevent bumping.
 - Solvent extraction
-  - **Principle / when to choose:** A solute distributes between two liquids that do not mix
-  - **Practical cue:** For \(K_D=C_{org}/C_{aq}\), several small-volume extractions usually recover more solute than one extraction using the same total solvent volume.
+  - **Principle / use:** Solute partitions between immiscible liquids
+  - **Cue:** For \(K_D=C_{org}/C_{aq}\), several small-volume extractions usually recover more solute than one extraction using the same total solvent volume.
     - Vent the funnel.
 - Chromatography
-  - **Principle / when to choose:** Components stick to or dissolve in the stationary and mobile phases to different extents
-  - **Practical cue:** \(R_f=d_{spot}/d_{front}\), measured from the same origin; \(0<R_f<1\). Compare values only under the same conditions.
+  - **Principle / use:** Components partition/adsorb differently between stationary and mobile phases
+  - **Cue:** \(R_f=d_{spot}/d_{front}\), same origin; \(0<R_f<1\). Compare under same conditions.
 
 ```mermaid
 flowchart LR
@@ -55,22 +55,22 @@ flowchart LR
 ### 1.2 Practical melting point, boiling point and crystallization [HPBOSE practical enrichment]
 
 - **Melting point (solid):**
-  1. Dry the sample and grind it to a fine powder. Fill a sealed-end capillary to about 2–3 mm.
-  2. Heat quickly to about \(10^\circ C\) below the expected \(T_m\), then heat slowly (about 1–2°C min⁻¹).
-  3. Record when melting starts (onset) and when the sample is fully liquid (clear point). Report the range.
-  4. A narrow range suggests a pure sample. Impurities usually lower and widen the range. A wet, tightly packed or rapidly heated sample can give a false range.
+  1. Dry, finely grind; fill sealed-end capillary ~2–3 mm.
+  2. Heat quickly to ~\(10^\circ C\) below expected \(T_m\); then ~1–2°C min⁻¹.
+  3. Record onset and clear point; report melting range.
+  4. Narrow range suggests purity; impurities usually lower/widen range. Wet/tightly packed sample or rapid heating may give false range.
 - **Boiling point (microscale capillary/Siwoloboff):**
-  1. Add sample to a small tube. Place an inverted capillary in it, with the open end below the liquid.
-  2. Heat the bath slowly. A steady stream of bubbles appears near the boiling point.
-  3. Stop heating. As the sample cools, record the temperature when bubbling stops and liquid just enters the capillary.
-  4. Correct for air pressure if needed. Leaks, superheating or fast heating can distort the result.
+  1. Sample in small tube; inverted capillary with open end below liquid.
+  2. Heat bath slowly; steady bubbles appear near b.p.
+  3. Stop heating; on cooling, record temperature when bubbling stops and liquid just enters capillary.
+  4. Correct for air pressure if needed; leaks, superheating, fast heating distort result.
 - **Crystallization workflow:**
-  1. Dissolve in the minimum near-boiling solvent.
-  2. Hot gravity-filter if insoluble dirt is present.
-  3. Cool undisturbed to room temperature, then use an ice bath.
-  4. Vacuum-filter; rinse with a little ice-cold solvent.
+  1. Dissolve in minimum near-boiling solvent.
+  2. Hot gravity-filter insoluble dirt.
+  3. Cool undisturbed to room temperature → ice bath.
+  4. Vacuum-filter; rinse with little ice-cold solvent.
   5. Dry to constant mass.
-- **Purity check:** compare the melting range with a reference. TLC may show extra components.
+- **Purity check:** compare melting range with reference; TLC may show extra components.
   - Low yield: too much solvent, incomplete cooling or product left in mother liquor.
   - Do not sacrifice purity by over-washing.
 - **Yield:** \(\%\ yield=100\times m_{dry\ product}/m_{theoretical}\). Report recovered mass and purity evidence separately.
@@ -83,7 +83,7 @@ flowchart LR
 
 - **C and H:** heat organic sample with dry CuO; C → CO₂ (limewater turns milky), H → H₂O (anhydrous CuSO₄ white → blue).
 - **N, S, halogens:** sodium fusion changes these covalently bound elements into water-soluble salts.
-  - Test separate portions of the resulting solution, called the Lassaigne extract.
+  - Test separate portions of Lassaigne extract.
 - **Nitrogen:** \(Na+C+N\rightarrow NaCN\); add fresh FeSO₄, boil, cool and acidify → Prussian-blue ferric ferrocyanide (positive).
 - **Sulphur:** \(2Na+S\rightarrow Na_2S\); lead acetate → black \(PbS\), or sodium nitroprusside → violet complex.
 - **N + S together:** NaSCN can form; \(Fe^{3+}\) gives a blood-red ferric thiocyanate colour.
@@ -95,27 +95,27 @@ flowchart LR
 | \(Br^-\) | cream \(AgBr\) | dissolves in concentrated NH₃, not dilute |
 | \(I^-\) | yellow \(AgI\) | insoluble in NH₃ |
 
-- Acidification removes interfering \(CN^-/S^{2-}/SO_3^{2-}\) before the silver-halide test. When possible, confirm a colour test with a second observation.
+- Acidification removes interfering \(CN^-/S^{2-}/SO_3^{2-}\); confirm colour test with second observation when possible.
 
 ### 1.4 Quantitative elemental analysis and formulas
 
 - For combustion analysis of a sample with mass \(m\) g:
   - \(\%C=(12.01/44.01)(m_{CO_2}/m)\times100\).
   - \(\%H=(2.016/18.015)(m_{H_2O}/m)\times100\).
-  - For a sample containing only C, H and O, \(\%O=100-\%C-\%H\). Do not use this oxygen-by-difference method if other elements may be present.
+  - Only C/H/O: \(\%O=100-\%C-\%H\); invalid if other elements may be present.
 - **Worked example:** 0.600 g sample gives 0.880 g CO₂ and 0.360 g H₂O.
   - Carbon mass \(=0.880(12/44)=0.240\) g → 40.0%.
   - Hydrogen mass \(=0.360(2/18)=0.0400\) g → 6.67%.
   - Oxygen by difference = 53.33%. Mole ratio \((40/12):(6.67/1):(53.33/16)\approx1:2:1\); empirical formula \(CH_2O\).
 - **Dumas N:** measure dry \(N_2\) and use \(PV=nRT\), \(m_N=28.014n_{N_2}\). Correct for water vapour and for nonstandard \(T,P\).
-- **Kjeldahl nitrogen:** digest organic N to make \(NH_4^+\), release NH₃, absorb it in a known amount of acid, then back-titrate the extra acid.
+- **Kjeldahl nitrogen:** digest organic N → \(NH_4^+\) → release NH₃ → absorb in known acid → back-titrate excess acid.
   - For acid-equivalent volume \(V_{eq}\) mL, normality \(N\), sample mass \(m\) g: \(\%N=1.4007NV_{eq}/m\).
   - Not suitable for nitro, azo, diazo and some ring-N compounds unless a validated modification is used.
 - **Carius S:** oxidize S to sulfate and precipitate \(BaSO_4\): \(\%S=(32.06/233.39)(m_{BaSO_4}/m)\times100\).
 - **Carius halogen:** precipitate \(AgX\): \(\%X=(A_r(X)/M_r(AgX))\times(m_{AgX}/m)\times100\).
 - **Formula workflow:**
-  1. Convert masses or percentages to moles.
-  2. Divide each value by the smallest; multiply if needed to get whole numbers.
+  1. Masses/percentages → moles.
+  2. Divide by smallest; multiply if needed to obtain whole numbers.
   3. Molecular formula \(=(empirical\ unit)_n\), where \(n=M_r(compound)/M_r(empirical\ unit)\).
 
 ## 2. Hydrocarbons: unified reaction map [HPBOSE XI; some B.Sc. core]
@@ -137,22 +137,22 @@ flowchart LR
 - **HPU CHEM101 preparation trace** ([official 2018–19 syllabus, pp. 18–19](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf)):
   - Wurtz: \(2RX+2Na\to R-R+2NaX\); best for symmetrical alkane synthesis (mixed halides give mixtures).
   - **Alkane via Kolbe:** anode half-reaction \(2RCOO^-\to R-R+2CO_2+2e^-\); sodium-salt overall cue \(2RCOONa+2H_2O\to R-R+2CO_2+H_2+2NaOH\).
-    - One carboxylate type gives a symmetrical product. This route was missing from the earlier map.
+    - One carboxylate type → symmetrical product.
   - **Alkane via Grignard protonolysis:** \(RMgX+H_2O\to RH+Mg(OH)X\); this route was also missing from the earlier map.
   - **Alkene stereochemistry:** \(RC\equiv CR'\xrightarrow{H_2/Lindlar}cis\text{-}RCH=CHR'\); \(RC\equiv CR'\xrightarrow{Na/NH_3(l)}trans\text{-}RCH=CHR'\).
     - HPU calls the second reaction “Birch reduction.”
     - “Dissolving-metal reduction” is the precise name for this alkyne reaction. “Birch reduction” usually means reduction of an aromatic ring.
   - **Syllabus wording note:** CHEM101 lists “dehydration of alkenes” as an alkene preparation. The standard route is **dehydration of alcohols**, which these notes use.
 
-- **Nomenclature:** choose the longest chain that contains the greatest number of multiple bonds.
-  - Give the first double or triple bond the lowest position number (locant). List substituents alphabetically.
-  - If there is a tie, compare substituent locants and follow the enyne numbering rule.
+- **Nomenclature:** longest chain containing greatest number of multiple bonds.
+  - Lowest first double/triple bond locant; alphabetize substituents.
+  - Tie: compare substituent locants; follow enyne numbering.
 - **Isomerism:**
-  - Alkanes can have different carbon chains and different conformations.
+  - Alkanes: chain isomerism, conformations.
   - Alkenes can differ in their carbon chain or the position of the double bond. They show E/Z isomerism only if each C of the C=C bond has two different groups.
-  - The C≡C unit in an ordinary alkyne is linear, so it does not show E/Z isomerism.
+  - Ordinary alkyne C≡C linear; no E/Z.
 - **Physical trends:** hydrocarbons: nonpolar; water-insoluble, soluble in nonpolar solvents.
-  - Boiling point usually rises as size and surface area increase. It usually falls as branching increases.
+  - b.p. usually ↑ with size/surface area; ↓ with branching.
   - Increasing chain length: gases → liquids → solids.
 
 ![Hydrocarbon family conversions and typical conditions](images/org_hydrocarbon_map.svg)
@@ -182,11 +182,11 @@ Energy around one turn: staggered minima alternate with eclipsed maxima.
 ![Ethane staggered and eclipsed Newman projections with torsional-energy profile](images/org_ethane_conformations.svg)
 
 - **Combustion:** complete combustion follows \(C_xH_y+(x+y/4)O_2\rightarrow xCO_2+(y/2)H_2O\).
-  - Too little oxygen can produce CO or soot. CO is highly toxic because it binds haemoglobin.
+  - Insufficient O₂ → CO/soot; CO toxic via haemoglobin binding.
 - **Pyrolysis / cracking:**
-  - Thermal cracking proceeds mainly by radical chains.
-  - Catalytic cracking often uses carbocation pathways on acidic surfaces.
-  - Both break long chains into smaller alkanes or alkenes.
+  - Thermal cracking: mainly radical chains.
+  - Catalytic cracking: often carbocation pathways on acidic surfaces.
+  - Both: long chains → smaller alkanes/alkenes.
   - Example balanced split: \(C_{10}H_{22}\rightarrow C_8H_{18}+C_2H_4\).
 - **Free-radical halogenation** \(R-H+X_2\xrightarrow{h\nu/\Delta}R-X+HX\):
 
@@ -198,8 +198,8 @@ Energy around one turn: staggered minima alternate with eclipsed maxima.
 
 - Br·: slower and more selective than Cl·.
   - Its rough order for H abstraction is \(3^\circ>2^\circ>1^\circ\).
-  - Product amounts also depend on how many H atoms of each type are present.
-- Excess halogen can produce polyhalogenated products.
+  - Product amounts also depend on H count of each type.
+- Excess halogen → possible polyhalogenation.
 
 ### 2.3 Alkenes
 
@@ -218,40 +218,40 @@ Energy around one turn: staggered minima alternate with eclipsed maxima.
 | Hot \(KMnO_4\) or oxidative ozonolysis | Oxidative cleavage | Aldehyde fragments may oxidize to acids; terminal \(=CH_2\) may oxidize to CO₂. |
 
 - **Ozonolysis check:** \(CH_3CH=CHCH_3\xrightarrow{1.\ O_3,\ 2.\ Me_2S}2CH_3CHO\).
-  - Each alkene carbon has one H and one \(CH_3\) group.
-  - Cleavage therefore gives ethanal on both sides, not acetone.
+  - Each alkene C: one H, one \(CH_3\).
+  - Cleavage → ethanal on both sides, not acetone.
   - This is the product-counting idea in practice-style Q36.
 - **Markovnikov/peroxide example:** without peroxide, \(CH_3CH=CH_2+HBr\to CH_3CHBrCH_3\). With \(ROOR,h\nu\), the major product is \(CH_3CH_2CH_2Br\).
-  - The peroxide route follows a radical-chain mechanism. It works reliably with HBr only.
+  - Peroxide route: radical chain; reliable for HBr only.
 - **Peroxide-effect chain (terminal alkene):**
   - Initiation: \(ROOR\xrightarrow{h\nu}2RO\cdot\); then \(RO\cdot+HBr\to ROH+Br\cdot\).
   - Addition: \(Br\cdot+CH_2=CHR\to BrCH_2-\dot{C}HR\).
   - H abstraction: \(BrCH_2-\dot{C}HR+HBr\to BrCH_2CH_2R+Br\cdot\).
-  - Br· adds to the terminal C and leaves the more stable internal radical. The next H-abstraction step regenerates Br·.
+  - Br· adds to terminal C → more stable internal radical; H abstraction regenerates Br·.
 
 ### 2.4 Alkynes
 
 - A terminal alkyne, \(RC\equiv CH\), has \(pK_a\approx25\), compared with about 44 for an alkene and 50 for an alkane.
-  - Its acetylide is more stable because the charged carbon has 50% s-character.
+  - Acetylide stabilized by 50% s-character at charged C.
 - \(RC\equiv CH+NaNH_2\rightarrow RC\equiv C^-Na^++NH_3\).
-- Acetylides extend carbon chains by \(S_N2\) reactions with **primary** haloalkanes. Secondary and tertiary haloalkanes mainly eliminate.
+- Acetylide + **primary** haloalkane: \(S_N2\) chain extension; secondary/tertiary mainly eliminate.
 - One equivalent \(H_2\)/Lindlar → cis-alkene; \(Na/NH_3(l)\) → trans-alkene; excess \(H_2\)/metal → alkane.
 - \(HX\) (1 eq) → vinyl halide; excess → gem-dihalide (standard ionic addition to terminal alkyne is Markovnikov). \(X_2\) gives dihaloalkene (1 eq) or tetrahalide (excess).
-- With \(H_2O,H_2SO_4,HgSO_4\), the enol changes into a ketone. A terminal alkyne usually gives a methyl ketone; acetylene gives acetaldehyde.
-- Hydroboration–oxidation of a terminal alkyne gives an aldehyde after its enol changes into the carbonyl form (tautomerization).
+- \(H_2O,H_2SO_4,HgSO_4\): enol → ketone; terminal alkyne usually → methyl ketone; acetylene → acetaldehyde.
+- Terminal alkyne hydroboration–oxidation → enol → aldehyde (tautomerization).
 - **CHEM101 alkyne oxidation / addition cues:**
   - One equivalent \(Br_2\): anti addition → trans-1,2-dibromoalkene; excess gives tetrahalide.
   - Cold, dilute alkaline \(KMnO_4\): \(\alpha\)-dicarbonyl in the mild-oxidation picture.
   - \(O_3/H_2O\) or hot alkaline \(KMnO_4\), then acid work-up: cleaves \(C\equiv C\) to carboxylic acids; terminal carbon may become \(CO_2\).
-  - Product depends on substrate and oxidation severity.
+  - Product: substrate/oxidation severity dependent.
 
 ### 2.5 Benzene: EAS and directing effects
 
 - Benzene: planar, cyclic, conjugated; 6 \(\pi\)-electrons (\(4n+2,n=1\)). Substitution favoured over addition: aromaticity restored.
 - **Electrophilic aromatic substitution (EAS):**
-  1. Form the electrophile.
-  2. The ring attacks it → resonance-stabilized sigma complex, a short-lived nonaromatic intermediate.
-  3. Remove \(H^+\) to restore aromaticity.
+  1. Electrophile formation.
+  2. Ring attacks → resonance-stabilized, nonaromatic σ-complex.
+  3. \(H^+\) loss → aromaticity restored.
 
 ~~~text
 Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
@@ -279,8 +279,8 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
 | \(-NO_2,-SO_3H,-CN,-CHO,-COR,-CO_2H,-CO_2R,-CONH_2,-NR_3^+\) | Mostly meta; deactivating | \(-I/-M\); o/p attack places destabilizing positive charge near the substituent. |
 
 - Disubstituted ring: stronger activator often dominates.
-  - Crowding and the open positions also affect the major product.
-  - Ortho/para direction does not guarantee a single isomer.
+  - Crowding/open positions also affect major product.
+  - Ortho/para direction does not guarantee one isomer.
 - **Toxicity:**
   - IARC classifies benzene as carcinogenic to humans (Group 1); it is also a bone-marrow toxicant.
   - Some PAHs (e.g. benzo[a]pyrene from incomplete combustion) are carcinogenic.
@@ -292,29 +292,29 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
 - Bond strength and leaving-group ability:
   - Bond strength: \(C-F>C-Cl>C-Br>C-I\).
   - Leaving-group/substitution reactivity usually: \(RI>RBr>RCl\gg RF\).
-  - Bond strength describes how hard a bond is to break; leaving-group ability describes how easily X departs. Their orders differ.
-- A heavier halogen often raises the boiling point; branching usually lowers it. Haloalkanes dissolve poorly in water but dissolve in many organic solvents.
-- A chiral substrate usually inverts in an \(S_N2\) reaction. An \(S_N1\) reaction passes through a planar carbocation and gives racemization or partial racemization.
+  - Bond strength: resistance to cleavage; leaving-group ability: ease of X departure. Orders differ.
+- Heavier halogen often ↑ b.p.; branching usually ↓ b.p. Haloalkanes: poorly soluble in water, soluble in many organic solvents.
+- Chiral substrate: \(S_N2\) usually inversion; \(S_N1\) planar carbocation → racemization/partial racemization.
 
 - \(CH_2Cl_2\), dichloromethane
-  - **Common/historical use:** Solvent, extraction, paint removal
-  - **Hazard / impact:** Volatile CNS depressant; avoid inhalation, use ventilation.
+  - **Use:** Solvent, extraction, paint removal
+  - **Hazard:** Volatile CNS depressant; avoid inhalation, use ventilation.
 - \(CHCl_3\), chloroform
-  - **Common/historical use:** Solvent; historical anaesthetic
-  - **Hazard / impact:** Hepato-/nephrotoxic; light/air may form toxic phosgene; not modern anaesthetic.
+  - **Use:** Solvent; historical anaesthetic
+  - **Hazard:** Hepato-/nephrotoxic; light/air may form toxic phosgene; not modern anaesthetic.
 - \(CCl_4\), carbon tetrachloride
-  - **Common/historical use:** Historical solvent/fire-extinguisher fluid
-  - **Hazard / impact:** Liver toxicity; persistent ozone-depleting substance; tightly restricted.
+  - **Use:** Historical solvent/fire-extinguisher fluid
+  - **Hazard:** Liver toxicity; persistent ozone-depleting substance; tightly restricted.
 - \(CHI_3\), iodoform
-  - **Common/historical use:** Historical antiseptic; product in haloform test
-  - **Hazard / impact:** Limited modern use; odorous. A positive test does not establish sample safety.
+  - **Use:** Historical antiseptic; product in haloform test
+  - **Hazard:** Limited modern use; odorous. A positive test does not establish sample safety.
 - CFC/HCFC freons
-  - **Common/historical use:** Chlorofluorocarbons (CFCs) and hydrochlorofluorocarbons (HCFCs); refrigerants/propellants (many uses phased out)
-  - **Hazard / impact:** CFCs and HCFCs deplete stratospheric ozone.
+  - **Use:** Chlorofluorocarbons (CFCs) and hydrochlorofluorocarbons (HCFCs); refrigerants/propellants (many uses phased out)
+  - **Hazard:** CFCs and HCFCs deplete stratospheric ozone.
     - Hydrofluorocarbons (HFCs) have zero ozone-depletion potential, but some have high global-warming potential. [UNEP](https://ozone.unep.org/20-questions-and-answers) · [EPA](https://www.epa.gov/hfcs/frequent-questions-phasedown-hydrofluorocarbons)
 - DDT
-  - **Common/historical use:** Persistent insecticide
-  - **Hazard / impact:** Listed under Stockholm Convention Annex B: production/use are restricted.
+  - **Use:** Persistent insecticide
+  - **Hazard:** Listed under Stockholm Convention Annex B: production/use are restricted.
     - The acceptable purpose is disease-vector control when no equally effective and efficient alternative is available, under WHO guidance.
     - National status/use requirements vary. DDT is lipophilic, persistent and bioaccumulative and can harm wildlife. [Convention text](https://chm.pops.int/Portals/0/download.aspx?e=UNEP-POPS-COP-CONVTEXT-2025.English.pdf)
 
@@ -329,11 +329,11 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
 ![Glycogen alpha 1-to-4 chains and alpha 1-to-6 branch points](images/org_glycogen_branch.svg)
 
 - Roles of carbohydrates:
-  - Glucose supplies quick energy.
-  - Starch and glycogen store energy.
-  - Cellulose provides structure.
-  - Ribose and deoxyribose are part of nucleic acids.
-  - Glycoproteins and glycolipids help cells recognize one another.
+  - Glucose: quick energy.
+  - Starch/glycogen: energy storage.
+  - Cellulose: structure.
+  - Ribose/deoxyribose: nucleic acids.
+  - Glycoproteins/glycolipids: cell recognition.
 - Glycogen branching → increased solubility and enzyme-accessible ends → rapid glucose release.
 
 | Group | Test / positive result | Interpretation / limitation |
@@ -363,7 +363,7 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
 
 ### 5.1 Acyl derivatives
 
-- **Nucleophilic acyl substitution:** a nucleophile attacks \(C=O\) and forms a tetrahedral intermediate. The leaving group then departs as the carbonyl reforms.
+- **Nucleophilic acyl substitution:** Nu attacks \(C=O\) → tetrahedral intermediate → LG loss as carbonyl reforms.
 
 ~~~text
 R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
@@ -371,41 +371,41 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 ~~~
 
 - Typical reactivity: \(RCOCl>(RCO)_2O>RCOOR'\approx RCO_2H>RCONH_2>RCO_2^-\).
-- A derivative reacts faster if its leaving group departs more easily or if resonance donation into the carbonyl is weaker.
-- Amides: slower reactions; N donates into \(C=O\), and \(NH_2^-\) is a poor leaving group.
-- Converting a more reactive derivative into a less reactive one is usually easier.
-  - The reverse conversion needs activation or special reagents.
-  - Conditions and protonation also matter.
+- Faster with better leaving group or weaker carbonyl resonance donation.
+- Amides: slow; N donates into \(C=O\), \(NH_2^-\) poor leaving group.
+- More reactive → less reactive derivative: usually easier.
+  - Reverse conversion requires activation/special reagents.
+  - Conditions/protonation also matter.
 - **Amide resonance:** \(R-C(=O)-NH_2 \leftrightarrow R-C(-O^-)=NH_2^+\).
-  - The N lone pair donates into C=O. This weakens C=O and gives the acyl C partial double-bond character.
-  - This partial double bond limits rotation and makes nucleophilic acyl substitution slower.
-  - Do not show only the charge-separated form.
+  - N lone pair → C=O; weaker C=O and partial C–N double-bond character.
+  - Partial C–N double bond → restricted rotation, slower nucleophilic acyl substitution.
+  - Include both neutral and charge-separated contributors.
 
 ### 5.2 HVZ and Reformatsky
 
-- **Hell–Volhard–Zelinsky:** adds a halogen at the \(\alpha\)-carbon of a carboxylic acid that has an \(\alpha\)-H.
+- **Hell–Volhard–Zelinsky:** α-halogenation of carboxylic acid with α-H.
   - \(RCH_2CO_2H\xrightarrow{PBr_3,Br_2}RCHBrCOBr\xrightarrow{H_2O}RCHBrCO_2H\).
-  - The acid first forms an acyl bromide. It changes to an enol, then to an alpha-bromo acyl bromide. Hydrolysis gives the acid.
+  - Acid → acyl bromide → enol → α-bromo acyl bromide → hydrolysis → acid.
   - Example: propanoic acid → 2-bromopropanoic acid (racemic if stereogenic centre forms in achiral conditions).
 - **Reformatsky:** \(\alpha\)-haloester + Zn + aldehyde/ketone → beta-hydroxy ester after acid work-up.
   - \(BrCH_2CO_2Et+Zn+PhCHO\xrightarrow{ether}PhCH(OZnBr)CH_2CO_2Et\xrightarrow{H_3O^+}PhCH(OH)CH_2CO_2Et\).
-  - The ester-stabilized carbon nucleophile adds to the aldehyde or ketone. It avoids the repeated addition to an ester carbonyl that can occur with Grignard reagents.
+  - Ester-stabilized carbon nucleophile adds to aldehyde/ketone; avoids repeated ester-carbonyl addition possible with Grignard reagents.
 
 ### 5.3 Amine routes, tests and diazonium selectivity
 
 | Goal | Route | Selectivity/check |
 |---|---|---|
 | 1° alkylamine | Gabriel: potassium phthalimide + primary \(RX\), then hydrazinolysis/hydrolysis (cleavage using hydrazine or water) | Not suitable for aryl/tertiary halides. |
-| 1° amine, one C fewer | Hofmann bromamide: \(RCONH_2+Br_2+4NaOH\to RNH_2+Na_2CO_3+2NaBr+2H_2O\) | Carbonyl carbon is lost as carbonate. |
-| Aromatic amine | Reduce nitroarene: \(ArNO_2\xrightarrow{Fe/HCl\ or\ Sn/HCl;\ workup}ArNH_2\) | Basify after acid reduction to liberate free amine. |
+| 1° amine, one C fewer | Hofmann bromamide: \(RCONH_2+Br_2+4NaOH\to RNH_2+Na_2CO_3+2NaBr+2H_2O\) | Carbonyl C lost as carbonate. |
+| Aromatic amine | Reduce nitroarene: \(ArNO_2\xrightarrow{Fe/HCl\ or\ Sn/HCl;\ workup}ArNH_2\) | Basify acid reduction mixture → free amine. |
 | Carbonyl → amine | Reductive amination: imine/iminium formation, then \(NaBH_3CN\), \(NaBH(OAc)_3\) or \(H_2\)/catalyst | Reagent/equivalents limit overalkylation. |
 | Identify 1°, 2°, 3° | Carbylamine and Hinsberg | See §4; tests are complementary, not universal. |
-| Diazonium comparison | \(NaNO_2/HCl,\ 0{-}5^\circ C\) | Aryl diazonium persists cold and couples; aliphatic diazonium rapidly loses \(N_2\), often giving alcohol/alkene mixtures. |
+| Diazonium comparison | \(NaNO_2/HCl,\ 0{-}5^\circ C\) | Aryl diazonium persists cold and couples; aliphatic rapidly loses \(N_2\) → often alcohol/alkene mixtures. |
 
 ### 5.4 CHEM102 reaction trace [optional historical HPU B.Sc. core]
 
 - The [HPU CBCS 2018–19 syllabus, CHEM102 pp. 19–21](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf) lists the preparations and reactions below.
-- “Core” links each item to one of the 15 chapter notes. The equations add short exam cues where a chapter does not show that exact reaction.
+- “Core” links each item to one of the 15 chapter notes. Equations supply exact reaction cues absent from core chapters.
 
 #### Aromatic hydrocarbons
 
@@ -425,52 +425,52 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 #### Alkyl and aryl halides
 
 - \(S_N1, S_N2, S_Ni\)
-  - **Representative cue:** \(S_N1\): stepwise carbocation; \(S_N2\): one-step backside attack/inversion; \(S_Ni\): internal return/retention
+  - **Cue:** \(S_N1\): stepwise carbocation; \(S_N2\): one-step backside attack/inversion; \(S_Ni\): internal return/retention
   - **Core:** Ch. 6
 - Alkyl halides from alkenes / alcohols
-  - **Representative cue:** \(C=C+HX\to RX\) (regioselectivity depends on conditions); \(ROH+HX\to RX+H_2O\)
+  - **Cue:** \(C=C+HX\to RX\) (regioselectivity depends on conditions); \(ROH+HX\to RX+H_2O\)
   - **Core:** Ch. 6
 - Hydrolysis
-  - **Representative cue:** \(RX+OH^-\to ROH+X^-\) (aqueous hydroxide)
+  - **Cue:** \(RX+OH^-\to ROH+X^-\) (aqueous hydroxide)
   - **Core:** Ch. 6
 - Nitrite formation
-  - **Representative cue:** \(RX+KNO_2\to RONO\) (alkyl nitrite; O-attack favoured by ionic nitrite)
+  - **Cue:** \(RX+KNO_2\to RONO\) (alkyl nitrite; O-attack favoured by ionic nitrite)
   - **Core:** Ch. 6
 - Nitro formation
-  - **Representative cue:** \(RX+AgNO_2\to RNO_2\) (nitroalkane; ambident nitrite N-attack)
+  - **Cue:** \(RX+AgNO_2\to RNO_2\) (nitroalkane; ambident nitrite N-attack)
   - **Core:** Ch. 6
 - Nitrile formation
-  - **Representative cue:** \(RX+KCN\to RCN\) (C-attack; chain length +1)
+  - **Cue:** \(RX+KCN\to RCN\) (C-attack; chain length +1)
   - **Core:** Ch. 6
 - Isonitrile formation
-  - **Representative cue:** \(RX+AgCN\to RNC\) (N-attack by largely covalent AgCN)
+  - **Cue:** \(RX+AgCN\to RNC\) (N-attack by largely covalent AgCN)
   - **Core:** Ch. 6
 - Williamson ether synthesis
-  - **Representative cue:** \(RO^-+R'X\to ROR'+X^-\); primary/methyl \(R'X\) favours \(S_N2\)
+  - **Cue:** \(RO^-+R'X\to ROR'+X^-\); primary/methyl \(R'X\) favours \(S_N2\)
   - **Core:** Ch. 2, 6
 - Aryl halide “from phenol” (HPU wording)
-  - **Representative cue:** One reasonable indirect route to chlorobenzene or bromobenzene: phenol \(\xrightarrow{Zn,\Delta}\) benzene \(\xrightarrow{Cl_2/FeCl_3\ or\ Br_2/FeBr_3}\) haloarene.
-    - This route does not make iodobenzene; use diazonium + \(I^-\) below.
-    - Phenolic \(OH\) cannot usually be replaced directly by halide.
+  - **Cue:** Indirect route to chlorobenzene/bromobenzene: phenol \(\xrightarrow{Zn,\Delta}\) benzene \(\xrightarrow{Cl_2/FeCl_3\ or\ Br_2/FeBr_3}\) haloarene.
+    - Iodobenzene: use diazonium + \(I^-\).
+    - Phenolic \(OH\): usually no direct halide substitution.
   - **Core:** Ch. 2, 4, 8
 - Aryl chloride/bromide: Sandmeyer
-  - **Representative cue:** \(ArN_2^+X^-\xrightarrow{CuCl\ or\ CuBr}ArCl/ArBr+N_2\)
+  - **Cue:** \(ArN_2^+X^-\xrightarrow{CuCl\ or\ CuBr}ArCl/ArBr+N_2\)
   - **Core:** Ch. 4
 - Aryl chloride/bromide: Gattermann
-  - **Representative cue:** \(ArN_2^+X^-\xrightarrow{Cu,\ HX}ArX+N_2\) (distinct from Gattermann–Koch formylation)
+  - **Cue:** \(ArN_2^+X^-\xrightarrow{Cu,\ HX}ArX+N_2\) (distinct from Gattermann–Koch formylation)
   - **Core:** Ch. 4
 - Aryl iodide
-  - **Representative cue:** \(ArN_2^++I^-\to ArI+N_2\)
+  - **Cue:** \(ArN_2^++I^-\to ArI+N_2\)
   - **Core:** Ch. 4
 - Chlorobenzene → phenol; nitro effect
-  - **Representative cue:** Activated case: \(p\text{-}NO_2C_6H_4Cl+OH^-\to p\text{-}NO_2C_6H_4OH+Cl^-\) (addition–elimination); o/p \(NO_2\) stabilizes the anionic intermediate
+  - **Cue:** Activated case: \(p\text{-}NO_2C_6H_4Cl+OH^-\to p\text{-}NO_2C_6H_4OH+Cl^-\) (addition–elimination); o/p \(NO_2\) stabilizes the anionic intermediate
   - **Core:** Ch. 9
 - Benzyne route
-  - **Representative cue:** \(C_6H_5Cl+NaNH_2\xrightarrow{liq.\ NH_3,\Delta}C_6H_5NH_2+NaCl\) via aryne; an ortho-H is required
+  - **Cue:** \(C_6H_5Cl+NaNH_2\xrightarrow{liq.\ NH_3,\Delta}C_6H_5NH_2+NaCl\) via aryne; an ortho-H is required
   - **Core:** Ch. 9
 - Relative C–X bond/reactivity: alkyl, allyl, benzyl, vinyl, aryl
-  - **Representative cue:** Benzylic/allylic C–X is relatively labile in substitution; vinyl/aryl C(sp²)–X is stronger and resists ordinary \(S_N1/S_N2\).
-    - Simple alkyl rates depend on substitution and mechanism; this is a qualitative cue, not a universal bond-dissociation ranking.
+  - **Cue:** Benzylic/allylic C–X is relatively labile in substitution; vinyl/aryl C(sp²)–X is stronger and resists ordinary \(S_N1/S_N2\).
+    - Alkyl rates depend on substitution/mechanism; qualitative cue, not universal bond-dissociation ranking.
   - **Core:** Ch. 6, 9
 
 #### Alcohols, phenols and ethers
@@ -496,7 +496,7 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 | Phenol halogenation | \(Br_2(aq)\) → 2,4,6-tribromophenol (white precipitate) | Ch. 2, 8 |
 | Phenol sulfonation | \(SO_3/H_2SO_4\) → o-/p-phenolsulfonic acids; ratio depends on conditions | Ch. 2, 8 |
 | Reimer–Tiemann | \(PhOH+CHCl_3+3NaOH\to o\text{-}HOC_6H_4CHO+3NaCl+2H_2O\) (then acid work-up; salicylaldehyde major) | Ch. 2 |
-| Gattermann–Koch formylation | \(ArH+CO+HCl\xrightarrow{AlCl_3/CuCl}ArCHO\). This is aromatic formylation; HPU places it in its phenol list, but it is not general phenol-specific chemistry. | Ch. 8 |
+| Gattermann–Koch formylation | \(ArH+CO+HCl\xrightarrow{AlCl_3/CuCl}ArCHO\). Aromatic formylation; HPU lists under phenols, but not general phenol-specific chemistry. | Ch. 8 |
 | Houben–Hoesch condensation | \(PhOH+CH_3CN\xrightarrow{HCl,\ ZnCl_2;\ H_2O}p\text{-}HOC_6H_4COCH_3\) (para-hydroxyacetophenone major) | Ch. 2, 8 |
 | Schotten–Baumann benzoylation | \(PhOH+PhCOCl+NaOH\to PhOCOPh+NaCl+H_2O\) (phenyl benzoate); aqueous base traps HCl | Ch. 2 |
 | Ether cleavage with HI | \(Et_2O+HI\xrightarrow{heat}EtOH+EtI\); aryl–alkyl ether \(PhOEt+HI\to PhOH+EtI\) because the aryl–O bond remains | Ch. 2 |
@@ -524,7 +524,7 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 **Scope note:**
 
 - The syllabus places “Gattermann–Koch” under phenols, which is chemically broad / ambiguous; the standard reaction is aromatic formylation.
-  - This section follows the historical CHEM102 list. Use the core notes as the main study path.
+  - Historical CHEM102 list; core notes are main study path.
 
 ## 6. PAHs and dyes [optional HPU B.Sc. DSE]
 
@@ -532,14 +532,14 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 
 - Naphthalene
   - **Favoured site:** C-1 (alpha) for many EAS
-  - **Why / product:** The sigma complex can retain one benzenoid sextet (a benzene-like aromatic ring).
-    - Sulfonation depends on temperature: low \(T\) often gives 1-sulfonic acid (kinetic product); higher \(T\) often gives 2-sulfonic acid (reversible/thermodynamic product).
+  - **Why / product:** σ-complex can retain one benzenoid sextet (benzene-like aromatic ring).
+    - Sulfonation: low \(T\) often 1-sulfonic acid (kinetic); higher \(T\) often 2-sulfonic acid (reversible/thermodynamic).
 - Anthracene
   - **Favoured site:** C-9 for substitution; 9,10 for addition/oxidation
-  - **Why / product:** Reaction at the central ring can leave the two outer rings aromatic. Oxidation gives anthraquinone.
+  - **Why / product:** Central-ring reaction can retain two aromatic outer rings; oxidation → anthraquinone.
 - Phenanthrene
   - **Favoured site:** C-9/C-10 region
-  - **Why / product:** The central region reacts while the outer benzene-like rings remain aromatic. Oxidation can give phenanthrene-9,10-quinone.
+  - **Why / product:** Central-region reaction retains aromatic outer rings; oxidation may → phenanthrene-9,10-quinone.
 
 ~~~text
 Naphthalene: alpha C1 often wins EAS; heat may equilibrate to beta C2 sulfonate.
@@ -550,39 +550,39 @@ Substitution/addition may select differently; draw the sigma-complex/aromatic se
 
 ### 6.2 Dye chemistry
 
-- **Chromophore:** a conjugated part of a molecule that absorbs visible light (e.g. azo, quinonoid or polymethine groups).
-- **Auxochrome:** a group such as \(-NH_2,-OH,-SO_3^-\) that changes the absorbed wavelength, colour strength or solubility.
-- A **dye** binds to a fibre. A pigment is usually insoluble and is spread through a material.
-  - Colour also depends on conjugation, protonation, aggregation and the surrounding medium.
+- **Chromophore:** conjugated group absorbing visible light, e.g. azo, quinonoid, polymethine.
+- **Auxochrome:** group changing absorbed wavelength, colour strength or solubility, e.g. \(-NH_2,-OH,-SO_3^-\).
+- **Dye:** binds fibre. **Pigment:** usually insoluble, dispersed through material.
+  - Colour also depends on conjugation, protonation, aggregation, medium.
 
 - **CHEM301 one-to-one synthesis trace** ([official HPU DSE list, pp. 32–33](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf)):
 
 - Methyl orange
-  - **Route cue: key starting materials / conditions:** Diazotize sulfanilic acid/sodium sulfanilate with \(NaNO_2/HCl\) cold (about 0–5°C); couple with \(N,N\)-dimethylaniline at controlled weakly acidic pH
-  - **Product, class and recognition cue:** \(NaO_3S-p-C_6H_4-N=N-p-C_6H_4-NMe_2\); water-soluble azo dye and acid–base indicator (red in acid, yellow in base).
+  - **Route / conditions:** Sulfanilic acid/sodium sulfanilate + \(NaNO_2/HCl\), 0–5°C → diazonium; couple with \(N,N\)-dimethylaniline, controlled weakly acidic pH
+  - **Product / class:** \(NaO_3S-p-C_6H_4-N=N-p-C_6H_4-NMe_2\); water-soluble azo dye and acid–base indicator (red in acid, yellow in base).
 - Congo red
-  - **Route cue: key starting materials / conditions:** Conceptual/safety-limited: benzidine-derived diazonium core + two naphthionic-acid coupling units → bis-azo direct dye; no operating conditions or handling directions
-  - **Product, class and recognition cue:** Benzidine biphenyl core, two azo links and sulfonates; water-soluble direct dye. **IARC distinction:** Group 1 applies to benzidine and the separately named category “dyes metabolized to benzidine”; this is not an individual IARC evaluation of Congo Red.
+  - **Route / conditions:** Conceptual/safety-limited: benzidine-derived diazonium core + two naphthionic-acid coupling units → bis-azo direct dye; no operating conditions or handling directions
+  - **Product / class:** Benzidine biphenyl core, two azo links and sulfonates; water-soluble direct dye. **IARC distinction:** Group 1 applies to benzidine and the separately named category “dyes metabolized to benzidine”; this is not an individual IARC evaluation of Congo Red.
     - The 2025–29 Advisory Group says Congo Red had not previously been evaluated, notes its metabolism to benzidine, and recommends a future Monographs evaluation.
     - That recommendation is not a classification. [IARC Volume 99](https://publications.iarc.who.int/117); [2025–29 Advisory Group report](https://monographs.iarc.who.int/wp-content/uploads/2024/11/AGP_Report_2025-2029.pdf).
 - Malachite green
-  - **Route cue: key starting materials / conditions:** Benzaldehyde + 2 \(N,N\)-dimethylaniline; acid/Lewis-acid condensation (e.g. \(ZnCl_2\)) → leuco base; oxidation in acidic medium → dye salt
-  - **Product, class and recognition cue:** \([(p-Me_2N-C_6H_4)_2C(C_6H_5)]^+\) (commonly chloride/oxalate salt); triarylmethane basic dye, green cation.
+  - **Route / conditions:** Benzaldehyde + 2 \(N,N\)-dimethylaniline; acid/Lewis-acid condensation (e.g. \(ZnCl_2\)) → leuco base; oxidation in acidic medium → dye salt
+  - **Product / class:** \([(p-Me_2N-C_6H_4)_2C(C_6H_5)]^+\) (commonly chloride/oxalate salt); triarylmethane basic dye, green cation.
 - Crystal violet
-  - **Route cue: key starting materials / conditions:** Michler’s ketone + \(N,N\)-dimethylaniline; condensation (e.g. \(POCl_3\)) → leuco base; acid-assisted oxidation → dye salt
-  - **Product, class and recognition cue:** \([(p-Me_2N-C_6H_4)_3C]^+Cl^-\); triarylmethylium basic dye, violet.
+  - **Route / conditions:** Michler’s ketone + \(N,N\)-dimethylaniline; condensation (e.g. \(POCl_3\)) → leuco base; acid-assisted oxidation → dye salt
+  - **Product / class:** \([(p-Me_2N-C_6H_4)_3C]^+Cl^-\); triarylmethylium basic dye, violet.
 - Phenolphthalein
-  - **Route cue: key starting materials / conditions:** Phthalic anhydride + 2 phenol; acid-catalysed condensation with heat → closed lactone
-  - **Product, class and recognition cue:** Phthalein (triarylmethane-derived) indicator; colourless lactone ⇌ pink quinonoid form in base.
+  - **Route / conditions:** Phthalic anhydride + 2 phenol; acid-catalysed condensation with heat → closed lactone
+  - **Product / class:** Phthalein (triarylmethane-derived) indicator; colourless lactone ⇌ pink quinonoid form in base.
 - Fluorescein
-  - **Route cue: key starting materials / conditions:** Phthalic anhydride + 2 resorcinol; strong acid/Lewis acid and heat → condensation/dehydration to fluorescein
-  - **Product, class and recognition cue:** Fused xanthene framework with two phenolic OH groups and a lactone; intense yellow-green fluorescence in alkaline solution.
+  - **Route / conditions:** Phthalic anhydride + 2 resorcinol; strong acid/Lewis acid and heat → condensation/dehydration to fluorescein
+  - **Product / class:** Fused xanthene, two phenolic OH and lactone; intense yellow-green fluorescence in alkali.
 - Alizarin
-  - **Route cue: key starting materials / conditions:** Historical route: anthraquinone → anthraquinone-2-sulfonic acid (oleum) → alkaline fusion with oxidant → alizarin
-  - **Product, class and recognition cue:** 1,2-Dihydroxyanthraquinone; adjacent OH groups chelate mordant metals, giving a mordant dye.
+  - **Route / conditions:** Historical route: anthraquinone → anthraquinone-2-sulfonic acid (oleum) → alkaline fusion with oxidant → alizarin
+  - **Product / class:** 1,2-Dihydroxyanthraquinone; adjacent OH chelate mordant metals → mordant dye.
 - Indigo
-  - **Route cue: key starting materials / conditions:** Baeyer–Drewson route: o-nitrobenzaldehyde + acetone in dilute alkali → indoxyl intermediate; air oxidation/dimerization → indigotin
-  - **Product, class and recognition cue:** Indigoid (two indole-2-one units joined at C=C) vat dye; reduction gives soluble leuco form, reoxidation on fibre restores insoluble blue dye.
+  - **Route / conditions:** Baeyer–Drewson route: o-nitrobenzaldehyde + acetone in dilute alkali → indoxyl intermediate; air oxidation/dimerization → indigotin
+  - **Product / class:** Indigoid vat dye (two indole-2-one units joined at C=C); reduction → soluble leuco → fibre reoxidation → insoluble blue dye.
 
 ```mermaid
 flowchart LR
@@ -598,9 +598,9 @@ flowchart LR
   nitro[o-Nitrobenzaldehyde + acetone] -->|dilute alkali; then air oxidation| ID[Indigo: indigoid vat dye]
 ```
 
-- **Dye design path:** make a conjugated chromophore, then add auxochrome or ionic groups.
-  - Apply it by direct adsorption, mordant chelation or redox vatting.
-  - Restore the insoluble colour on the fibre.
+- **Dye design path:** conjugated chromophore + auxochrome/ionic groups.
+  - Apply by direct adsorption, mordant chelation or redox vatting.
+  - Restore insoluble colour on fibre.
 
 ## 7. Polymer extension [optional HPU B.Sc. CHEM305]
 
@@ -611,27 +611,27 @@ flowchart LR
 3. Termination: combination or disproportionation; \(P\cdot+P\cdot\xrightarrow{k_t}\) dead polymer.
 4. Steady state: \([P\cdot]\approx\sqrt{fk_d[I]/k_t}\) (convention may change factor 2), so \(R_p\propto[M][I]^{1/2}\).
 - Polymerization effects:
-  - An inhibitor traps radicals. Polymerization begins after it is used up; this delay is the **induction period**.
-  - Chain transfer shortens polymer chains but does not always stop monomer from reacting.
+  - Inhibitor traps radicals; polymerization starts after depletion → **induction period**.
+  - Chain transfer shortens chains; monomer reaction may continue.
 - \(M_n=\sum N_iM_i/\sum N_i\); \(M_w=\sum N_iM_i^2/\sum N_iM_i\); dispersity \(Đ=M_w/M_n\ge1\).
 
 ### 7.2 Step-growth and properties
 
 - Balanced bifunctional step-growth: \(X_n=1/(1-p)\), with conversion \(p\). At 0.98, \(X_n=50\); at 0.99, \(X_n=100\). High molar mass requires near-complete conversion.
 - Stoichiometric imbalance \(r\le1\): \(X_n=(1+r)/(1+r-2rp)\); imbalance caps chain length even at high conversion.
-- Average functionality \(>2\) causes branching. Above the gel point, the first connected network forms.
-- Regular, linear chains pack more easily.
-  - Branching or atactic arrangements lower crystallinity.
-  - Higher crystallinity often increases stiffness, density and barrier performance, but can reduce clarity and impact resistance.
+- Functionality \(>2\) → branching; above gel point → connected network.
+- Regular linear chains pack more easily.
+  - Branching/atactic arrangement ↓ crystallinity.
+  - Higher crystallinity often ↑ stiffness, density, barrier performance; may ↓ clarity/impact resistance.
 - Polymer transition temperatures:
   - \(T_g\): segmental mobility transition in amorphous regions.
-  - Rigid groups/crosslinks raise \(T_g\); plasticizers usually lower it.
+  - Rigid groups/crosslinks ↑ \(T_g\); plasticizers usually ↓ it.
   - \(T_m\): melting of crystalline regions.
 - WLF shift near \(T_g\): \(\log_{10}a_T=-C_1(T-T_g)/(C_2+T-T_g)\); constants are material/reference dependent.
-- Flory–Huggins model: \(\Delta G_{mix}/RT=n_1\ln\phi_1+n_2\ln\phi_2+\chi n_1\phi_2\). The interaction parameter \(\chi\) describes unlike polymer-segment/solvent contacts.
-- SEC/GPC separates polymers by their size in solution (hydrodynamic size).
-  - Solvent and standards affect calibration.
-  - Do not treat \(M_n\), \(M_w\) and viscosity-average mass as the same quantity.
+- Flory–Huggins model: \(\Delta G_{mix}/RT=n_1\ln\phi_1+n_2\ln\phi_2+\chi n_1\phi_2\). \(\chi\): polymer-segment/solvent contacts.
+- SEC/GPC separates by solution hydrodynamic size.
+  - Calibration depends on solvent/standards.
+  - \(M_n\), \(M_w\), viscosity-average mass are distinct.
 
 ```mermaid
 flowchart LR
@@ -651,30 +651,30 @@ flowchart LR
 
 ### 8.1 Lipids
 
-- A triacylglycerol contains glycerol joined to three fatty acids. Saturated chains pack tightly. Cis double bonds bend the chains and lower the melting point.
+- Triacylglycerol: glycerol + three fatty acids. Saturated chains pack tightly; cis C=C bends chains → lower m.p.
 - Phospholipids/glycolipids have polar headgroups and hydrophobic tails; amphiphiles form bilayers/micelles.
-- Omega-n names the position of the first C=C bond counted from the methyl end. Cis and trans geometry changes packing; trans fats pack more like saturated fats.
+- Omega-n: first C=C position from methyl end. Cis/trans geometry affects packing; trans fats pack like saturated fats.
 - Iodine value = g \(I_2\) absorbed per 100 g fat; generally increases with unsaturation.
 - **Saponification value:** mg KOH needed per 1 g fat.
   - Pure triacylglycerol of molar mass \(M\): \(SV\approx3(56.11)(1000)/M\ \mathrm{mg\,KOH\,g^{-1}}\).
-  - Higher value usually indicates shorter average fatty-acid chains.
+  - Higher value usually → shorter average fatty-acid chains.
 - \((RCOO)_3C_3H_5+3KOH\rightarrow C_3H_5(OH)_3+3RCO_2K\).
 
 ### 8.2 Heme, myoglobin and nitrogenase
 
-- **Heme:** Fe is coordinated by porphyrin N atoms. Protein ligands bind at the axial positions and adjust redox and ligand binding. CO competes strongly with O₂.
+- **Heme:** Fe coordinated by porphyrin N; axial protein ligands tune redox/ligand binding. CO strongly competes with O₂.
 - Myoglobin: one globin/heme; muscle O₂ storage; hyperbolic binding.
 - Haemoglobin: \(\alpha_2\beta_2\) tetramer; cooperative O₂ binding is sigmoidal. 2,3-BPG, \(H^+\) and \(CO_2\) lower affinity and help tissue release (Bohr effect).
 - Nitrogenase: oxygen-sensitive. Standard overall equation:
   \[
   N_2+8H^++8e^-+16ATP\rightarrow2NH_3+H_2+16ADP+16P_i.
   \]
-  ATP is coupled to electron transfer; protect enzyme from O₂. This is not a whole-cell energy yield.
+  ATP coupled to electron transfer; protect enzyme from O₂. Equation is not whole-cell energy yield.
 
 ### 8.3 Peptides, enzymes and metabolism
 
-- **Edman degradation:** phenyl isothiocyanate labels the N-terminal residue.
-  - Acid cleavage releases an identifiable phenylthiohydantoin derivative and shortens peptide by one residue.
+- **Edman degradation:** phenyl isothiocyanate labels N-terminal residue.
+  - Acid cleavage → identifiable phenylthiohydantoin derivative; peptide shortened by one residue.
   - Repeat N→C; cleave long chains into overlapping fragments first.
 - **Protease mapping:** trypsin cleaves mainly after Lys/Arg (usually not before Pro); chymotrypsin after aromatic residues. Reduce/alkylate disulfides before full sequencing.
 - Enzyme inhibition:
@@ -685,7 +685,7 @@ flowchart LR
 | Pure noncompetitive | E and ES equally | falls | same | Not overcome by high substrate. |
 | Uncompetitive | ES only | falls | falls by same factor | Parallel Lineweaver–Burk lines. |
 
-- Real inhibitors may be mixed; infer from data, not drug name. Drug action includes target, exposure, metabolism and off-target binding.
+- Inhibitors may be mixed; infer type from data. Drug action: target, exposure, metabolism, off-target binding.
 
 ~~~text
 Glucose --glycolysis--> 2 pyruvate + 2 ATP(net) + 2 NADH
@@ -699,8 +699,8 @@ lactate/ethanol + NAD+       acetyl-CoA -> TCA -> respiratory chain
 ~~~
 
 - Glycolysis net: \(glucose+2NAD^++2ADP+2P_i\rightarrow2pyruvate+2NADH+2H^++2ATP+2H_2O\) (ATP net).
-- Fermentation oxidizes NADH back to NAD⁺ so glycolysis continues without a respiratory chain.
-- TCA turns twice per glucose; ATP totals vary with shuttle/coupling assumptions. State the convention instead of treating one number as universal.
+- Fermentation: NADH → NAD⁺, allowing glycolysis without respiratory chain.
+- TCA: two turns/glucose; ATP total depends on shuttle/coupling assumptions; state convention.
 
 ### 8.4 M.Sc. CHEM204 Life Science bridge [optional GE, not organic core/HPRCA]
 
@@ -710,24 +710,24 @@ lactate/ethanol + NAD+       acetyl-CoA -> TCA -> respiratory chain
 - It does not replace a cell-biology course.
 
 - Chitin
-  - **Compact exam cue:** Linear \(\beta(1\to4)\)-polymer of N-acetyl-D-glucosamine; structural material in arthropod exoskeletons/fungal walls.
-    - Distinguish from cellulose, a glucose polymer.
+  - **Cue:** Linear \(\beta(1\to4)\)-polymer of N-acetyl-D-glucosamine; structural material in arthropod exoskeletons/fungal walls.
+    - Cellulose: glucose polymer.
     - Hydrolysis yields amino-sugar units: \((C_8H_{13}O_5N)_n+nH_2O\to nC_8H_{15}NO_6\) (idealized repeat-unit balance).
 - Glycolysis / ATP
-  - **Compact exam cue:** \(Glucose+2NAD^++2ADP+2P_i\to2pyruvate+2NADH+2H^++2ATP+2H_2O\) (net). ATP hydrolysis: \(ATP+H_2O\to ADP+P_i+H^+\), \(\Delta G^{\circ'}\approx-30.5\,kJ\,mol^{-1}\); cellular \(\Delta G\) depends on concentrations.
+  - **Cue:** \(Glucose+2NAD^++2ADP+2P_i\to2pyruvate+2NADH+2H^++2ATP+2H_2O\) (net). ATP hydrolysis: \(ATP+H_2O\to ADP+P_i+H^+\), \(\Delta G^{\circ'}\approx-30.5\,kJ\,mol^{-1}\); cellular \(\Delta G\) depends on concentrations.
 - Krebs/TCA cycle
-  - **Compact exam cue:** Aerobic pyruvate → acetyl-CoA → TCA.
+  - **Cue:** Aerobic pyruvate → acetyl-CoA → TCA.
     - Per acetyl-CoA: \(2CO_2+3NADH+FADH_2+GTP\) (plus \(CoA\)); reduced cofactors feed the respiratory chain, which builds a proton gradient for ATP synthase.
     - Anaerobic fermentation regenerates \(NAD^+\); ATP yield is convention-dependent.
 - Lipid aggregates / membranes
-  - **Compact exam cue:** Amphipathic phospholipids orient heads to water and tails inward → bilayer; micelles have tails inward.
-    - Bilayers compartmentalize cells; embedded proteins mediate transport/signaling.
+  - **Cue:** Amphipathic phospholipids: heads to water, tails inward → bilayer; micelles: tails inward.
+    - Bilayers compartmentalize cells; embedded proteins mediate transport/signalling.
     - Cis-unsaturation loosens packing; sterols buffer fluidity.
 - Protein biosynthesis
-  - **Compact exam cue:** Ribosome reads mRNA 5′→3′; tRNA anticodons deliver amino acids; peptide bonds join residues and the chain grows N→C.
+  - **Cue:** Ribosome reads mRNA 5′→3′; tRNA anticodons deliver amino acids; peptide bonds join residues and the chain grows N→C.
     - Translation uses aminoacyl-tRNA and GTP; misfolding/denaturation changes higher structure, usually not primary sequence.
 - DNA/RNA and information flow
-  - **Compact exam cue:** DNA: A–T, G–C; RNA: A–U, G–C.
+  - **Cue:** DNA: A–T, G–C; RNA: A–U, G–C.
     - Standard genetic code is triplet and degenerate (AUG start; UAA/UAG/UGA stops).
     - Replication copies DNA semi-conservatively; transcription copies a DNA template to RNA; translation decodes mRNA to protein.
 
@@ -749,61 +749,61 @@ flowchart LR
 
 ### Pesticides: class, structure, action and SAR
 
-- Pesticides can be natural or synthetic.
-  - They protect crops and control disease vectors.
-  - Possible harms include resistance, residues, toxicity to non-target species and long-term persistence in ecosystems.
+- Pesticides: natural/synthetic.
+  - Crop protection and disease-vector control.
+  - Possible harms: resistance, residues, non-target toxicity, long-term environmental persistence.
 - **Current approach:** rely less on persistent, broad-spectrum pesticides.
-  - Use integrated pest management, selective targets, biological or shorter-lived alternatives, rotation of modes of action and careful stewardship.
-- **Structure–activity relationship (SAR):** compare related compounds or isomers to see how structure changes activity.
-  - Activity and risk depend on target fit, ionization, lipophilicity (preference for fats over water), uptake, metabolic activation or detoxification, and persistence.
-  - A structural change can improve efficacy while worsening exposure or environmental persistence.
+  - Integrated pest management: selective targets, biological/shorter-lived alternatives, mode-of-action rotation, stewardship.
+- **Structure–activity relationship (SAR):** compare related compounds/isomers: structure → activity.
+  - Activity/risk: target fit, ionization, lipophilicity, uptake, activation/detoxification, persistence.
+  - Structural change may improve efficacy but worsen exposure/persistence.
 
 - Organochlorines: DDT; Gammexene (HPU spelling; commonly Gammexane/lindane, γ-HCH)
-  - **Exam-level structural cue:** DDT: \((p\text{-}ClC_6H_4)_2CHCCl_3\); γ-HCH: active stereoisomer of \(C_6H_6Cl_6\).
-  - **Action/use cue:** Insecticides. DDT modulates (changes) insect voltage-gated Na⁺-channel activity. γ-HCH antagonizes (blocks) Cl⁻ channels controlled by γ-aminobutyric acid (GABA). HCH activity depends on the isomer.
+  - **Structure:** DDT: \((p\text{-}ClC_6H_4)_2CHCCl_3\); γ-HCH: active stereoisomer of \(C_6H_6Cl_6\).
+  - **Action / use:** Insecticides: DDT modulates voltage-gated Na⁺ channels; γ-HCH blocks GABA-controlled Cl⁻ channels. HCH activity is isomer-dependent.
 - Organophosphates: malathion; parathion
-  - **Exam-level structural cue:** Malathion: \((MeO)_2P(=S)-S-CH(CO_2Et)-CH_2CO_2Et\); parathion: \((EtO)_2P(=S)-O-p\text{-}C_6H_4NO_2\).
-  - **Action/use cue:** Insecticides; acetylcholinesterase (AChE) inhibitors.
-    - Oxidation activates them: malathion → malaoxon; parathion → paraoxon (P=S→P=O).
-    - The active oxons phosphylate AChE (form a covalent P-containing link).
-    - The balance of activation and detoxification affects selectivity and hazard.
+  - **Structure:** Malathion: \((MeO)_2P(=S)-S-CH(CO_2Et)-CH_2CO_2Et\); parathion: \((EtO)_2P(=S)-O-p\text{-}C_6H_4NO_2\).
+  - **Action / use:** Insecticides; acetylcholinesterase (AChE) inhibitors.
+    - Oxidative activation: malathion → malaoxon; parathion → paraoxon (P=S→P=O).
+    - Active oxons phosphylate AChE (covalent P-containing link).
+    - Activation/detoxification balance affects selectivity/hazard.
 - Carbamates: carbaryl; carbofuran
-  - **Exam-level structural cue:** Carbaryl: 1-naphthyl-O-C(O)-NHMe; carbofuran: 2,3-dihydro-2,2-dimethylbenzofuran-7-yl-O-C(O)-NHMe.
-  - **Action/use cue:** Insecticides; they reversibly carbamylate AChE (transfer a carbamyl group to it). Substituents affect target fit, uptake and breakdown.
+  - **Structure:** Carbaryl: 1-naphthyl-O-C(O)-NHMe; carbofuran: 2,3-dihydro-2,2-dimethylbenzofuran-7-yl-O-C(O)-NHMe.
+  - **Action / use:** Insecticides; reversible AChE carbamylation. Substituents affect target fit, uptake, breakdown.
 - Quinone: chloranil
-  - **Exam-level structural cue:** Chloranil = tetrachloro-p-benzoquinone, \(C_6Cl_4O_2\).
-  - **Action/use cue:** Fungicide (including seed/foliar treatment); redox-active quinone. The syllabus names the class but does not specify one molecular target.
+  - **Structure:** Chloranil = tetrachloro-p-benzoquinone, \(C_6Cl_4O_2\).
+  - **Action / use:** Fungicide (seed/foliar); redox-active quinone. Syllabus specifies no single molecular target.
 - Anilides: alachlor; butachlor
-  - **Exam-level structural cue:** 2-chloro-N-(2,6-diethylphenyl)-N-(methoxymethyl)acetamide (alachlor); replace methoxymethyl with butoxymethyl for butachlor.
-  - **Action/use cue:** Pre-emergence herbicides. They inhibit very-long-chain fatty-acid synthesis (HRAC 15), which disrupts seedling growth.
+  - **Structure:** 2-chloro-N-(2,6-diethylphenyl)-N-(methoxymethyl)acetamide (alachlor); replace methoxymethyl with butoxymethyl for butachlor.
+  - **Action / use:** Pre-emergence herbicides. Inhibit very-long-chain fatty-acid synthesis (HRAC 15) → disrupted seedling growth.
 
 - **SAR cues (compound-specific, not universal):**
-  - HCH isomerism changes activity.
-  - Many P=S organophosphates need oxidative activation.
-  - Carbamate substituents affect AChE interaction / breakdown.
-  - Alachlor / butachlor N-alkoxy groups affect uptake and environmental fate.
+  - HCH activity: isomer-dependent.
+  - Many P=S organophosphates require oxidative activation.
+  - Carbamate substituents affect AChE interaction/breakdown.
+  - Alachlor/butachlor N-alkoxy groups affect uptake/environmental fate.
 - **Structural / bond cues:**
-  - DDT can be disconnected conceptually to chloral + two p-chlorophenyl units.
-  - Organophosphates feature P–S / P–O ester links; carbamates feature \(ArO-C(O)-NHMe\).
-  - Alachlor / butachlor share a 2-chloroacetanilide core.
+  - DDT conceptual disconnection: chloral + two p-chlorophenyl units.
+  - Organophosphates: P–S/P–O ester links; carbamates: \(ArO-C(O)-NHMe\).
+  - Alachlor/butachlor: shared 2-chloroacetanilide core.
 - These are bond-logic cues, not operating conditions.
 - References: [IRAC insecticide classification](https://irac-online.org/documents/moa-structures-poster-english/) and [HRAC herbicide classification](https://hracglobal.com/tools/2026-hrac-global-herbicide-moa-classification).
 
 ### Drug discovery, design and representative medicines
 
 - **Drug-development path:**
-  1. Identify a treatment need and target; test compounds.
-  2. Choose a promising lead series and improve its structure–activity relationship (SAR).
-  3. Study absorption, distribution, metabolism, excretion and toxicity (ADME/Tox).
-  4. Complete preclinical, clinical and regulatory development.
-  - A **lead** is a promising starting compound. Recheck potency, selectivity, solubility, permeability, metabolic stability and toxicity together as it is improved.
-  - \(IC_{50}\) depends on the assay. It is not automatically the same as \(K_i\).
-- **Retrosynthesis:** work backwards from the target.
-  1. Choose a retron: a structure that suggests a bond to disconnect.
-  2. Identify synthons and real reagents.
-  3. Check stereochemistry, functional-group compatibility, safety and convergence.
-  4. Test the plan by drawing the forward synthesis.
-  - Compare matched molecular pairs to see which structural change caused an SAR effect.
+  1. Identify treatment need/target; test compounds.
+  2. Select lead series; improve structure–activity relationship (SAR).
+  3. Study absorption, distribution, metabolism, excretion, toxicity (ADME/Tox).
+  4. Preclinical → clinical → regulatory development.
+  - **Lead:** promising starting compound. Reassess potency, selectivity, solubility, permeability, metabolic stability and toxicity together.
+  - \(IC_{50}\) assay-dependent; not automatically equal to \(K_i\).
+- **Retrosynthesis:** work backwards from target.
+  1. Choose retron: structure suggesting bond disconnection.
+  2. Identify synthons/real reagents.
+  3. Check stereochemistry, functional-group compatibility, safety, convergence.
+  4. Test via forward synthesis.
+  - Matched molecular pairs: relate structural change to SAR effect.
 
 ~~~mermaid
 flowchart LR
@@ -881,13 +881,13 @@ flowchart LR
 
 ### Fermentation and listed products
 
-- **Aerobic fermentation:** oxygen supply supports respiration, cell growth and many product pathways.
-- **Anaerobic fermentation:** oxygen is absent or limited. NADH is reoxidized (converted back to NAD⁺) while reduced products form.
-  - The organism and product determine the process. Some vitamin fermentations use different oxygen levels at different stages.
+- **Aerobic fermentation:** oxygen supports respiration, growth, many product pathways.
+- **Anaerobic fermentation:** oxygen absent/limited; NADH → NAD⁺ as reduced products form.
+  - Process depends on organism/product; some vitamin fermentations vary oxygen by stage.
 - **Representative net equations:**
   - Yeast ethanol fermentation (anaerobic): \(\mathrm{C_6H_{12}O_6\rightarrow2C_2H_5OH+2CO_2}\).
   - Citric-acid production (idealized aerobic): \(\mathrm{C_6H_{12}O_6+\tfrac32O_2\rightarrow C_6H_8O_7+2H_2O}\).
-- The citric-acid equation shows the overall balance. It is not one reaction step.
+- Citric-acid equation: overall balance, not single step.
 
   ```mermaid
   flowchart LR
@@ -913,35 +913,35 @@ flowchart LR
 | Vitamin B₁₂ (cobalamin) | Microbial fermentation (e.g., *Propionibacterium* or *Pseudomonas*); oxygen regime is strain/process-specific and can be staged | Vitamin product. |
 | Vitamin C (ascorbic acid) | Multi-stage fermentation/bioconversion of carbohydrate feedstocks to a 2-keto-L-gulonic-acid intermediate, followed by finishing | Vitamin product; not a single-step fermentation. |
 
-- Recovery depends on the product. A common sequence is: clarify the broth → extract or concentrate → purify or crystallize → formulate and check identity and purity.
-- Control contamination, oxygen and heat transfer, and waste. The table is not a scale-up protocol.
+- Product-dependent recovery: clarify broth → extract/concentrate → purify/crystallize → formulate → identity/purity check.
+- Control contamination, oxygen/heat transfer and waste; table is not a scale-up protocol.
 
 ## Optional HPU B.Sc. CHEM204 SEC extension [historical 2018–19 comparator]
 
 - The official [HPU CBCS syllabus](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf) lists **Fuel Chemistry & Chemistry of Cosmetics & Perfumes (CHEM204 SEC)** on pp. 28–30.
-- The points below summarize its topics on fuels, coal, petroleum and petrochemicals, lubricants, consumer products and essential oils.
-- This is an exam-revision map, not the full course or its practicals.
+- Topics: fuels, coal, petroleum/petrochemicals, lubricants, consumer products, essential oils.
+- Exam-revision map; full course/practicals not included.
 
 ### Fuel, coal and petroleum
 
 - **Energy / fuel:**
   - Primary sources: coal, crude oil, natural gas, sunlight, wind and biomass.
-  - Electricity, hydrogen and refined fuels are secondary energy carriers.
-  - Classify fuels as solid / liquid / gas and renewable / non-renewable.
+  - Secondary carriers: electricity, hydrogen, refined fuels.
+  - Fuel classification: solid/liquid/gas; renewable/non-renewable.
   - Combustion is exothermic:
   \[
   \mathrm{C_xH_y+(x+y/4)O_2\rightarrow xCO_2+(y/2)H_2O},\qquad \Delta H_{comb}<0.
   \]
-- **Calorific values:** gross / higher value includes condensation heat of product water; net / lower value excludes it.
+- **Calorific values:** gross/higher value includes product-water condensation heat; net/lower excludes it.
   - Let \(H\) and \(M\) be hydrogen and moisture mass fractions: \(\mathrm{NCV\approx GCV-(9H+M)L_v}\).
   - Example: \(H=0.06\), \(M=0.02\), \(\mathrm{GCV}=30\,MJ\,kg^{-1}\), \(L_v=2.44\,MJ\,kg^{-1}\) → \(\mathrm{NCV\approx30-(0.56)(2.44)=28.6\,MJ\,kg^{-1}}\).
-  - Use the heat-of-vaporization convention stated in the problem.
+  - Use stated heat-of-vaporization convention.
 - **Coal:**
-  - **Coalification:** peat (the starting material) → lignite → bituminous coal → anthracite.
-  - Assess composition by moisture, volatile matter, ash and fixed carbon.
-  - Carbonization without air yields coke, coal gas, coal tar and aqueous / ammoniacal products.
-  - Coal fuels heat / power and industry; coke is a metallurgical reductant.
-  - Good blast-furnace coke has high fixed carbon, low ash and sulfur, and a strong, porous structure.
+  - **Coalification:** peat → lignite → bituminous coal → anthracite.
+  - Composition: moisture, volatile matter, ash, fixed carbon.
+  - Carbonization without air → coke, coal gas, coal tar, aqueous/ammoniacal products.
+  - Coal: heat/power/industry; coke: metallurgical reductant.
+  - Blast-furnace coke: high fixed C, low ash/S, strong porous structure.
 - **Coal-gas products:**
   - Coal / coke-oven gas: H₂ / CH₄ / CO-rich (composition varies); heating fuel.
   - Producer gas: mainly CO diluted with N₂ from air-blown gasification; furnace fuel.
@@ -952,21 +952,21 @@ flowchart LR
   \mathrm{C+H_2O(g)\rightarrow CO+H_2}\;(water\ gas).
   \]
 - CO is highly toxic.
-- **Coal tar:** distillation separates light / middle / heavy oils and pitch.
+- **Coal tar:** distillation → light/middle/heavy oils and pitch.
   - Products include aromatic and phenolic feedstocks (benzene, naphthalene, phenol) and basic nitrogen compounds called “coal-tar bases” (e.g. pyridine and quinoline).
-    - These are used as chemical intermediates.
+    - Chemical intermediates.
 - **Further coal processing:**
-  - Gasification makes syngas; catalytic gasification speeds coal / char conversion to fuel gas.
-  - Hydrogasification uses H₂ and favours methane; products depend on conditions.
-  - Liquefaction converts coal to liquid hydrocarbons.
-  - Solvent refining dissolves some coal-derived material and separates it from mineral-rich or heteroatom-rich residue.
+  - Gasification → syngas; catalysis accelerates coal/char → fuel gas.
+  - Hydrogasification: H₂, favours methane; products depend on conditions.
+  - Liquefaction: coal → liquid hydrocarbons.
+  - Solvent refining: dissolve selected coal-derived material; separate mineral-/heteroatom-rich residue.
 - **Crude oil:** mixture of alkanes, cycloalkanes and aromatics, plus sulfur-, nitrogen- and oxygen-containing compounds.
 - Refining separates and converts these components:
 
-- **Fractional distillation:** separates liquids by their boiling ranges (relative volatility).
-  - Vapour rises and meets liquid flowing down trays or packing.
-  - Repeated evaporation and condensation send more of the lower-boiling material to the top.
-  - Higher-boiling material leaves lower in the column, through side outlets or the bottom.
+- **Fractional distillation:** separates liquids by b.p. range (relative volatility).
+  - Rising vapour meets descending liquid on trays/packing.
+  - Repeated evaporation/condensation → lower-b.p. material enriched at top.
+  - Higher-b.p. material exits lower side outlets/bottom.
 
   ```mermaid
   flowchart LR
@@ -1006,91 +1006,91 @@ flowchart LR
 | Vacuum residue | Asphalt/bitumen, heavy fuel, or conversion feed |
 
 - **Conversion examples:**
-  - Cracking breaks large hydrocarbons into smaller molecules: \(\mathrm{C_{10}H_{22}\rightarrow C_8H_{18}+C_2H_4}\).
-  - Thermal cracking uses heat. Catalytic cracking can make useful gasoline-range and olefin products with less severe conditions.
+  - Cracking: large → smaller hydrocarbons: \(\mathrm{C_{10}H_{22}\rightarrow C_8H_{18}+C_2H_4}\).
+  - Thermal cracking: heat; catalytic cracking: gasoline-range/olefin products under less severe conditions.
   - Reforming rearranges and removes hydrogen from naphthenes and paraffins to raise gasoline octane: \(\mathrm{n\!\text{-}C_6H_{14}\rightarrow C_6H_6+4H_2}\) (idealized ring formation and dehydrogenation).
-  - Reforming is not cracking.
+  - Reforming ≠ cracking.
 - **Petrochemical and product map:**
   - Ethylene → vinyl acetate (with acetic acid / O₂) and polyethylene.
-  - Propylene → propylene oxide and polypropylene. Industry makes propylene oxide by oxidation or epoxidation, depending on the process.
+  - Propylene → propylene oxide and polypropylene. Propylene oxide: oxidation/epoxidation, process-dependent.
   - Butadiene / isoprene → synthetic rubbers; toluene → solvent / chemical feed.
   - p-Xylene → terephthalic acid → PET; o-xylene → phthalic anhydride.
-  - Balanced vinyl-acetate net equation: \(\mathrm{C_2H_4+CH_3COOH+\tfrac12O_2\rightarrow CH_3COOCH{=}CH_2+H_2O}\); commercial routes / catalysts vary.
+  - Balanced vinyl-acetate net equation: \(\mathrm{C_2H_4+CH_3COOH+\tfrac12O_2\rightarrow CH_3COOCH{=}CH_2+H_2O}\); commercial routes/catalysts vary.
 - **Other fuels:**
   - LPG = liquefied propane / butane; CNG = compressed methane-rich gas; LNG = methane-rich gas liquefied for storage / transport.
-  - Biogas contains mainly CH₄ and CO₂. Biomass or waste can be digested, fermented, gasified or converted to liquid fuels.
+  - Biogas: mainly CH₄/CO₂. Biomass/waste: digestion, fermentation, gasification or liquid-fuel conversion.
   - Fischer–Tropsch paraffin from syngas: \(\mathrm{nCO+(2n+1)H_2\rightarrow C_nH_{2n+2}+nH_2O}\).
-  - Cleaner fuels can reduce some pollutants, such as sulfur compounds or soot. Burning fossil fuels still emits CO₂.
+  - Cleaner fuels may reduce S compounds/soot; fossil combustion still emits CO₂.
 
 ### Lubricants
 
 - **Lubricant types:** mineral / synthetic oils; vegetable oils; semisolids (greases); solids (e.g. graphite, MoS₂).
-  - Lubricants reduce friction and wear. They can also remove heat, seal surfaces and limit corrosion.
+  - Lubricants ↓ friction/wear; also heat removal, sealing, corrosion control.
   - HPU lists “conducting/non-conducting” oils but does not define the difference. Use the course examples. Many mineral oils are electrical insulators.
 - **Key properties / tests:**
-  - Viscosity = resistance to flow; measure kinematic viscosity at 40 and 100 °C.
+  - Viscosity: flow resistance; measure kinematic viscosity at 40 and 100 °C.
   - For viscosity index `VI ≤ 100`: \(\mathrm{VI=100(L-U)/(L-H)}\); `U` = sample 40 °C viscosity, `L/H` = reference oils with the same 100 °C viscosity at VI 0 / 100.
-  - Use the standard high-VI method when VI > 100.
-  - Cloud point = first visible wax cloud during controlled cooling.
-  - Pour point = lowest test temperature where oil still flows (tilt jar at prescribed intervals).
+  - VI > 100: standard high-VI method.
+  - Cloud point: first visible wax cloud during controlled cooling.
+  - Pour point: lowest test T with oil flow (tilt jar at prescribed intervals).
   - HPU PDF prints “pore point”; this is treated as standard **pour point**. Report method / units with measurements.
 
 ### Cosmetics, perfumes and essential oils
 
 - Shampoo
-  - **Formulation chemistry / function:** Surfactants (cleaning agents) form micelles (small clusters that trap oil) and lift sebum (skin oil) and dirt.
-    - Conditioning agents, viscosity control, pH adjustment and preservatives help the product work and remain stable.
+  - **Formulation / use:** Surfactants form micelles → lift sebum and dirt.
+    - Conditioners, viscosity/pH control, preservatives → performance/stability.
 - Cold, vanishing, shaving creams
-  - **Formulation chemistry / function:** These soften or protect skin, or lubricate shaving and form foam.
-    - Cold cream is usually water-in-oil; vanishing cream is usually oil-in-water.
-    - Shaving cream also has a foam-forming surfactant.
-    - An emulsifier keeps the oil and water mixed.
+  - **Formulation / use:** Soften/protect skin or lubricate shaving; form foam.
+    - Cold cream: usually water-in-oil; vanishing cream: usually oil-in-water.
+    - Shaving cream: foam-forming surfactant.
+    - Emulsifier stabilizes oil/water mixture.
 - Hair dye
-  - **Formulation chemistry / function:** Hair dye adds colour.
-    - Oxidative dyes use aromatic starting materials and couplers with peroxide, often in alkaline conditions, to form larger coloured molecules in hair.
-    - Direct dyes deposit colour that is already formed.
+  - **Formulation / use:** Hair dye: colour.
+    - Oxidative dyes: aromatic precursors/couplers + peroxide, often alkaline → larger coloured molecules in hair.
+    - Direct dyes deposit preformed colour.
     - These products can cause skin sensitization (an allergic response); follow label directions and patch-test advice.
 - Hairspray
-  - **Formulation chemistry / function:** A polymer film-former (e.g. PVP/copolymer) holds hair in place after the solvent evaporates. Aerosol and ethanol products can catch fire.
+  - **Formulation / use:** Polymer film-former (e.g. PVP/copolymer) holds hair after solvent evaporation. Aerosol/ethanol products flammable.
 - Suntan lotion
-  - **Formulation chemistry / function:** Organic UV filters absorb UV light; ZnO/TiO₂ reduce UV exposure as mineral filters.
+  - **Formulation / use:** Organic UV filters absorb UV; ZnO/TiO₂ reduce exposure as mineral filters.
     - Choose labelled broad-spectrum UVA/UVB protection.
-    - An SPF claim alone does not describe all UV protection.
+    - SPF alone does not describe all UV protection.
 - Face/talcum powder
-  - **Formulation chemistry / function:** Reduces shine and friction, and absorbs moisture or oil.
-    - Talc, starch or mineral fillers are mixed with pigments and flow agents to control spread and coverage.
+  - **Formulation / use:** Reduces shine/friction; absorbs moisture/oil.
+    - Talc/starch/mineral fillers + pigments/flow agents → spread and coverage.
     - Avoid breathing loose powder.
 - Lipstick; nail enamel
-  - **Formulation chemistry / function:** Lipstick colours and protects lips.
-    - It uses waxes/oils, softening agents (emollients) and pigments.
-    - Nail enamel decorates and protects nails with a film-forming polymer (often nitrocellulose), solvent, plasticizer/resin and pigments.
-    - Solvent vapours may catch fire.
+  - **Formulation / use:** Lipstick: lip colour/protection.
+    - Waxes/oils, emollients, pigments.
+    - Nail enamel: film-former (often nitrocellulose), solvent, plasticizer/resin, pigments → decoration/protection.
+    - Solvent vapours may ignite.
 - Antiperspirant
-  - **Formulation chemistry / function:** Aluminum salts reduce sweat reaching the skin surface; deodorants mask odor or limit odor-causing microbes and are not the same function.
+  - **Formulation / use:** Aluminium salts ↓ sweat reaching skin; deodorants mask odour or limit odour-causing microbes.
 - Perfume/artificial flavor
-  - **Formulation chemistry / function:** Perfume imparts scent; artificial flavors impart food aroma/taste.
-    - Volatile odor/flavor molecules in a carrier; ethanol/water and fixatives tune evaporation/persistence.
+  - **Formulation / use:** Perfume: scent; artificial flavours: food aroma/taste.
+    - Volatile odour/flavour molecules in carrier; ethanol/water and fixatives tune evaporation/persistence.
     - Example flavor ester: ethyl butanoate, \(\mathrm{CH_3CH_2CH_2COOCH_2CH_3}\).
 
 - **Representative preparation principles (formulation maps, not recipes):**
-  - **Shampoo:** water-based surfactant cleanser → conditioning and viscosity components → pH adjustment and preservative system. Micelles trap oil and dirt.
-  - **Creams:** combine oil and water with an emulsifier.
+  - **Shampoo:** water-based surfactant → conditioners/viscosity components → pH adjustment/preservatives; micelles trap oil/dirt.
+  - **Creams:** oil + water + emulsifier.
     - Vanishing cream is usually oil-in-water (O/W); cold cream is usually water-in-oil (W/O).
-    - Shaving cream also has a foam-forming surfactant.
-    - The emulsifier keeps the droplets mixed.
-  - **Hairspray:** distribute a film-forming polymer in a compatible volatile carrier; application leaves a thin polymer film as carrier evaporates.
+    - Shaving cream: foam-forming surfactant.
+    - Emulsifier keeps droplets mixed.
+  - **Hairspray:** film-forming polymer in volatile compatible carrier → carrier evaporates, thin polymer film remains.
     - Aerosol/solvent products can be flammable.
-  - **Perfume:** blend selected odorants/essential oils in a suitable carrier; fixatives slow loss of volatile notes. Balance top/middle/base notes for the scent profile.
+  - **Perfume:** odorants/essential oils + carrier; fixatives slow volatile-note loss. Balance top/middle/base notes.
 
 - **Perfume structure:**
-  - Top notes evaporate first. Middle notes form the main scent. Less-volatile base materials and fixatives last longer.
-  - Natural essential oils are mixtures and can vary. They are often obtained by steam distillation or expression (pressing).
-  - Fragrances can use isolated natural molecules or synthetic odorants.
+  - Top notes evaporate first; middle notes form main scent; less-volatile base notes/fixatives last longer.
+  - Natural essential oils: variable mixtures, often obtained by steam distillation/expression (pressing).
+  - Fragrances: isolated natural molecules or synthetic odorants.
 - **Named syllabus examples / uses:**
   - Eugenol: clove; geraniol / 2-phenylethanol: rose / floral.
   - Eucalyptus oil (often 1,8-cineole-rich): fresh; sandalwood oil (santalol-rich): woody base.
   - Jasmone: jasmine; civetone / muscone: macrocyclic musk (synthetic versions are also used).
-  - These are fragrance materials, not all single-component essential oils; natural oils are mixtures.
+  - Fragrance materials; natural essential oils are mixtures, not necessarily single compounds.
 - **Quality and safety checks:**
   - Check identity and purity, pH where relevant, viscosity, emulsion separation, colour or odour change, light/oxygen stability, microbial preservation, packaging compatibility and batch consistency.
   - Fragrance allergens and oxidation products can irritate skin or cause sensitization.
@@ -1105,34 +1105,34 @@ flowchart LR
 | Helical | Twisted fused/conjugated framework | Helicenes: \(P\) right-handed, \(M\) left-handed. |
 | Heteroatom | S/P/N stereogenicity with configurational persistence | Sulfoxides/phosphines; ordinary pyramidal tertiary amines invert rapidly unless constrained/quaternized. |
 
-- A lone pair alone does not make heteroatom chirality stable enough to isolate.
-  - The inversion barrier and configurational persistence matter.
+- Lone pair alone does not ensure isolable heteroatom chirality.
+  - Inversion barrier/configurational persistence matter.
   - Axial chirality (in the main notes) is a separate type.
-- **Prochiral centre:** an achiral atom becomes stereogenic if one of two identical groups changes.
-  - Temporarily replace each group and assign R/S to label them pro-R or pro-S.
-- **Prochiral face:** view one face of a trigonal atom.
+- **Prochiral centre:** achiral atom becomes stereogenic when one of two identical groups changes.
+  - Temporarily replace each group, assign R/S → pro-R/pro-S.
+- **Prochiral face:** one face of trigonal atom.
   - Priorities 1→2→3 clockwise → Re; counterclockwise → Si.
-  - Reaction on the two faces can form enantiomers.
-- Replacing enantiotopic groups gives enantiomers. Replacing diastereotopic groups gives diastereomers; these often have different NMR shifts even in an achiral solvent.
-- **Asymmetric induction:** a chiral environment makes the competing transition states diastereomeric. They have different energies, so one product can form more than the other.
+  - Reaction at opposite faces can form enantiomers.
+- Enantiotopic replacement → enantiomers; diastereotopic replacement → diastereomers, often different NMR shifts even in achiral solvent.
+- **Asymmetric induction:** chiral environment → diastereomeric transition states with different energies → unequal product amounts.
 - \(ee=|n_R-n_S|/(n_R+n_S)\times100\%\). A 90:10 ratio is 80% ee.
 - \(\mathrm{ee}_{fractional}=\tanh(\Delta\Delta G^\ddagger/2RT)\); use \(ee/100\) in this equation.
 - **Strategies:**
   - Resolution or chiral-pool starting materials.
-  - Chiral auxiliary: attach it, use it to control the reaction, then remove it.
+  - Chiral auxiliary: attach → control reaction → remove.
   - Chiral reagent or asymmetric catalyst.
 - **Asymmetric-synthesis example — Sharpless epoxidation:** allylic alcohol + \(Ti(OiPr)_4\), tert-butyl hydroperoxide and chiral tartrate → enantioenriched epoxide.
-  - Ligand enantiomer controls which alkene face reacts.
-  - Check the drawn substrate orientation against the mnemonic / stated conditions.
+  - Ligand enantiomer controls reacting alkene face.
+  - Check substrate orientation against mnemonic/conditions.
 
 ### Ring-conformation decision
 
-- In a cyclohexane chair, a ring flip changes axial groups to equatorial and vice versa. It keeps each group's up/down direction.
-- Bulky groups prefer equatorial positions because this reduces 1,3-diaxial contacts.
+- Cyclohexane chair flip: axial ⇌ equatorial; up/down retained.
+- Bulky groups favour equatorial positions: fewer 1,3-diaxial contacts.
   - Rough order: \(t\)-Bu \(>i\)-Pr \(>Ph\approx CH_3\).
-  - Use the assigned table if exact A-values are needed.
-- Cis/trans and axial/equatorial describe different features. For example, trans-1,2 and cis-1,3 can each have a diequatorial conformer.
-- Cis-decalin is more flexible; trans-decalin is more rigid. Check the ring-junction stereochemistry. Do not assume “cis” means diaxial.
+  - Exact A-values: use assigned table.
+- Cis/trans ≠ axial/equatorial: trans-1,2 and cis-1,3 may each be diequatorial.
+- Cis-decalin more flexible; trans-decalin more rigid. Check ring junction; cis does not imply diaxial.
 
 ~~~text
 Chair check: ring flip changes axial <-> equatorial; up/down is conserved.
@@ -1145,24 +1145,24 @@ Draw both chairs -> mark cis/trans up/down -> label axial/equatorial -> compare 
 
 | Evidence | Supports | Limitation |
 |---|---|---|
-| Rate law/order | Shows which species take part before or during the rate-limiting (slow) step | Does not prove the full mechanism by itself. |
-| Solvent effect | Gives clues about charge development, ion pairing and polarity | Specific solvation or ionic strength can also affect the result. |
-| Isotope effect | A primary \(k_H/k_D\) effect supports C–H cleavage near the rate-limiting step | Secondary effects can reflect hybridization; this is not proof on its own. |
-| Stereochemistry | Gives clues about concerted/stepwise paths, geometry, inversion and retention | Ion pairs can preserve stereochemical information; racemization may be incomplete. |
-| Rearrangement/trapping | Gives clues about where an intermediate forms and how long it lasts | No rearrangement does not rule out a short-lived intermediate. |
-| Product/regioselectivity | Gives clues about relative pathway energies and intermediate stability | Reversibility or work-up can change the products. |
+| Rate law/order | Species participating before/during rate-limiting step | Does not prove full mechanism. |
+| Solvent effect | Charge development, ion pairing, polarity cues | Specific solvation/ionic strength also affect result. |
+| Isotope effect | Primary \(k_H/k_D\) effect supports C–H cleavage near rate-limiting step | Secondary effects may reflect hybridization; not proof alone. |
+| Stereochemistry | Concerted/stepwise, geometry, inversion/retention cues | Ion pairs may preserve stereochemistry; racemization may be incomplete. |
+| Rearrangement/trapping | Intermediate location/lifetime cues | No rearrangement does not rule out short-lived intermediate. |
+| Product/regioselectivity | Relative pathway energies/intermediate stability cues | Reversibility/work-up may change products. |
 
 - **Hammett:** \(\log_{10}(k_X/k_H)=\rho\sigma_X\) (or use \(K\)). \(\sigma\) measures the substituent's electronic effect; \(\rho\) measures how strongly the reaction responds to it.
   - \(\rho>0\): EWG accelerates, often when negative charge develops/stabilizes.
   - \(\rho<0\): EDG accelerates, often when positive charge develops/stabilizes.
   - Check actual charge/resonance path before assigning sign; standard constants may fail with direct conjugation/sterics.
-- **Taft (aliphatic):** \(\log_{10}(k/k_0)=\rho^*\sigma^*+\delta E_s\). \(\sigma^*\) measures the polar/inductive effect; \(E_s\) measures steric effects.
+- **Taft (aliphatic):** \(\log_{10}(k/k_0)=\rho^*\sigma^*+\delta E_s\). \(\sigma^*\): polar/inductive effect; \(E_s\): steric effect.
   - The relation separates effects that Hammett's aromatic relation does not.
 
 ## 12. Aliphatic electrophilic substitution [HPU M.Sc. core extension]
 
-- An electrophile replaces a weakly held group, often a metal, on a saturated carbon (a carbon with no multiple bond).
-- These are \(S_E\) pathways. Many involve polar C–M bonds.
+- Electrophile replaces weakly held group, often metal, at saturated C.
+- \(S_E\) pathways often involve polar C–M bonds.
 
 | Path | Schematic | Rate/stereochemical cue |
 |---|---|---|
@@ -1172,41 +1172,41 @@ Draw both chairs -> mark cis/trans up/down -> label axial/equatorial -> compare 
 | \(S_Ei\) | Associated reagent delivers E internally as C–M cleaves | Bimolecular internal/cyclic delivery; often retention. |
 
 - \(E^+\) is the electrophile. M is the electrofuge (the group that leaves with the electron pair) in a polar C–M bond.
-  - The substrate, counterion, solvent and reagent can change the mechanism; no single diagram fits every case.
+  - Mechanism depends on substrate, counterion, solvent, reagent; no universal diagram.
 - **Stork enamine alkylation:** ketone → enamine → electrophile capture at carbon → iminium salt → acid hydrolysis regenerates α-alkylated ketone.
-  - Primary / activated electrophiles work best; tertiary halides often eliminate.
-  - Unsymmetrical ketones may give regioisomeric enamines.
-- Acid- or base-catalysed double-bond migration occurs through protonation and deprotonation. Track the proton transfers before naming the pathway.
+  - Primary/activated electrophiles preferred; tertiary halides often eliminate.
+  - Unsymmetrical ketones → possible regioisomeric enamines.
+- Acid/base-catalysed C=C migration: protonation/deprotonation; track proton transfers.
 
 ## 13. Elimination mechanisms [HPU M.Sc. core extension]
 
 - E1
-  - **Elementary sequence:** Leaving group leaves → carbocation; base removes beta-H
-  - **Conditions/selectivity:** \(v=k[RX]\); rearrangement possible; weak base/polar protic; often Zaitsev.
+  - **Sequence:** LG leaves → carbocation; base removes β-H
+  - **Conditions / selectivity:** \(v=k[RX]\); rearrangement possible; weak base/polar protic; often Zaitsev.
 - E2
-  - **Elementary sequence:** Base removes beta-H as C–X breaks/C=C forms in one step
-  - **Conditions/selectivity:** \(v=k[RX][B^-]\); anti-periplanar preferred; strong base; no carbocation rearrangement.
+  - **Sequence:** Base removes β-H as C–X breaks/C=C forms, one step
+  - **Conditions / selectivity:** \(v=k[RX][B^-]\); anti-periplanar preferred; strong base; no carbocation rearrangement.
 - E1cB
-  - **Elementary sequence:** Base removes acidic alpha-H → stabilized carbanion; leaving group departs
-  - **Conditions/selectivity:** Base-first; poor LG plus conjugation/EWG stabilization.
+  - **Sequence:** Base removes acidic α-H → stabilized carbanion → LG departure
+  - **Conditions / selectivity:** Base-first; poor LG plus conjugation/EWG stabilization.
 - E2C
-  - **Elementary sequence:** An E2-like limit: a strong nucleophile/weak base interacts strongly with carbon as the C–H bond breaks and the \(\pi\) bond forms
-  - **Conditions/selectivity:** Bimolecular.
+  - **Sequence:** E2-like limit: strong nucleophile/weak base interacts with C as C–H breaks and \(\pi\) bond forms
+  - **Conditions / selectivity:** Bimolecular.
     - Anti/product trends are reported for selected substrates, but the mechanism is debated. A separate free carbocation is not required.
     - Do not call ordinary bulky-base E2 “E2C.”
 - Pyrolytic/Ei
-  - **Elementary sequence:** Intramolecular cyclic transition state; no external strong base
-  - **Conditions/selectivity:** Often syn/cis elimination; examples include Cope and ester pyrolysis (Chugaev-type).
+  - **Sequence:** Intramolecular cyclic TS; no external strong base
+  - **Conditions / selectivity:** Often syn/cis elimination; examples include Cope and ester pyrolysis (Chugaev-type).
 
 - **E2 anti geometry:** the C–H and C–X bonds point in opposite directions and line up so their orbitals can overlap.
-  - In cyclohexane, the H and leaving group usually must be trans-diaxial. A ring flip can make the only beta-H available or unavailable.
-- **Eclipsing effect:** anti-periplanar E2 uses a staggered C–C conformation.
-  - Syn-periplanar alignment is eclipsed and usually has higher torsional energy.
-  - A constrained cyclic substrate can make alignment decisive; pyrolytic eliminations may use a cyclic, often syn, transition state.
-- **Zaitsev:** the more substituted alkene often dominates with accessible sites and a small base.
-- **Hofmann:** the less substituted alkene may dominate with a bulky base or quaternary ammonium elimination.
-  - Geometry / sterics can override either rule.
-- **Cis / syn elimination:** H and leaving group depart from the same side when substrate / transition-state geometry enforces it (common in pyrolytic routes).
+  - Cyclohexane: H/LG usually trans-diaxial; ring flip changes β-H availability.
+- **Eclipsing effect:** anti-periplanar E2: staggered C–C conformation.
+  - Syn-periplanar: eclipsed, usually higher torsional energy.
+  - Cyclic constraints may decide alignment; pyrolysis may use cyclic, often syn, TS.
+- **Zaitsev:** more substituted alkene often major with accessible sites/small base.
+- **Hofmann:** less substituted alkene may dominate with bulky base/quaternary ammonium elimination.
+  - Geometry/sterics may override either rule.
+- **Cis / syn elimination:** H and LG depart same side when substrate/TS geometry requires (common in pyrolysis).
   - This names the pathway; a “cis product” alone does not prove syn elimination.
 
 ~~~text
@@ -1219,20 +1219,20 @@ One concerted transition state; no carbocation rearrangement.
 
 ### Named elimination routes
 
-- **Hofmann:** exhaustive methylation forms a quaternary ammonium hydroxide. Heating often gives the least-substituted alkene because of steric access and orientation.
+- **Hofmann:** exhaustive methylation → quaternary ammonium hydroxide → heat → often least-substituted alkene (steric access/orientation).
 - **Shapiro reaction:**
-  1. Convert a ketone to a tosylhydrazone; strong base forms a dianion.
-  2. Loss of N₂ gives an alkenyllithium.
-  3. Proton or electrophile quench gives an alkene or substituted alkene.
-  - Substrate and conditions control regioselectivity.
+  1. Ketone → tosylhydrazone; strong base → dianion.
+  2. N₂ loss → alkenyllithium.
+  3. Proton/electrophile quench → alkene/substituted alkene.
+  - Regioselectivity: substrate/conditions.
 - **Oxime / nitrile wording:**
   - Acyclic aldoxime dehydration gives nitrile: \(RCH=NOH\to RCN+H_2O\).
-  - Ketoximes more commonly undergo Beckmann rearrangement to amides / lactams.
+  - Ketoximes more commonly → Beckmann rearrangement → amides/lactams.
   - HPU CHEM 202 Unit IV says “Conversion of Ketoxime to nitriles” but gives no substrate or conditions ([official syllabus, PDF p. 14](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf#page=14)).
-  - A **second-type Beckmann fragmentation** can produce nitrile from selected ketoximes when C–C cleavage is favourable (reported for camphor-oxime systems); this is not a general dehydration rule.
+  - **Second-type Beckmann fragmentation:** selected ketoximes → nitrile when C–C cleavage favourable (e.g. camphor-oxime systems); not a general dehydration rule.
   - If structure / reagents are absent, flag the ambiguity; do not treat \(R_2C=NOH\to RCN\) as universal. [Nagata & Takeda, 1952](https://doi.org/10.1248/yakushi1947.72.12_1566)
 - **E2C uncertainty:** the syllabus uses this label, but chemists have debated its detailed transition-state description.
-  - For exams, state the convention taught in your course. Include its bimolecular nature, substrate, leaving-group and base effects, and the observed anti/product trend.
+  - Exam: state course convention, bimolecular nature, substrate/LG/base effects and observed anti/product trend.
   - Do not invent an isolable intermediate. Links below give the original JACS study and later physical-organic analyses.
 
 ## 14. M.Sc. elective reagents, advanced NMR and photochemistry
@@ -1241,37 +1241,37 @@ One concerted transition state; no carbocation rearrangement.
 
 - Gilman \(R_2CuLi\)
   - **Representative use:** 1,4-conjugate addition to enones; coupling with primary \(R'X\); acyl chloride → ketone
-  - **Selectivity / limitation:** Softer and less reactive than Grignard reagents.
-    - Coupling works best with primary, allylic or benzylic \(R'X\).
+  - **Selectivity / limitation:** Softer/less reactive than Grignard.
+    - Coupling favours primary, allylic or benzylic \(R'X\).
     - Tertiary \(R'X\) often eliminates.
-    - Results depend on organocuprate mixture and conditions.
+    - Results depend on organocuprate mixture/conditions.
 - TMSI
-  - **Representative use:** Cleaves/dealkylates many ethers/esters; iodide attacks the alkyl group, leaving a silylated oxygen product
-  - **Selectivity / limitation:** Sensitive to water. The reaction site depends on the substrate. Protect groups that are acid-sensitive or iodide-sensitive.
+  - **Representative use:** Ether/ester cleavage/dealkylation; iodide attacks alkyl → silylated oxygen product
+  - **Selectivity / limitation:** Water-sensitive; site depends on substrate. Protect acid-/iodide-sensitive groups.
 - \(SeO_2\)
   - **Representative use:** Allylic oxidation (Riley) and some alpha-oxidations of carbonyl compounds
-  - **Selectivity / limitation:** Needs an allylic H. The reaction site depends on alkene substitution and conditions. Overoxidation and selenium waste are possible.
+  - **Selectivity / limitation:** Requires allylic H; site depends on substitution/conditions. Overoxidation and selenium waste possible.
 - \(Bu_3SnH\) + radical initiator
   - **Representative use:** Radical dehalogenation; radical-chain reductions/cyclizations
-  - **Selectivity / limitation:** A weak C–H donor.
-    - It can also reduce other groups that react with radicals.
-    - Organotin is toxic and hard to remove; use alternatives where possible and manage waste.
+  - **Selectivity / limitation:** Weak C–H donor.
+    - May reduce other radical-reactive groups.
+    - Organotin toxic, difficult to remove; use alternatives where possible, manage waste.
 
-- These are elective extensions. The core notes cover the target-syllabus reagents.
-- Learn what each reagent does, whether its pathway is radical or ionic, and which groups it affects. Do not memorize reagent names alone.
+- Elective extensions; target-syllabus reagents in core notes.
+- Learn each reagent transformation, radical/ionic pathway and affected groups.
 
 ### 14.2 Advanced NMR additions [M.Sc.]
 
 | Method | What it reveals | Interpretation |
 |---|---|---|
-| \(^{13}C\) NMR | Shows different carbon environments; decoupled spectra usually give one signal per distinct C | Symmetry reduces the number of signals. Carbonyl signals are far downfield. DEPT/APT helps distinguish CH, CH₂, CH₃ and quaternary C. |
-| NOE / NOESY | Shows through-space dipolar cross-relaxation, not a through-bond path | A cross-peak supports spatial closeness. The result depends on molecular motion, field and mixing time. No cross-peak does not prove that atoms are far apart. |
-| Double resonance / INDOR | Irradiate one line while observing another | Shows or removes coupling. Exact terms and instrument designs vary. |
-| Spin tickling | Weak irradiation changes transitions in a coupled multiplet | Helps assign strongly coupled or second-order spin systems. It is not ordinary broadband decoupling. |
-| Lanthanide shift reagent | Binds reversibly to a Lewis-basic site and creates paramagnetic shifts | Site-dependent shifts help with assignments. Binding geometry and concentration affect shift size. |
-| Contact shift | Spin density is transmitted through bonds in paramagnetic complexes | Paramagnetic shifts include contact and pseudocontact parts. Geometry, temperature and exchange also matter. |
-| 2D NMR | Shows frequency correlations on two axes | COSY/TOCSY: through-bond H–H; HSQC: one-bond H–C; HMBC: long-range H–C; NOESY/ROESY: through-space. |
-| 3D NMR | A third frequency/correlation axis separates overlapping cross-peaks | Often used for labelled proteins. H–N–H or H–N–C correlation series combine 2D maps to separate overlapping signals. Isotopic labels and pulse-sequence design matter. |
+| \(^{13}C\) NMR | Carbon environments; decoupled spectra usually one signal per distinct C | Symmetry reduces signals; carbonyl far downfield; DEPT/APT distinguishes CH, CH₂, CH₃, quaternary C. |
+| NOE / NOESY | Through-space dipolar cross-relaxation; not through-bond | Cross-peak supports proximity; depends on motion, field, mixing time. Missing cross-peak does not prove separation. |
+| Double resonance / INDOR | Irradiate one line while observing another | Shows/removes coupling; terms/instrument designs vary. |
+| Spin tickling | Weak irradiation changes transitions in a coupled multiplet | Assigns strongly coupled/second-order spin systems; not ordinary broadband decoupling. |
+| Lanthanide shift reagent | Binds reversibly to a Lewis-basic site and creates paramagnetic shifts | Site-dependent shifts aid assignment; binding geometry/concentration affect size. |
+| Contact shift | Spin density transmitted through bonds in paramagnetic complexes | Paramagnetic shifts: contact + pseudocontact; geometry, temperature, exchange matter. |
+| 2D NMR | Frequency correlations on two axes | COSY/TOCSY: through-bond H–H; HSQC: one-bond H–C; HMBC: long-range H–C; NOESY/ROESY: through-space. |
+| 3D NMR | Third frequency/correlation axis separates overlapping cross-peaks | Often labelled proteins: H–N–H/H–N–C correlation series combine 2D maps to separate overlaps; isotope labels/pulse sequence matter. |
 
 ~~~text
 Through-bond: COSY/TOCSY H-H; HSQC direct H-C; HMBC long-range H-C.
@@ -1282,11 +1282,11 @@ Through-space: NOESY/ROESY nearby nuclei, even when not bonded.
 
 ### 14.3 Photochemistry [M.Sc. core]
 
-- Grotthuss–Draper law: only light that the molecule absorbs can start a photochemical reaction.
-- Stark–Einstein law: one absorbed photon activates one molecule in the primary event (the first photochemical step).
-- \(E=h\nu=hc/\lambda\); molar photon energy \(=N_Ahc/\lambda\). Shorter wavelength = higher energy.
+- Grotthuss–Draper: only absorbed light can start photochemical reaction.
+- Stark–Einstein: one absorbed photon activates one molecule in primary photochemical event.
+- \(E=h\nu=hc/\lambda\); molar photon energy \(=N_Ahc/\lambda\). Shorter wavelength → higher energy.
 - Quantum yield \(\Phi=(\text{molecules reacted/events})/(\text{photons absorbed})\).
-  - It can exceed 1 in a chain reaction, or fall below 1 when energy is lost through deactivation or side reactions.
+  - May exceed 1 in chain reactions; below 1 with deactivation/side reactions.
 
 ~~~text
 S0 --absorption--> S1/Sn --internal conversion--> S1(v=0)
@@ -1298,18 +1298,18 @@ S0 --absorption--> S1/Sn --internal conversion--> S1(v=0)
 
 ![Jablonski diagram of singlet and triplet photophysical pathways](images/org_jablonski.svg)
 
-- **Kasha rule:** after rapid relaxation, emission usually comes from the lowest excited state of a given multiplicity. Exceptions exist.
-- **Sensitization:** a sensitizer absorbs light, then transfers energy or an electron. **Quenching** deactivates an excited state through collisions or complex formation.
+- **Kasha rule:** after rapid relaxation, emission usually from lowest excited state of given multiplicity; exceptions exist.
+- **Sensitization:** sensitizer absorbs light → energy/electron transfer. **Quenching:** excited-state deactivation by collision/complex formation.
 - **Dynamic Stern–Volmer relation:** \(I_0/I=\tau_0/\tau=1+K_{SV}[Q]\) for simple diffusion-controlled quenching.
-  - Static quenching can lower intensity without the same lifetime change.
-- A **photostationary state** is a steady state set by reaction rates, not thermal equilibrium. Its composition depends on wavelength, absorption and quantum yields.
-- **Excimer:** an excited molecule paired with the same molecule in its ground state. **Exciplex:** an excited molecule paired with a different ground-state molecule.
-- E-type delayed fluorescence uses reverse intersystem crossing (triplet → singlet). P-type uses triplet–triplet annihilation (two triplets combine).
-- **Chemiluminescence** is light emitted by an excited species formed in a chemical reaction.
+  - Static quenching may lower intensity without same lifetime change.
+- A **photostationary state** is steady state set by reaction rates, not thermal equilibrium; composition depends on wavelength, absorption, quantum yields.
+- **Excimer:** excited + identical ground-state molecule. **Exciplex:** excited + different ground-state molecule.
+- E-type delayed fluorescence: reverse intersystem crossing (triplet → singlet); P-type: triplet–triplet annihilation.
+- **Chemiluminescence:** light emission from excited species formed in chemical reaction.
 - **Representative photoreactions:**
   - trans-Stilbene ↔ cis-stilbene photoisomerization.
-  - Excited alkene pairs may undergo photochemical \([2+2]\) cycloaddition; thermal selection rules differ.
-  - Carbonyl \(n\to\pi^*\) excitation may cause Norrish-I α-cleavage (radical formation) or Norrish-II γ-H abstraction and fragmentation when the geometry allows it.
+  - Excited alkenes may undergo photochemical \([2+2]\); thermal selection rules differ.
+  - Carbonyl \(n\to\pi^*\) excitation → possible Norrish-I α-cleavage (radicals) or Norrish-II γ-H abstraction/fragmentation if geometry permits.
 
 ## 15. HPBOSE XII practical organic preparations [optional practical enrichment]
 
@@ -1320,52 +1320,52 @@ S0 --absorption--> S1/Sn --internal conversion--> S1(v=0)
 - Use teacher-approved neutralization and waste handling.
 
 - Acetanilide
-  - **Overall reaction / reagents:** \(C_6H_5NH_2+(CH_3CO)_2O\to C_6H_5NHCOCH_3+CH_3CO_2H\); acetic anhydride, controlled warming
-  - **Work-up, crystallization and checkpoints:** Pour into water to destroy excess anhydride and precipitate product.
-    - Cool, filter and wash.
-    - Recrystallize from the least hot water needed.
+  - **Reaction / reagents:** \(C_6H_5NH_2+(CH_3CO)_2O\to C_6H_5NHCOCH_3+CH_3CO_2H\); acetic anhydride, controlled warming
+  - **Work-up / checks:** Pour into water → destroy excess anhydride, precipitate product.
+    - Cool → filter → wash.
+    - Recrystallize from minimum hot water.
     - Aniline is toxic; anhydride is corrosive.
-    - Check dry mass and melting point; incomplete acetylation lowers purity.
+    - Check dry mass/m.p.; incomplete acetylation lowers purity.
 - Dibenzalacetone
-  - **Overall reaction / reagents:** \(2PhCHO+CH_3COCH_3\to PhCH=CHCOCH=CHPh+2H_2O\); dilute NaOH in ethanol/water, controlled stirring
-  - **Work-up, crystallization and checkpoints:** Base-catalysed Claisen–Schmidt condensation forms a yellow solid.
-    - Filter and wash until near-neutral.
+  - **Reaction / reagents:** \(2PhCHO+CH_3COCH_3\to PhCH=CHCOCH=CHPh+2H_2O\); dilute NaOH in ethanol/water, controlled stirring
+  - **Work-up / checks:** Base-catalysed Claisen–Schmidt → yellow solid.
+    - Filter; wash near neutral.
     - Recrystallize from ethanol.
-    - Control temperature and catalyst; too much base or reaction time can cause side reactions.
+    - Control temperature/catalyst; excess base/time → possible side reactions.
 - p-Nitroacetanilide
-  - **Overall reaction / reagents:** Acetanilide \(+HNO_3\to\) o-/p-nitroacetanilide (p major) \(+H_2O\); cold \(HNO_3/H_2SO_4\)
-  - **Work-up, crystallization and checkpoints:** Add the nitrating mixture slowly while cooling (0–10°C), then quench on ice and filter.
-    - Recrystallization from ethanol enriches the para product.
+  - **Reaction / reagents:** Acetanilide \(+HNO_3\to\) o-/p-nitroacetanilide (p major) \(+H_2O\); cold \(HNO_3/H_2SO_4\)
+  - **Work-up / checks:** Add the nitrating mixture slowly while cooling (0–10°C), then quench on ice and filter.
+    - Ethanol recrystallization enriches para product.
     - Nitration is exothermic and corrosive: use a hood, follow supervised addition, and never scale up.
 - Aniline yellow (p-aminoazobenzene)
-  - **Overall reaction / reagents:** \(C_6H_5N_2^+Cl^-+C_6H_5NH_2\to p\text{-}H_2NC_6H_4N=NC_6H_5+H^+\); diazotize aniline \(NaNO_2/HCl\), 0–5°C, then couple with aniline
-  - **Work-up, crystallization and checkpoints:** Keep the mixture cold during diazotization.
-    - Controlled, mildly acidic coupling limits diazoamino by-product.
-    - Precipitate, wash and recrystallize as directed.
+  - **Reaction / reagents:** \(C_6H_5N_2^+Cl^-+C_6H_5NH_2\to p\text{-}H_2NC_6H_4N=NC_6H_5+H^+\); diazotize aniline \(NaNO_2/HCl\), 0–5°C, then couple with aniline
+  - **Work-up / checks:** Keep cold during diazotization.
+    - Mildly acidic controlled coupling limits diazoamino by-product.
+    - Precipitate → wash → recrystallize as directed.
     - Aniline/diazonium reagents are toxic; do not dry diazonium salts.
 - 2-Naphthol aniline dye
-  - **Overall reaction / reagents:** \(C_6H_5N_2^+Cl^-+\beta\text{-naphthol}\to 1\text{-phenylazo-2-naphthol}+HCl\); diazotize aniline cold, couple in alkaline naphthol solution
-  - **Work-up, crystallization and checkpoints:** Add diazonium slowly while stirring. pH controls naphthoxide coupling.
-    - Filter the coloured solid, wash and recrystallize if assigned.
+  - **Reaction / reagents:** \(C_6H_5N_2^+Cl^-+\beta\text{-naphthol}\to 1\text{-phenylazo-2-naphthol}+HCl\); diazotize aniline cold, couple in alkaline naphthol solution
+  - **Work-up / checks:** Add diazonium slowly with stirring; pH controls naphthoxide coupling.
+    - Filter coloured solid → wash → recrystallize if assigned.
     - Avoid skin contact; the dye stains.
 - Iodoform
-  - **Overall reaction / reagents:** Haloform: \(RCOCH_3+3I_2+4NaOH\to RCOONa+CHI_3+3NaI+3H_2O\); acetone is a model substrate
-  - **Work-up, crystallization and checkpoints:** Add iodine/base gradually and warm gently.
+  - **Reaction / reagents:** Haloform: \(RCOCH_3+3I_2+4NaOH\to RCOONa+CHI_3+3NaI+3H_2O\); acetone is a model substrate
+  - **Work-up / checks:** Add iodine/base gradually; warm gently.
     - Yellow \(CHI_3\) forms.
-    - Cool, filter, wash and recrystallize from a suitable solvent.
+    - Cool → filter → wash → recrystallize in suitable solvent.
     - Ethanol first oxidizes to ethanal.
     - Iodine stains and irritates; base is caustic.
     - Use a hood and separate the waste.
 
 ### Practical yield and identity checklist
 
-1. Weigh dry starting material; identify limiting reagent; calculate theoretical product moles from balanced equation.
+1. Weigh dry reactant → identify limiting reagent → theoretical product moles from balanced equation.
 2. Record actual dry mass; \(\%\ yield=100(m_{actual}/m_{theoretical})\).
-3. Purify by suitable crystallization; do not report wet crystals as product yield.
-4. Check identity/purity with melting range and a functional-group/TLC test where available.
+3. Purify by crystallization; do not report wet mass as yield.
+4. Identity/purity: melting range and functional-group/TLC test where available.
 5. **Common errors:**
    - Too much hot solvent (low yield); cooling too fast (small / impure crystals).
-   - Too little washing leaves reagent contamination; too much washing can lose product.
+   - Insufficient washing → contamination; excess washing → product loss.
    - Incomplete reaction or wet product; uncorrected balance / filter tare.
 
 ## 16. Coverage and PYQ trace

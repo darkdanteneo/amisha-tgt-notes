@@ -4,7 +4,7 @@
 
 ![Boric acid, carbide and phosphorus oxyacid structure comparisons](images/p03_boron_carbide_phosphorus_reactions.svg)
 
-*Condensed teaching schematic; the SiC bonds indicate an extended solid, not a molecular chain. Equations and structures are simplified exam representations.*
+*Schematic: SiC is an extended solid, not a molecular chain; equations and structures are simplified.*
 
 ## 1. Groups 13 and 14: comparison and diagonal relationship
 
@@ -17,30 +17,25 @@
 | Oxides | `B₂O₃` acidic; `Al₂O₃` amphoteric | `CO₂/SiO₂` acidic; heavier-member oxides become more amphoteric/basic |
 
 - **Inert-pair effect:** `ns²` pair less available for bonding down the group → lower oxidation states more stable.
-- **Down the groups:**
-  - Group 13: `+3` less stable relative to `+1` down the group.
-  - Group 14: `+4` less stable relative to `+2` down the group.
-  - Metallic character increases down both groups.
+- **Down the groups:** metallic character ↑; group 13: `+3` less stable relative to `+1`; group 14: `+4` less stable relative to `+2`.
 - **Catenation:**
   - Order: `C ≫ Si > Ge > Sn > Pb`.
-  - Strong C–C bonds; element–element bond strength declines down the group.
-  - Carbon forms stable multiple bonds much more readily than heavier congeners.
-- **Lewis acidity and electron deficiency:** boron trihalides accept an electron pair.
+  - Strong C–C bonds; element–element bond strength ↓ down group. Carbon forms stable multiple bonds more readily than heavier congeners.
+- **Lewis acidity / electron deficiency:** boron trihalides accept an electron pair.
 - Many Group 14 compounds: four bonds, tetrahedral shape.
-- `BF₃` is a common Lewis acid. Its measured strength relative to other `BX₃` compounds depends on the electron-pair donor and the method used.
+- `BF₃`: Lewis acid; relative strength among `BX₃` depends on donor and measurement method.
 - **B–Si diagonal relationship:** both show:
   - Hard, largely covalent elements with network structures.
   - Acidic oxides and covalent halides that hydrolyse.
   - Hard carbides: `B₄C` and `SiC`.
-  - Similarity reflects a similar size/charge-density balance.
-  - B remains electron-deficient and Si commonly forms four-coordinate tetrahedral structures, so the two elements are not identical.
-- Size and ionisation-energy changes are broadly periodic; subshell, relativistic and structural effects cause exceptions.
+  - Similar size/charge-density balance; B remains electron-deficient, while Si commonly forms four-coordinate tetrahedral structures.
+- Size / ionisation energy: broadly periodic trends; subshell, relativistic and structural exceptions.
 
 ## 2. Boron compounds
 
 ### Diborane and borohydrides
 
-- `B₂H₆` is electron-deficient: four terminal B–H bonds are `2c–2e`; two B–H–B bridges are `3c–2e` bonds.
+- Electron-deficient `B₂H₆`: 4 terminal B–H `2c–2e` bonds + 2 bridging B–H–B `3c–2e` bonds.
 - Preparation:
 
 `2NaBH₄ + I₂ → B₂H₆ + 2NaI + H₂`
@@ -49,7 +44,7 @@
 
 `B₂H₆ + 6H₂O → 2B(OH)₃ + 6H₂`
 
-- `BH₄⁻` is tetrahedral; `NaBH₄` is a hydride-transfer reducing reagent. Do not confuse its ordinary B–H bonds with diborane bridges.
+- `BH₄⁻`: tetrahedral, ordinary B–H bonds; `NaBH₄`: hydride-transfer reducing agent. Diborane has bridging bonds.
 
 ![Diborane terminal and bridging bonds](images/epgp_diborane.png)
 
@@ -57,22 +52,20 @@
 
 ### Oxides, oxyacids, halides, borax and borazine
 
-- `B₂O₃` is an acidic, glass-forming oxide:
+- `B₂O₃`: acidic, glass-forming oxide:
   `B₂O₃ + 3H₂O → 2B(OH)₃`.
-- Boric acid is a **Lewis acid**: it accepts `OH⁻` from water to form tetrahedral borate:
+- Boric acid: **Lewis acid**; accepts `OH⁻` from water → tetrahedral borate:
   `B(OH)₃ + 2H₂O ⇌ [B(OH)₄]⁻ + H₃O⁺`.
 - Borax is `Na₂B₄O₇·10H₂O` (also `Na₂[B₄O₅(OH)₄]·8H₂O`). Acidification:
   `Na₂B₄O₇·10H₂O + H₂SO₄ → 4B(OH)₃ + Na₂SO₄ + 5H₂O`.
-- Heating borax gives a glassy bead represented as:
+- Borax on heating → glassy bead:
   `Na₂B₄O₇·10H₂O → 2NaBO₂ + B₂O₃ + 10H₂O`.
-  Metal oxides form coloured borates; colour depends on metal oxidation state and flame.
-- `BX₃` (e.g. `BF₃`) is trigonal planar and electron-pair accepting. Hydrolysis:
+  Metal oxides → coloured borates; colour depends on metal oxidation state and flame.
+- `BX₃` (e.g. `BF₃`): trigonal planar, electron-pair acceptor. Hydrolysis:
   `BCl₃ + 3H₂O → B(OH)₃ + 3HCl`.
-- Borazine `B₃N₃H₆ = (BH–NH)₃` has an alternating six-membered B–N ring. Its benzene analogy is limited by polar B–N bonds and easier addition/hydrolysis.
-- A representative synthesis is `3B₂H₆ + 6NH₃ → 2B₃N₃H₆ + 12H₂`; the product is a planar, alternating B/N ring, not a carbon ring with identical bond polarity or reactivity.
-- **Boron checks:** borax-bead heating first gives a glassy `B₂O₃`-rich bead (`Na₂B₄O₇·10H₂O → 2NaBO₂ + B₂O₃ + 10H₂O`).
-  - Dissolved metal oxides can give characteristic bead colours.
-  - Volatile methyl borate from boric acid, methanol and concentrated `H₂SO₄` burns green; this is a useful test, but not unique proof by itself.
+- Borazine `B₃N₃H₆ = (BH–NH)₃`: planar six-membered alternating B/N ring; polar B–N bonds, easier addition/hydrolysis limit benzene analogy.
+- Preparation: `3B₂H₆ + 6NH₃ → 2B₃N₃H₆ + 12H₂`.
+- **Boron checks:** `B₂O₃`-rich borax bead may give characteristic colours with dissolved metal oxides. Volatile methyl borate from boric acid + methanol + concentrated `H₂SO₄` burns green; test alone is not unique proof.
 
 ## 3. Carbon allotropes, fullerenes and carbides
 
@@ -87,19 +80,14 @@
 
 *Schematic only: the C₆₀ cage sketch communicates a closed sp² cage and polygon counts, not its exact polyhedral topology or bond lengths.*
 
-- In `C₆₀`, each carbon is about three-coordinate (`sp²`-like). Its π system curves around the cage.
-- The cage has 12 pentagons and 20 hexagons.
-- Its C–C bond lengths are not all the same. Edges between a pentagon and hexagon differ from edges between two hexagons.
-- The structures explain key properties.
-  - Diamond has a hard, three-dimensional σ-bond network and does not conduct electricity.
-  - Graphite conducts along its layers. Its weakly held layers can slide over one another.
-  - A graphene sheet conducts well along its plane. It has no second layer to slide over it.
+- `C₆₀`: three-coordinate (`sp²`-like) carbon; curved π system; 12 pentagons + 20 hexagons. Pentagon–hexagon and hexagon–hexagon C–C edges differ in length.
+- Diamond: hard 3D σ network; electrical insulator. Graphite: conducts along weakly held sliding layers. Graphene: conducts in its single sheet; no second layer to slide.
 
-- **Calcium carbide** is `Ca²⁺[C₂]²⁻`; the acetylide unit has a `C≡C` triple bond. Hydrolysis gives acetylene (`HC≡CH`):
+- **Calcium carbide:** `Ca²⁺[C₂]²⁻`; acetylide has `C≡C`. Hydrolysis → acetylene:
   `CaC₂ + 2H₂O → HC≡CH + Ca(OH)₂`.
-- **Silicon carbide** is a hard extended covalent solid, used as an abrasive. Carbothermal manufacture:
+- **Silicon carbide:** hard extended covalent solid, abrasive. Carbothermal manufacture:
   `SiO₂ + 3C → SiC + 2CO`.
-- Do not treat `SiC` as an ionic acetylide; it does not yield acetylene by this carbide hydrolysis equation.
+- `SiC` is not ionic acetylide; this hydrolysis does not yield acetylene.
 
 ## 4. Nitrogen hydrides, oxides, oxyacids and halides
 
@@ -111,7 +99,7 @@
 | `N₂H₄` | Non-planar; reducing agent | `2NH₃ + NaOCl → N₂H₄ + NaCl + H₂O` (overall equation) |
 | `NH₂OH` | Contains N–O bond; commonly handled as salts | Oxidation/reduction behaviour depends on reagent |
 
-- In water: `NH₃ + H₂O ⇌ NH₄⁺ + OH⁻`. Ammonia is a stronger base than phosphine.
+- In water: `NH₃ + H₂O ⇌ NH₄⁺ + OH⁻`; basicity `NH₃ > PH₃`.
 
 ### Oxides and oxyacids
 
@@ -125,27 +113,24 @@
 
 `2NO + O₂ → 2NO₂;     2NO₂ ⇌ N₂O₄;     N₂O₅ + H₂O → 2HNO₃`
 
-- `HNO₂` is unstable and can disproportionate:
+- Unstable `HNO₂`; disproportionation:
   `3HNO₂ → HNO₃ + 2NO + H₂O`.
-- `HNO₃` is a strong acid and oxidant; reduction products depend on metal, concentration and temperature.
+- `HNO₃`: strong acid and oxidant; reduction products depend on metal, concentration, temperature.
 
 ### Halides
 
-- `NF₃` and `NCl₃` are about trigonal pyramidal.
-- **Nitrogen trihalide stability:** `NF₃` is comparatively stable.
-  - `NCl₃` is sensitive; the ammonia adduct conventionally written `NI₃·NH₃` (often called nitrogen triiodide) is exceptionally impact-sensitive.
-  - Treat N–Cl/N–I compounds as stability examples, not preparation or handling tasks.
-  - Nitrogen does not form a robust bulk series of stable trihalides.
+- `NF₃`, `NCl₃`: approximately trigonal pyramidal.
+- Stability: `NF₃` comparatively stable; `NCl₃` sensitive; `NI₃·NH₃` ammonia adduct exceptionally impact-sensitive. Nitrogen lacks a robust bulk series of stable trihalides; these are stability examples, not handling tasks.
 
 ## 5. Phosphorus allotropes, hydrides, halides, oxides and oxyacids
 
 - **White/yellow P:** discrete strained `P₄` tetrahedra; reactive, toxic, stored under water.
 - **Red P:** polymeric/extended, less reactive; used on safety-match striking surfaces.
 - **Black P:** layered and the most stable common allotrope; semiconducting.
-- Phosphine `PH₃` is trigonal pyramidal and much less basic than `NH₃`. Metal-phosphide hydrolysis is one route:
+- `PH₃`: trigonal pyramidal, much less basic than `NH₃`. Metal-phosphide hydrolysis:
   `Ca₃P₂ + 6H₂O → 2PH₃ + 3Ca(OH)₂`.
-  Impure phosphine can contain spontaneously igniting diphosphane.
-- `PCl₃` is trigonal pyramidal; gas-phase `PCl₅` is trigonal bipyramidal, while solid `PCl₅` is represented by `[PCl₄]⁺[PCl₆]⁻`.
+  Impure phosphine may contain spontaneously igniting diphosphane.
+- `PCl₃`: trigonal pyramidal; `PCl₅` gas: trigonal bipyramidal; `PCl₅` solid: `[PCl₄]⁺[PCl₆]⁻`.
 - Hydrolysis:
 
 `PCl₃ + 3H₂O → H₃PO₃ + 3HCl`  
@@ -159,7 +144,7 @@
 | `H₃PO₃` | `HP(O)(OH)₂` | 2 | 1 |
 | `H₃PO₄` (ortho) | `O=P(OH)₃` | 3 | 0 |
 
-- Basicity counts **ionisable O–H**, not total H atoms. P–H bonds make hypophosphorous and phosphorous acids reducing; `P₄O₁₀` is a strong dehydrating agent.
+- Basicity = ionisable O–H count, not total H. P–H bonds → reducing hypophosphorous / phosphorous acids; `P₄O₁₀`: strong dehydrating agent.
 
 ### Condensed phosphoric acids: dehydration and hydration ladder
 
@@ -176,8 +161,8 @@
 - `H₄P₂O₇ + H₂O → 2 H₃PO₄` — hydrolysis back toward orthophosphoric acid.
 
 - **Phosphate structure test:**
-  - Dehydration joins units through `P–O–P` bridges; hydrolysis cleaves those bridges.
-  - Count ionisable `O–H` bonds in the drawn molecule, not every formula hydrogen.
+  - Dehydration joins units via `P–O–P`; hydrolysis cleaves bridges.
+  - Count ionisable `O–H` bonds, not all formula H atoms.
 
 ![Orthophosphoric acid dehydration to pyro-, poly- and metaphosphoric-acid families](images/p03_phosphoric_condensation.svg)
 
@@ -193,42 +178,35 @@
 | Halide reducing strength | Reverse trend: `I⁻ > Br⁻ > Cl⁻ > F⁻` |
 | Hydrogen halides | Thermal stability `HF > HCl > HBr > HI`; aqueous acid strength `HF < HCl < HBr < HI` |
 
-- Halogens have valence configuration `ns²np⁵`. Fluorine has no positive oxidation state in its compounds; Cl, Br and I also form oxoacids.
-- These are broad trends; solvent, pH and molecular structure affect quantitative redox behaviour.
+- Halogens: `ns²np⁵`; fluorine has no positive oxidation state in compounds; Cl, Br, I also form oxoacids.
+- Broad trends: solvent, pH and molecular structure affect quantitative redox behaviour.
 
 ## 7. Interhalogens, pseudohalogens and polyhalides
 
-- **Interhalogens** contain two different halogens.
-  - **VSEPR examples:** `ClF` is linear; `ClF₃` T-shaped; `BrF₅` square-pyramidal; `IF₇` pentagonal-bipyramidal.
-  - Representative preparation by direct combination under controlled fluorination conditions: `Cl₂ + 3F₂ → 2ClF₃` (excess fluorine; product depends on ratio/conditions).
-  - `ClF₃` is a powerful fluorinating agent; its hydrolysis is vigorous and products depend on conditions.
-- **Pseudohalogens/pseudohalides:** `(CN)₂/CN⁻`, `(SCN)₂/SCN⁻`, `N₃⁻` resemble halogens/halides in selected reactions; they are not actual halogens.
-- **Classification caveat:** “pseudohalogen” is an analogy, not a closed periodic-table group. Cyanogen `(CN)₂` and thiocyanogen `(SCN)₂` are representative dimers.
-  - `CN⁻`, `SCN⁻`, `OCN⁻` and `N₃⁻` are common pseudohalides.
-  - Not every analogue satisfies every classical criterion; a stable cyanate dimer, for example, is not among the usual examples.
-  - Broader authors may include other groups, so use the definition/examples specified by the course.
-- **Polyhalides:** association of a halide with a halogen, e.g. `I₂ + I⁻ ⇌ I₃⁻` (linear triiodide). Polyhalide ions may contain several halogen atoms.
+- **Interhalogens:** two different halogens.
+  - VSEPR: `ClF` linear; `ClF₃` T-shaped; `BrF₅` square-pyramidal; `IF₇` pentagonal-bipyramidal.
+  - Controlled direct fluorination: `Cl₂ + 3F₂ → 2ClF₃` (excess F₂; product depends on ratio/conditions).
+  - `ClF₃`: powerful fluorinating agent; vigorous hydrolysis; products depend on conditions.
+- **Pseudohalogens/pseudohalides:** `(CN)₂/CN⁻`, `(SCN)₂/SCN⁻`, `N₃⁻` resemble halogens/halides in selected reactions. Common pseudohalides: `CN⁻`, `SCN⁻`, `OCN⁻`, `N₃⁻`.
+  - Analogy, not a periodic-table group; cyanogen and thiocyanogen are representative dimers. Not all analogues satisfy every classical criterion; a stable cyanate dimer is not a usual example. Definitions vary; use course examples.
+- **Polyhalides:** halide + halogen association; e.g. `I₂ + I⁻ ⇌ I₃⁻` (linear); ions can contain several halogen atoms.
 
 ## 8. Noble-gas occurrence, discovery and isolation
 
-- Air contains mostly `N₂` and `O₂`; argon is the most abundant noble gas in air. Helium is also recovered from natural gas.
-- **Occurrence cue:** on a dry-air basis, Ar is about `0.93%` by volume and is the dominant atmospheric noble gas; Ne, He, Kr and Xe are trace constituents.
-  - Atmospheric He is scarce because it escapes Earth's atmosphere, but radiogenic He accumulates in some natural-gas reservoirs.
-  - Rn is radioactive and locally generated by decay, so its concentration is variable rather than a fixed bulk-air fraction.
-  - Og is synthetic and short lived. The naturally occurring noble gases and the modern Group 18 list have different membership.
+- Air: mostly `N₂`, `O₂`; dry-air Ar ≈ `0.93%` by volume, most abundant noble gas; Ne, He, Kr, Xe traces.
+  - He escapes atmosphere; radiogenic He accumulates in some natural-gas reservoirs.
+  - Rn: radioactive, locally generated by decay; variable concentration. Og: synthetic, short lived; not a naturally occurring noble gas.
 - **History:**
   - 1868: Janssen and Lockyer identified helium in the Sun's spectrum.
   - 1894: Rayleigh and Ramsay isolated argon from air.
   - 1898: Ramsay and Travers isolated Ne, Kr and Xe from liquid air.
   - Radon was identified later from radioactive sources.
-- **Industrial isolation from air:**
-  - Filter air, remove water and `CO₂`, then liquefy and fractionally distil it.
-  - `N₂` (b.p. 77 K) leaves in the more volatile overhead.
-  - The `O₂`-rich bottom fraction contains Ar (b.p. 87 K) and is further separated.
-  - Very volatile He/Ne concentrate in light fractions; Kr/Xe concentrate in less-volatile oxygen-rich residues and need adsorption/rectification.
-  - Recover He chiefly from natural gas; remove N₂/CH₄ and separate He from Ne/other gases at low temperature.
-  - The exact plant train varies; these are separation principles, not process design.
-- Noble gases are monoatomic and have high ionisation energies; xenon forms most common stable compounds because it is more polarizable and less difficult to oxidize than lighter congeners.
+- **Industrial isolation:** filter air → remove H₂O / CO₂ → liquefy → fractional distillation.
+  - `N₂` (b.p. 77 K): volatile overhead; Ar (b.p. 87 K): O₂-rich bottom fraction, further separated.
+  - He/Ne: light fractions; Kr/Xe: less-volatile O₂-rich residues → adsorption/rectification.
+  - He chiefly from natural gas: remove N₂/CH₄; low-temperature separation from Ne / other gases.
+  - Separation principles; plant sequence varies.
+- Noble gases: monoatomic, high ionisation energies. Xe forms most common stable compounds: more polarisable and easier to oxidise than lighter congeners.
 
 ## 9. Xenon compounds and KrF₂: preparation, structure and properties
 
@@ -238,8 +216,8 @@
 `Xe + 2F₂ → XeF₄`  
 `Xe + 3F₂ → XeF₆`
 
-- Formed by direct Xe/F₂ reaction in a nickel vessel; product depends on F₂ proportion, temperature, pressure and removal from the reaction zone.
-- Xe fluorides are crystalline covalent oxidizing/fluorinating agents; water hydrolyses them, so do not interchange products from different hydrolysis conditions.
+- Direct Xe/F₂ reaction in nickel vessel; product depends on F₂ proportion, temperature, pressure and product removal.
+- Xe fluorides: crystalline covalent oxidising / fluorinating agents; hydrolysis products depend on conditions.
 
 | Species | Xe oxidation state | Electron domains | Shape | Traditional VB label |
 |---|---:|---:|---|---|
@@ -262,18 +240,17 @@
 `XeO₂F₂ + H₂O → XeO₃ + 2HF`
 
 - Complete net hydrolysis: `XeF₆ + 3H₂O → XeO₃ + 6HF`.
-- `XeOF₄` is a volatile, colourless liquid; `XeO₂F₂` is a solid. Controlled hydrolysis or `XeO₃ + XeOF₄ → 2XeO₂F₂` can give the oxyfluoride.
-- `XeO₃` is a strong oxidant and hazardous when dry/concentrated. It can be oxidized to perxenate(VIII), then XeO₄:
+- `XeOF₄`: volatile colourless liquid; `XeO₂F₂`: solid, obtainable by controlled hydrolysis or `XeO₃ + XeOF₄ → 2XeO₂F₂`.
+- `XeO₃`: strong oxidant, hazardous dry/concentrated; oxidation → perxenate(VIII) → XeO₄:
 
 `XeO₃ + O₃ + 4NaOH → Na₄XeO₆ + O₂ + 2H₂O`  
 `Na₄XeO₆ + 2H₂SO₄ → XeO₄ + 2Na₂SO₄ + 2H₂O`
 
-- `XeO₄` is tetrahedral, volatile and unstable; distinguish its preparation from direct XeF₆ hydrolysis.
-- Preparation cue: oxidize xenate(VI) to perxenate(VIII), then acidify the perxenate (traditionally with cold concentrated `H₂SO₄`) to release `XeO₄`; the equations above show the balanced net steps.
-- `KrF₂` is linear, metastable and a strong fluorinating/oxidizing agent. It can be formed by photochemical or electrical activation of a Kr/F₂ mixture at low temperature.
-- **Clathrates:** the water lattice cages a guest atom without an ordinary covalent host–guest bond.
-  - Xenon hydrate is a named example, commonly represented as `Xe·5.75H₂O`; reported occupancy-dependent compositions vary.
-  - It forms under suitable low-temperature/high-pressure Xe–water conditions and releases Xe when warmed/depressurized.
+- `XeO₄`: tetrahedral, volatile, unstable; preparation: oxidise xenate(VI) → perxenate(VIII), then acidify (traditionally cold concentrated `H₂SO₄`). Not direct XeF₆ hydrolysis.
+- `KrF₂`: linear, metastable, strong fluorinating/oxidising agent; photochemical or electrical activation of Kr/F₂ at low temperature.
+- **Clathrates:** water lattice cages guest atom without ordinary covalent host–guest bond.
+  - Xenon hydrate: commonly `Xe·5.75H₂O`; composition varies with occupancy.
+  - Xe + water at suitable low temperature / high pressure → hydrate; warming / depressurising releases Xe.
   - Xenon-hydrate references:
     - [Clathrate study](https://www.mathnet.ru/php/archive.phtml?jrnid=mendc&option_lang=eng&paperid=4905&wshow=html).
     - [Composition/structure summary](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_%28Brown_et_al.%29/22%3A_Chemistry_of_the_Nonmetals/22.04%3A_Group_17-_The_Halogens).

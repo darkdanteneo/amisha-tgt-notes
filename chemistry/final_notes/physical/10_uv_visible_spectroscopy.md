@@ -1,21 +1,21 @@
 # 10. Ultraviolet–Visible Spectroscopy
 
 **Exam map:**
-- Absorption of 185–800 nm light promotes electrons between molecular orbitals.
-- Use transition type/intensity and Beer–Lambert quantitation.
-- Interpret solvent/conjugation shifts, Woodward–Fieser estimates, and aromatic/heterocyclic bands.
-- Apply spectra to infer structure or concentration.
+- 185–800 nm absorption → electron promotion between molecular orbitals.
+- Transition type/intensity; Beer–Lambert quantitation.
+- Solvent/conjugation shifts, Woodward–Fieser estimates, aromatic/heterocyclic bands.
+- Spectral structure/concentration determination.
 
 ## 1. Electronic transitions and spectral terms
 
 - **Regions and photon energy:**
   - Near/quartz UV: 185–400 nm; visible: 400–800 nm.
-  - Far UV below ~185 nm is strongly absorbed by air and common solvents.
-  - $\Delta E=h\nu=hc/\lambda$: shorter wavelength means a larger energy gap.
-- In the Born–Oppenheimer approximation, electronic, vibrational and rotational energy scales separate.
-  - Electronic excitation is fast (~$10^{-15}$ s), so nuclei are essentially fixed during absorption: a **vertical transition** on a potential-energy diagram.
-- **Franck–Condon principle:** band intensity depends on how much the initial and final vibrational wavefunctions overlap, $|\langle v'|v''\rangle|^2$. In solution, many closely spaced vibration-and-electron lines merge into broad bands.
-- Common transitions (ranges approximate; substitution and environment can shift them):
+  - Far UV <~185 nm: strong absorption by air/common solvents.
+  - $\Delta E=h\nu=hc/\lambda$: shorter wavelength → larger energy gap.
+- Born–Oppenheimer approximation: separate electronic, vibrational and rotational energy scales.
+  - Electronic excitation ~ $10^{-15}$ s → nuclei nearly fixed during absorption: **vertical transition** on potential-energy diagram.
+- **Franck–Condon principle:** band intensity depends on vibrational-wavefunction overlap $|\langle v'|v''\rangle|^2$. Solution: closely spaced vibronic lines merge into broad bands.
+- Common transitions (approximate ranges; substitution/environment shift values):
 
 | Transition | Relative energy / intensity | Common setting |
 |---|---|---|
@@ -25,83 +25,83 @@
 | $n\to\pi^*$ | Lowest among common organic transitions; weak ($\epsilon\sim10$–$10^2$) | C=O, N=N, nitro groups |
 
 - **Selection rules:**
-  - Spin selection: $\Delta S=0$. A change in spin multiplicity is forbidden or weak.
-  - Laporte rule: in a molecule with a centre of symmetry, $g\leftrightarrow u$ transitions are favored.
-  - Coupling to vibrations can make a formally forbidden transition weakly visible.
-- **Chromophore:** absorbs light; examples C=C, C=O, N=N, NO$_2$.
-- **Auxochrome:** has lone-pair electrons that alter conjugation/intensity; examples OH, OR, NH$_2$, NR$_2$, SH, halogens.
-- Conjugation often decreases the HOMO–LUMO gap.
+  - Spin selection: $\Delta S=0$; multiplicity change forbidden/weak.
+  - Laporte rule: centrosymmetric molecule favors $g\leftrightarrow u$.
+  - Vibrational coupling can make forbidden transitions weakly visible.
+- **Chromophore:** light-absorbing group; examples C=C, C=O, N=N, NO$_2$.
+- **Auxochrome:** lone pairs alter conjugation/intensity; examples OH, OR, NH$_2$, NR$_2$, SH, halogens.
+- Conjugation often decreases HOMO–LUMO gap.
 - **Spectral changes:**
-  - Bathochromic/red shift: $\lambda_{max}$ increases.
-  - Hypsochromic/blue shift: $\lambda_{max}$ decreases.
-  - Hyperchromic effect: absorbance/intensity increases.
-  - Hypochromic effect: intensity decreases.
+  - Bathochromic/red shift: $\lambda_{max}\uparrow$.
+  - Hypsochromic/blue shift: $\lambda_{max}\downarrow$.
+  - Hyperchromic: absorbance/intensity ↑.
+  - Hypochromic: intensity ↓.
 
 ![Molecular orbital transitions and relative UV–Vis bands](images/10_mo_transitions.svg)
 
 ## 2. Beer–Lambert law
 
-- Transmittance $T=I/I_0$; percent transmittance $\%T=100T$. Absorbance $A=-\log_{10}T=\log_{10}(I_0/I)$.
-- For a thin layer $dx$, absorption ∝ concentration and incident intensity: $dI=-k c I\,dx$. Integrate from $I_0$ to $I$ over path length $b$:
+- Transmittance $T=I/I_0$, $\%T=100T$; absorbance $A=-\log_{10}T=\log_{10}(I_0/I)$.
+- Thin layer $dx$: absorption ∝ concentration × incident intensity; $dI=-kcI\,dx$. Integrate $I_0\to I$ over path $b$:
   $$\ln(I_0/I)=kcb;\qquad A=\epsilon bc.$$
 - **Units:** molar absorptivity $\epsilon$ in L mol$^{-1}$ cm$^{-1}$; concentration $c$ in mol L$^{-1}$; path $b$ in cm; $A$ is dimensionless.
-- At a fixed wavelength, mixtures obey $A_\lambda=b\sum_i\epsilon_{i,\lambda}c_i$ if species act independently.
+- Fixed wavelength, independent species: $A_\lambda=b\sum_i\epsilon_{i,\lambda}c_i$.
 - **Example:** $A=0.600$, $\epsilon=1.50\times10^4$ L mol$^{-1}$ cm$^{-1}$, $b=1.00$ cm gives $c=A/(\epsilon b)=4.00\times10^{-5}$ mol L$^{-1}$. If $T=10\%$, $A=-\log_{10}(0.10)=1.00$.
 - **Deviations from Beer–Lambert behaviour:**
-  - Chemical: molecules associate, dissociate, change form with pH, or form complexes.
-  - Concentration/physical: solute interactions, refractive-index changes at high concentration, or scattering/turbidity.
-  - Instrumental: light contains several wavelengths, stray light enters, or the detector and cuvette do not match.
-  - Work in the dilute range; use a blank/reference and fixed wavelength.
+  - Chemical: association, dissociation, pH-dependent forms, complexation.
+  - Concentration/physical: solute interactions, high-concentration refractive-index changes, scattering/turbidity.
+  - Instrumental: polychromatic/stray light, detector/cuvette mismatch.
+  - Use dilute range, blank/reference, fixed wavelength.
 
 ## 3. Solvent effects
 
-- Solvent polarity changes ground- and excited-state energies differently.
-  - For $n\to\pi^*$, polar protic solvent H-bonds/stabilizes the ground-state lone pair more than the excited state.
-  - The gap increases → blue shift. Acetone: ~279 nm in hexane → 272 nm ethanol → 264.5 nm water.
-- For many $\pi\to\pi^*$ transitions, the excited $\pi^*$ state is more polarizable and stabilized more by polar solvent.
-  - The gap decreases → red shift. Mesityl oxide: ~230 nm isooctane → 237 nm ethanol → 243 nm water.
-  - Use solvent shifts to help assign band type; specific H-bonding can alter trends.
+- Solvent polarity changes ground/excited-state energies differently.
+  - $n\to\pi^*$: polar protic solvent H-bonds/stabilizes ground-state lone pair more than excited state.
+  - Gap increases → blue shift. Acetone: ~279 nm in hexane → 272 nm ethanol → 264.5 nm water.
+- Many $\pi\to\pi^*$ transitions: excited $\pi^*$ more polarizable; polar solvent stabilizes it more.
+  - Gap decreases → red shift. Mesityl oxide: ~230 nm isooctane → 237 nm ethanol → 243 nm water.
+  - Solvent shifts help assign band type; specific H-bonding can alter trends.
 - **Solvent cutoff:** approximate lower usable wavelengths:
   - Hexane 195 nm; ethanol 205 nm; water 190 nm.
   - CHCl$_3$ 245 nm; acetone 330 nm.
-  - Absorption near the cutoff is unreliable. Polar solvents can blur vibrational fine structure.
+  - Near-cutoff absorption unreliable; polar solvents can blur vibrational fine structure.
 - **Selection scenario (measurement at 240 nm):**
-  - Hexane, ethanol and water have cutoffs below the measurement wavelength.
-  - CHCl$_3$ (245 nm) and acetone (330 nm) absorb at/above it and are unsuitable.
-  - If the analyte is soluble, choose ethanol or water and blank with the same solvent.
-  - Recheck $\lambda_{max}$ because solvent polarity may shift the band.
-  - A transparent solvent must still dissolve the sample without reacting.
+  - Hexane, ethanol, water: cutoffs below measurement wavelength.
+  - CHCl$_3$ (245 nm), acetone (330 nm): absorb at 240 nm; unsuitable.
+  - If analyte soluble: ethanol or water; blank with same solvent.
+  - Recheck $\lambda_{max}$: solvent polarity may shift band.
+  - Transparent solvent must dissolve sample without reacting.
 
 ![Solvent stabilization explains opposite nπ* and ππ* shifts](images/10_solvent_shifts.svg)
 
 ## 4. Carbonyls, conjugated dienes and polyenes
 
-- Saturated aldehydes/ketones show a weak $n\to\pi^*$ R-band around 270–300 nm ($\epsilon\sim10$–30) and a strong $\pi\to\pi^*$ band usually below 190 nm. Carbonyl lone pairs make the R-band weak.
-- Conjugating C=C with C=O mixes orbitals and narrows transition gaps.
+- Saturated aldehydes/ketones: weak $n\to\pi^*$ R-band ~270–300 nm ($\epsilon\sim10$–30); strong $\pi\to\pi^*$ usually <190 nm. Carbonyl lone pairs: weak R-band.
+- C=C conjugated with C=O: orbital mixing → narrower transition gaps.
   - Intense $\pi\to\pi^*$ band: ~215–250 nm ($\epsilon\sim10^4$–$2\times10^4$).
   - Weak $n\to\pi^*$ band: ~310–350 nm ($\epsilon\sim50$–100).
-  - More conjugation generally shifts absorption red.
+  - More conjugation → generally red shift.
 - **Conjugated hydrocarbon guide:**
   - Ethylene ~170 nm → 1,3-butadiene ~217 nm → 1,3,5-hexatriene ~258 nm → β-carotene ~455 nm.
-  - Long polyenes can absorb visible light and appear colored. The unabsorbed complementary wavelengths are observed.
-- Sterics can twist adjacent p orbitals out of plane and reduce conjugation.
-  - Unsubstituted biphenyl absorbs near 249 nm ($\epsilon\sim18{,}000$).
-  - Ortho substituents twist rings, often shifting absorption shorter and lowering intensity.
+  - Long polyenes: visible absorption → color; observed wavelengths complementary to absorbed light.
+- Steric twisting of adjacent p orbitals → reduced conjugation.
+  - Unsubstituted biphenyl: absorption near 249 nm ($\epsilon\sim18{,}000$).
+  - Ortho substituents twist rings → often shorter-wavelength shift, lower intensity.
   - Approximate overlap effect: $\epsilon/\epsilon_0\approx\cos^2\theta$ (angle $\theta$ between rings).
 - Stilbene isomers:
-  - The trans-stilbene isomer is more planar/conjugated ($\lambda_{max}\sim295$ nm, $\epsilon\sim27{,}000$).
-  - The cis-stilbene isomer has steric twisting ($\sim280$ nm, $\epsilon\sim10{,}500$).
-  - The wavelength shift and intensity together reveal geometry.
+  - trans-Stilbene: more planar/conjugated ($\lambda_{max}\sim295$ nm, $\epsilon\sim27{,}000$).
+  - cis-Stilbene: steric twisting ($\sim280$ nm, $\epsilon\sim10{,}500$).
+  - Wavelength shift + intensity → geometry.
 
 ## 5. Woodward–Fieser estimates for conjugated systems
 
 **Woodward–Fieser method:**
-1. Identify the longest *continuous* conjugated chromophore.
-2. Select its base value.
-3. Count every substituent/ring residue and exocyclic bond once.
-4. Add the increments.
-5. State the solvent and structural convention.
-6. Do not count isolated or cross-conjugated double bonds as if they were continuous.
+1. Identify longest *continuous* conjugated chromophore.
+2. Select base value.
+3. Count each substituent/ring residue and exocyclic bond once.
+4. Add increments.
+5. State solvent and structural convention.
+6. Do not count isolated/cross-conjugated double bonds as continuous.
 
 ### Conjugated dienes and polyenes
 
@@ -120,10 +120,10 @@
 
 - **Worked example:** 2,4-hexadiene is an acyclic diene with two alkyl substituents: $\lambda_{max}=214+2(5)=224$ nm (estimate; solvent/conformation cause deviations).
 - **Worked triene:** acyclic conjugated triene with two alkyl substituents: $214+30+2(5)=254$ nm.
-- For polyenes with more than four conjugated double bonds, use Fieser–Kuhn.
+- Polyenes with >4 conjugated double bonds: Fieser–Kuhn.
   - One common form: $\lambda_{max}=114+5M+n(48.0-1.7n)-16.5R_{endo}-10R_{exo}$ nm.
   - $n$ = number of conjugated double bonds; $M$ = number of alkyl/ring substituents; $R$ terms = endocyclic/exocyclic ring terms.
-  - Match definitions to the table/source used.
+  - Match definitions to table/source.
 
 ### $\alpha,\beta$-Unsaturated carbonyls (enones)
 
@@ -151,10 +151,10 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
 - Solvent correction relative to EtOH/MeOH = 0 nm: water −8; CHCl$_3$ +1; dioxane +5; diethyl ether +7; hexane/cyclohexane +11.
 - **Fully counted enone—mesityl oxide**, CH$_3$CO–CH=C(CH$_3$)$_2$:
   - Chromophore: O=C–C$_\alpha$H=C$_\beta$(CH$_3$)$_2$; acyclic-enone base = 215 nm.
-  - Two β-methyl residues add $2(12)=24$ nm.
-  - There is no extra conjugated C=C, exocyclic bond or other listed residue.
+  - Two β-methyl residues: $2(12)=24$ nm.
+  - No extra conjugated C=C, exocyclic bond or listed residue.
   - $\lambda_{max}=215+24=239$ nm in EtOH; hexane correction +11 gives about 250 nm.
-  - Estimate, not an exact measured value.
+  - Estimate; not exact measured value.
 - Table conventions differ slightly among texts (notably aldehyde/acid bases); the values above follow the syllabus outline's convention. Use one table consistently and state it.
 
 ![Woodward–Fieser diene and enone counting templates](images/10_woodward_fieser.svg)
@@ -165,19 +165,19 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
   - $E_1$: ~184 nm, strong ($\epsilon\sim60{,}000$).
   - $E_2$: ~204 nm ($\epsilon\sim7{,}900$).
   - B: ~256 nm, weak ($\epsilon\sim200$), with vibrational fine structure.
-  - The B band is symmetry-forbidden electronically but gains weak vibronic intensity.
+  - B band: electronically symmetry-forbidden; gains weak vibronic intensity.
 - Auxochromes/electron donors (OH, OR, NH$_2$) and acceptors (NO$_2$, CHO, COR, COOH) perturb aromatic $\pi$ levels, commonly shifting long-wavelength bands and changing intensity/fine structure.
   - Acid/base diagnostic: phenol ~270 nm → phenoxide ~287 nm (red); aniline ~280 nm → anilinium ~254 nm (blue, benzene-like).
 - **Scott-type estimates for aromatic carbonyl chromophores:**
   - Ar–CO–R: 246 nm.
   - Ar–CHO: 250 nm.
   - Ar–COOH/Ar–COOR: 230 nm, then substituent increments for ortho/meta/para groups.
-  - Apply the increment table prescribed in class; position matters.
-- Pyrrole, furan and thiophene are 6π aromatic systems; the heteroatom lone pair contributes to the aromatic sextet.
-  - Main UV/visible bands are $\pi\to\pi^*$, not simple lone-pair $n\to\pi^*$ bands.
+  - Use class-prescribed increment table; position matters.
+- Pyrrole, furan, thiophene: 6π aromatic; heteroatom lone pair contributes to sextet.
+  - Main UV–visible bands: $\pi\to\pi^*$, not simple lone-pair $n\to\pi^*$.
   - Approximate strong maxima: furan 200–207 nm, pyrrole ~210 nm, thiophene ~231 nm.
 - Pyridine has a $\pi\to\pi^*$ band near 251 nm ($\epsilon\sim2{,}000$) and a weaker $n\to\pi^*$ feature near 270 nm ($\epsilon\sim450$).
-  - Protonation to pyridinium uses the N lone pair and removes the $n\to\pi^*$ transition; the $\pi\to\pi^*$ band intensifies.
+  - Pyridinium protonation uses N lone pair → removes $n\to\pi^*$ transition; $\pi\to\pi^*$ intensifies.
 
 ## 7. Organic and quantitative applications
 
@@ -185,12 +185,12 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
 - **Keto–enol tautomerism:**
   - Enol often has intense conjugated $\pi\to\pi^*$ absorption ~245–275 nm ($\epsilon\sim10^4$).
   - Keto carbonyl has weak $n\to\pi^*$ absorption ~275 nm ($\epsilon\sim20$).
-  - Relative band growth with solvent estimates the tautomer ratio.
+  - Solvent-dependent relative band growth → estimated tautomer ratio.
 - **Quantitation:** calibrate $A$ vs $c$ or use $c=A/(\epsilon b)$; multicomponent mixtures can be solved from absorbance at multiple wavelengths if the extinction coefficients are known.
 - **Kinetics:** follow $A(t)$ at a species-specific wavelength, convert to $c(t)$ by Beer–Lambert, then obtain rate/order from concentration-time data. Example: NADH oxidation to NAD$^+$ monitored at 340 nm.
 - **Spectrophotometric p$K_a$:** for indicator HIn/In$^-$ at fixed wavelength,
   $$pK_a=pH+\log_{10}\frac{A_{In^-}-A}{A-A_{HIn}}.$$
-  The absorbances $A_{In^-}$ and $A_{HIn}$ are the limiting pure-form values.
+  $A_{In^-},A_{HIn}$: limiting pure-form absorbances.
 - **Other uses:** charge-transfer donor–acceptor complexes form new intense bands (e.g. benzene–I$_2$); DNA melting increases absorbance at 260 nm (hyperchromic effect), allowing $T_m$ estimation.
 
 ## Syllabus coverage check

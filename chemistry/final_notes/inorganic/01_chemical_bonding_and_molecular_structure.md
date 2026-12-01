@@ -5,13 +5,11 @@
 - Chemical bond: energetically favourable interaction between atoms or ions.
 - Ionic model: attraction between oppositely charged ions; covalent model: electron sharing.
 - Real bonds: commonly intermediate between these extremes.
-- **Lewis structure:** tracks valence electrons.
-  - Add valence electrons from all atoms.
-  - Add electrons for negative charge; subtract electrons for positive charge.
-- A single, double or triple bond represents one, two or three shared pairs.
-- Formal charge = valence electrons of free atom − nonbonding electrons − half the bonding electrons.
-- Sum of formal charges = molecular charge.
-- Some molecules have incomplete octets, odd electrons, or more than eight electrons around a central atom.
+- **Lewis count:** $N_{e^-}=\sum_i n_i v_i-q$; $v_i$ = valence electrons per neutral atom, $n_i$ = atom count, $q$ = signed charge (e.g. $-1$ for an anion).
+- Single / double / triple bond: 1 / 2 / 3 shared electron pairs.
+- Formal charge: $FC=V-N-\tfrac12 B$ ($V$: free-atom valence electrons; $N$: nonbonding electrons; $B$: bonding electrons).
+- $\sum FC=q$.
+- Octet exceptions: incomplete octet, odd electron count, or central atom with >8 electrons.
 
 - **Bond properties:**
   - Bond length: equilibrium internuclear distance.
@@ -27,13 +25,12 @@
   - Typical properties:
     - Hard, brittle; often high melting points.
     - Conduct when molten or dissolved, if mobile ions are present.
-    - Rigid solids: nonconductors.
-  - These are trends rather than universal rules.
+    - Rigid solids: Insulators.
 
-- Define lattice dissociation enthalpy U as positive for MX(s) → M⁺(g) + X⁻(g).
+- Lattice dissociation enthalpy $U>0$: MX(s) → M⁺(g) + X⁻(g).
 - Reverse lattice formation enthalpy = −U.
-- Attraction generally increases with ionic charges and decreases with distance.
-- Solvation stabilises separated ions through ion–solvent interactions; hydration is solvation by water.
+- Ionic attraction generally ↑ with charge; ↓ with distance.
+- Solvation: ion–solvent interactions stabilise separated ions; hydration = solvation by water.
 - For dissolution:
 
 MX(s) → M⁺(g) + X⁻(g) → M⁺(aq) + X⁻(aq)
@@ -41,47 +38,46 @@ MX(s) → M⁺(g) + X⁻(g) → M⁺(aq) + X⁻(aq)
 $$\Delta H_{\mathrm{solution}}=U+\Delta H_{\mathrm{hyd}}(M^+)+\Delta H_{\mathrm{hyd}}(X^-)$$
 
 - Hydration enthalpies: normally negative.
-- Solubility cannot be inferred from enthalpy alone: ΔG = ΔH − TΔS and equilibrium must also be considered.
+- Solubility: consider equilibrium and $\Delta G=\Delta H-T\Delta S$, not enthalpy alone.
 
 ## 3. Born–Haber cycle and applications
 
-- Hess's law relates formation enthalpy to steps that create gaseous ions and assemble the lattice.
+- Born–Haber cycle: Hess's law links formation enthalpy to gaseous-ion formation and lattice assembly.
 - For M(s) + ½X₂(g) → MX(s), using positive lattice dissociation enthalpy U:
 
 $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathrm{eg}}-U$$
 
-- Here electron-gain enthalpy ΔH_eg carries its algebraic sign; it is usually negative for the first electron gain of a halogen.
-- Thus U is obtained by rearrangement.
-- For MgCl₂ include Mg atomisation, IE₁ + IE₂, one full Cl₂ dissociation, twice the chlorine electron-gain enthalpy, and the lattice formation of MgCl₂.
-- Track stoichiometric coefficients and the convention for electron affinity carefully.
-- Cycles help estimate lattice enthalpy or compare energetic stability; they do not by themselves prove an actual stepwise reaction path.
+- $\Delta H_{eg}$: signed electron-gain enthalpy; usually negative for a halogen's first electron gain. Rearrange for $U$.
+- MgCl₂: Mg atomisation + IE₁ + IE₂ + $D$(Cl₂) + $2\Delta H_{eg}$(Cl) + lattice formation.
+- Track stoichiometry and electron-affinity sign convention.
+- Uses: estimate lattice enthalpy; compare energetic stability. The cycle does not prove a stepwise reaction path.
 
 ## 4. Polarisation, Fajans' rules and bond polarity
 
 - Cation polarisation: distortion of anion electron cloud.
 - Greater polarisation → greater covalent character.
-- Fajans' rules predict greater polarisation for a small, highly charged cation and a large, highly charged, easily distorted anion.
-- Cation electronic configuration can affect polarising power; comparisons must control the ions and charge as far as possible.
+- Fajans' rules: polarisation ↑ for small, highly charged cation and large, highly charged, easily distorted anion.
+- Cation electronic configuration also affects polarising power; compare like ions and charges where possible.
 
 - Bond dipole magnitude: $\mu=qr$.
 - Molecular dipole: vector sum of bond dipoles.
-  - Symmetry can make polar bonds cancel. Linear CO₂, trigonal-planar BF₃ and tetrahedral CH₄ have zero molecular dipole in their ideal shapes.
-  - Bent H₂O has a nonzero molecular dipole, so it is polar.
-- Approximate percentage ionic character = 100 × μ_observed/(e r), using consistent units and bond length r.
-- Example: if μ_observed = 1.0 D and the full-charge value at that distance is 5.0 D, the estimate is 20%.
-- This is a model-dependent comparison, not a directly measured fractional charge in all molecules.
+  - Ideal linear CO₂, trigonal-planar BF₃, tetrahedral CH₄: bond dipoles cancel; $\mu=0$.
+  - Bent H₂O: $\mu\ne0$; polar.
+- Approximate ionic character: $100\mu_{\rm obs}/(er)\%$; use consistent units and bond length $r$.
+- Example: $\mu_{\rm obs}=1.0$ D, $er=5.0$ D → 20%.
+- Model-dependent estimate; not a direct fractional-charge measurement for every molecule.
 
 ## 5. Covalent bonding: valence-bond approach
 
-- Valence-bond theory describes a covalent bond through overlap of suitable atomic orbitals containing electrons of opposite spin.
-- Head-on overlap produces a σ bond; side-on overlap produces a π bond, with a nodal plane containing the bond axis.
-- A double bond is conventionally one σ and one π; a triple bond one σ and two π.
+- VB theory: covalent bond = overlap of suitable AOs containing opposite-spin electrons.
+- Head-on overlap → σ; side-on overlap → π (nodal plane contains bond axis).
+- Double bond: σ + π; triple bond: σ + 2π.
 
-- Hybridisation mixes orbitals on the same atom into directional orbitals in the elementary model.
+- Hybridisation: mixing of same-atom orbitals into directional orbitals (elementary model).
 - **Typical hybridisation–shape associations:**
   - sp → linear; sp² → trigonal planar; sp³ → tetrahedral.
   - dsp² → square planar; sp³d → trigonal bipyramidal; sp³d² → octahedral.
-- These labels are models, and especially the role of d orbitals in hypervalent main-group molecules should not be treated as a literal requirement of modern bonding theory.
+- These labels are models; modern bonding theory does not require literal d-orbital participation in hypervalent main-group molecules.
 
 ![NCERT hydrogen molecule energy curve](images/ncert_h2_energy.png)
 
@@ -89,10 +85,9 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 6. VSEPR and molecular shapes
 
-- Electron domains around central atom arrange to minimise repulsion.
-- Multiple bond = one domain for parent arrangement.
-- Lone pairs normally occupy more space than bonding pairs: LP–LP > LP–BP > BP–BP.
-- Molecular shape: atom positions, excluding lone-pair positions.
+- Central-atom electron domains arrange to minimise repulsion; multiple bond = one domain.
+- Repulsion: LP–LP > LP–BP > BP–BP; lone pairs normally occupy more space.
+- Molecular shape: atom positions only; exclude lone pairs.
 
 | Domains | Formula | Shape and example | Ideal parent angle |
 |---|---|---|---|
@@ -109,17 +104,17 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 | 6 | AX₅E | square pyramidal, BrF₅ | distorted |
 | 6 | AX₄E₂ | square planar, XeF₄ | 90° |
 
-- In trigonal bipyramidal arrangements lone pairs preferentially occupy equatorial sites, reducing 90° interactions.
+- Trigonal bipyramidal: lone pairs favour equatorial sites → fewer 90° interactions.
 - **For an unknown species:**
-  1. Count valence electrons and draw a reasonable Lewis structure.
-  2. Count domains and choose the parent geometry.
-  3. Omit lone pairs when naming the molecular shape.
-- VSEPR is a useful qualitative model, not a reliable universal predictor for every transition-metal complex or precise angle.
+  1. Count valence electrons; draw Lewis structure.
+  2. Count domains; choose parent geometry.
+  3. Omit lone pairs from molecular-shape name.
+- VSEPR: qualitative; not universally reliable for transition-metal complexes or precise angles.
 
 ### Lewis-count check for each named geometry
 
-- Draw bonds, complete terminal octets where applicable, then place remaining electrons on the central atom.
-- Count central bonding domains and central lone pairs (`LPc`) for AXₘEₙ.
+- Draw bonds → complete terminal octets where applicable → put remaining electrons on central atom.
+- AXₘEₙ: count central bonding domains and central lone pairs (`LPc`).
 
 | Species | Total valence e⁻ | Central Lewis bookkeeping | Domains → shape |
 |---|---:|---|---|
@@ -136,11 +131,8 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 | BrF₅ | 42 | 5 Br–F bonds + 1 Br lone pair | AX₅E, square pyramidal |
 | XeF₄ | 36 | 4 Xe–F bonds + 2 Xe lone pairs (trans) | AX₄E₂, square planar |
 
-- **Example — `SF₄`:** S has 6 valence electrons.
-  - Four single bonds use four S electrons. The remaining two make one lone pair.
-  - Five electron domains give a trigonal-bipyramidal arrangement.
-  - Put the lone pair in an equatorial position. The molecular shape is seesaw.
-- This is the textbook Lewis/VSEPR counting model; hypervalent bonding is more accurately described with delocalized molecular orbitals, not literal use of central d orbitals.
+- **SF₄:** S has 6 valence electrons; 4 single bonds use 4 S electrons; remaining 2 form one lone pair.
+  - 5 domains → trigonal-bipyramidal arrangement; equatorial LP → seesaw shape.
 
 ![NCERT sp3 hybridisation and methane](images/ncert_sp3_methane.png)
 
@@ -152,69 +144,61 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 7. Resonance and resonance structures
 
-- When one Lewis structure cannot represent electron distribution, draw contributors with identical atomic connectivity and different electron positions.
-- The actual molecule is a resonance hybrid, not a molecule oscillating between drawings.
-- Contributors must preserve the total electron count and charge.
-- Structures with complete octets and less charge separation often contribute more, subject to electronegativity and other factors.
-- Equivalent contributors: equal weight by symmetry.
+- One Lewis structure insufficient → contributors with identical atomic connectivity, total electron count and charge, but different electron positions.
+- Actual molecule: resonance hybrid; no oscillation between drawings.
+- Complete octets and less charge separation often favour a contributor, subject to electronegativity and other factors; symmetry-equivalent contributors have equal weight.
 
-- O₃ has two equivalent contributors with the double bond in alternate positions; its two O–O bonds are equivalent and intermediate between typical single and double bonds.
-- CO₃²⁻ and NO₃⁻ each have three equivalent principal contributors; their bonds are equal in the ideal structure.
-- Benzene has delocalised π electrons and equivalent C–C bonds.
-- Resonance stabilisation is the energy lowering of the actual hybrid relative to a suitable hypothetical localised reference, not an energy difference between real interconverting forms.
+- O₃: two equivalent contributors; alternating double bond → equal O–O bonds, intermediate between typical single and double bonds.
+- CO₃²⁻, NO₃⁻: three equivalent principal contributors each; equal bonds in ideal structure.
+- Benzene: delocalised π electrons; equivalent C–C bonds.
+- Resonance stabilisation: energy lowering of hybrid relative to suitable hypothetical localised reference; not a difference between real interconverting forms.
 
 ## 8. Molecular orbital approach: LCAO foundations
 
-- Atomic orbitals combine to form molecular orbitals (MOs) extending over the molecule.
-- Effective combination needs compatible symmetry, appreciable overlap and reasonably close orbital energies.
+- AOs combine → MOs extending over molecule; effective combination requires compatible symmetry, appreciable overlap and reasonably close AO energies.
 - **MO combinations:**
-  - Constructive combination: lower-energy bonding MO with increased electron density between nuclei.
-  - Destructive combination: antibonding MO, denoted *, with an internuclear node.
-- An orbital with no effective partner may remain nonbonding.
-- Number of MOs formed = number of AOs combined.
+  - Constructive → lower-energy bonding MO; increased internuclear electron density.
+  - Destructive → antibonding MO (*); internuclear node.
+- AO without effective partner may remain nonbonding; number of MOs = number of AOs combined.
 
-- Fill MOs by Aufbau ordering, Pauli exclusion and Hund's rule.
+- MO filling: Aufbau ordering, Pauli exclusion, Hund's rule.
 
 $$\text{Bond order}=\frac{N_b-N_a}{2}$$
 
 - Unpaired electrons → paramagnetism.
-- Bond order is a useful comparison within related species, but simple MO predictions have limits.
+- Bond order: useful for comparing related species; simple MO predictions have limits.
 
 ### Normalisation, overlap and LCAO
 
-- A normalised orbital has unit total probability of finding its electron in all space:
+- Normalised orbital: unit total electron probability over all space:
 
 $$\int |\psi|^2\,d\tau=1$$
 
-- For atomic orbitals $\phi_A$ and $\phi_B$, the qualitative combinations are $\psi_+=N_+(\phi_A+\phi_B)$ and $\psi_-=N_-(\phi_A-\phi_B)$.
-- The constants $N_+$ and $N_-$ normalise each MO; they depend on the overlap integral. Normalisation fixes total probability, not the energy or orthogonality by itself.
-- The local 2026 paper asks why the LCAO wavefunction is normalized (subject Q29).
-  - Use the probability condition above.
-  - The response sheet shows a candidate's choice. It is not a verified answer key.
+- For AOs $\phi_A,\phi_B$: $\psi_+=N_+(\phi_A+\phi_B)$; $\psi_-=N_-(\phi_A-\phi_B)$.
+- $N_+,N_-$ normalise MOs and depend on overlap integral. Normalisation fixes total probability; it alone does not fix energy or orthogonality.
+- 2026 paper Q29: why normalise LCAO wavefunction? Use the probability condition above.
 
 ## 9. Molecular orbital construction by orbital combinations
 
-- Take z as the internuclear axis. s–s and appropriately oriented s–p_z overlaps give σ symmetry; p_z–p_z head-on overlap gives σ and σ*.
-- Sideways p_x–p_x and p_y–p_y overlaps produce two degenerate π orbitals and two π* orbitals.
-- Orthogonal orbitals of incompatible symmetry have zero net overlap in the ideal geometry.
-- Signs in orbital diagrams denote wavefunction phase, not electric charge.
-- For each matched pair, in-phase combination is bonding and out-of-phase combination antibonding.
+- Internuclear $z$ axis: s–s, suitable s–p_z, and head-on p_z–p_z overlap → σ symmetry (bonding σ and antibonding σ*).
+- Sideways p_x–p_x and p_y–p_y → two degenerate π and two π* orbitals.
+- Incompatible-symmetry orthogonal orbitals: zero net overlap in ideal geometry.
+- Orbital-diagram signs: wavefunction phase, not charge; in-phase → bonding, out-of-phase → antibonding.
 
 ![NCERT bonding and antibonding orbital combinations](images/ncert_orbital_combinations.png)
 
 *Source: NCERT Chemical Bonding, PDF page 29, Figure 4.20.*
 
 **Past-paper extension — dimer of transition metals:**
-- Each metal has five d orbitals. Together they form five bonding MOs: one σ, two π and two δ.
-- They also form five matching antibonding MOs.
-- If only the five bonding MOs are filled, the formal maximum d-only bond order is 5.
+- Five d orbitals per metal → five bonding MOs (one σ, two π, two δ) + five matching antibonding MOs.
+- Only five bonding MOs filled → formal maximum d-only bond order 5.
 
 ## 10. Homonuclear diatomic molecules through neon
 
-- For the usual simple valence-MO treatment, the order from low to high for B₂, C₂ and N₂ is σ2s, σ*2s, π2p, σ2p, π*2p, σ*2p.
-- For O₂ and F₂ the usual order places σ2p below π2p.
-- The change reflects different degrees of same-symmetry 2s–2p mixing.
-- Core 1s bonding and antibonding electrons cancel in bond-order calculations.
+- Simple valence-MO energy order, low → high:
+  - B₂, C₂, N₂: σ2s < σ*2s < π2p < σ2p < π*2p < σ*2p.
+  - O₂, F₂: σ2p below π2p; change reflects different same-symmetry 2s–2p mixing.
+- Core 1s bonding and antibonding electrons cancel in bond-order calculation.
 
 | Species | Bond order | Magnetism in elementary MO model |
 |---|---:|---|
@@ -234,7 +218,7 @@ $$\int |\psi|^2\,d\tau=1$$
   - O₂⁺: bond order 2.5; one unpaired electron.
   - O₂⁻: bond order 1.5; one unpaired electron.
   - O₂²⁻: bond order 1; no unpaired electrons.
-- Within this series bond length generally increases as bond order decreases.
+- Oxygen-ion series: bond order ↓ → bond length generally ↑.
 
 ![NCERT molecular orbital configurations](images/ncert_mo_b2_ne2.png)
 
@@ -246,28 +230,25 @@ $$\int |\psi|^2\,d\tau=1$$
 
 *The π* level is doubly degenerate; NO places one electron in this set. The sketch uses one common qualitative heteronuclear ordering and is not to scale.*
 
-- Different atoms have unequal AO energies; the more electronegative atom generally contributes more to a lower-energy bonding MO, although detailed MO composition depends on the orbital.
-- CO, NO⁺ and N₂ are isoelectronic with 14 total electrons.
-- In the simple MO picture CO and NO⁺ have bond order 3 and are diamagnetic.
-- NO has 15 total electrons, one electron in an antibonding π* orbital, bond order 2.5 and is paramagnetic.
-- Ionisation to NO⁺ removes that electron, increasing the predicted bond order.
-- Actual CO polarity and orbital coefficients require a proper heteronuclear MO picture; electronegativity alone is insufficient to infer every detail.
+- Unequal AO energies: more electronegative atom generally contributes more to lower-energy bonding MO; composition depends on orbital.
+- CO, NO⁺, N₂: isoelectronic, 14 total electrons. Simple MO: CO and NO⁺ bond order 3, diamagnetic.
+- NO: 15 total electrons; one π* electron → bond order 2.5, paramagnetic. NO → NO⁺ removes it → predicted bond order ↑.
+- CO polarity and orbital coefficients need a heteronuclear MO picture; electronegativity alone is insufficient.
 
 Valence-level configurations in the usual qualitative ordering (omit core 1s):
 
 - **CO:** `(σ2s)²(σ*2s)²(π2p)⁴(σ2p)²`; bond order 3; diamagnetic.
-  - The lower-energy bonding MOs have more O character.
-  - The HOMO has strong C character. It donates an electron pair to a metal in metal carbonyls.
+  - Lower-energy bonding MOs: more O character. HOMO: strong C character; donates electron pair to metal in metal carbonyls.
 - NO: `(σ2s)²(σ*2s)²(σ2p)²(π2p)⁴(π*2p)¹`; bond order 2.5, one unpaired electron, paramagnetic.
-- NO⁺: remove the NO electron from π*; bond order rises to 3 and the ion is diamagnetic. NO and NO⁺ therefore differ in both bond strength and magnetic behavior.
-- CO and NO⁺ are isoelectronic (10 valence electrons); their equal electron count supports a first comparison, while unequal nuclear charges make their orbital energies and bond polarity different.
+- NO⁺: remove NO's π* electron → bond order 3, diamagnetic; NO and NO⁺ differ in bond strength and magnetism.
+- CO and NO⁺: 10 valence electrons each; unequal nuclear charges → different orbital energies and bond polarity despite equal electron count.
 
 ## 12. Comparison of valence-bond and molecular-orbital approaches
 
-- VB focuses on localised orbital overlap and provides an intuitive description of directional bonds, hybridisation and resonance.
-- MO theory distributes electrons among orbitals of the entire molecule and directly predicts bond order and unpaired electrons in the simple treatment.
-- The two approaches are complementary quantum descriptions; elementary Lewis/VB pictures alone do not readily account for O₂ paramagnetism, while its MO configuration does.
-- VSEPR predicts approximate geometry from electron domains, not the detailed electronic spectrum.
+- VB Theory: describes bonds through orbital overlap and uses direction, hybridisation and resonance to explain bonding and shape.
+- MO: electrons in molecule-wide orbitals; simple treatment predicts bond order and unpaired electrons.
+- Complementary quantum descriptions: elementary Lewis/VB alone does not readily explain O₂ paramagnetism; MO configuration does.
+- VSEPR: approximate geometry from electron domains, not detailed electronic spectrum.
 
 ### Worked calculations and electron configurations
 
@@ -279,12 +260,12 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
 
 **Dipole example**
 
-- For $r=1.00\ \unicode{x212B}$, full separation of one elementary charge gives $\mu_{\mathrm{ionic}}=4.80\ \mathrm{D}$.
-- If the observed bond dipole is $1.20\ \mathrm{D}$, estimated ionic character is $100(1.20/4.80)=25\%$.
+- $r=1.00\ Å, one full elementary charge: μ_ionic = 4.80 D
+- $\mu_{\rm obs}=1.20\ \mathrm D$ → estimated ionic character $=100(1.20/4.80)=25\%$.
 
 **Valence-MO configurations**
 
-- Omit the cancelling $1s$ core pair in each configuration. The superscript is the total number of electrons in the indicated orbital or degenerate pair.
+- Omit cancelling $1s$ core pair. Superscript = total electrons in indicated orbital or degenerate pair.
 - $\mathrm{B_2}: (\sigma 2s)^2(\sigma^*2s)^2(\pi 2p)^2$; the two $\pi$ electrons occupy different orbitals.
 - $\mathrm{C_2}: (\sigma 2s)^2(\sigma^*2s)^2(\pi 2p)^4$.
 - $\mathrm{N_2}: (\sigma 2s)^2(\sigma^*2s)^2(\pi 2p)^4(\sigma 2p)^2$.
@@ -306,12 +287,3 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
 - **LCAO normalisation:** for individually normalised AOs with overlap $S=\langle\phi_A|\phi_B\rangle$, $N_+=[2(1+S)]^{-1/2}$ and $N_-=[2(1-S)]^{-1/2}$ for $\psi_+=N_+(\phi_A+\phi_B)$ and $\psi_-=N_-(\phi_A-\phi_B)$. If $S=0$, both reduce to $1/\sqrt2$.
 - **Shape check:** $AX_4E$ has five electron domains; one equatorial lone pair in the trigonal-bipyramidal arrangement gives a seesaw molecular shape (e.g. $SF_4$).
 
-## 13. Revision and coverage check
-
-1. Construct a Born–Haber cycle with consistent signs and coefficients; explain why hydration enthalpy alone cannot determine solubility.
-2. Predict shapes of SF₄, BrF₃ and XeF₄, including lone-pair placement.
-3. Explain the equivalent bonds of carbonate using resonance.
-4. Fill the MO diagrams for B₂, N₂, O₂ and O₂⁺; calculate bond order and predict magnetism.
-5. Compare CO, NO and NO⁺ by electron count, bond order and magnetism.
-
-**Sources:** [NCERT chemical bonding](../../raw_data/01_inorganic_chemistry/ncert_11_part1/kech104.pdf), [local extracted reference](../../extracted_reference/01_inorganic_chemistry/01_bonding_and_main_group.md), and the [source-linked outline](../../inorganic_outline/01_chemical_bonding_and_molecular_structure.md).

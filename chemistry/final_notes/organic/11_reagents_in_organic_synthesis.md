@@ -1,79 +1,79 @@
 # 11. Reagents in organic synthesis
 
-Choose a reagent by the change you need it to make. Check the starting molecule, solvent, temperature, water sensitivity and stereochemical result.
+Choose reagent by transformation; check substrate, solvent, temperature, moisture sensitivity and stereochemistry.
 
 ![Organic synthesis reagents grouped by main role](images/11_reagent_map.svg)
 
 ## Reagent map
 
 - **BF₃·OEt₂**
-  - **Representative preparation / form:** BF₃ (a Lewis acid that accepts an electron pair) coordinated to ether; BF₃ is made industrially from borates/fluoride and H₂SO₄
-  - **Main synthetic use:** Activates carbonyls, acetals and epoxides; promotes rearrangements and Prins cyclization
-  - **Exam cue / limitation:** Accepts an O/N lone pair; water deactivates it.
+  - **Form / preparation:** BF₃ Lewis acid coordinated to ether; industrial BF₃ from borates/fluoride and H₂SO₄
+  - **Use:** Activates carbonyls, acetals and epoxides; promotes rearrangements and Prins cyclization
+  - **Cue / limit:** Accepts O/N lone pair; water deactivates.
 - **NBS**
-  - **Representative preparation / form:** `succinimide + Br₂ + NaOH → NBS + NaBr + H₂O`
-  - **Main synthetic use:** Allylic/benzylic radical bromination; aqueous NBS can form bromohydrins
-  - **Exam cue / limitation:** Low steady [Br₂] favors substitution at allylic C–H over alkene addition.
+  - **Form / preparation:** `succinimide + Br₂ + NaOH → NBS + NaBr + H₂O`
+  - **Use:** Allylic/benzylic radical bromination; aqueous NBS can form bromohydrins
+  - **Cue / limit:** Low steady [Br₂] favours allylic C–H substitution over alkene addition.
 - **CH₂N₂** (diazomethane)
-  - **Representative preparation / form:** Prepared as a dilute ethereal solution; a representative precursor is **Diazald** (`N`-methyl-`N`-nitroso-`p`-toluenesulfonamide) treated with base
-  - **Main synthetic use:** Methylates carboxylic acids to methyl esters; homologation through diazoketone/Wolff rearrangement
-  - **Exam cue / limitation:** Diazomethane is highly toxic and explosive; generation/use require specialist controls. N₂ loss drives reactions.
+  - **Form / preparation:** Dilute ethereal solution; precursor: **Diazald** (`N`-methyl-`N`-nitroso-`p`-toluenesulfonamide) + base
+  - **Use:** Carboxylic acids → methyl esters; homologation via diazoketone/Wolff rearrangement
+  - **Cue / limit:** Highly toxic/explosive; specialist controls required. N₂ loss drives reactions.
 - **Pb(OAc)₄** (LTA)
-  - **Representative preparation / form:** Pb(IV) acetate; prepared from Pb₃O₄ in acetic acid/acetic anhydride
-  - **Main synthetic use:** Cleaves vicinal diols to carbonyl compounds; oxidative decarboxylation; α-acetoxylation
-  - **Exam cue / limitation:** Compare with periodic acid; cyclic Pb(IV) diester formation controls diol cleavage.
+  - **Form / preparation:** Pb(IV) acetate: Pb₃O₄ + acetic acid/acetic anhydride
+  - **Use:** Vicinal diol cleavage → carbonyls; oxidative decarboxylation; α-acetoxylation
+  - **Cue / limit:** Compare periodic acid; cyclic Pb(IV) diester formation controls cleavage.
 - **OsO₄**
-  - **Representative preparation / form:** Oxidation of Os metal by O₂; volatile (easily evaporated) Os(VIII) oxide
-  - **Main synthetic use:** Syn dihydroxylation of alkenes
-  - **Exam cue / limitation:** Forms a cyclic osmate ester; a reducing work-up releases a cis-1,2-diol. Highly toxic.
+  - **Form / preparation:** Os metal + O₂ → volatile Os(VIII) oxide
+  - **Use:** Syn dihydroxylation of alkenes
+  - **Cue / limit:** Cyclic osmate ester → reducing work-up → cis-1,2-diol. Highly toxic.
 - **Prevost / Woodward**
-  - **Representative preparation / form:** I₂ + AgOAc, dry vs wet conditions
-  - **Main synthetic use:** Anti vs syn hydroxylation of alkenes, respectively
-  - **Exam cue / limitation:** **Dry Prevost → anti diol; wet Woodward → syn diol** after hydrolysis.
+  - **Form / preparation:** I₂ + AgOAc, dry vs wet conditions
+  - **Use:** Anti vs syn hydroxylation of alkenes, respectively
+  - **Cue / limit:** **Dry Prevost → anti diol; wet Woodward → syn diol** after hydrolysis.
 - **LiAlH₄ (LAH)**
-  - **Representative preparation / form:** LiH + AlCl₃ under dry conditions; handled in ether/THF
-  - **Main synthetic use:** Strong hydride reduction: aldehydes/ketones → alcohols; acids/esters/acyl derivatives → alcohols; nitriles/amides → amines
-  - **Exam cue / limitation:** Reacts violently with water; add only a controlled aqueous work-up after reaction.
+  - **Form / preparation:** LiH + AlCl₃, dry; ether/THF
+  - **Use:** Strong hydride reduction: aldehydes/ketones → alcohols; acids/esters/acyl derivatives → alcohols; nitriles/amides → amines
+  - **Cue / limit:** Violent reaction with water; controlled aqueous work-up after reaction.
 - **NaBH₄**
-  - **Representative preparation / form:** Commercial borohydride; compatible with alcohol/water in many reductions
-  - **Main synthetic use:** Aldehydes and ketones → alcohols
-  - **Exam cue / limitation:** Milder than LAH; normally leaves esters, acids and amides unchanged under routine conditions.
+  - **Form / preparation:** Commercial borohydride; often compatible with alcohol/water
+  - **Use:** Aldehydes and ketones → alcohols
+  - **Cue / limit:** Milder than LAH; esters, acids, amides usually unchanged under routine conditions.
 - **RMgX** (Grignard)
-  - **Representative preparation / form:** `R–X + Mg → RMgX` in rigorously dry ether/THF
-  - **Main synthetic use:** C–C bond formation by carbonyl addition; CO₂ gives carboxylic acid after work-up
-  - **Exam cue / limitation:** Strong base/nucleophile: water, alcohol, acid, amine N–H or terminal alkyne quenches it.
+  - **Form / preparation:** `R–X + Mg → RMgX` in rigorously dry ether/THF
+  - **Use:** Carbonyl addition → C–C bond; CO₂, work-up → carboxylic acid
+  - **Cue / limit:** Strong base/nucleophile; quenched by water, alcohol, acid, amine N–H or terminal alkyne.
 - **RZnX / R₂Zn**
-  - **Representative preparation / form:** RX + activated Zn; may also form by transferring R from one metal to zinc (**transmetallation**)
-  - **Main synthetic use:** C–C coupling/addition; `CH₂I₂/Zn(Cu)` forms a zinc carbenoid for stereospecific cyclopropanation (Simmons–Smith)
-  - **Exam cue / limitation:** Less basic/reactive than RLi/RMgX, so it often reacts with fewer other groups. A cis alkene gives a cis-disubstituted cyclopropane.
+  - **Form / preparation:** RX + activated Zn; or transfer R from another metal to Zn (**transmetallation**)
+  - **Use:** C–C coupling/addition; `CH₂I₂/Zn(Cu)` forms a zinc carbenoid for stereospecific cyclopropanation (Simmons–Smith)
+  - **Cue / limit:** Less basic/reactive than RLi/RMgX; often fewer side reactions. Cis alkene → cis-disubstituted cyclopropane.
 - **RLi** (organolithium)
-  - **Representative preparation / form:** `R–X + 2Li → RLi + LiX` in dry hydrocarbon/ether; or directed metalation
-  - **Main synthetic use:** Strong base and nucleophile; metal–halogen exchange; carbonyl addition; deprotonation
-  - **Exam cue / limitation:** Very moisture/air sensitive; more basic and reactive than Grignard reagents.
+  - **Form / preparation:** `R–X + 2Li → RLi + LiX` in dry hydrocarbon/ether; or directed metalation
+  - **Use:** Strong base and nucleophile; metal–halogen exchange; carbonyl addition; deprotonation
+  - **Cue / limit:** Very moisture/air sensitive; more basic/reactive than Grignard.
 - **Wilkinson catalyst** `RhCl(PPh₃)₃`
-  - **Representative preparation / form:** RhCl₃ + PPh₃, followed by reduction and ligand assembly
-  - **Main synthetic use:** Homogeneous hydrogenation of alkenes with H₂ (reactants and catalyst are in one phase)
-  - **Exam cue / limitation:** H adds to the same face of the alkene. Loss of a phosphine opens the Rh site where the reaction occurs.
+  - **Form / preparation:** RhCl₃ + PPh₃, followed by reduction and ligand assembly
+  - **Use:** Homogeneous alkene hydrogenation with H₂ (same phase as catalyst)
+  - **Cue / limit:** Syn H addition; phosphine loss opens reactive Rh site.
 - **1,3-Dithiane**
-  - **Representative preparation / form:** Carbonyl + 1,3-propanedithiol under acid → thioacetal
-  - **Main synthetic use:** Corey–Seebach **umpolung** (polarity reversal): make the carbonyl carbon act like an acyl anion, add an alkyl group, then remove sulfur to restore C=O
-  - **Exam cue / limitation:** Protects the carbonyl while its carbon becomes a nucleophile after losing H⁺.
+  - **Form / preparation:** Carbonyl + 1,3-propanedithiol under acid → thioacetal
+  - **Use:** Corey–Seebach **umpolung**: carbonyl C → acyl-anion equivalent → alkylation → sulfur removal → C=O
+  - **Cue / limit:** Protects the carbonyl while its carbon becomes a nucleophile after losing H⁺.
 - **Grubbs catalyst**
-  - **Representative preparation / form:** Ru alkylidene complex; used in small catalytic amounts
-  - **Main synthetic use:** Exchanges alkene fragments (metathesis): ring-closing (RCM), cross-metathesis and ring-opening metathesis polymerization (ROMP)
-  - **Exam cue / limitation:** Breaks and forms C=C bonds through a four-membered metallacyclobutane ring. Removing ethylene can drive RCM.
+  - **Form / preparation:** Ru alkylidene complex; used in small catalytic amounts
+  - **Use:** Alkene metathesis: ring-closing (RCM), cross-metathesis, ring-opening metathesis polymerization (ROMP)
+  - **Cue / limit:** C=C exchange via four-membered metallacyclobutane; ethylene removal may drive RCM.
 - **DCC** `Cy–N=C=N–Cy`
-  - **Representative preparation / form:** Dicyclohexylcarbodiimide
-  - **Main synthetic use:** Joins carboxylic acids to amines/alcohols to make amides/esters; DCC/DMSO can oxidize alcohols
-  - **Exam cue / limitation:** Acid forms an O-acylisourea intermediate; dicyclohexylurea (DCU) is the by-product.
+  - **Form / preparation:** Dicyclohexylcarbodiimide
+  - **Use:** Acids + amines/alcohols → amides/esters; DCC/DMSO can oxidize alcohols
+  - **Cue / limit:** Acid → O-acylisourea intermediate; dicyclohexylurea (DCU) by-product.
 - **LDA** `LiN(i-Pr)₂`
-  - **Representative preparation / form:** Diisopropylamine + n-BuLi, dry THF, low temperature
-  - **Main synthetic use:** Strong, bulky base that does not usually add to the substrate; forms the kinetic enolate (the one that forms faster)
-  - **Exam cue / limitation:** Make the enolate at low temperature, then add the electrophile to reduce self-aldol reaction.
+  - **Form / preparation:** Diisopropylamine + n-BuLi, dry THF, low temperature
+  - **Use:** Strong bulky, usually non-nucleophilic base → kinetic (faster-forming) enolate
+  - **Cue / limit:** Low-temperature enolate formation, then electrophile addition → less self-aldol.
 - **DDQ**
-  - **Representative preparation / form:** Electron-poor chlorocyanobenzoquinone
-  - **Main synthetic use:** Dehydrogenation/aromatization; oxidative removal of PMB protecting groups
-  - **Exam cue / limitation:** Hydride/electron acceptor; reduced DDQH₂ often precipitates.
+  - **Form / preparation:** Electron-poor chlorocyanobenzoquinone
+  - **Use:** Dehydrogenation/aromatization; oxidative removal of PMB protecting groups
+  - **Cue / limit:** Hydride/electron acceptor; DDQH₂ often precipitates.
 
 ## Selectivity comparisons that solve common questions
 
@@ -85,9 +85,9 @@ Choose a reagent by the change you need it to make. Check the starting molecule,
 | Ester / carboxylic acid | Usually unchanged | Primary alcohol (after work-up) |
 | Amide / nitrile | Usually unchanged | Amine (after work-up) |
 
-- **Example:** need to reduce ethyl benzoate to benzyl alcohol while retaining another ketone?
-  - Ordinary LAH reduces both ester and ketone.
-  - NaBH₄ selectively reduces the ketone; protect or sequence reactions if benzyl alcohol is required.
+- **Example:** ethyl benzoate → benzyl alcohol with another ketone present?
+  - LAH reduces ester and ketone.
+  - NaBH₄ selectively reduces ketone; protection/sequence required to obtain benzyl alcohol.
 
 ### Alkene to vicinal diol
 
@@ -98,7 +98,7 @@ Choose a reagent by the change you need it to make. Check the starting molecule,
 | `I₂/AgOAc`, wet conditions (Woodward) | **Syn** diol |
 
 - Cyclohexene: syn product = cis-1,2-cyclohexanediol; anti product = trans-1,2-cyclohexanediol.
-- Check dry / wet conditions; do not infer syn / anti from reagent name alone.
+- Check dry/wet conditions for syn/anti outcome.
 
 ![Syn and anti dihydroxylation outcomes on a cyclohexene ring](images/11_syn_anti_diol.svg)
 
@@ -106,41 +106,41 @@ Choose a reagent by the change you need it to make. Check the starting molecule,
 
 ### Carbonyl C–C bond formation
 
-- `RMgX` or `RLi` adds `R⁻` equivalent to a carbonyl: `R'₂C=O → R'₂C(OH)R` after aqueous work-up.
-- Formaldehyde gives a primary alcohol; an aldehyde gives a secondary alcohol; a ketone gives a tertiary alcohol.
+- `RMgX`/`RLi`: `R⁻` equivalent adds to carbonyl; `R'₂C=O → R'₂C(OH)R` after aqueous work-up.
+- Formaldehyde → 1° alcohol; aldehyde → 2°; ketone → 3°.
 - `R₂Zn`: milder; useful as less basic carbon nucleophile.
-- 1,3-Dithiane reverses normal carbonyl polarity: carbonyl carbon is protected, deprotonated dithiane carbon adds to an electrophile, then deprotection restores C=O.
-- **Simmons–Smith:** zinc carbenoid `ICH₂ZnI` transfers `CH₂` concertedly to one alkene face; substituent relationships retained.
+- 1,3-Dithiane umpolung: protect carbonyl → deprotonate → C attacks electrophile → deprotect to restore C=O.
+- **Simmons–Smith:** zinc carbenoid `ICH₂ZnI`: concerted `CH₂` transfer to one alkene face; substituent relationships retained.
   - cis-2-butene → **meso cis**-1,2-dimethylcyclopropane.
   - trans-2-butene → a **racemic trans** pair.
   - See the organozinc row in the `Reagent map`.
 
-- The figure uses cyclohexene for the cis/trans ring-face result.
-- Apply the same rule to cyclopentene: syn → cis-1,2-cyclopentanediol; anti → trans-1,2-cyclopentanediol.
+- Figure: cyclohexene cis/trans ring faces.
+- Cyclopentene: syn → cis-1,2-cyclopentanediol; anti → trans-1,2-cyclopentanediol.
 
 ![Syn versus anti dihydroxylation on cyclopentene](images/11_cyclopentene_syn_anti.svg)
 
 ## Representative mechanisms
 
 - **NBS allylic bromination:**
-  - `Br·` removes an allylic H → resonance-stabilized allyl radical.
+  - `Br·` removes allylic H → resonance-stabilized allyl radical.
   - The radical takes Br from a low concentration of `Br₂`.
   - NBS + HBr makes more `Br₂`.
-  - Resonance can give products with Br at different allylic positions.
+  - Resonance → possible Br substitution at different allylic sites.
 - **Diazomethane esterification:** `RCO₂H + CH₂N₂ → RCO₂⁻ + CH₃N₂⁺ → RCO₂CH₃ + N₂`.
   1. Acid protonates diazomethane.
-  2. Carboxylate displaces nitrogen from methyl diazonium.
+  2. Carboxylate displaces N₂ from methyl diazonium.
 - **DCC coupling:**
   1. `RCO₂H + DCC → O-acylisourea`.
   2. `R'NH₂` attacks its acyl carbonyl → `RCONHR' + DCU`.
-  - Activated chiral amino acids can racemize; additives such as HOBt reduce this in peptide coupling.
+  - Activated chiral amino acids may racemize; HOBt additives reduce racemization in peptide coupling.
 - **LDA enolate:**
-  - Low temperature: LDA quickly and irreversibly removes the less crowded α-H → kinetic enolate.
-  - Reaction with `R–X` adds an alkyl group at α.
-  - Warmer reversible conditions favor the more substituted thermodynamic enolate, which is more stable.
-- **Wilkinson hydrogenation:** alkene binds Rh → H₂ oxidative addition → sequential H transfer to bound alkene → alkane leaves and catalyst is regenerated.
-- **Grubbs metathesis:** alkene + Ru=CHR interconvert through a four-membered metallacyclobutane; cycloreversion exchanges alkene fragments.
-  - In RCM, dilute conditions and removal of ethylene often favor ring closure.
+  - Low T: LDA rapidly/irreversibly removes less crowded α-H → kinetic enolate.
+  - `R–X` → α-alkylation.
+  - Warmer, reversible conditions favour more substituted, more stable thermodynamic enolate.
+- **Wilkinson hydrogenation:** alkene binds Rh → H₂ oxidative addition → sequential H transfer → alkane release/catalyst regeneration.
+- **Grubbs metathesis:** alkene + Ru=CHR → four-membered metallacyclobutane → cycloreversion exchanges alkene fragments.
+  - RCM: dilution and ethylene removal often favour ring closure.
 
 ## Short exam checks
 

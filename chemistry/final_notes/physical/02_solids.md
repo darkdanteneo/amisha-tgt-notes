@@ -20,44 +20,44 @@
 
 ### 1.2 Anisotropy vs Isotropy
 
-- **Anisotropy:** a measured property depends on direction in the crystal (e.g. refractive index, electrical/thermal conductivity); follows directional lattice order.
-- **Isotropy:** same property in all directions.
+- **Anisotropy:** property depends on crystal direction; from directional lattice order. Examples: refractive index, electrical/thermal conductivity.
+- **Isotropy:** property identical in all directions.
   - Amorphous solids: generally isotropic.
   - Cubic single crystal: may be isotropic for some second-rank properties.
-- Polycrystalline aggregate: often isotropic when grain directions are random.
+- Polycrystalline aggregate: often isotropic for random grain directions.
 
 ### 1.3 Polymorphism and Isomorphism
 
-- **Polymorphism:** same chemical composition, different crystal structures (e.g. CaCO\(_3\): calcite/aragonite; carbon: diamond/graphite); properties differ.
-- **Isomorphism:** different substances adopt the same structure and can sometimes form mixed crystals (e.g. alum family); similar ionic size/charge encourages substitution.
+- **Polymorphism:** same composition, different crystal structures and properties. Examples: CaCO\(_3\) calcite/aragonite; carbon diamond/graphite.
+- **Isomorphism:** different substances, same structure; sometimes mixed crystals (e.g. alum family). Similar ion size/charge favours substitution.
 - Allotropy: polymorphism of an element.
 
 ## 2. Symmetry Elements in Crystals
 
 ### 2.1 Fundamental Symmetry Elements and Operations
 
-- **Rotation axis \(n\):** \(360^\circ/n\) rotation leaves crystal unchanged; allowed \(n=1,2,3,4,6\).
-- **Mirror plane \(m\):** reflection across plane leaves pattern unchanged.
+- **Rotation axis \(n\):** \(360^\circ/n\) rotation → unchanged crystal; allowed \(n=1,2,3,4,6\).
+- **Mirror plane \(m\):** reflection across plane → unchanged pattern.
 - **Centre of inversion \(i\):** \((x,y,z)\mapsto(-x,-y,-z)\).
 - **Rotation–inversion axis \(\bar n\):** rotation followed by inversion.
-- Distinguish an element (axis/plane/centre) from the operation performed about/across it. A general crystal has identity operation as well.
+- Element = axis/plane/centre; operation = action on it. Every crystal also has identity operation.
 
 ### 2.2 Total 23 Symmetry Elements in a Cube (Holohedral Cubic Class \(O_h\) / \(m\bar{3}m\))
 
-- Cubic holohedral point class: **23 non-identity geometrical symmetry elements**.
+- Cubic holohedral point class: **23 non-identity geometrical symmetry elements**:
   - 3 fourfold axes; 4 threefold body-diagonal axes; 6 twofold axes.
   - 9 mirror planes; 1 inversion centre.
-- Count: \(3+4+6+9+1=23\). Group: 48 symmetry operations including identity; operations ≠ geometrical elements.
+- \(3+4+6+9+1=23\) elements; 48 operations including identity. Operations ≠ elements.
 
 ## 3. Space Lattices, Unit Cells, Crystal Systems, and Bravais Lattices
 
 ### 3.1 Space Lattice, Basis, and Unit Cell Parameters
 
-- **Lattice:** periodic array of equivalent points. **Crystal structure = lattice + motif/basis** (atom, ion, or group attached to every point).
+- **Lattice:** periodic equivalent points. **Crystal structure = lattice + motif/basis** (atom, ion or group at each point).
 - Unit cell edge lengths \(a,b,c\); interaxial angles \(\alpha=\angle(b,c),\ \beta=\angle(a,c),\ \gamma=\angle(a,b)\).
 - Lattice point contribution: corner \(1/8\), face \(1/2\), edge \(1/4\), interior \(1\).
 - Cubic conventional cell: simple cubic (SC) \(Z=1\); body-centred cubic (BCC) \(Z=2\); face-centred cubic (FCC) \(Z=4\).
-- Cubic packing efficiencies \(=\) occupied sphere volume / cell volume: SC 0.52, BCC 0.68, FCC 0.74 (FCC/CCP and HCP are close-packed).
+- Packing efficiency \(=V_{\rm spheres}/V_{\rm cell}\): SC 0.52, BCC 0.68, FCC 0.74 (FCC/CCP and HCP are close-packed).
 
 ### 3.2 The 7 Crystal Systems and 14 Bravais Lattices
 
@@ -72,48 +72,48 @@
 | Cubic | \(a=b=c;\) all angles \(90^\circ\) | P, I, F |
 
 - P = primitive; C = base-centred; I = body-centred; F = face-centred; R = rhombohedral. Count: \(1+2+4+2+1+1+3=14\).
-- HCP describes a common structure, not an additional Bravais lattice (its lattice is primitive hexagonal with a two-atom basis).
+- HCP: primitive hexagonal lattice + two-atom basis; not an extra Bravais lattice.
 
 ### 3.3 Identification of Lattice Planes and Cubic Packing Fractions
 
-- A lattice plane is a regularly repeated set of equivalent points/atoms. In cubic cells, sphere-contact geometry:
-  - SC: atoms touch along edge, \(4r=a\).
+- Lattice plane: repeated equivalent points/atoms. Cubic sphere-contact geometry:
+  - SC: atoms touch along edge, \(2r=a\).
   - BCC: touch along body diagonal, \(4r=\sqrt3a\).
   - FCC: touch along face diagonal, \(4r=\sqrt2a\).
-- Derive packing fraction as \(Z(4\pi r^3/3)/a^3\): SC \(=\pi/6=0.524\); BCC \(=\sqrt3\pi/8=0.680\); FCC \(=\pi/(3\sqrt2)=0.740\).
+- Packing fraction \(=Z(4\pi r^3/3)/a^3\): SC \(=\pi/6=0.524\); BCC \(=\sqrt3\pi/8=0.680\); FCC \(=\pi/(3\sqrt2)=0.740\).
 
 ## 4. Laws of Crystallography
 
 ### 4.1 Law of Constancy of Interfacial Angles (Steno's Law, 1669)
 
-- Matching faces of the same crystal substance meet at the same angles under the same conditions. These angles do not depend on crystal size or shape.
-- Use a contact goniometer to compare angles; external face size may vary, internal lattice symmetry fixes the angle.
+- Same substance and conditions: corresponding faces meet at fixed angles, independent of crystal size/shape.
+- Contact goniometer: compare angles. Face size varies; lattice symmetry fixes angle.
 
 ### 4.2 Law of Rational Indices (Haüy's Law, 1784) & Weiss Indices
 
-- Intercepts of crystal faces on crystallographic axes are simple rational multiples of unit translations \(a,b,c\).
-- Weiss intercept form \((pa,qb,rc)\); Miller indices are reciprocals of \(p,q,r\), reduced to the smallest integer ratio.
-- Parallel axis \(=\infty\) intercept \(\to0\) index; a negative intercept is shown with a bar (e.g. \(\bar1\)).
+- Face intercepts: simple rational multiples of unit translations \(a,b,c\).
+- Weiss intercepts \((pa,qb,rc)\); Miller indices: reciprocals of \(p,q,r\), reduced to smallest integer ratio.
+- Parallel axis: intercept \(\infty\to\) index 0; negative intercept: bar (e.g. \(\bar1\)).
 
 ### 4.3 Law of Symmetry
 
-- Crystals of the same substance possess the same combination of symmetry elements, even when individual faces are unequal in size/development.
-- Symmetry constrains equivalent faces, directions, and diffraction reflections.
+- Same substance: same symmetry elements, even with unequal face size/development.
+- Symmetry constrains equivalent faces, directions and diffraction reflections.
 
 ## 5. Miller Indices and Interplanar Spacing (\(d_{hkl}\))
 
 ### 5.1 Step-by-Step Determination of Miller Indices \((hkl)\)
 
-1. Express axis intercepts in units of \(a,b,c\).
+1. Axis intercepts in units of \(a,b,c\).
 2. Take reciprocals.
-3. Clear fractions; reduce to smallest integer triplet.
-4. Put \((hkl)\) in parentheses; use a bar for negative integer. A zero index means plane is parallel to that axis.
+3. Clear fractions → smallest integer triplet.
+4. Write \((hkl)\); bar for negative index; zero index → parallel to that axis.
 - **Example:** intercepts \(a,2b,\infty c\to(1,2,\infty)\to(1,\frac12,0)\to(210)\).
 - Intercepts \(-a,b,c\to(-1,1,1)\to(\bar111)\).
 - **Notation:**
   - \((hkl)\): one plane/family of parallel planes; \(\{hkl\}\): symmetry-equivalent plane family.
   - \([uvw]\): direction; \(\langle uvw\rangle\): equivalent directions.
-  - In cubic crystals \([hkl]\) is normal to \((hkl)\); generally this is not true.
+  - Cubic: \([hkl]\perp(hkl)\); not generally true otherwise.
 
 ![Intercept method, Miller indices, and Bragg geometry](images/02_crystal_planes.svg)
 
@@ -132,16 +132,16 @@
 
 ### 5.3 Plane Families and \(d\)-Spacing Ratios in SC, BCC, and FCC
 
-- Geometric \(d_{hkl}\) formula is same for all cubic lattices; **reflection intensity/allowedness** differs due to lattice-centering structure factor.
+- Geometric \(d_{hkl}\): same for cubic lattices; **reflection intensity/allowedness** differs by lattice-centering structure factor.
 - Relative \(d\) for (100):(110):(111):(200) is \(1:1/\sqrt2:1/\sqrt3:1/2\) in any cubic cell; for BCC the (100) reflection is systematically absent; for FCC (100),(110) absent.
 
 ## 6. X-Ray Diffraction by Crystals and Bragg's Law
 
 ### 6.1 X-Rays as Probes of Crystal Lattices and Bragg's Law Derivation
 
-- X-ray wavelength (\(\sim0.1\) nm) is comparable with interatomic spacing. Scattered waves from repeated planes interfere.
-- Rays reflected from adjacent planes at glancing angle \(\theta\) have extra path \(AB+BC=d\sin\theta+d\sin\theta=2d\sin\theta\).
-- Constructive interference requires path difference \(n\lambda\):
+- X-ray wavelength \(\sim0.1\) nm ≈ interatomic spacing; waves scattered by repeated planes interfere.
+- Adjacent planes, glancing angle \(\theta\): path difference \(AB+BC=2d\sin\theta\).
+- Constructive interference: path difference \(n\lambda\):
   \[
   n\lambda=2d\sin\theta,\qquad
   d=\frac{n\lambda}{2\sin\theta},\qquad
@@ -151,7 +151,7 @@
 - **Worked Bragg calculation:** Cu K\(\alpha\), \(\lambda=0.1540\ {\rm nm}\), first-order peak at \(2\theta=40.0^\circ\).
   - Use \(\theta=20.0^\circ\): \(d=0.1540/[2\sin20^\circ]=0.225\ {\rm nm}\).
   - If this is cubic (111), \(a=d\sqrt3=0.390\ {\rm nm}\).
-- Always convert instrument \(2\theta\) to \(\theta\), identify order \(n\), and check \(n\lambda\le2d\).
+- Instrument \(2\theta\to\theta\); identify order \(n\); check \(n\lambda\le2d\).
 
 ### 6.2 Experimental Methods: Laue Method vs Bragg / Debye–Scherrer Powder Method
 
@@ -161,7 +161,7 @@
 | Rotating-crystal / Bragg spectrometer | single crystal with monochromatic X-rays; vary angle | reflections at Bragg conditions; lattice spacing |
 | Debye–Scherrer powder | finely powdered/randomly oriented sample, monochromatic beam | cones recorded as rings; phase identification and lattice constants |
 
-- A powder supplies many crystallite orientations, so some grains meet each Bragg condition without rotating the whole sample.
+- Powder: many crystallite orientations; some grains satisfy each Bragg condition without rotating whole sample.
 
 ### 6.3 Structure Factor and Systematic Absences (Selection Rules) for SC, BCC, FCC
 
@@ -169,7 +169,7 @@
 - SC: no centering cancellation; all \(hkl\) geometrically allowed.
 - BCC lattice points \((0,0,0),(1/2,1/2,1/2)\): \(F=f[1+(-1)^{h+k+l}]\); allowed only when \(h+k+l\) is even.
 - FCC lattice points at corners and face centres: allowed when \(h,k,l\) are all even or all odd; mixed parity reflections cancel.
-- These are lattice-centering rules; a multi-atom basis can add further extinctions/intensity changes. A missing peak is not proof that the plane spacing does not exist.
+- Lattice-centering rules only; multi-atom basis can add extinctions/intensity changes. Missing peak does not imply absent plane spacing.
 
 ### 6.4 Worked Bragg Angle Numericals
 
@@ -183,25 +183,25 @@
   - BCC permits (110), since \(h+k+l=2\) is even.
   - FCC extinguishes (110), since its indices have mixed parity.
   - The spacing exists geometrically in both, but an FCC (110) peak is systematically absent.
-- If a calculated \(\sin\theta>1\), that order/plane cannot diffract at the chosen wavelength.
+- \(\sin\theta>1\): order/plane cannot diffract at chosen wavelength.
 
 ## 7. Qualitative Structures of \(\text{NaCl}\), \(\text{KCl}\), and \(\text{CsCl}\)
 
 ### 7.1 Ionic Crystal Packing and Radius-Ratio Rules
 
-- Radius ratio \(r_+/r_-\) estimates the largest anion coordination possible for rigid spheres; it is a guide, not a law (polarization/covalency and packing matter).
+- Radius ratio \(r_+/r_-\): estimate of largest anion coordination for rigid spheres; guide, not law (polarization, covalency and packing matter).
 - Approximate thresholds: tetrahedral CN 4 \(0.225\)–\(0.414\); octahedral CN 6 \(0.414\)–\(0.732\); cubic CN 8 \(>0.732\).
 
 ### 7.2 Rock-Salt Structure (\(\text{NaCl}\) and \(\text{KCl}\))
 
 - Cl\(^{-}\) forms an FCC array; Na\(^{+}\) occupies all octahedral holes (edge centres + body centre), or exchange ion roles.
-- Each ion has 6 nearest neighbours of opposite charge (octahedral coordination); 4 NaCl formula units per conventional FCC cell.
+- Each ion: 6 opposite-charge nearest neighbours (octahedral); conventional FCC cell: 4 NaCl formula units.
 - KCl has the same rock-salt arrangement under ordinary conditions. Contact along cube edge: \(a=2(r_++r_-)\).
 
 ### 7.3 Cesium Chloride Structure (\(\text{CsCl}\))
 
-- One ion at cube corners, other at body centre; 8:8 coordination. One formula unit per conventional cubic cell.
-- CsCl is **not** a one-species BCC Bravais lattice: it is a primitive cubic lattice plus two-ion basis; the two positions carry different species.
+- Opposite ions at cube corners/body centre; 8:8 coordination; 1 formula unit per conventional cubic cell.
+- CsCl: primitive cubic lattice + two-ion basis; corner and body-centre species differ, so **not** a one-species BCC Bravais lattice.
 - Nearest-neighbour contact along body diagonal: \(\sqrt3\,a/2=r_++r_-\).
 
 ![NaCl, KCl, and CsCl coordination and unit-cell basis](images/02_ionic_structures.svg)
@@ -217,31 +217,31 @@
 
 ### 8.1 Thermodynamic Origin of Point Defects
 
-- Defects cost formation energy but increase configurational entropy; at \(T>0\) equilibrium crystals contain a finite defect population.
+- Defects: formation-energy cost, configurational-entropy gain; finite equilibrium population at \(T>0\).
 - Defects affect density, diffusion, colour, ionic/electronic conductivity, and mechanical properties.
 
 ### 8.2 Stoichiometric Point Defects (Intrinsic Defects)
 
-- **Stoichiometric** means that the solid keeps the same ratio of ions as its ideal formula.
-- **Intrinsic** means the defect forms within the pure crystal, without a foreign impurity.
+- **Stoichiometric:** ion ratio retained from ideal formula.
+- **Intrinsic:** defect within pure crystal, without foreign impurity.
 
 - **Schottky:** paired cation and anion vacancies in an ionic lattice; stoichiometry/charge preserved, density decreases (e.g. NaCl, KCl).
 - **Frenkel defect:**
-  - An ion leaves its normal lattice site and moves to an interstitial site.
-  - This creates a vacancy–interstitial pair.
-  - Ion ratio and bulk density stay nearly the same.
-  - It often involves small cations, e.g. AgCl.
-- In a Frenkel pair, one species' site count changes but composition does not. At a fixed temperature, defect population rises with \(T\).
+  - Ion: normal lattice site → interstitial site.
+  - Vacancy–interstitial pair forms.
+  - Ion ratio and bulk density nearly unchanged.
+  - Often small cations; e.g. AgCl.
+- Frenkel pair: occupied sites change, composition unchanged. Equilibrium defect population rises with \(T\).
 
 ### 8.3 Non-Stoichiometric Defects
 
 - **Metal excess:** anion vacancy with trapped electron (F-centre; often colour) or extra cation in interstitial site plus electron compensation.
 - **Metal deficiency:** cation vacancies balanced by some neighbouring cations in higher oxidation states (e.g. FeO has Fe\(^{2+}\)/Fe\(^{3+}\) with cation vacancies).
-- Charge neutrality still holds overall; formula ratios depart from simple integer stoichiometry.
+- Overall charge neutrality retained; formula ratios depart from simple integer stoichiometry.
 
 ### 8.4 Impurity and Doping Defects
 
-- Substitutional impurity replaces a host ion; interstitial impurity occupies a void. Aliovalent dopant requires compensating vacancies/electrons/holes.
+- Substitutional impurity: host-ion replacement; interstitial impurity: void occupation. Aliovalent dopant requires compensating vacancies/electrons/holes.
 - Example: Sr\(^{2+}\) replacing Na\(^{+}\) in NaCl requires charge compensation (e.g. cation vacancies); Y\(^{3+}\) in ZrO\(_2\) creates oxygen vacancies, enhancing oxide-ion conductivity.
 
 ### Syllabus check

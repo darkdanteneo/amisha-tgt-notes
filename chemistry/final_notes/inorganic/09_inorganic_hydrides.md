@@ -1,6 +1,6 @@
 # 09. Inorganic hydrides
 
-**Final exam notes:** concise tables cover hydride classes, transition-metal hydrides, and borane/carborane preparation, bonding and electron counts.
+**Focus:** hydride classes, metal hydrides, borane/carborane preparation, bonding and electron counts.
 
 ## Hydride classification, reactions and applications
 
@@ -11,16 +11,9 @@
 | Metallic/interstitial | PdHx, TiHx, LaNi5Hx | H occupies metal-lattice sites; often nonstoichiometric; H atoms diffuse through metal | Hydrogen storage, permeation and isotope separation research |
 | Complex hydride | LiAlH4, NaBH4 | Discrete anion (e.g. `[AlH4]−`, `[BH4]−`) with hydridic H | Hydride transfer/reduction; water/acid reacts vigorously for LiAlH4 |
 
-- **Saline hydride hydrolysis:** `H− + H2O → H2 + OH−`.
-  - This is a redox acid–base process; hydrogen in H− changes oxidation state −1 to 0.
-- **Covalent hydrides:**
-  - Electron-precise: CH4.
-  - Electron-rich: NH3, H2O.
-  - Electron-deficient: B2H6.
-  - The formula alone does not tell the full bonding model.
-- **Interstitial hydrides:**
-  - Composition depends on pressure, temperature and metal structure.
-  - A formula such as `PdH0.6` describes an approximate phase, not a simple integer-valence salt.
+- **Saline hydride hydrolysis:** `H− + H2O → H2 + OH−`; acid–base and redox, H⁻ oxidation state −1 → 0.
+- **Covalent hydrides:** electron-precise CH₄; electron-rich NH₃/H₂O; electron-deficient B₂H₆. Formula alone does not determine full bonding model.
+- **Interstitial hydrides:** composition depends on pressure, temperature, metal structure; `PdH0.6` describes an approximate phase, not an integer-valence salt.
 
 ## Borane nomenclature and bonding
 
@@ -43,17 +36,12 @@
   - [Carborane preparation module 22, PDF pp. 4–6](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/22_M-22._Carboranes_and_general_routes_for_their_preparation.pdf>).
 - Exact preparations depend on controlled conditions; use the source for a named procedure.
 
-- In names such as diborane(6) and decaborane(14), the prefix gives the number of B atoms.
-- The number in parentheses gives the total number of H atoms.
-- The parentheses count **all** H, including bridge H; they do not count skeletal electron pairs.
-- Prefixes closo, nido and arachno describe idealized cage families; `μ` indicates a bridge.
+- Diborane(6), decaborane(14): prefix = B count; parenthesised number = **all** H including bridges, not skeletal electron pairs.
+- closo / nido / arachno: idealised cage families; `μ`: bridge.
 - [e-PG module 19, PDF pp. 4–8](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/19_M-19._Nomenclature_and_classification_of_higher_boranes.pdf>).
 
-- Diborane `B₂H₆` has 12 valence electrons.
-  - Eight electrons form four terminal B–H 2-center, 2-electron bonds.
-  - Four electrons form two B–H–B 3-center, 2-electron bridge bonds.
-- Its hydrogen bridges are not ordinary two-electron bonds to each of two B atoms.
-- A qualitative orbital model treats each bridge as a bonding MO delocalized over B–H–B.
+- `B₂H₆`: 12 valence e⁻ = 8 in four terminal B–H 2c–2e bonds + 4 in two B–H–B 3c–2e bridges.
+- Each bridge: delocalised B–H–B bonding MO, not separate ordinary 2e bonds to both B atoms.
 - The image below was extracted from [e-PG bonding in higher boranes, PDF p. 4](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/21_M-21._Bonding_in_higher_boranes.pdf>); it labels terminal and bridge B–H distances and the 3D arrangement.
 
 ![Diborane geometry and approximate bond distances](images/epgp_diborane.png)
@@ -62,14 +50,11 @@
 
 ![Schematic closo, nido and arachno cage openings](images/p09_wade_cages.svg)
 
-- For a typical borane or carborane, first assume one terminal H on each B/C cage vertex.
-  - Each `BH` contributes 2 skeletal electrons.
-  - Each `CH` contributes 3.
-  - Each extra H contributes 1.
-  - Add electrons for a negative charge. Subtract electrons for a positive charge.
-- This method counts total valence electrons and assigns two to each terminal exo bond; additional H includes bridging H or other H beyond one per vertex.
-- Substituted cages and metal vertices need adjusted fragment accounting.
-- Divide skeletal electrons by two and compare with n, the number of B plus C vertices.
+- Typical borane/carborane: assume one terminal H per B/C cage vertex. `BH` → 2 skeletal e⁻; `CH` → 3; each extra H → 1.
+  $$N_{\rm skeletal}=2n_{BH}+3n_{CH}+n_{H,\rm extra}-q,\qquad \text{skeletal pairs}=N_{\rm skeletal}/2$$
+  - $q$: signed charge; $n=n_B+n_C$: cage vertices. Extra H includes bridging H or H beyond one per vertex.
+  - Equivalent bookkeeping: count total valence e⁻; assign 2 to each terminal exo bond. Substituted cages / metal vertices require adjusted fragments.
+- Compare skeletal pairs with $n$: closo $n+1$, nido $n+2$, arachno $n+3$.
 
 | Example | Skeletal electron calculation | Pairs and n | Classification / parent cage |
 |---|---|---|---|
@@ -81,32 +66,22 @@
 | `C2B4H8` | `2×3 + 4×2 + 2 = 16` | 8; n=6 | nido: n+2; 7-vertex parent less one vertex |
 
 - See [e-PG module 20, PDF pp. 9–10](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/20_M-20._STYX_rules_and_structure_of_higher_boranes.pdf>) and [module 23, PDF pp. 7–8](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/23_M-23._Structure_and_bonding_of_carboranes.pdf>).
-- Module 20 p. 10 says the arachno parent has `n+3` vertices; its own figure and arithmetic show **n+2** when two vertices are missing.
-- Here n is the number of remaining skeletal vertices, and the rules refer to electron pairs n+3.
-- The distinction is critical.
+- Module 20 p. 10 says arachno parent has `n+3` vertices; its figure/arithmetic give **n+2** for two omitted vertices. Here `n` = remaining vertices; arachno electron pairs = `n+3`.
 
-- **Vertex-count check:** a terminal `BH` vertex contributes `2` skeletal electrons, but a `CH` vertex contributes `3`.
-- For `C₂B₄H₈`:
-  - Count `2×3 + 4×2 + 2 = 16` skeletal electrons (`8` pairs).
-  - Treating both carbon vertices as `BH` incorrectly gives `14` electrons (`7` pairs), so the cage would be misclassified.
+- **Vertex check:** `BH` contributes 2 skeletal e⁻; `CH` contributes 3. `C₂B₄H₈`: `2×3 + 4×2 + 2 = 16` e⁻ = 8 pairs; counting C vertices as BH gives incorrect 14 e⁻ / 7 pairs and wrong classification.
 
-- Carborane locants identify carbon-vertex positions.
-- **Icosahedral `C₂B₁₀H₁₂`:**
-  - 1,2-: ortho-carborane.
-  - 1,7-: meta-carborane.
-  - 1,12-: para-carborane.
-  - These are cage locants, not benzene-ring substitution positions.
-- A route to the 1,2 isomer uses decaborane, a Lewis-base adduct and acetylene; thermal isomerization can yield other isomers.
+- Carborane locants = carbon-vertex positions. Icosahedral `C₂B₁₀H₁₂`: 1,2- ortho; 1,7- meta; 1,12- para. Cage locants, not benzene substitution positions.
+- 1,2-isomer: decaborane → Lewis-base adduct + acetylene; thermal isomerisation can yield other isomers.
 - The source details the route and conditions on [e-PG module 22, PDF pp. 4–6](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/22_M-22._Carboranes_and_general_routes_for_their_preparation.pdf>).
 
 ![Icosahedral closo-carborane with two carbon vertices highlighted](images/p09_carborane_icosahedron.svg)
 
-- **STYX** is a bookkeeping model that labels types of borane bonds and groups.
+- **STYX:** borane-bond/group bookkeeping:
   - `s`: B–H–B 3-center, 2-electron bridges.
   - `t`: B–B–B 3-center, 2-electron bonds.
   - `y`: ordinary B–B 2-center, 2-electron bonds.
   - `x`: terminal `BH₂` groups.
-- Electron-density delocalization means such a localized representation is not the only possible bonding description.
+- Delocalised electron density permits other bonding descriptions.
 - The summary of e-PG module 20 p. 11 misprints `y` as a 3-center B–B bond; module 21, PDF p. 5 defines it as a 2-center 2-electron B–B bond ([source](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/21_M-21._Bonding_in_higher_boranes.pdf>)).
 
 ## Transition-metal hydrides: recognition and chemistry
@@ -117,19 +92,10 @@
 
 - **Terminal hydride:** one M–H bond.
 - **Bridging hydride:** `μ₂-H` or `μ₃-H`, shared by two or three metals.
-- **Dihydrogen ligand:** intact H₂ binds side-on and keeps its H–H bond.
-  - Use structure, H–H distance, NMR and vibration data to tell these forms apart.
-- Common preparation routes include:
-  - Adding H₂ to a low-valent metal (oxidative addition).
-  - Adding a proton to a metal–alkyl or metalate.
-  - Transferring hydride from a donor.
-  - Reducing under H₂.
-  - The best route depends on the metal, ligands and oxidation state.
-- Hydrides can insert into coordinated CO or alkenes, transfer `H⁻`, release H₂ or protonate a ligand.
-  - Catalytic hydrogenation often uses metal hydrides in its cycle.
-  - Electron counting alone does not prove the steps in a mechanism.
-- In ionic counting, terminal `H⁻` is an X-type ligand. It raises the formal metal oxidation state by one and donates 2e.
-- In covalent counting, it is a 1e X ligand. Both methods give the same total electron count when used consistently.
+- **Dihydrogen ligand:** intact H₂ side-on, H–H bond retained. Distinguish modes via structure, H–H distance, NMR, vibrations.
+- Preparation: H₂ oxidative addition to low-valent metal; protonate metal–alkyl/metalate; hydride transfer; reduction under H₂. Choice depends on metal, ligands, oxidation state.
+- Reactions: insertion into coordinated CO/alkene, H⁻ transfer, H₂ release, ligand protonation; metal hydrides often occur in catalytic hydrogenation. Electron count alone does not prove mechanism steps.
+- Terminal hydride: ionic count H⁻ = X ligand, metal oxidation state +1, 2e donor; covalent count = 1e X ligand. Consistent methods give same total count.
 
 ### Spectrum-recognition example and limits
 
@@ -138,25 +104,14 @@
 | Weak IR band near `1900 cm⁻¹` plus a metal-bound H `¹H NMR` resonance | Compatible with a classical `M–H` stretch and hydrido ligand; local source gives a broad `M–H` range of about `1500–2200 cm⁻¹`. | Overlap and weak intensity are common. The band alone does not tell terminal from bridging; use structure, isotope substitution, coupling or diffraction evidence. |
 | Broad `¹H` feature from `0` to about `−10 ppm`, an `H–H` stretch around `2300–2900 cm⁻¹`, and `J(HD)≈20–34 Hz` after H/D substitution | Supports a coordinated, intact `η²-H₂` ligand rather than a classical M–H. | These are source-reported ranges, not universal limits; ligand/metal and temperature affect the signal. A broad peak alone is insufficient. |
 
-- **Shift sign:**
-  - On the usual `δ` scale, negative ppm is upfield of the chosen reference, often TMS.
-  - It is not a negative oxidation state or proof of `H⁻`.
-  - Metal-hydride shifts span broad, metal-dependent regions and can overlap. State reference, solvent and temperature when interpreting a reported shift.
-- **Example:** `δH=−6 ppm` alone cannot tell `M–H` from `η²-H₂`.
-  - A `2600 cm⁻¹` H–H band and `J(HD)=28 Hz` together support `η²-H₂`.
-  - A separate `1900 cm⁻¹` M–H band supports a classical hydride.
-  - This still does not tell whether the hydride is terminal or `μ₂`-bridging.
+- **Shift sign:** negative δ (ppm) = upfield of reference (often TMS), not negative oxidation state or proof of H⁻. Hydride shifts are broad, metal-dependent and may overlap; state reference, solvent, temperature.
+- **Example:** `δH=−6 ppm` alone cannot distinguish M–H / η²-H₂. `2600 cm⁻¹` H–H + `J(HD)=28 Hz` support η²-H₂; separate `1900 cm⁻¹` M–H band supports classical hydride but does not distinguish terminal / μ₂ bridge.
 
 ### Carbonyl hydrides and hydride anions
 
-- **`HCo(CO)₄`:** ionic counting gives `H⁻`, Co(I) `d⁸` and four neutral CO ligands.
-  - Electron count: `8 + 2 + 8 = 18e`.
-  - It is a volatile, reactive hydride carbonyl. It can lose CO and take part in hydroformylation under controlled catalytic conditions.
-- **`[HFe(CO)₄]⁻`:** Fe(0) `d⁸` + `H⁻` (2e) + four CO ligands (8e) = 18e.
-  - It has the same electron count as neutral `HCo(CO)₄`.
-- Common complex hydride anions include `[BH₄]⁻`, `[AlH₄]⁻` and `[FeH(CO)₄]⁻`.
-  - Balance charge and oxidation state explicitly.
-  - “Hydride anion” can mean free `H⁻` or H bonded within a complex anion.
+- **`HCo(CO)₄`:** ionic count Co(I) d⁸ + H⁻ 2e + 4 CO 8e = 18e. Volatile/reactive; CO loss and hydroformylation under controlled catalytic conditions.
+- **`[HFe(CO)₄]⁻`:** Fe(0) d⁸ + H⁻ 2e + 4 CO 8e = 18e, as for neutral `HCo(CO)₄`.
+- Complex hydride anions: `[BH₄]⁻`, `[AlH₄]⁻`, `[FeH(CO)₄]⁻`; balance charge and oxidation state. “Hydride anion” can mean free H⁻ or H bonded in complex anion.
 
 ### Coverage check
 

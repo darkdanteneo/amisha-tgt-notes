@@ -2,43 +2,43 @@
 
 ## Core idea and mechanism choice
 
-- General substitution: `R–X + Nu → R–Nu + X`; `X` leaves with the bonding pair.
-- Competing pathways depend on the substrate, nucleophile/base, leaving group, solvent, temperature and available β-H atoms.
+- Substitution: `R–X + Nu → R–Nu + X`; `X` takes bonding pair.
+- Pathway depends on substrate, nucleophile/base, leaving group, solvent, temperature and available β-H.
   - Bulky groups near the reaction centre can slow a nucleophile's approach.
-- A strong bulky base and heat often favour elimination; this chapter focuses on substitution.
+- Strong bulky base + heat often favour elimination; focus here: substitution.
 
 ![Decision map for aliphatic substitution pathways](images/06_sn_pathways.svg)
 
 | Feature | `S_N2` | `S_N1` |
 |---|---|---|
-| Rate law | `v = k[RX][Nu]` | `v = k[RX]` (solvolysis: the solvent also reacts and is in excess) |
-| Elementary steps | Backside attack in one step; C–Nu forms as C–X breaks | C–X breaks first, then the nucleophile attacks |
+| Rate law | $v=k[\mathrm{RX}][\mathrm{Nu}]$ | $v=k[\mathrm{RX}]$ (solvolysis: solvent reacts, in excess) |
+| Elementary steps | One-step backside attack; C–Nu forms as C–X breaks | C–X breaks → nucleophile attacks |
 | Favoured substrate | methyl > 1° > 2°; allylic/benzylic also fast | 3° > 2°; allylic/benzylic if resonance-stabilized |
-| Nucleophile | Strong, often anionic; concentration affects rate | Weak/neutral can work; concentration usually does not affect rate |
-| Solvent | Polar aprotic (DMSO, DMF, acetone) leaves anions reactive | Polar protic/ionizing solvents stabilize ions |
-| Stereochemistry | Backside approach gives inversion at the reacting stereocentre | Planar carbocation gives racemization, often partial inversion from ion-pair shielding |
-| Rearrangement | No carbocation; no 1,2-shifts | Hydride/alkyl shifts may occur before capture |
+| Nucleophile | Strong, often anionic; concentration affects rate | Weak/neutral possible; concentration usually does not affect rate |
+| Solvent | Polar aprotic (DMSO, DMF, acetone): reactive anions | Polar protic/ionizing: stabilize ions |
+| Stereochemistry | Backside attack → inversion at reacting stereocentre | Planar carbocation → racemization, often partial inversion from ion-pair shielding |
+| Rearrangement | No carbocation or 1,2-shifts | Possible hydride/alkyl shift before capture |
 
-- `S_N2` steric order is not a universal rate table: allylic and benzylic substrates are activated; neopentyl is unusually slow from β-branching.
-- Leaving-group ability generally follows `OTf ≈ OTs ≈ OMs > I⁻ > Br⁻ > Cl⁻ >> F⁻`. Strong bases such as `HO⁻` leave poorly unless first protonated or changed into sulfonates.
+- `S_N2` steric order is not universal: allylic/benzylic activation; neopentyl unusually slow from β-branching.
+- Leaving-group ability: generally `OTf ≈ OTs ≈ OMs > I⁻ > Br⁻ > Cl⁻ >> F⁻`. Strong bases (e.g. `HO⁻`): poor leaving groups; protonate or convert to sulfonate.
 - **Nucleophilicity and basicity:**
-  - Nucleophilicity describes attack rate and depends on the solvent.
-  - Basicity describes an equilibrium.
+  - Nucleophilicity: attack rate; solvent-dependent.
+  - Basicity: equilibrium.
   - In polar protic solvents, larger halides are often better nucleophiles: `I⁻ > Br⁻ > Cl⁻ > F⁻`.
-- **Stereochemistry:** `S_N2` inverts tetrahedral arrangement; R/S may or may not change if CIP priorities change.
+- **Stereochemistry:** `S_N2`: tetrahedral inversion; R/S may remain or change with CIP priorities.
 
 ## Borderline / mixed substitution
 
-- Secondary substrates: competing `S_N1` and `S_N2` channels possible.
+- Secondary substrates: competing `S_N1`/`S_N2` possible.
   - Report the conditions and evidence; “mixed” does not mean a single elementary mechanism halfway between the two.
 - During ionization, the ions may stay close together as an **ion pair** before they separate: covalent `RX ⇌ [R⁺···X⁻] ⇌ [R⁺ || X⁻] ⇌ R⁺ + X⁻`.
-- Return of the leaving anion can reduce solvolysis rate (**common-ion effect**); added salts can change ion-pair separation (**special salt effect**).
-- Product racemization, rearrangement, rate dependence on nucleophile and solvent effects help diagnose the pathway.
+- Returning leaving anion may slow solvolysis (**common-ion effect**); added salts change ion-pair separation (**special salt effect**).
+- Pathway evidence: racemization, rearrangement, nucleophile rate dependence, solvent effect.
 
 ## Single-electron transfer and radical substitution
 
-- In a SET pathway, electron transfer gives a radical anion, then C–X fragmentation gives `R• + X⁻`; radical capture or a chain pathway can form product.
-- **`S_RN1`:** radical–nucleophilic chain process, especially for electron-poor aryl halides.
+- SET: electron transfer → radical anion → C–X fragmentation → `R• + X⁻`; radical capture/chain → product.
+- **`S_RN1`:** radical–nucleophilic chain, especially electron-poor aryl halides.
   - Initiation: electron transfer, then `ArX•⁻ → Ar• + X⁻`.
   - Radical capture: `Ar• + Nu⁻ → [ArNu]•⁻`.
   - Propagation: `[ArNu]•⁻` transfers an electron to another `ArX`.
@@ -47,59 +47,59 @@
 ## `S_Ni`: internal return and retention
 
 - Alcohol + thionyl chloride gives an alkyl chlorosulfite: `ROH + SOCl₂ → ROS(O)Cl + HCl`; decomposition gives `RCl + SO₂`.
-- Without external base, intimate ion-pair return can deliver chloride from the same side (**retention**, `S_Ni` description).
-- With pyridine, external chloride attacks the chlorosulfite by `S_N2`, usually giving **inversion**; solvent and substrate can affect the observed pathway.
-- The key exam cue is retention vs inversion under the stated conditions, not the claim that every `SOCl₂` chlorination follows one mechanism.
+- Without external base: intimate ion-pair return can deliver chloride from same side → **retention** (`S_Ni`).
+- With pyridine: external chloride attacks chlorosulfite by `S_N2` → usually **inversion**; solvent/substrate affect pathway.
+- Exam: retention vs inversion under stated conditions; `SOCl₂` chlorinations do not all follow one mechanism.
 
 ![SNi retention without pyridine contrasted with external SN2 inversion using pyridine](images/06_sni_stereochemistry.svg)
 
 ## Neighbouring-group participation (NGP; anchimeric assistance)
 
 - **Neighbouring-group participation (NGP)** or **anchimeric assistance:**
-  - A nearby σ bond, π bond or lone pair helps the leaving group depart.
-  - It bonds to the reaction centre or helps stabilize the positive charge as it forms.
-- Consequences: faster reaction than an unassisted analogue; a bridged/cyclic intermediate; rearranged products or two substitutions with net retention.
-- **Lone pair:** sulfur or nitrogen in a neighbouring group forms a cyclic sulfonium/aziridinium ion; external nucleophile opens it, often at the less hindered carbon.
-- **π bond:** a neighbouring alkene stabilizes the cationic transition state/intermediate; an aryl ring can form a bridged **phenonium ion**, giving rearranged/regioisomeric substitution products.
-- **σ bond:** a suitably aligned C–C/C–H bond participates; 2-norbornyl solvolysis is the classic nonclassical-ion case.
-- **Phenonium example:** a β-phenyl alkyl sulfonate can cyclize to a three-membered bridged cation; nucleophilic opening may give both unrearranged and rearranged skeletons.
+  - Nearby σ/π bond or lone pair assists leaving-group departure.
+  - Bonds to reaction centre or stabilizes developing positive charge.
+- Consequences: faster than unassisted analogue; bridged/cyclic intermediate; rearrangement or two substitutions → net retention.
+- **Lone pair:** neighbouring S/N → cyclic sulfonium/aziridinium ion; external nucleophile opens ring, often at less hindered C.
+- **π bond:** neighbouring alkene stabilizes cationic TS/intermediate; aryl → bridged **phenonium ion** → rearranged/regioisomeric products.
+- **σ bond:** aligned C–C/C–H bond participates; 2-norbornyl solvolysis: classic nonclassical ion.
+- **Phenonium example:** β-phenyl alkyl sulfonate → three-membered bridged cation; nucleophilic opening → possible unrearranged and rearranged skeletons.
 - **Norbornyl example:**
-  - The 2-norbornyl cation is represented by a 3-centre/2-electron C–C–C bond.
-  - Exo and endo substrates show strongly unequal solvolysis rates.
-  - It is not an ordinary localized secondary carbocation.
+  - 2-Norbornyl cation: 3-centre/2-electron C–C–C bond.
+  - Exo/endo substrates: strongly unequal solvolysis rates.
+  - Not an ordinary localized secondary carbocation.
 - **Cyclopropylcarbinyl example:**
-  - Direct displacement of primary cyclopropylmethyl tosylate keeps the three-membered ring.
-  - If the substrate ionizes first, positive charge spreads and the ring can open to an allylic cation before capture.
+  - Direct displacement of primary cyclopropylmethyl tosylate retains three-membered ring.
+  - Prior ionization → charge delocalization; ring may open to allylic cation before capture.
   - For the 2,2-difluoro substrate in the 2024 HPPSC paper, look for both unchanged-ring acetate and ring-opened allylic acetate. [Acetolysis study](https://pubs.acs.org/orlef7/article/1/2/193/81935/Reactivity-and-Regiochemical-Behavior-of-the-2-2)
 
 ## Carbocation rearrangements
 
-- A 1,2-hydride or 1,2-alkyl shift moves the bonding pair to the adjacent empty `p` orbital; it often converts a less stable cation to a more stable one or relieves ring strain.
-- **Competing-shift example:** protonated 3-methylbutan-2-ol loses water to a 2° C2 carbocation.
-  - From adjacent C3, hydride shift gives a 3° C3 carbocation.
-  - Methyl shift instead gives a less stable 2° C3 carbocation.
-  - Hydride shift is favoured; water capture gives rearranged alcohol, or base loss gives alkene.
-  - Draw both cations; compare stability / strain and migration geometry before predicting the major path.
-- **Prediction steps:** draw the cation → identify an adjacent bond aligned with the vacant orbital → migrate → trap / deprotonate.
+- 1,2-H/alkyl shift: bonding pair → adjacent empty `p` orbital; often stabilizes cation or relieves ring strain.
+- **Competing-shift example:** protonated 3-methylbutan-2-ol − H₂O → 2° C2 carbocation.
+  - Adjacent C3 hydride shift → 3° C3 carbocation.
+  - Methyl shift → less stable 2° C3 carbocation.
+  - Favoured hydride shift; water capture → rearranged alcohol, base loss → alkene.
+  - Compare both cations: stability, strain and migration geometry → major path.
+- **Prediction steps:** cation → adjacent bond aligned with vacant orbital → migration → trapping/deprotonation.
 - Rearrangement competes with direct nucleophile capture.
 
 - Wagner–Meerwein
-  - **Conditions and representative outcome:** Cation-forming solvolysis, acid-catalysed dehydration, or alkene addition.
-    - Neopentyl sulfonate in ionizing solvent can rearrange to a tert-amyl cation, then give 2-methyl-2-butanol on water capture.
-  - **Stereochemical/product cue:** Migrating σ bond must align with the empty p orbital; migration is concerted with its electron pair. A stereogenic migrating center retains configuration; a planar cation center can racemize on capture.
+  - **Conditions and representative outcome:** Cation-forming solvolysis, acid-catalysed dehydration or alkene addition.
+    - Neopentyl sulfonate, ionizing solvent → tert-amyl cation → water capture → 2-methyl-2-butanol.
+  - **Stereochemical/product cue:** Migrating σ bond aligned with empty p orbital; electron pair migrates concertedly. Migrating stereogenic centre retains configuration; planar cation centre may racemize on capture.
 - Pinacol–pinacolone
   - **Conditions and representative outcome:** `H⁺, Δ`: protonate OH → lose `H₂O` → adjacent C–C/C–H migration while the other O forms `C=O` → deprotonate. `pinacol → pinacolone + H₂O`.
   - **Stereochemical/product cue:** In cyclic diols, the bond anti to the leaving OH migrates preferentially; a trans alkyl group migrates faster than a cis one.
-    - Configuration at a stereogenic migrating carbon is retained.
-    - Unsymmetrical diols also depend on cation stability and migratory aptitude.
+    - Stereogenic migrating C retains configuration.
+    - Unsymmetrical diols: consider cation stability and migratory aptitude.
 - Demjanov
-  - **Conditions and representative outcome:** A primary cycloalkylamine + aqueous `HNO₂` (`NaNO₂/H⁺`) → loss of `N₂`, rearrangement/capture by water.
+  - **Conditions and representative outcome:** 1° cycloalkylamine + aqueous `HNO₂` (`NaNO₂/H⁺`) → `N₂` loss → rearrangement/water capture.
     - Cyclobutylmethylamine can give cyclopentanol (expansion); cyclobutylamine can give cyclopropylmethanol (contraction).
-  - **Stereochemical/product cue:** Product mixtures are possible: unrearranged alcohol, expansion/contraction, elimination and stereoisomers.
-    - Carbocation capture from either face means no universal stereospecific product.
+  - **Stereochemical/product cue:** Possible mixture: unrearranged alcohol, expansion/contraction, elimination products, stereoisomers.
+    - Carbocation capture from either face → no universal stereospecific product.
 - Tiffeneau–Demjanov
   - **Conditions and representative outcome:** A 1-(aminomethyl)cycloalkanol + `NaNO₂/H⁺` → `N₂` loss and 1,2-shift; e.g. 1-(aminomethyl)cyclobutanol → cyclopentanone.
-  - **Stereochemical/product cue:** Ring expansion is the diagnostic outcome; exact stereochemical result depends on substrate conformation and which bond migrates.
+  - **Stereochemical/product cue:** Diagnostic: ring expansion; stereochemistry depends on conformation and migrating bond.
 
 ![Conditions, representative products and stereochemical checks for carbocation rearrangements](images/06_carbocation_rearrangements.svg)
 
@@ -110,16 +110,16 @@
 
 ## Special carbon centres
 
-- **Allylic carbon:** resonance stabilizes the transition state / carbocation.
+- **Allylic carbon:** resonance stabilizes TS/carbocation.
   - `RCH=CHCH₂X + Nu⁻` can undergo direct `S_N2` or remote-end `S_N2′` with double-bond shift.
-  - Regioisomeric products may form; draw both termini.
+  - Possible regioisomers: inspect both termini.
 - **Aliphatic trigonal (acyl) carbon:** nucleophilic acyl substitution is addition–elimination at `C=O`, not backside `S_N2`.
   - `Nu⁻ + RCO–LG → [R–C(O⁻)(Nu)(LG)] → RCONu + LG⁻`.
-  - Carbonyl activation / proton transfers determine whether addition or leaving-group loss is rate-limiting.
-- **Vinylic carbon:** ordinary `S_N2` strongly disfavoured at `sp²` carbon.
-  - C–X is shorter / stronger; backside trajectory is blocked.
-  - Replacement may need activated addition–elimination or harsh elimination–addition (e.g. aryne / vinyne chemistry).
-  - Do not apply alkyl-halide trends blindly.
+  - Carbonyl activation/proton transfers determine rate-limiting addition or leaving-group loss.
+- **Vinylic carbon:** ordinary `S_N2` strongly disfavoured at `sp²` C.
+  - C–X shorter/stronger; backside trajectory blocked.
+  - Replacement may require activated addition–elimination or harsh elimination–addition (e.g. aryne/vinyne).
+  - Alkyl-halide trends do not necessarily apply.
 
 ## Short exam checks
 

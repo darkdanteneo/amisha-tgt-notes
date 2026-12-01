@@ -3,80 +3,80 @@
 ## 1. Isomers, configuration and physical behaviour
 
 - **Constitutional isomers:** same molecular formula, different connectivity. **Stereoisomers:** same connectivity, different 3D arrangement.
-- **Enantiomers:** mirror images that cannot be placed exactly on top of each other.
-  - Same ordinary physical properties in non-chiral surroundings.
-  - Rotate light equally in opposite directions.
-  - Can react differently with chiral reagents or enzymes.
-- **Diastereomers:** stereoisomers not related as mirror images (including E/Z); usually different melting point, boiling point, solubility, spectra and reactivity.
-- **Stereogenic centre:** interchange of two groups gives a different configuration.
-  - A carbon with four different groups is a common example; stereogenicity is not limited to tetrahedral carbon.
-  - A molecule can be chiral without a stereogenic centre (e.g. allene / atropisomer).
+- **Enantiomers:** non-superimposable mirror images.
+  - Same ordinary physical properties in achiral surroundings.
+  - Equal, opposite optical rotations.
+  - May react differently with chiral reagents/enzymes.
+- **Diastereomers:** stereoisomers not mirror images (including E/Z); usually different m.p., b.p., solubility, spectra and reactivity.
+- **Stereogenic centre:** interchange of two groups → different configuration.
+  - Example: C with four different groups; stereogenicity also occurs beyond tetrahedral carbon.
+  - Chirality without stereogenic centre: e.g. allene/atropisomer.
 - **Meso:**
-  - Has stereogenic centres and internal symmetry; the whole molecule is achiral.
+  - Stereogenic centres + internal symmetry; molecule achiral.
   - Example: meso-tartaric acid.
-  - Do not count `2ⁿ` distinct stereoisomers when symmetry makes some structures identical.
+  - Symmetry may make structures identical: fewer than `2ⁿ` distinct stereoisomers.
 
 ## 2. Configuration systems
 
 ### R/S: CIP rules
 
-1. Rank the four ligands by atomic number of directly attached atom; tie → compare next sphere atom-by-atom at first point of difference.
-2. Isotopes: higher mass number has higher priority. Multiple bonds are treated by duplicate-atom expansion (`C=O` carbon compares as attached to O,O, other atoms).
-3. Orient priority 4 away; trace `1→2→3`: clockwise = `R`, counter-clockwise = `S`. If group 4 points toward you, reverse the result.
-4. Assign each centre separately: `(2R,3S)`. R/S does not predict `+`/`−` optical rotation.
+1. Rank four ligands by atomic number of directly attached atom; tie → compare next sphere atom-by-atom at first difference.
+2. Isotopes: higher mass number → higher priority. Multiple bonds: duplicate-atom expansion (`C=O` carbon compares as attached to O,O, other atoms).
+3. Priority 4 away: `1→2→3` clockwise = `R`, anticlockwise = `S`; priority 4 toward viewer → reverse.
+4. Assign each centre: `(2R,3S)`. R/S does not predict `+`/`−` rotation.
 
 ### Fischer and D/L
 
 - Fischer projection:
-  - Horizontal bonds point toward the viewer; vertical bonds point away.
-  - Rotation in the plane: 180° preserves configuration; 90° inverts it.
-  - One interchange inverts configuration; two interchanges preserve it.
-- **D/L:** relative configuration, assigned by comparison with glyceraldehyde.
-  - Sugar Fischer projection (carbonyl at top): OH at the highest-numbered stereocentre right = D; left = L.
-  - Amino-acid Fischer projection: NH₂ right = D; left = L.
-  - D/L is unrelated to R/S and optical-rotation sign.
-- Worked cue: for a Fischer centre with lowest-priority group on a horizontal bond, determine the apparent `1→2→3` direction, then reverse it.
+  - Horizontal bonds toward viewer; vertical bonds away.
+  - In-plane rotation: 180° preserves configuration; 90° inverts.
+  - One interchange: inversion; two: retention.
+- **D/L:** relative configuration by comparison with glyceraldehyde.
+  - Sugar Fischer (carbonyl at top): OH at highest-numbered stereocentre right = D; left = L.
+  - Amino-acid Fischer: NH₂ right = D; left = L.
+  - D/L independent of R/S and rotation sign.
+- Fischer: lowest priority horizontal → reverse apparent `1→2→3` direction.
 
 ### E/Z, cis/trans, erythro/threo
 
 - Alkene configuration:
-  - At each alkene carbon, find the higher-priority group by CIP rules.
-  - Same side: `Z` (*zusammen*, together). Opposite sides: `E` (*entgegen*, opposite).
-  - Use `cis/trans` only when matching groups make the comparison clear, or for simple rings.
-- In a Fischer projection of a chain with two adjacent stereocentres and an identical reference substituent at each centre: reference groups on same side = **erythro**, opposite sides = **threo**.
-  - These relative terms do not replace R/S.
-- For cycloalkanes, cis means substituents on the same ring face; trans means opposite faces. Chair interconversion changes axial/equatorial, not up/down configuration.
+  - Each alkene C: find higher-priority group by CIP.
+  - Same side: `Z` (*zusammen*, together); opposite: `E` (*entgegen*, opposite).
+  - `cis/trans`: unambiguous matching groups or simple rings.
+- Fischer chain, two adjacent stereocentres with identical reference substituents: same side = **erythro**; opposite = **threo**.
+  - Relative terms; do not replace R/S.
+- Cycloalkanes: cis = same face; trans = opposite faces. Chair flip changes axial/equatorial, retains up/down.
 
 ![Fischer projection orientation and erythro/threo comparison](images/05_fischer_erythro_threo.svg)
 
 ## 3. Optical activity, racemates and resolution
 
-- Plane-polarized light rotated right is dextrorotatory `(+)`; left is levorotatory `(−)`. This sign is experimental, not derivable from R/S or D/L.
-- Specific rotation (with concentration `c` in g mL⁻¹ and path `l` in dm):  
-  `[α]ᵀ_λ = αobs/(l c)`; specify temperature, wavelength and solvent.
-- A 1:1 enantiomer mixture is racemic and has net zero rotation in an achiral measurement; it still contains both optically active enantiomers.
-- `ee (%) = |%R − %S| = |αobs|/|αpure| × 100` when rotation is linear and measured under matching conditions.
-  - For a binary enantiomer mixture: `% major = (100+ee)/2`, `% minor = (100−ee)/2`.
-- **Example:** pure enantiomer `[α]=+40°`; mixture gives `+10°` under same conditions → ee = 25%; composition = 62.5% (+), 37.5% (−).
+- Rotation of plane-polarized light: right = dextrorotatory `(+)`; left = levorotatory `(−)`. Sign measured experimentally; not derivable from R/S or D/L.
+- Specific rotation: $c$ in g mL⁻¹, $l$ in dm; specify temperature, wavelength and solvent:  
+  $[\alpha]_{\lambda}^{T}=\frac{\alpha_{\mathrm{obs}}}{lc}$.
+- Racemate: 1:1 enantiomers; net zero rotation in achiral measurement, despite two optically active components.
+- $ee(\%)=|\%R-\%S|=100\,|\alpha_{\rm obs}/\alpha_{\rm pure}|$; linear rotation, matching measurement conditions.
+  - Binary enantiomer mixture: $\%\text{major}=(100+ee)/2$; $\%\text{minor}=(100-ee)/2$.
+- **Example:** pure `[α]=+40°`, mixture `+10°` under same conditions → ee 25%; 62.5% (+), 37.5% (−).
 - **Racemization:** loss of enantiomeric excess through:
-  - A planar/achiral intermediate (e.g. `S_N1` carbocation or α-carbon enol/enolate).
+  - Planar/achiral intermediate: e.g. `S_N1` carbocation or α-carbon enol/enolate.
   - Radical formation.
-  - Rapid rotation / inversion of a chiral axis.
-  - Ion-pairing and solvent can make `S_N1` racemization partial rather than exact.
+  - Rapid chiral-axis rotation/inversion.
+  - Ion-pairing/solvent: `S_N1` racemization may be partial.
 - **Resolution methods:**
-  - Mechanically separate enantiomorphic crystals.
-  - Form diastereomeric salts / derivatives with a chiral resolving agent, then crystallize.
-  - Use enzymatic / biochemical resolution or chiral chromatography.
-  - Ordinary fractional crystallization cannot separate an enantiomer pair under achiral conditions.
+  - Mechanical separation of enantiomorphic crystals.
+  - Chiral resolving agent → diastereomeric salts/derivatives → crystallization.
+  - Enzymatic/biochemical resolution or chiral chromatography.
+  - Ordinary fractional crystallization cannot separate enantiomers in achiral conditions.
 
 ![Polarimeter principle](images/05_polarimeter.svg)
 
 ## 4. Stereoselective and stereospecific reactions
 
-- **Stereoselective:** a reaction can form several stereoisomers, but one forms in the larger amount.
-  - It usually forms through the lower-energy transition state.
-  - For an irreversible reaction, `product ratio ≈ exp(−ΔΔG‡/RT)`.
-- **Stereospecific:** the starting stereoisomer determines which stereochemical pathway and product form.
+- **Stereoselective:** several stereoisomers possible; one predominates.
+  - Major product usually forms via lower-energy transition state.
+  - Irreversible reaction: $\text{product ratio}\approx e^{-\Delta\Delta G^\ddagger/RT}$.
+- **Stereospecific:** starting stereoisomer determines stereochemical pathway and product.
 
 | Reaction | Stereochemical result |
 |---|---|
@@ -87,25 +87,25 @@
 | E2 | Requires anti-periplanar H/leaving group; cyclohexane needs trans-diaxial arrangement |
 | Epoxidation with peracid | Concerted, stereospecific retention of alkene substituent relationship |
 
-- **Example:** E2 on a cyclohexane chair is possible only when leaving group and β-H are trans-diaxial; ring-flip may be needed to place them axial.
-- **Curtin–Hammett cue:** if conformers change into one another quickly and then react irreversibly, compare the energies of the product-forming transition states.
-  - Do not choose a product from the lowest-energy conformer alone.
-- PYQ-style cue: oximes can show E/Z isomerism about `C=N` because rotation is restricted and each relevant atom bears distinguishable substituents (26018 Q5; different post code).
+- **Example:** Cyclohexane E2: leaving group and β-H trans-diaxial; ring flip may be needed.
+- **Curtin–Hammett cue:** rapidly interconverting conformers + irreversible reactions: compare product-forming transition-state energies.
+  - Lowest-energy conformer alone does not determine product.
+- PYQ-style cue: Oxime `C=N`: E/Z possible from restricted rotation and distinguishable substituents (26018 Q5; different post code).
 
 ### Worked oxime E/Z assignment
 
-- Acetophenone oxime: `PhC(CH₃)=N–OH`. On the carbon end, `Ph > CH₃` by CIP; on nitrogen, `OH > lone pair`.
-- **Z:** higher-priority Ph and OH on same side of `C=N`; **E:** opposite sides.
+- Acetophenone oxime `PhC(CH₃)=N–OH`: CIP `Ph > CH₃` at C; `OH > lone pair` at N.
+- **Z:** Ph/OH same side of `C=N`; **E:** opposite sides.
 - “Syn/anti oxime” is defined relative to a stated group (often OH vs carbon substituent); translate it rather than assuming equivalence to E/Z.
-- Use the structure below: Ph is opposite OH, so the drawn oxime is **E**.
+- Below: Ph opposite OH → **E**.
 
 ![CIP priorities and E/Z assignment for acetophenone oxime](images/05_oxime_ez.svg)
 
 ### Fischer projection → R/S at multiple centres
 
-- **D-glucose check:** open-chain Fischer OH pattern at C2–C5 is right–left–right–right; absolute configuration is `(2R,3S,4R,5R)`.
-- Assign each centre independently: rank by CIP → read `1→2→3` → reverse if priority 4 is horizontal (toward the viewer).
-- Do not reverse when priority 4 is vertical (away from the viewer).
+- **D-glucose:** open-chain Fischer OH at C2–C5 = right–left–right–right; `(2R,3S,4R,5R)`.
+- Each centre: CIP rank → `1→2→3` → reverse if priority 4 horizontal (toward viewer).
+- Priority 4 vertical (away): no reversal.
 
 | Centre | Highest-priority path cue | Configuration |
 |---|---|---|
@@ -114,43 +114,43 @@
 | C4 | OH (1), C3 side (2), C5 side (3), H (4) | R |
 | C5 | OH (1), C4 side (2), C6 side (3), H (4) | R |
 
-- At C3/C4, distinguish the two carbon paths at the first point of difference.
-- The path toward the aldehyde first reaches a carbon attached to `O/O/H`.
-- This is a common source of ranking errors in an extended Fischer chain.
+- C3/C4: compare carbon paths at first difference.
+- Aldehyde-side path first reaches C attached to `O/O/H`.
+- Common ranking trap in extended Fischer chains.
 
 ![Open-chain Fischer projection of D-glucose with stereocentres labelled for CIP conversion](images/05_glucose_fischer_rs.svg)
 
 ## 5. Epimers, anomers and mutarotation
 
-- **Epimers:** diastereomers differing at exactly one of multiple stereocentres. D-glucose/D-mannose differ at C2; D-glucose/D-galactose at C4.
+- **Epimers:** diastereomers differing at exactly one of multiple stereocentres. D-glucose/D-mannose: C2; D-glucose/D-galactose: C4.
 - **Epimerization:**
-  1. Base removes H and forms a planar enol or enediol at the α-carbon.
-  2. Adding H back from either face can interconvert epimers (Lobry de Bruyn–Alberda van Ekenstein reaction).
-  - Strong base or heat can also break down the molecule.
-- **Anomers:** cyclic sugars differing only at the anomeric carbon (`C1` in aldoses; `C2` in ketoses).
-  - In a D-sugar Haworth form, α-OH is trans to reference `CH₂OH`; β-OH is cis.
-  - In D-glucopyranose, β has all major substituents equatorial in its preferred chair.
-- **Mutarotation:** α and β hemiacetals interconvert through the open-chain carbonyl in water; rotation changes until equilibrium.
+  1. Base removes H → planar enol/enediol at α-carbon.
+  2. H addition from either face → epimer interconversion (Lobry de Bruyn–Alberda van Ekenstein reaction).
+  - Strong base/heat may also decompose molecule.
+- **Anomers:** cyclic sugars differing only at anomeric C (`C1` aldoses; `C2` ketoses).
+  - D-sugar Haworth: α-OH trans to reference `CH₂OH`; β-OH cis.
+  - β-D-glucopyranose preferred chair: all major substituents equatorial.
+- **Mutarotation:** α ⇌ open-chain carbonyl ⇌ β hemiacetal in water; rotation changes until equilibrium.
   - D-glucose approximate rotations: α `+112°`; β `+19°`; equilibrium `+53°`.
-  - A trace open-chain form is continuously replenished.
-- Glycosides (anomeric OH → OR): acetals; no mutarotation unless hydrolyzed to hemiacetal.
+  - Trace open-chain form continuously replenished.
+- Glycosides (anomeric OH → OR): acetals; no mutarotation until hydrolysis to hemiacetal.
 
 ## 6. Axial chirality: allenes and biphenyls
 
 - **Allene** `R¹R²C=C=CR³R⁴`:
-  - Central C is `sp`; the two π bonds lie in perpendicular planes.
-  - If `R¹≠R²` and `R³≠R⁴`, the end groups form a chiral axis.
-  - The molecule can then have enantiomers (`Rₐ/Sₐ`).
-- Assign axial priorities at both ends by CIP; view along the axis and orient the higher-priority near group.
-- Use the stated convention and a drawing to distinguish helical sense `Rₐ/Sₐ`.
+  - Central C: `sp`; π bonds in perpendicular planes.
+  - `R¹≠R²` and `R³≠R⁴` → chiral axis.
+  - Possible enantiomers: `Rₐ/Sₐ`.
+- Assign CIP priorities at both ends; view along axis, orient higher-priority near group.
+- Use stated convention and drawing for `Rₐ/Sₐ` sense.
 - Parent allene: achiral by symmetry.
-- In cumulenes, an even number of cumulated double bonds gives terminal substituent planes approximately perpendicular (allene-like axial chirality possible); odd number gives coplanar ends and can show E/Z geometry.
-- **Atropisomerism:** ortho substituents hinder rotation about a biaryl single bond.
-  - Isolable atropisomers need a sufficiently high rotational barrier and different substituents on each ring.
-  - The twisted axis can be chiral (e.g. BINOL).
-  - Small substituents / low barrier → rapid racemization at room temperature.
-- **Other axial/helical cases:** spiranes share an `sp³` atom between perpendicular rings; helicenes have right-/left-handed `P/M` helicity.
-  - The syllabus specifically emphasizes allenes and biphenyls.
+- Cumulenes: even number of cumulated double bonds → approximately perpendicular terminal planes, possible axial chirality; odd number → coplanar ends, possible E/Z.
+- **Atropisomerism:** ortho substituents hinder biaryl single-bond rotation.
+  - Isolable atropisomers: sufficiently high rotational barrier and different substituents on each ring.
+  - Twisted axis may be chiral, e.g. BINOL.
+  - Small substituents/low barrier → rapid racemization at room temperature.
+- **Other axial/helical cases:** spiranes: shared `sp³` atom between perpendicular rings; helicenes: right-/left-handed `P/M` helicity.
+  - Syllabus emphasis: allenes and biphenyls.
 
 ![Orthogonal allene substituent planes create an axial stereogenic element](images/05_allene_axis.svg)
 

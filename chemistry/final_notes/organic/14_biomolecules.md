@@ -2,21 +2,21 @@
 
 ## 1. Carbohydrate classification
 
-- Carbohydrates: molecules with multiple `–OH` groups and aldehyde/ketone group, or molecules yielding these on hydrolysis.
-  - The simple formula `(CH₂O)n` has exceptions, such as deoxyribose and amino sugars.
+- Carbohydrates: multiple `–OH` groups + aldehyde/ketone, or compounds yielding these on hydrolysis.
+  - `(CH₂O)ₙ` exceptions: deoxyribose, amino sugars.
 - **By hydrolysis:**
   - Monosaccharides: one unit.
   - Oligosaccharides: a few units; disaccharides have two.
   - Polysaccharides: many units.
 - **By carbonyl:** aldose = aldehyde; ketose = ketone.
 - **By carbon count:** triose, tetrose, pentose, hexose, etc.
-- **Reducing sugar:** has a free anomeric hemiacetal/hemiketal (the ring form at the former carbonyl carbon) that can open to a carbonyl.
+- **Reducing sugar:** free anomeric hemiacetal/hemiketal → ring opens to carbonyl.
   - It reduces Tollens’, Fehling’s or Benedict’s reagent.
-  - Ketoses (e.g. fructose) also give alkaline tests after enediol tautomerization to aldoses; this is not direct ketone oxidation.
-  - Most monosaccharides, maltose and lactose are reducing.
-  - Sucrose is non-reducing: both anomeric centres form the glycosidic bond.
+  - Ketoses (e.g. fructose): positive alkaline tests after enediol tautomerization → aldoses; not direct ketone oxidation.
+  - Reducing: most monosaccharides, maltose, lactose.
+  - Sucrose non-reducing: both anomeric centres in glycosidic bond.
 - Sugars: generally sweet, crystalline mono-/disaccharides; many polysaccharides: non-sweet, amorphous/insoluble.
-- Epimers differ at one stereocentre (D-glucose/D-mannose at C2; D-glucose/D-galactose at C4). Enantiomers differ at every stereocentre; other stereoisomers are diastereomers.
+- Epimers: differ at one stereocentre (glucose/mannose C2; glucose/galactose C4). Enantiomers differ at every stereocentre; other stereoisomers are diastereomers.
 
 ## 2. D-glucose and D-fructose: open and cyclic forms
 
@@ -29,13 +29,13 @@
 - **D-(+)-glucose:** aldohexose; Fischer OH pattern at C2–C5 = right, left, right, right (`R–L–R–R`). Absolute configuration `(2R,3S,4R,5R)`.
 - **D-(−)-fructose:** ketohexose with carbonyl at C2; C3–C5 pattern = left, right, right (`L–R–R`). Absolute configuration `(3S,4R,5R)`.
 - **D/L convention:**
-  - Compare the highest-numbered stereocentre (second-to-last carbon) with D/L-glyceraldehyde.
-  - D/L does not give the direction of light rotation: D is not always (+), and L is not always (−).
-- In Fischer projections, horizontal bonds point toward the viewer; vertical bonds point away.
+  - Compare highest-numbered stereocentre (second-last C) with D/L-glyceraldehyde.
+  - D/L does not determine rotation sign: D ≠ necessarily (+), L ≠ necessarily (−).
+- Fischer: horizontal bonds toward viewer; vertical bonds away.
 - **Evidence for glucose structure:**
-  - Formula `C₆H₁₂O₆`; HI / red P reduction gives n-hexane, showing an unbranched C₆ skeleton.
-  - Oxime / HCN addition shows a carbonyl; `Br₂/H₂O` gives gluconic acid by mild aldehyde oxidation.
-  - Pentaacetate shows five `OH` groups; stronger `HNO₃` oxidation gives glucaric (saccharic) acid, supporting terminal `CH₂OH`.
+  - `C₆H₁₂O₆`; HI/red P reduction → n-hexane → unbranched C₆ skeleton.
+  - Oxime/HCN addition → carbonyl; mild `Br₂/H₂O` oxidation → gluconic acid → aldehyde.
+  - Pentaacetate → five `OH`; strong `HNO₃` oxidation → glucaric (saccharic) acid → terminal `CH₂OH`.
   - Cyclic forms explain α/β anomers and mutarotation.
 
 ### Ring formation and mutarotation
@@ -43,23 +43,23 @@
 - Ring formation:
   - Aldose C5–OH attacks C1 → six-membered **pyranose** ring.
   - Aldose C4–OH attacks C1 → five-membered **furanose** ring.
-  - In a ketose, C5–OH commonly attacks C2 → fructofuranose.
-  - Other ring sizes are possible.
-- **Anomeric carbon:** new stereocentre at former carbonyl carbon; C1 in glucose, C2 in fructose.
+  - Ketose C5–OH commonly attacks C2 → fructofuranose.
+  - Other ring sizes possible.
+- **Anomeric carbon:** new stereocentre at former carbonyl C; glucose C1, fructose C2.
 - D-glucopyranose:
-  - Haworth form: C5 `CH₂OH` is up; Fischer right → down and left → up.
-  - α has anomeric OH down; β has it up.
-  - In the usual `⁴C₁` chair, β-D-glucopyranose has all substituents equatorial; α has axial C1–OH.
+  - Haworth: C5 `CH₂OH` up; Fischer right → down, left → up.
+  - α: anomeric OH down; β: up.
+  - Usual `⁴C₁` chair: β-D-glucopyranose substituents all equatorial; α has axial C1–OH.
 - **Mutarotation:**
-  - α and β anomers interconvert through the open-chain carbonyl in solution.
+  - α ⇌ open-chain carbonyl ⇌ β in solution.
   - Optical rotation changes until equilibrium.
-  - A glycoside without free anomeric OH does not mutarotate.
+  - Glycoside without free anomeric OH: no mutarotation.
 - D-glucose’s open-chain fraction is small, but its reactions/rotations are consistent with cyclic hemiacetal equilibrium.
-  - Do not infer that a sugar has no carbonyl chemistry because the dominant form is cyclic.
+  - Predominantly cyclic form does not exclude carbonyl chemistry.
 - **Fischer → Haworth, D-fructofuranose:** C5–OH attacks C2; C2 becomes the hemiketal / anomeric carbon.
-  - Preserve C3/C4 configuration: right in Fischer → down; left → up.
-  - For a D-sugar, the C5-side reference `CH₂OH` is up.
-  - α: anomeric C2–OH is trans / down; β: cis / up.
+  - Preserve C3/C4: Fischer right → down; left → up.
+  - D-sugar: C5-side reference `CH₂OH` up.
+  - α: anomeric C2–OH trans/down; β: cis/up.
   - At C2, C1–`CH₂OH` points opposite to the anomeric `OH`.
 
 ### Ascending and descending the aldose series
@@ -67,19 +67,19 @@
 - **Kiliani–Fischer (one-carbon ascent):** aldose → HCN cyanohydrin epimers → hydrolysis/lactones → reduction → two aldoses differing at new C2.
   - Example: D-arabinose → D-glucose + D-mannose.
 - **Wohl degradation (shortens the chain by one carbon):** aldose → oxime → acetylated nitrile → base removes the protecting groups and eliminates part of the chain → aldose with one fewer carbon (e.g. D-glucose → D-arabinose).
-  - The original C2 becomes the new aldehyde carbon.
+  - Original C2 → new aldehyde C.
 - **Ruff degradation (one-carbon descent):** aldose → aldonic acid (`Br₂/H₂O`) → calcium aldonate (`Ca(OH)₂`) → oxidative decarboxylation (`H₂O₂`, catalytic `Fe³⁺`) → shorter aldose + `CO₂`.
   - Example: D-glucose → calcium D-gluconate → D-arabinose.
-  - Include the calcium-salt intermediate in the standard sequence.
-- **Reduction:** glucose + `NaBH₄`/`H₂,Ni` → sorbitol (glucitol); fructose reduction gives a mixture of sorbitol and mannitol because either carbonyl face is reduced.
+  - Standard sequence includes calcium salt.
+- **Reduction:** glucose + `NaBH₄`/`H₂,Ni` → sorbitol (glucitol); fructose reduction at either carbonyl face → sorbitol/mannitol mixture.
 - **Oxidation of an aldose:**
   - Mild bromine water: `–CHO` → aldonic acid.
-  - Strong nitric acid: both terminal groups oxidize → aldaric acid.
-  - Oxidation of terminal `CH₂OH` alone → uronic acid.
-- In alkali, glucose forms an enediol intermediate and can change into mannose or fructose (Lobry de Bruyn–Alberda van Ekenstein transformation).
-  - Strong acid removes water from pentoses to form furfural and from hexoses to form 5-hydroxymethylfurfural.
-  - This is the basis of Molisch-type tests.
-- Excess phenylhydrazine gives osazones at C1/C2; glucose, fructose and mannose form the same osazone because differences at those carbons are erased in the product.
+  - Strong nitric acid: both termini oxidized → aldaric acid.
+  - Terminal `CH₂OH` oxidation alone → uronic acid.
+- Alkali: glucose → enediol → mannose/fructose (Lobry de Bruyn–Alberda van Ekenstein transformation).
+  - Strong acid dehydration: pentoses → furfural; hexoses → 5-hydroxymethylfurfural.
+  - Basis of Molisch-type tests.
+- Excess phenylhydrazine → C1/C2 osazone; glucose, fructose, mannose give same osazone because C1/C2 differences are erased.
 
 ## 3. Glycosidic linkages and polysaccharides
 
@@ -93,15 +93,15 @@
 
 ![Haworth linkage sketches for sucrose, maltose and lactose, marking anomeric carbons and reducing ends](images/14_disaccharide_linkages.svg)
 
-- Glycoside formation converts the anomeric carbon to an **acetal** in aldoses and a **ketal** in ketoses.
-- Enzymes distinguish linkage stereochemistry: α-amylase acts on starch; cellulase is needed for cellulose.
+- Glycoside formation: anomeric C → **acetal** (aldose) or **ketal** (ketose).
+- Linkage specificity: α-amylase acts on starch; cellulase on cellulose.
 
 ### Reducing-end/linkage decision
 
-1. Locate every anomeric carbon (C1 in aldose; C2 in ketose) in the glycosidic link.
-2. If any anomeric centre remains a free hemiacetal/hemiketal, the sugar can open and is **reducing**.
-3. If all anomeric centres are tied up as glycosidic acetals/ketals, it is **non-reducing**.
-4. Read linkage locants/stereochemistry separately: reducing status does not by itself identify α/β or which carbon pair is linked.
+1. Locate anomeric C (aldose C1; ketose C2) in glycosidic links.
+2. Free anomeric hemiacetal/hemiketal → ring opens → **reducing**.
+3. All anomeric centres glycosidic acetals/ketals → **non-reducing**.
+4. Read locants/stereochemistry separately; reducing status does not specify α/β or linked carbons.
 
 | Example | Anomeric centres used | Reducing? | Reason |
 |---|---|---|---|
@@ -111,22 +111,22 @@
 
 ## 4. Amino acids, peptides, proteins and enzymes
 
-- **α-Amino acid:** `H₂N–CH(R)–CO₂H`; most proteinogenic amino acids (except glycine) are chiral and occur predominantly in the L series.
-  - At physiological pH, a typical amino acid is a zwitterion: `⁺H₃N–CH(R)–CO₂⁻`.
+- **α-Amino acid:** `H₂N–CH(R)–CO₂H`; most proteinogenic amino acids: chiral, predominantly L; glycine achiral.
+  - Physiological pH: typical zwitterion: `⁺H₃N–CH(R)–CO₂⁻`.
 - **Peptide bond:** condensation `–CO₂H + H₂N– → –C(O)–NH– + H₂O`.
-  - Resonance gives partial C–N double-bond character; the peptide unit is planar with restricted rotation.
-  - Write peptide sequences N-terminus → C-terminus.
+  - Resonance → partial C–N double bond, planar peptide unit, restricted rotation.
+  - Sequence: N-terminus → C-terminus.
 - **Protein structure levels:**
   - Primary: amino-acid sequence (e.g. insulin A/B chains).
   - Secondary: local α-helix / β-sheet H-bond patterns.
   - Tertiary: 3D fold of one chain (e.g. myoglobin).
   - Quaternary: multiple subunits (e.g. haemoglobin `α₂β₂`).
-  - Disulfides, ionic interactions, H-bonds, hydrophobic effects and dispersion stabilize folds.
-- **Denaturation:** heat, pH extremes, solvents or salts disrupt secondary/tertiary/quaternary organization and activity; primary covalent sequence is usually retained unless hydrolysis/chemical cleavage occurs.
-- **Enzymes:** biological catalysts, mostly proteins.
-  - Lower activation energy without changing equilibrium position.
-  - Substrate binds at the active site; induced fit complements the simple lock-and-key model.
-  - Rate depends on temperature, pH, substrate, inhibitors and cofactor availability.
+  - Fold stabilization: disulfides, ionic/H-bond interactions, hydrophobic effects, dispersion.
+- **Denaturation:** heat, extreme pH, solvents/salts disrupt higher structure/activity; primary covalent sequence usually retained unless hydrolysis/chemical cleavage.
+- **Enzymes:** biological catalysts; mostly proteins.
+  - Lower activation energy; equilibrium position unchanged.
+  - Substrate binds active site; induced fit complements lock-and-key model.
+  - Rate: temperature, pH, substrate, inhibitors, cofactor availability.
 - Traditional enzyme classes: oxidoreductases, transferases, hydrolases, lyases, isomerases and ligases (modern classifications also list translocases).
 
 ![Peptide bond and antiparallel DNA/RNA comparison](images/14_protein_nucleic_acid.svg)
@@ -161,12 +161,12 @@
 ### DNA and RNA
 
 - **Nucleotide =** nitrogenous base + pentose sugar + phosphate; nucleoside = base + sugar only.
-  - Nucleotides are linked by 3′–5′ phosphodiester bonds, giving a 5′→3′ chain direction.
+  - 3′–5′ phosphodiester links → 5′→3′ chain direction.
 - Purines: adenine, guanine. Pyrimidines: cytosine, thymine, uracil.
 - **DNA:** 2-deoxyribose; A, G, C, T; usually two antiparallel chains.
-  - Complementary pairing: A–T (2 H-bonds), G–C (3 H-bonds); sugar-phosphate backbones outside, bases stacked inside.
+  - Pairing: A–T (2 H-bonds), G–C (3); sugar-phosphate outside, stacked bases inside.
 - **RNA:** ribose with 2′-OH; A, G, C, U; usually single chain but folds into secondary structures. mRNA carries coding sequence, tRNA brings amino acids, rRNA forms/catalyses ribosomal machinery.
-- DNA stores hereditary information; sequence-specific transcription/translation connects nucleic acids to protein synthesis.
+- DNA stores hereditary information; sequence-specific transcription/translation → protein synthesis.
 
 ## Short checks
 

@@ -1,69 +1,69 @@
 # Unit 1(c)(xi): Infrared and Raman Spectroscopy
 
-> Exam notes, compacted from the syllabus outline. Values are correlation ranges; treat them as guides because environment, phase and coupling shift bands.
+> Correlation ranges are guides; environment, phase and coupling shift bands.
 
 ## 1. Principle of IR Spectroscopy, Molecular Vibrations, and Oscillator Models
 
 ### 1.1 Infrared region and energy relations
-- IR absorption excites molecular vibration when photon energy matches a vibrational gap: $\Delta E=h\nu=hc\tilde\nu$.
-- Wavenumber $\tilde\nu=1/\lambda$ (with $\lambda$ in cm); IR convention: wavenumber in cm$^{-1}$.
+- IR absorption: photon energy matches vibrational gap → excitation: $\Delta E=h\nu=hc\tilde\nu$.
+- Wavenumber $\tilde\nu=1/\lambda$; $\lambda$ in cm → $\tilde\nu$ in cm$^{-1}$.
 - Regions: near-IR 12,800–4,000 cm$^{-1}$ (overtones/combinations); mid-IR 4,000–400 cm$^{-1}$ (fundamentals); far-IR 400–10 cm$^{-1}$ (heavy-atom/lattice and rotational modes).
-- $\%T=100I/I_0$; absorbance $A=-\log_{10}(I/I_0)$. Absorbance plots show bands upward; transmittance plots conventionally show downward dips, with 4,000 cm$^{-1}$ at left.
+- $\%T=100I/I_0$; absorbance $A=-\log_{10}(I/I_0)$. Absorbance bands: upward; transmittance bands: downward dips, conventionally 4,000 cm$^{-1}$ at left.
 - **Degrees of freedom:**
   - Total: $3N$.
   - Vibrations: $3N-5$ for a linear molecule; $3N-6$ for a nonlinear molecule.
-  - **Normal coordinates** describe independent normal modes: patterns in which atoms move together.
-- Stretches (symmetric/asymmetric) usually exceed bends in frequency. Bends: in-plane scissoring/rocking; out-of-plane wagging/twisting.
+  - **Normal coordinates:** independent normal modes, with coordinated atomic motion.
+- Stretches (symmetric/asymmetric) usually higher frequency than bends. Bends: in-plane scissoring/rocking; out-of-plane wagging/twisting.
 - **Examples:**
-  - H$_2$O has 3 fundamentals: symmetric stretch ~3,657; bend ~1,595; asymmetric stretch ~3,756 cm$^{-1}$.
-  - CO$_2$ has 4 modes: $\nu_1$ symmetric stretch is Raman active/IR inactive; the two equal-energy $\nu_2$ bends are IR active, as is the $\nu_3$ asymmetric stretch.
+  - H$_2$O: 3 fundamentals: symmetric stretch ~3,657; bend ~1,595; asymmetric stretch ~3,756 cm$^{-1}$.
+  - CO$_2$: 4 modes. $\nu_1$ symmetric stretch: Raman active/IR inactive; two degenerate $\nu_2$ bends and $\nu_3$ asymmetric stretch: IR active.
 
 ### 1.2 IR selection rule and harmonic oscillator
-- IR active when the vibration changes dipole moment: $\left(\partial\mu/\partial Q\right)_0\ne0$; transition intensity $\propto|\langle\psi_f|\hat\mu|\psi_i\rangle|^2$.
+- IR active: vibration changes dipole moment: $\left(\partial\mu/\partial Q\right)_0\ne0$; transition intensity $\propto|\langle\psi_f|\hat\mu|\psi_i\rangle|^2$.
 - Harmonic approximation: $F=-kx$, $V=\tfrac12kx^2$; reduced mass $\mu=m_1m_2/(m_1+m_2)$.
 - Frequency: $\nu=(2\pi)^{-1}\sqrt{k/\mu}$; $\tilde\nu=(2\pi c)^{-1}\sqrt{k/\mu}=1303\sqrt{k\,[\mathrm{mdyn\,\AA^{-1}}]/\mu\,[\mathrm{amu}]}$ cm$^{-1}$.
 - Quantum oscillator: $\hat H=-\hbar^2(2\mu)^{-1}d^2/dx^2+\tfrac12kx^2$; eigenfunctions are Hermite-Gaussian functions and $E_v=(v+\tfrac12)h\nu$, $v=0,1,2,...$.
-- Zero-point energy (ZPE) $E_0=\tfrac12h\nu$; harmonic levels are equally spaced, and allowed fundamental transition has $\Delta v=\pm1$.
-- Isotope shift at unchanged force constant: $\tilde\nu_2/\tilde\nu_1=\sqrt{\mu_1/\mu_2}$. Replacing H by D gives roughly $1/\sqrt2$ for a light-atom bond.
+- Zero-point energy $E_0=\tfrac12h\nu$; harmonic levels equally spaced; allowed fundamental $\Delta v=\pm1$.
+- Isotope shift, unchanged force constant: $\tilde\nu_2/\tilde\nu_1=\sqrt{\mu_1/\mu_2}$. H → D: frequency ratio roughly $1/\sqrt2$ for a light-atom bond.
 - **Reduced-mass calculation (CO):**
   - For $^{12}C^{16}O$, $\mu=12(16)/(12+16)=6.857\ {\rm u}$.
   - Use $k=1.86\times10^3\ {\rm N\,m^{-1}}=18.6\ {\rm mdyn\,\AA^{-1}}$:
     - $\tilde\nu\approx1303\sqrt{18.6/6.857}=2.15\times10^3\ {\rm cm^{-1}}$, close to observed CO fundamental near 2143 cm$^{-1}$.
   - For $^{13}C^{16}O$, $\mu=7.172\ {\rm u}$ and $\tilde\nu'/\tilde\nu=\sqrt{6.857/7.172}=0.978$ (about 2098 cm$^{-1}$).
-  - Real fundamentals include anharmonic corrections.
-- Greater bond order / s-character raises $k$ and frequency: C≡C > C=C > C–C; $sp$ C–H (~3,300) > $sp^2$ (~3,080) > $sp^3$ (~2,950 cm$^{-1}$).
+  - Real fundamentals: anharmonic corrections.
+- Greater bond order / s-character → higher $k$ and frequency: C≡C > C=C > C–C; $sp$ C–H (~3,300) > $sp^2$ (~3,080) > $sp^3$ (~2,950 cm$^{-1}$).
 
 ### 1.3 Anharmonicity, hot bands and rotational structure
-- A real bond is **anharmonic**, meaning its potential is not a perfect parabola (Morse model $V=D_e[1-e^{-a(r-r_e)}]^2$). It strongly repels at short distance and approaches bond breaking at long distance.
+- Real bond: **anharmonic**, non-parabolic Morse potential $V=D_e[1-e^{-a(r-r_e)}]^2$; strong short-range repulsion, bond breaking at long distance.
 - Term values $G(v)=\tilde\nu_e(v+\tfrac12)-\tilde\nu_ex_e(v+\tfrac12)^2$; levels converge toward dissociation. $D_0=D_e-G(0)$; Birge–Sponer spacing $\Delta G_{v+1/2}=\tilde\nu_e-2\tilde\nu_ex_e(v+1)$.
-- Anharmonicity and changes in dipole moment beyond the linear approximation allow $\Delta v=1,2,3,...$; overtones are weak. Fundamental $0\to1$: $\tilde\nu_e(1-2x_e)$; first overtone $0\to2$: $2\tilde\nu_e(1-3x_e)$ (less than twice the fundamental).
-- Hot bands originate from thermally occupied $v>0$: $1\to2$ lies below $0\to1$; $N_v/N_0=e^{-(E_v-E_0)/k_BT}$, so intensity increases with temperature.
-- Combination band $\nu_i+\nu_j$ excites two modes; difference band $\nu_i-\nu_j$ starts from a thermally populated mode and weakens on cooling.
-- **Fermi resonance:** two states with nearly the same energy and the same symmetry mix (for example, a fundamental and an overtone/combination band).
-  - Their bands move apart, and a weak band can gain intensity from the stronger one.
+- Anharmonicity + nonlinear dipole moment permit $\Delta v=1,2,3,...$; weak overtones. Fundamental $0\to1$: $\tilde\nu_e(1-2x_e)$; first overtone $0\to2$: $2\tilde\nu_e(1-3x_e)$ (less than twice the fundamental).
+- Hot bands: thermally populated $v>0$: $1\to2$ lies below $0\to1$; $N_v/N_0=e^{-(E_v-E_0)/k_BT}$, intensity increases with temperature.
+- Combination $\nu_i+\nu_j$: two modes excited. Difference $\nu_i-\nu_j$: thermally populated initial mode; weakens on cooling.
+- **Fermi resonance:** near-equal-energy states of same symmetry mix (e.g. fundamental + overtone/combination).
+  - Bands separate; weak band may borrow intensity.
   - Examples: CO$_2$ $\nu_1/2\nu_2$ splitting; aldehyde C–H doublet near 2,820–2,850 and 2,720–2,750 cm$^{-1}$.
 - **Band-pattern check:**
-  - Overtone: one mode excited by $\Delta v=2$ (usually weak).
-  - Combination band: two modes excited together ($\nu_i+\nu_j$).
-  - Fermi resonance: near-degenerate states of matching symmetry give two mixed, split bands with shared intensity.
-- Gas-phase diatomic rovibrational bands: $\Delta v=1,\Delta J=\pm1$ gives P ($\Delta J=-1$) and R ($+1$) branches; Q ($\Delta J=0$) usually absent for diatomics. In condensed samples rotational lines broaden together.
+  - Overtone: one mode, $\Delta v=2$ (usually weak).
+  - Combination: two modes excited together ($\nu_i+\nu_j$).
+  - Fermi resonance: near-degenerate, same-symmetry states → two mixed, split bands sharing intensity.
+- Gas-phase diatomic rovibrational: $\Delta v=1,\Delta J=\pm1$ → P ($-1$), R ($+1$) branches; Q ($0$) usually absent. Condensed phase: rotational lines broaden together.
 
 ## 2. Instrumentation and Sample Handling
 
 ### 2.1 Dispersive instruments and FTIR
 - **Dispersive IR instrument:**
-  - Scans frequencies selected by a grating or prism.
+  - Grating/prism selects scanned frequencies.
   - Sources: Globar (SiC), Nernst glower.
   - Thermal detectors: thermocouple, bolometer, Golay cell.
 - **FTIR Michelson path:** source → beamsplitter → fixed/moving mirrors → recombined beam → sample → detector.
-  - Mirror travel $\Delta x$ changes the optical path by $\delta=2\Delta x$.
-  - The interferogram $I(\delta)$ is Fourier transformed to obtain the spectrum.
+  - Mirror travel $\Delta x$ → optical path change $\delta=2\Delta x$.
+  - Fourier-transform interferogram $I(\delta)$ → spectrum.
 - Beamsplitter commonly KBr (mid-IR) or material selected for spectral range. He–Ne reference laser (632.8 nm) tracks mirror position and calibrates wavenumber; DTGS and cooled MCT are common detectors.
 - **FTIR advantages:**
-  - **Fellgett:** records all frequencies together, so scans are faster and can be added to improve the signal.
-  - **Jacquinot:** more light reaches the detector because narrow entrance/exit slits are not needed.
-  - **Connes:** a laser reference gives accurate wavenumber readings.
-  - Background subtraction removes atmospheric H$_2$O and CO$_2$.
+  - **Fellgett:** simultaneous frequencies → faster scans; add scans to improve signal.
+  - **Jacquinot:** no narrow entrance/exit slits → higher throughput.
+  - **Connes:** laser reference → accurate wavenumber.
+  - Background subtraction removes atmospheric H$_2$O/CO$_2$.
 
 ### 2.2 Sample handling
 
@@ -98,33 +98,33 @@
 | C–Cl / C–Br / C–I | 850–550 / 690–515 / 600–500 | Low-frequency region |
 
 - Alkanes: CH$_2$ scissor ~1,465; CH$_3$ bend ~1,375; long-chain CH$_2$ rocking ~720.
-- Alkene out-of-plane =C–H bends help substitution assignment:
+- Alkene out-of-plane =C–H bends → substitution assignment:
   - Terminal vinyl ~990/910; trans ~980–960; cis ~730–675; vinylidene ~890 cm$^{-1}$.
-  - Aromatic substitution patterns give distinct 900–675 cm$^{-1}$ bands (mono: ~770–730 and 710–690; para: ~860–800).
-- Terminal alkyne C–H is sharp near 3,300 cm$^{-1}$; C≡C often weak. Alcohol C–O shifts with substitution: 1° ~1,075–1,000; 2° ~1,150–1,075; 3° ~1,210–1,100; phenol ~1,260–1,180.
+  - Aromatic substitution: distinct 900–675 cm$^{-1}$ bands (mono: ~770–730 and 710–690; para: ~860–800).
+- Terminal alkyne C–H: sharp ~3,300 cm$^{-1}$; C≡C often weak. Alcohol C–O vs substitution: 1° ~1,075–1,000; 2° ~1,150–1,075; 3° ~1,210–1,100; phenol ~1,260–1,180.
 - **Carbonyl guide (cm$^{-1}$):**
   - Acid chloride ~1,815–1,785.
   - Anhydride: two bands at ~1,830–1,800 and 1,775–1,740.
   - Ester ~1,750–1,715; aldehyde ~1,740–1,685; saturated ketone ~1,720–1,705.
   - Acid monomer ~1,760, dimer ~1,725–1,700; amide I ~1,690–1,630.
-  - Esters also show two strong C–O bands; amide II (N–H bend/C–N stretch) ~1,640–1,550.
+  - Ester: two strong C–O bands; amide II (N–H bend/C–N stretch) ~1,640–1,550.
 - **Other class clues (cm$^{-1}$):** 1° amine N–H doublet ~3,500–3,300; 2° one band; 3° none; C–N ~1,360–1,020.
-  - Nitro groups give two strong N–O bands; ether C–O–C asymmetric stretch ~1,150–1,050.
-  - Aldehydes often show C–H Fermi doublet near 2,850–2,820 and 2,750–2,720.
+  - Nitro: two strong N–O bands; ether C–O–C asymmetric stretch ~1,150–1,050.
+  - Aldehyde: often C–H Fermi doublet near 2,850–2,820 and 2,750–2,720.
 
 ## 4. Frequency Shifts and Interpretation
 
 - **Compare free ligand with its complex.** A free ligand has an S–H band near 2,545 cm$^{-1}$. It disappears in the Zn complex, and a band appears near 400 cm$^{-1}$. Together these changes support S–H deprotonation and Zn–S bonding. Assign any second donor using its own band changes. [Example of S–H loss upon zinc thiolate formation](https://pmc.ncbi.nlm.nih.gov/articles/PMC3844445/)
 
-- Hooke's law: $\tilde\nu\propto\sqrt{k/\mu}$. Higher bond order / s-character / electron withdrawal generally raises frequency; resonance donation, conjugation and hydrogen bonding lower effective bond order and frequency.
+- Hooke's law: $\tilde\nu\propto\sqrt{k/\mu}$. Higher bond order / s-character / electron withdrawal generally raises frequency; resonance donation, conjugation and H-bonding lower effective bond order/frequency.
 - **Approximate carbonyl trend:** acid chloride / anhydride > ester > aldehyde > ketone > acid (dimer) > amide.
-  - Amide resonance lowers C=O bond order.
-  - Carboxylate gives two delocalized bands, ~1,600 and ~1,400 cm$^{-1}$.
+  - Amide resonance → lower C=O bond order.
+  - Carboxylate: two delocalized bands, ~1,600 and ~1,400 cm$^{-1}$.
 - Conjugation lowers C=O by ~25–40 cm$^{-1}$ (cyclohexanone ~1,715 → enone ~1,680); ring strain raises cyclic carbonyl frequency: cyclopropanone ~1,815 > cyclobutanone ~1,785 > cyclopentanone ~1,745 > cyclohexanone ~1,715 cm$^{-1}$.
 - **Hydrogen bonding in IR:**
-  - Lengthens X–H, red-shifts and broadens O–H/N–H.
-  - Dilution in a nonpolar solvent removes intermolecular H-bonding: broad alcohol O–H → sharp free O–H ~3,640–3,610.
-  - Intramolecular H-bonding persists on dilution, e.g. salicylaldehyde.
+  - X–H lengthens; O–H/N–H red-shifts and broadens.
+  - Nonpolar-solvent dilution removes intermolecular H-bonding: broad alcohol O–H → sharp free O–H ~3,640–3,610.
+  - Intramolecular H-bonding persists on dilution (e.g. salicylaldehyde).
 - Polar/protic solvents often stabilize polar C$^+$–O$^-$ resonance character and lower carbonyl frequency; compare spectra only with solvent/phase noted. Exact solvent shifts are not universal.
 - **IR interpretation workflow:**
   1. Check C=O, then O–H/N–H and the C–H type.
@@ -133,44 +133,44 @@
   4. Match the fingerprint region to a reference; don't assign from one band alone.
 - **Diagnostic example:**
   - Strong 1718 cm$^{-1}$ band; very broad 2500–3300 cm$^{-1}$ envelope; strong C–O feature near 1200 cm$^{-1}$.
-  - Together these support a carboxylic acid.
-  - A ketone can explain C=O but not the broad acid O–H plus C–O pair.
-  - Verify against the fingerprint region and sample state.
+  - Together → carboxylic acid.
+  - Ketone explains C=O, not broad acid O–H + C–O pair.
+  - Verify fingerprint region and sample state.
 
 ## 5. Raman Spectroscopy and Applications
 
-- Raman is inelastic scattering from a laser-driven virtual state.
+- Raman: inelastic scattering via laser-driven virtual state.
   - Rayleigh: no energy change.
   - Stokes: molecule gains $h\nu_v$ ($\nu_s=\nu_0-\nu_v$).
-  - Anti-Stokes: molecule begins excited and loses energy ($\nu_{as}=\nu_0+\nu_v$).
-  - Raman shift: independent of laser frequency.
-- Anti-Stokes is weaker at room temperature: $I_{as}/I_s\approx[(\nu_0+\nu_v)/(\nu_0-\nu_v)]^4e^{-h\nu_v/k_BT}$.
-- **Raman selection rule:** vibration must change polarizability, $(\partial\alpha/\partial Q)_0\ne0$.
+  - Anti-Stokes: initially excited molecule loses energy ($\nu_{as}=\nu_0+\nu_v$).
+  - Raman shift: laser-frequency independent.
+- Anti-Stokes weaker at room temperature: $I_{as}/I_s\approx[(\nu_0+\nu_v)/(\nu_0-\nu_v)]^4e^{-h\nu_v/k_BT}$.
+- **Raman selection rule:** vibration changes polarizability: $(\partial\alpha/\partial Q)_0\ne0$.
   - Classical derivation: $\mu_{ind}=\alpha E$.
   - With $\alpha=\alpha_0+\alpha'Q_0\cos2\pi\nu_vt$, multiplying by incident $\cos2\pi\nu_0t$ gives frequencies $\nu_0$ and $\nu_0\pm\nu_v$.
 - **Use symmetry before assigning activity:**
   - In centrosymmetric CO$_2$, the symmetric stretch is Raman-active/IR-inactive; asymmetric stretch and bend are IR-active/Raman-inactive.
-  - All three H$_2$O fundamentals can be active in both.
-  - Arrows in the figure are qualitative normal-mode directions.
+  - H$_2$O: all three fundamentals can be active in both.
+  - Figure arrows: qualitative normal-mode directions.
 - Quantum vibrational transition moment $\langle v'|\alpha|v''\rangle$ gives $\Delta v=\pm1$ for the harmonic term and weak $\Delta v=\pm2,\pm3,...$ when anharmonic/electrical terms contribute.
 - **IR/Raman complementarity:**
   - Homonuclear diatomics and symmetric stretches are often Raman-active but IR-weak/inactive.
   - In centrosymmetric molecules, mutual exclusion means **only gerade modes can be Raman-active and only ungerade modes can be IR-active**; the appropriate dipole/polarizability derivative must still be nonzero.
-  - H$_2$O lacks a centre of inversion, so modes can be active in both.
+  - H$_2$O lacks inversion centre → modes can be active in both.
 - **Rotational Raman:**
   - Requires anisotropic polarizability; $\Delta J=0,\pm2$ (Rayleigh, O/S branches).
   - Shift $|\Delta\tilde\nu|=B(4J+6)$; first line is $6B$ from Rayleigh and spacing is $4B$.
-  - Spherical tops are inactive.
+  - Spherical tops: inactive.
   - Depolarization $\rho=I_\perp/I_\parallel$: polarized totally symmetric bands have $\rho<3/4$ (linearly polarized excitation); depolarized bands approach $3/4$.
 - **Uses:**
-  - Identify functional groups/isomers and H bonding; monitor reaction and purity.
-  - Exploit Raman in aqueous samples/glass cells and low-frequency metal–ligand or symmetric modes.
+  - Identify functional groups/isomers and H bonding; monitor reactions/purity.
+  - Raman: aqueous samples/glass cells; low-frequency metal–ligand or symmetric modes.
   - Infer molecular symmetry/geometry and metal-carbonyl backbonding from active-band counts and shifts.
 - **Geometry/activity examples:**
   - Centrosymmetric CO$_2$ has mutually exclusive IR/Raman fundamentals; non-centrosymmetric H$_2$O can show coincident activity.
   - Symmetry-based band counts help distinguish trigonal-planar BF$_3$ (D$_{3h}$) from pyramidal NH$_3$ (C$_{3v}$), and tetrahedral CCl$_4$ (T$_d$) from square-planar XeF$_4$ (D$_{4h}$).
-  - Lower $\nu_{CO}$ in metal carbonyls generally signals stronger metal→CO $\pi$ back-donation.
-- Group-theory shortcut: subtract translations/rotations from $\Gamma_{3N}$ to obtain $\Gamma_{vib}$; match $x,y,z$ for IR and quadratic terms ($x^2,xy,...$) for Raman.
+  - Metal carbonyl: lower $\nu_{CO}$ generally → stronger metal→CO $\pi$ back-donation.
+- Group theory: $\Gamma_{vib}=\Gamma_{3N}-\Gamma_{trans}-\Gamma_{rot}$; match $x,y,z$ for IR, quadratic terms ($x^2,xy,...$) for Raman.
 
 ![FTIR and Raman measurement paths](images/11_ir_raman_instrument.svg)
 ![Schematic harmonic and anharmonic vibrational levels](images/11_vibrational_levels.svg)
