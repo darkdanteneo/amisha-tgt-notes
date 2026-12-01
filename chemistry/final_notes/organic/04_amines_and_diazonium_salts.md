@@ -17,7 +17,7 @@
   - Boiling points generally fall between comparable alkanes and alcohols.
   - Water solubility falls as the hydrocarbon portion grows.
   - Amines are basic; acids form water-soluble ammonium salts.
-- Uses: amines are building blocks for medicines, dyes, polymers, agrochemicals and surfactants; aniline is an industrial intermediate for dyes and other aromatic products.
+- Uses: amines → medicines, dyes, polymers, agrochemicals, surfactants; aniline → industrial intermediate for dyes and other aromatic products.
   - Toxicity and use are compound-specific.
 
 ## 2. Basicity and preparation
@@ -46,7 +46,7 @@
 ## 3. Chemical reactions and identification
 
 - **Salt formation:** `RNH₂ + HCl → RNH₃⁺Cl⁻`; base restores free amine.
-- **Alkylation:** amine + `RX` → a more substituted amine. Further reaction can add too many alkyl groups and form a quaternary ammonium salt. This is a common limitation.
+- **Alkylation:** amine + `RX` → more substituted amine; further alkylation can produce quaternary ammonium salt (common limitation).
 - **Acylation:** 1°/2° amines react with acyl chloride/anhydride → amide; 3° amines lack N–H and do not form a neutral amide by this route.
 - **Carbylamine/isocyanide test:** only 1° amines react: `RNH₂ + CHCl₃ + 3KOH (alc., heat) → RNC + 3KCl + 3H₂O`.
   - The product has a foul smell.
@@ -69,8 +69,8 @@
 ### Preparation
 
 - Balanced diazotization: `ArNH₂ + NaNO₂ + 2HCl → ArN₂⁺Cl⁻ + NaCl + 2H₂O` at `0–5 °C`.
-- Keep the salt cold in aqueous solution; many dry diazonium salts are unstable / explosive.
-- Aliphatic diazonium ions usually lose `N₂` readily; aryl diazonium salts are the useful synthetic intermediates.
+- Keep aqueous salt cold; many dry diazonium salts unstable/explosive.
+- Aliphatic diazonium ions: usually readily lose `N₂`; aryl diazonium salts: useful synthetic intermediates.
 
 ### Substitution and coupling
 

@@ -7,24 +7,24 @@
 - **Accuracy and precision:**
   - Accuracy: closeness to a reference value.
   - Precision: agreement among replicate measurements.
-  - Precise results can share a systematic bias.
-- **Systematic error:** a consistent shift caused by calibration, blank, method, sample matrix or endpoint.
+  - Precise results can share systematic bias.
+- **Systematic error:** consistent shift from calibration, blank, method, sample matrix or endpoint.
   - Check standards, blanks, recovery spikes and an independent method.
 - **Random error:** unpredictable variation between results.
-  - Estimate it from independent repeats, SD and confidence intervals.
-- **Gross error:** a mistake such as wrong dilution or transcribed value; investigate and document it.
+  - Estimate from independent repeats, SD and confidence intervals.
+- **Gross error:** mistake, e.g. wrong dilution or transcribed value; investigate and document.
 - **Replication:** reduces uncertainty from random variation, not a shared bias.
-  - Repeatability uses the same defined conditions.
-  - Reproducibility includes changed conditions.
+  - Repeatability: same defined conditions.
+  - Reproducibility: changed conditions.
 - **Error calculations:**
   - Signed error: $e=x-x_{ref}$.
   - Relative error: $e/x_{ref}$.
-  - Percent relative error: multiply relative error by 100.
+  - Percent relative error: relative error × 100.
 
 - **Bias versus repeatability:** suppose a burette delivers `0.20 mL` too much each time.
   - A true `25.00 mL` endpoint then gives repeated titres near `25.20 mL`.
-  - The results are precise, but biased.
-  - Repeating reduces random scatter; it does not remove this calibration bias.
+  - Results: precise but biased.
+  - Repeating reduces random scatter, not calibration bias.
   - Check a traceable volume standard or blank before calling the result accurate.
 
 ## 2. Descriptive statistics and confidence interval
@@ -35,7 +35,7 @@ $$\bar{x}=\frac{\sum x_i}{n},\qquad s^2=\frac{\sum(x_i-\bar{x})^2}{n-1},\qquad s
 $$d=\frac{\sum|x_i-\bar{x}|}{n},\qquad \mathrm{RSD}=100\frac{s}{|\bar{x}|},\qquad SE(\bar{x})=\frac{s}{\sqrt n}$$
 
 - $s^2$ has squared measurement units. $s$ and $d$ have the original units.
-- RSD compares precision when results have different scales. Avoid it when the mean is close to zero.
+- RSD: compare precision across different scales; avoid when mean is close to zero.
 - With independent, about normal data and unknown population SD, a two-sided confidence interval is:
 
 $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
@@ -45,11 +45,11 @@ $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
   - $s=\sqrt{0.10/4}=0.1581$ mg/L.
   - $SE=0.07071$ mg/L.
 - At 95%, $t_{0.975,4}=2.776$, so CI $=10.00\pm0.196=[9.80,10.20]$ mg/L.
-- It quantifies random uncertainty in the mean under the model, not a hidden common bias.
+- CI quantifies random uncertainty in the mean under the model, not hidden common bias.
 
 ## 3. Variance comparison and one-way ANOVA
 
-- **F test:** compares two independent sample variances; it does not compare several means.
+- **F test:** compares two independent sample variances, not several means.
 - **One-way ANOVA:** tests whether $k\ge3$ independent group means are all equal.
   - Null hypothesis: $\mu_1=\cdots=\mu_k$.
   - Assumptions: independent observations, approximately normal within-group errors, and equal population variances.
@@ -58,7 +58,7 @@ $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
 $$SS_B=\sum_j n_j(\bar{x}_j-\bar{x})^2,\quad SS_W=\sum_j\sum_i(x_{ij}-\bar{x}_j)^2$$
 $$F=\frac{MS_B}{MS_W}=\frac{SS_B/(k-1)}{SS_W/(N-k)}$$
 
-- A significant F indicates at least one mean differs; it does not identify which pair.
+- Significant F: at least one mean differs; the test does not identify the pair.
 
 **Small example:** groups A=(1,2,3), B=(2,3,4) and C=(3,4,5).
 - Group means are 2, 3 and 4. The grand mean is 3.

@@ -2,13 +2,13 @@
 
 ## Radical structure, stability and reaction classes
 
-- A carbon radical has one unpaired electron and is paramagnetic (it is attracted to a magnetic field).
+- Carbon radical: one unpaired electron; paramagnetic (attracted to magnetic field).
   - It is commonly near-trigonal planar (`sp²`-like), with one electron in a singly occupied molecular orbital (SOMO), usually a p-like orbital. A constrained radical can be pyramidal.
   - Many carbon radicals invert rapidly, so a stereogenic radical often loses configuration.
 - **Stability:** resonance (allylic / benzylic), hyperconjugation and suitable electron-donating or electron-withdrawing substituents can stabilize a radical.
   - Qualitative order: `benzylic/allylic > 3° > 2° > 1° > methyl`.
   - Vinyl / aryl radicals are relatively difficult to form.
-- **C–H bond-dissociation enthalpy** is the energy needed to break a C–H bond. A lower value usually means easier H-atom removal and a more stable product radical.
+- **C–H bond-dissociation enthalpy:** energy needed to break C–H. Lower value usually → easier H-atom removal, more stable product radical.
   - Check the structure and resonance before using a single stability order.
 - Radical reactions include atom transfer/substitution, addition to π bonds, coupling, fragmentation/decarboxylation and chain polymerization.
   - Radical chains have **initiation, propagation, termination**.
@@ -25,7 +25,7 @@
   - Chlorination: fast and less selective.
   - Bromination: slower and more selective.
   - Iodination: generally unfavourable/reversible.
-- In typical alkane H-abstraction, `Br•` is much more selective than `Cl•`.
+- Alkane H-abstraction: `Br•` much more selective than `Cl•`.
 - Estimate each product amount as **number of equivalent H atoms × relative abstraction rate**.
   - Divide each result by the total to get the product proportions.
   - Do not use reactivity order alone.
@@ -68,7 +68,7 @@
   - Ethers, toluene and other H donors can intercept radicals by H transfer.
   - Polar/H-bonding solvents can alter polar radical transition states and stabilize radical ions.
   - `CCl₄` can participate in atom transfer, so it is not always inert.
-- Many chiral carbon radicals are approximately planar and lose configuration before capture.
+- Many chiral carbon radicals: approximately planar; lose configuration before capture.
 - Rigid bridged radicals and neighbouring-group participation can retain stereochemical information.
 
 ## Named syllabus reactions

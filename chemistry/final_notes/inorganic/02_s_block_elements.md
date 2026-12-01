@@ -4,11 +4,11 @@ Concise notes for syllabus item 1(a)(ii). See the [source-linked outline](../../
 
 ## 1. Position and electronic configuration
 
-- The s-block contains Group 1 and Group 2 elements, whose differentiating electron enters an s orbital.
+- s-block: Groups 1 and 2; differentiating electron enters an s orbital.
 - Group 1: Li, Na, K, Rb, Cs, Fr; outer configuration $ns^1$. Common ion $M^+$ has a noble-gas configuration.
 - Group 2: Be, Mg, Ca, Sr, Ba, Ra; outer configuration $ns^2$. Common ion $M^{2+}$ has a noble-gas configuration.
 - Hydrogen has $1s^1$ but differs substantially from alkali metals. Helium has $1s^2$ but is placed with noble gases because its filled shell gives noble-gas chemistry.
-- **Successive ionisation:** a large energy jump occurs after the valence electrons are removed.
+- **Successive ionisation:** large energy jump after valence-electron removal.
   - Group 1: after the first electron.
   - Group 2: after the second electron.
 
@@ -27,14 +27,14 @@ Concise notes for syllabus item 1(a)(ii). See the [source-linked outline](../../
 
 ## 2. Atomic and ionic size
 
-- Atomic and ionic radii usually increase down a group.
-  - Each step down adds an occupied electron shell.
-  - This shell effect is greater than the added nuclear charge.
+- Atomic and ionic radii: usually increase down a group.
+  - Each step down: one more occupied electron shell.
+  - Shell effect exceeds added nuclear charge.
 - In a period, Group 2 atoms and their common ions are generally smaller than the corresponding Group 1 atoms and ions: increasing effective nuclear charge draws the electron cloud closer.
-- A cation is smaller than its parent atom. Compare ionic radii at the same charge and coordination convention.
+- Cation smaller than parent atom. Compare ionic radii at same charge and coordination convention.
 - In an isoelectronic series, radius decreases as nuclear charge increases: $\mathrm{O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}$.
-- Small bare ions attract water molecules strongly and become heavily hydrated.
-  - So bare-ion radius and hydrated size can follow different orders.
+- Small bare ions strongly attract water → heavy hydration.
+  - Bare-ion radius and hydrated size can follow different orders.
   - Strongly hydrated $\mathrm{Li^+}$ can move more slowly through water than $\mathrm{Cs^+}$.
 
 ![NCERT atomic radius trends](images/ncert_atomic_radii.png)
@@ -45,13 +45,13 @@ Concise notes for syllabus item 1(a)(ii). See the [source-linked outline](../../
 
 $$M(g)\rightarrow M^+(g)+e^- \qquad \Delta H=IE_1>0$$
 
-- Ionisation enthalpy is the energy required to remove an electron from an isolated gaseous atom or ion.
-- It generally decreases down a group as the valence electron becomes farther from the nucleus and more shielded.
+- Ionisation enthalpy: energy to remove an electron from an isolated gaseous atom or ion.
+- Generally decreases down a group: valence electron farther from nucleus and more shielded.
 - Group 1 first ionisation enthalpies are low. Group 2 first ionisation enthalpies are generally higher within the same period, due to higher effective nuclear charge and the filled $ns^2$ subshell.
 - $IE_2$ exceeds $IE_1$ for any atom. After the Group 1 valence electron is removed, the next electron comes from a closed shell, so the jump is very large.
 - **Ionisation example:**
-  - A huge jump between the first and second values suggests one valence electron.
-  - A huge jump between the second and third suggests two.
+  - Huge jump between first and second values → one valence electron.
+  - Huge jump between second and third values → two valence electrons.
 
 ![First-ionisation enthalpy across period and down group](images/ncert_ionisation.png)
 
@@ -61,10 +61,10 @@ $$M(g)\rightarrow M^+(g)+e^- \qquad \Delta H=IE_1>0$$
 
 $$X(g)+e^-\rightarrow X^-(g)\qquad \Delta H_{eg}$$
 
-- Negative electron-gain enthalpy means energy is released. Electron affinity is sometimes defined with the opposite sign: always check the convention.
+- Negative electron-gain enthalpy → energy release. Electron affinity may use the opposite sign: check convention.
 - An added electron must enter an already negatively charged species for the second electron gain; that step is generally endothermic.
 - Group 1 atoms have modest electron-gain tendencies compared with halogens. Group 2 atoms have filled $ns$ subshells and show low tendency to accept an additional electron.
-- Electronegativity describes attraction for shared electrons in a bond; it is not identical to electron-gain enthalpy of an isolated gaseous atom.
+- Electronegativity: attraction for shared bonding electrons; distinct from electron-gain enthalpy of an isolated gaseous atom.
 - On the dimensionless Pauling scale, s-block elements are strongly electropositive. Electronegativity generally decreases down a group and increases from Group 1 to Group 2 across a period.
 - Electron-gain enthalpy trends are not strictly monotonic; compact orbitals and electron repulsions produce exceptions. Do not infer aqueous reducing power from a single periodic property.
 

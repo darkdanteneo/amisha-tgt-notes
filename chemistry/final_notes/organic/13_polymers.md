@@ -101,7 +101,7 @@
 | **Polythiophene (PT)** | Oxidative/catalytic polymerization of thiophene or substituted thiophenes. | Doped conjugated materials; organic electronics, LEDs and photovoltaic devices. |
 
 - Conjugation lets π electrons spread along the chain. **Doping** adds or removes electrons and creates mobile charge carriers.
-- A conjugated polymer does not automatically conduct like a metal. It needs charge carriers that can move along an ordered chain.
+- Conjugation alone does not ensure metallic conduction: mobile charge carriers along an ordered chain are needed.
 
 ### Structure → property → use: conducting-polymer examples
 
@@ -113,8 +113,8 @@
 | Polythiophene, `[-C₄H₂S-]ₙ` (idealized) | Thiophene rings linked at α positions | Substitutable, processable conjugated semiconductors → organic electronics |
 | Poly(*p*-phenylene sulfide), `[-p-C₆H₄-S-]ₙ` | Alternating para-phenylene/S links | Heat/chemical resistance; electronic conductivity depends on morphology/doping |
 
-- Repeat units are schematic; end groups, oxidation states and dopant counterions are omitted.
-- Conductivity is not fixed by structure alone; dopant level, chain order and processing matter.
+- Repeat units schematic; end groups, oxidation states and dopant counterions omitted.
+- Conductivity depends on structure, dopant level, chain order and processing.
 
 ## 4. Worked checks
 
@@ -133,7 +133,7 @@
 | **PHBV** | Bacterial copolyester of 3-hydroxybutyrate and 3-hydroxyvalerate | Enzymatic ester-bond cleavage; packaging/medical materials. |
 | **Nylon-2–Nylon-6** | Alternating glycine and 6-aminohexanoic-acid residues | Amide linkages can be cleaved by suitable biological systems; biodegradation is condition-dependent. |
 
-- Water or enzymes can cleave hydrolysable ester / amide links.
+- Water/enzymes can cleave hydrolysable ester/amide links.
 - C–C polyolefin backbones lack this simple cleavage pathway; environment and additives still affect real-world degradation.
 
 ## Syllabus coverage check

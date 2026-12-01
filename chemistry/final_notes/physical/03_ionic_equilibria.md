@@ -15,12 +15,12 @@
 ### 1.2 Arrhenius Theory of Electrolytic Dissociation
 
 - **Electrolyte in water:**
-  - Produces mobile ions; current is carried by ions.
-  - Cations migrate to the cathode; anions migrate to the anode.
+  - Mobile ions carry current.
+  - Cations → cathode; anions → anode.
 - **Degree of ionization** \(\alpha\): fraction of analytical electrolyte units ionized.
   - For \(AB\rightleftharpoons A^++B^-\) with initial concentration \(C\):
   - \([AB]=C(1-\alpha)\); \([A^+]=[B^-]=C\alpha\).
-- An Arrhenius acid produces \(H^+\) (more accurately, hydronium). A base produces \(OH^-\). Neutralization combines them to form water.
+- Arrhenius acid → \(H^+\) (more accurately hydronium); base → \(OH^-\); neutralization → water.
 
 ### 1.3 Limitations of Arrhenius Theory for Strong Electrolytes
 
@@ -40,7 +40,7 @@
 
 ### 2.2 Comparison of Relative Strengths of Two Weak Acids at Equal Concentration
 
-- At the same formal (total analytical) concentration, \(\alpha\approx\sqrt{K_a/C}\). So \(\alpha_1/\alpha_2\approx\sqrt{K_{a1}/K_{a2}}\).
+- Equal formal (total analytical) concentration: \(\alpha\approx\sqrt{K_a/C}\); \(\alpha_1/\alpha_2\approx\sqrt{K_{a1}/K_{a2}}\).
 - Example: if \(K_{a1}=4K_{a2}\), acid 1 ionizes about twice as much in the weak-ionization limit.
 
 ### 2.3 Factors Affecting Degree of Ionization (\(\alpha\))
@@ -64,8 +64,8 @@
 
 ### 3.1 Review of Acid–Base Concepts (Context for Ionic Equilibria)
 
-- Brønsted acid donates \(H^+\); base accepts \(H^+\). Conjugates differ by one proton: \(HA/A^-\), \(BH^+/B\).
-- Lewis acid accepts an electron pair; Lewis base donates one. Useful for complexation, but aqueous pH calculations use proton-transfer equilibria.
+- Brønsted acid: \(H^+\) donor; base: \(H^+\) acceptor. Conjugates differ by one proton: \(HA/A^-\), \(BH^+/B\).
+- Lewis acid: electron-pair acceptor; Lewis base: electron-pair donor. Complexation: Lewis theory; aqueous pH: proton-transfer equilibria.
 
 ### 3.2 Ionization Constant and Ionic Product of Water (\(K_w\))
 

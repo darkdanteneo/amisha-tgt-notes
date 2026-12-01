@@ -59,7 +59,7 @@
 
 ## Ipso attack and other aromatic systems
 
-- **Ipso attack:** the electrophile attacks a ring carbon that already has a substituent.
+- **Ipso attack:** electrophile attacks ring carbon already bearing a substituent.
   - That substituent may leave, move or be replaced, so the reaction does not have to replace H.
 - **Concrete ipso example:** hot aqueous acid removes a temporary sulfonic-acid block: `p-CH₃C₆H₄SO₃H + H₂O → C₆H₅CH₃ + H₂SO₄`.
   - The ipso carbon loses `–SO₃H` and regains H (desulfonation): a reverse-EAS ipso displacement.
@@ -70,7 +70,7 @@
 - **Five-membered heteroarenes:**
   - Pyrrole, furan and thiophene generally react at C2 (α); the σ-complex has more resonance stabilization.
   - Pyrrole is most activated and acid-sensitive; thiophene is more robust.
-- **Pyridine:** the ring is deactivated toward EAS; if forced, substitution tends toward C3 to avoid a σ-complex with positive charge on N.
+- **Pyridine:** EAS-deactivated; forced substitution tends toward C3, avoiding σ-complex with positive charge on N.
   - Protonation makes it still less reactive.
 
 ## Named reactions in the syllabus

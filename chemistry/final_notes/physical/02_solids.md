@@ -21,22 +21,22 @@
 ### 1.2 Anisotropy vs Isotropy
 
 - **Anisotropy:** a measured property depends on direction in the crystal (e.g. refractive index, electrical/thermal conductivity); follows directional lattice order.
-- **Isotropy:** a property is the same in all directions.
-  - Amorphous solids are generally isotropic.
-  - A cubic single crystal may be isotropic for some second-rank properties.
-- A polycrystalline aggregate often appears isotropic when grain directions are random.
+- **Isotropy:** same property in all directions.
+  - Amorphous solids: generally isotropic.
+  - Cubic single crystal: may be isotropic for some second-rank properties.
+- Polycrystalline aggregate: often isotropic when grain directions are random.
 
 ### 1.3 Polymorphism and Isomorphism
 
 - **Polymorphism:** same chemical composition, different crystal structures (e.g. CaCO\(_3\): calcite/aragonite; carbon: diamond/graphite); properties differ.
 - **Isomorphism:** different substances adopt the same structure and can sometimes form mixed crystals (e.g. alum family); similar ionic size/charge encourages substitution.
-- Allotropy is polymorphism for an element.
+- Allotropy: polymorphism of an element.
 
 ## 2. Symmetry Elements in Crystals
 
 ### 2.1 Fundamental Symmetry Elements and Operations
 
-- **Rotation axis \(n\):** rotation by \(360^\circ/n\) leaves the crystal unchanged; crystallographic lattices permit \(n=1,2,3,4,6\).
+- **Rotation axis \(n\):** \(360^\circ/n\) rotation leaves crystal unchanged; allowed \(n=1,2,3,4,6\).
 - **Mirror plane \(m\):** reflection across plane leaves pattern unchanged.
 - **Centre of inversion \(i\):** \((x,y,z)\mapsto(-x,-y,-z)\).
 - **Rotation–inversion axis \(\bar n\):** rotation followed by inversion.
@@ -47,7 +47,7 @@
 - Cubic holohedral point class: **23 non-identity geometrical symmetry elements**.
   - 3 fourfold axes; 4 threefold body-diagonal axes; 6 twofold axes.
   - 9 mirror planes; 1 inversion centre.
-- Count: \(3+4+6+9+1=23\). The group has 48 symmetry operations including identity; do not confuse operations with geometrical elements.
+- Count: \(3+4+6+9+1=23\). Group: 48 symmetry operations including identity; operations ≠ geometrical elements.
 
 ## 3. Space Lattices, Unit Cells, Crystal Systems, and Bravais Lattices
 

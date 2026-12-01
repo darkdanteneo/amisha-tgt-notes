@@ -108,9 +108,9 @@ Choose a reagent by the change you need it to make. Check the starting molecule,
 
 - `RMgX` or `RLi` adds `R⁻` equivalent to a carbonyl: `R'₂C=O → R'₂C(OH)R` after aqueous work-up.
 - Formaldehyde gives a primary alcohol; an aldehyde gives a secondary alcohol; a ketone gives a tertiary alcohol.
-- `R₂Zn` is milder; use it when a less basic carbon nucleophile is useful.
+- `R₂Zn`: milder; useful as less basic carbon nucleophile.
 - 1,3-Dithiane reverses normal carbonyl polarity: carbonyl carbon is protected, deprotonated dithiane carbon adds to an electrophile, then deprotection restores C=O.
-- **Simmons–Smith:** zinc carbenoid `ICH₂ZnI` transfers `CH₂` concertedly to one alkene face; substituent relationships are retained.
+- **Simmons–Smith:** zinc carbenoid `ICH₂ZnI` transfers `CH₂` concertedly to one alkene face; substituent relationships retained.
   - cis-2-butene → **meso cis**-1,2-dimethylcyclopropane.
   - trans-2-butene → a **racemic trans** pair.
   - See the organozinc row in the `Reagent map`.

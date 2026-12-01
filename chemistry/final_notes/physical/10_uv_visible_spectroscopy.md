@@ -42,7 +42,7 @@
 ## 2. Beer–Lambert law
 
 - Transmittance $T=I/I_0$; percent transmittance $\%T=100T$. Absorbance $A=-\log_{10}T=\log_{10}(I_0/I)$.
-- For a thin layer $dx$, absorption is proportional to concentration and incident intensity: $dI=-k c I\,dx$. Integrate from $I_0$ to $I$ over path length $b$:
+- For a thin layer $dx$, absorption ∝ concentration and incident intensity: $dI=-k c I\,dx$. Integrate from $I_0$ to $I$ over path length $b$:
   $$\ln(I_0/I)=kcb;\qquad A=\epsilon bc.$$
 - **Units:** molar absorptivity $\epsilon$ in L mol$^{-1}$ cm$^{-1}$; concentration $c$ in mol L$^{-1}$; path $b$ in cm; $A$ is dimensionless.
 - At a fixed wavelength, mixtures obey $A_\lambda=b\sum_i\epsilon_{i,\lambda}c_i$ if species act independently.

@@ -2,20 +2,20 @@
 
 ## 1. Carbohydrate classification
 
-- Carbohydrates are molecules with several `–OH` groups and an aldehyde or ketone group, or molecules that produce these on hydrolysis.
+- Carbohydrates: molecules with multiple `–OH` groups and aldehyde/ketone group, or molecules yielding these on hydrolysis.
   - The simple formula `(CH₂O)n` has exceptions, such as deoxyribose and amino sugars.
 - **By hydrolysis:**
   - Monosaccharides: one unit.
   - Oligosaccharides: a few units; disaccharides have two.
   - Polysaccharides: many units.
-- **By carbonyl:** aldose has an aldehyde; ketose has a ketone.
+- **By carbonyl:** aldose = aldehyde; ketose = ketone.
 - **By carbon count:** triose, tetrose, pentose, hexose, etc.
 - **Reducing sugar:** has a free anomeric hemiacetal/hemiketal (the ring form at the former carbonyl carbon) that can open to a carbonyl.
   - It reduces Tollens’, Fehling’s or Benedict’s reagent.
   - Ketoses (e.g. fructose) also give alkaline tests after enediol tautomerization to aldoses; this is not direct ketone oxidation.
   - Most monosaccharides, maltose and lactose are reducing.
   - Sucrose is non-reducing: both anomeric centres form the glycosidic bond.
-- Sugars are generally sweet, crystalline mono-/disaccharides; many polysaccharides are non-sweet and amorphous/insoluble.
+- Sugars: generally sweet, crystalline mono-/disaccharides; many polysaccharides: non-sweet, amorphous/insoluble.
 - Epimers differ at one stereocentre (D-glucose/D-mannose at C2; D-glucose/D-galactose at C4). Enantiomers differ at every stereocentre; other stereoisomers are diastereomers.
 
 ## 2. D-glucose and D-fructose: open and cyclic forms
@@ -45,7 +45,7 @@
   - Aldose C4–OH attacks C1 → five-membered **furanose** ring.
   - In a ketose, C5–OH commonly attacks C2 → fructofuranose.
   - Other ring sizes are possible.
-- New stereocentre at the former carbonyl carbon is the **anomeric carbon**: C1 in glucose, C2 in fructose.
+- **Anomeric carbon:** new stereocentre at former carbonyl carbon; C1 in glucose, C2 in fructose.
 - D-glucopyranose:
   - Haworth form: C5 `CH₂OH` is up; Fischer right → down and left → up.
   - α has anomeric OH down; β has it up.

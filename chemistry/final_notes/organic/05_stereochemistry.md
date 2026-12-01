@@ -95,7 +95,7 @@
 ### Worked oxime E/Z assignment
 
 - Acetophenone oxime: `PhC(CH₃)=N–OH`. On the carbon end, `Ph > CH₃` by CIP; on nitrogen, `OH > lone pair`.
-- **Z:** higher-priority Ph and OH are on the same side of `C=N`; **E:** they are opposite.
+- **Z:** higher-priority Ph and OH on same side of `C=N`; **E:** opposite sides.
 - “Syn/anti oxime” is defined relative to a stated group (often OH vs carbon substituent); translate it rather than assuming equivalence to E/Z.
 - Use the structure below: Ph is opposite OH, so the drawn oxime is **E**.
 
@@ -133,7 +133,7 @@
 - **Mutarotation:** α and β hemiacetals interconvert through the open-chain carbonyl in water; rotation changes until equilibrium.
   - D-glucose approximate rotations: α `+112°`; β `+19°`; equilibrium `+53°`.
   - A trace open-chain form is continuously replenished.
-- Glycosides (anomeric OH converted to OR) are acetals and do not mutarotate unless hydrolyzed back to the hemiacetal.
+- Glycosides (anomeric OH → OR): acetals; no mutarotation unless hydrolyzed to hemiacetal.
 
 ## 6. Axial chirality: allenes and biphenyls
 
@@ -143,7 +143,7 @@
   - The molecule can then have enantiomers (`Rₐ/Sₐ`).
 - Assign axial priorities at both ends by CIP; view along the axis and orient the higher-priority near group.
 - Use the stated convention and a drawing to distinguish helical sense `Rₐ/Sₐ`.
-- The parent allene is achiral by symmetry.
+- Parent allene: achiral by symmetry.
 - In cumulenes, an even number of cumulated double bonds gives terminal substituent planes approximately perpendicular (allene-like axial chirality possible); odd number gives coplanar ends and can show E/Z geometry.
 - **Atropisomerism:** ortho substituents hinder rotation about a biaryl single bond.
   - Isolable atropisomers need a sufficiently high rotational barrier and different substituents on each ring.

@@ -2,7 +2,7 @@
 
 ## 1. Classification, numbering and aromaticity
 
-- A **heterocycle** is a ring containing at least one atom other than carbon, commonly N, O or S.
+- **Heterocycle:** ring with ≥1 non-carbon atom, commonly N, O or S.
 - Classify by ring size, number/type of heteroatoms, saturation, and monocyclic vs fused (condensed) rings.
 - **Conventional numbering:**
   - Pyrrole / furan / thiophene: heteroatom = 1; adjacent carbons = 2/5 (α), then 3/4 (β).
@@ -61,7 +61,7 @@
 
 ### Why its reactions differ
 
-- Pyridine has an aromatic 6π system; the N lone pair is in an `sp²` orbital and is not part of the sextet.
+- Pyridine: aromatic 6π system; N lone pair in `sp²` orbital, outside π sextet.
 - **Basicity:**
   - Pyridine accepts H⁺ using its N lone pair.
   - `sp²` N holds that pair more tightly than piperidine's `sp³` N, so pyridine is less basic.
@@ -113,7 +113,7 @@
   - Fused 10π aromatic system; pyrrolic N lone pair contributes to aromaticity.
   - Electrophile generally attacks C3.
   - N-protection can be needed to control reaction conditions.
-- Quinoline and isoquinoline each have fused benzene + pyridine-like rings; N withdraws electron density and affects basicity/orientation.
+- Quinoline and isoquinoline: fused benzene + pyridine-like rings; N withdraws electron density, affecting basicity/orientation.
   - Do not assume benzene-like reactivity in the N-containing ring.
 - **Fused-ring EAS:**
   - Indole attacks mainly at C3; its σ-complex delocalizes through the pyrrole part while the benzenoid ring stays aromatic.

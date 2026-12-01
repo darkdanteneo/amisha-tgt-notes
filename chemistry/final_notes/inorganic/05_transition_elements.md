@@ -4,14 +4,14 @@
 
 ## First transition series
 
-- The 4s and 3d orbitals have similar energies, so transition metals can have several oxidation states.
-- When forming cations, remove 4s electrons first. For Fe: `3d⁶4s² → Fe²⁺ 3d⁶ → Fe³⁺ 3d⁵`.
+- Similar 4s and 3d energies → several transition-metal oxidation states.
+- Cation formation: remove 4s electrons first. For Fe: `3d⁶4s² → Fe²⁺ 3d⁶ → Fe³⁺ 3d⁵`.
 - Common states include Cr(II/III/VI), Fe(II/III), Co(II/III), Ni(II) and Cu(I/II); ligand, solvent and pH affect their stability.
-- Colour can come from d–d or charge-transfer transitions.
-- Many ions are paramagnetic. Ions with d⁰ or d¹⁰ configurations can still be coloured by charge transfer.
+- Colour: d–d or charge-transfer transitions.
+- Many ions paramagnetic; d⁰ or d¹⁰ ions may still be coloured by charge transfer.
 - Spin-only estimate: μ ≈ √[n(n+2)] BM for n unpaired electrons; orbital and spin–orbit contributions can matter.
-- Variable oxidation states and adsorption at metal surfaces help transition metals act as catalysts.
-- They also form many complexes.
+- Catalysis: variable oxidation states and adsorption at metal surfaces.
+- Complex formation is common.
 
 ### Configurations and trend snapshot
 
@@ -28,7 +28,7 @@
 | Cu | [Ar]3d10 4s1 | +1, +2 | Cu+ d10, Cu2+ d9 and often Jahn–Teller distorted |
 | Zn | [Ar]3d10 4s2 | +2 | d10; not a transition element by the strict incomplete-d criterion |
 
-- Remove 4s electrons before 3d for transition-metal cations.
+- Transition-metal cations: remove 4s electrons before 3d.
 - Across the series, atomic radii contract modestly, oxidation states vary as 3d/4s energies are close, and complex formation is common.
 - Colour may arise from d–d or charge-transfer transitions; magnetism tracks unpaired electrons, while spin–orbit/orbital effects can alter spin-only predictions.
 
@@ -40,10 +40,10 @@
 2. `2 CrO4²− + 2 H+ ⇌ Cr2O7²− + H2O` turns the chromate equilibrium toward orange dichromate as acid is added.
 3. `Na2Cr2O7 + 2 KCl → K2Cr2O7 + 2 NaCl`; relatively less soluble K2Cr2O7 crystallizes under suitable conditions.
 
-- Cr is +6 in both anions. Chromate is tetrahedral; dichromate consists of two corner-sharing tetrahedra.
+- Cr: +6 in both anions. Chromate: tetrahedral; dichromate: two corner-sharing tetrahedra.
 - In acid the reduction half-equation is `Cr2O7²− + 14H+ + 6e− → 2Cr3+ + 7H2O`.
 - Combine it with `Fe2+ → Fe3+ + e−` to obtain `Cr2O7²− + 14H+ + 6Fe2+ → 2Cr3+ + 7H2O + 6Fe3+`.
-- Six moles of Fe2+ correspond to one mole dichromate under these conditions.
+- Under these conditions: 6 mol Fe2+ per 1 mol dichromate.
 - The strong color change is useful but an appropriate endpoint method is still needed in a titration.
 
 - **Chromium peroxide:**

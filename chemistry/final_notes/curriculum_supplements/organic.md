@@ -151,7 +151,7 @@ flowchart LR
   - Alkanes can have different carbon chains and different conformations.
   - Alkenes can differ in their carbon chain or the position of the double bond. They show E/Z isomerism only if each C of the C=C bond has two different groups.
   - The C≡C unit in an ordinary alkyne is linear, so it does not show E/Z isomerism.
-- **Physical trends:** hydrocarbons are nonpolar, insoluble in water and soluble in nonpolar solvents.
+- **Physical trends:** hydrocarbons: nonpolar; water-insoluble, soluble in nonpolar solvents.
   - Boiling point usually rises as size and surface area increase. It usually falls as branching increases.
   - Increasing chain length: gases → liquids → solids.
 
@@ -169,8 +169,8 @@ flowchart LR
 
 ### 2.2 Alkanes
 
-- **Ethane conformations:** rotation about the C–C sigma bond gives staggered and eclipsed forms. The staggered form has the least torsional strain; the eclipsed form has the most.
-- The rotation barrier is about 12 kJ mol⁻¹ (2.9 kcal mol⁻¹). This is the energy needed to rotate the bond, not to break it.
+- **Ethane conformations:** C–C sigma-bond rotation → staggered and eclipsed forms. Torsional strain: staggered minimum; eclipsed maximum.
+- Rotation barrier ≈12 kJ mol⁻¹ (2.9 kcal mol⁻¹): energy for rotation, not bond breaking.
 
 ~~~text
 Newman view: front H at 12, 4, 8 o'clock.
@@ -196,7 +196,7 @@ Energy around one turn: staggered minima alternate with eclipsed maxima.
 | Propagation | \(X\cdot+R-H\rightarrow HX+R\cdot;\ R\cdot+X_2\rightarrow R-X+X\cdot\) | Radical regenerated. |
 | Termination | \(X\cdot+X\cdot\rightarrow X_2;\ R\cdot+X\cdot\rightarrow RX;\ R\cdot+R\cdot\rightarrow R-R\) | Radicals removed. |
 
-- Br· reacts more slowly and is more selective than Cl·.
+- Br·: slower and more selective than Cl·.
   - Its rough order for H abstraction is \(3^\circ>2^\circ>1^\circ\).
   - Product amounts also depend on how many H atoms of each type are present.
 - Excess halogen can produce polyhalogenated products.
@@ -247,7 +247,7 @@ Energy around one turn: staggered minima alternate with eclipsed maxima.
 
 ### 2.5 Benzene: EAS and directing effects
 
-- Benzene is planar, cyclic and conjugated. It has 6 \(\pi\)-electrons (\(4n+2,n=1\)). Substitution is favoured over addition because substitution restores aromaticity.
+- Benzene: planar, cyclic, conjugated; 6 \(\pi\)-electrons (\(4n+2,n=1\)). Substitution favoured over addition: aromaticity restored.
 - **Electrophilic aromatic substitution (EAS):**
   1. Form the electrophile.
   2. The ring attacks it → resonance-stabilized sigma complex, a short-lived nonaromatic intermediate.
@@ -278,7 +278,7 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
 | Halogen | Ortho/para, but deactivating | \(-I\) deactivates; lone-pair resonance directs o/p. |
 | \(-NO_2,-SO_3H,-CN,-CHO,-COR,-CO_2H,-CO_2R,-CONH_2,-NR_3^+\) | Mostly meta; deactivating | \(-I/-M\); o/p attack places destabilizing positive charge near the substituent. |
 
-- In a ring with two substituents, the stronger activator often has more effect.
+- Disubstituted ring: stronger activator often dominates.
   - Crowding and the open positions also affect the major product.
   - Ortho/para direction does not guarantee a single isomer.
 - **Toxicity:**
@@ -334,7 +334,7 @@ Ar-H + E+  ->  [Ar(H)(E)]+  ->  Ar-E + H+
   - Cellulose provides structure.
   - Ribose and deoxyribose are part of nucleic acids.
   - Glycoproteins and glycolipids help cells recognize one another.
-- Glycogen branching raises solubility and enzyme-accessible ends, so glucose can be released rapidly.
+- Glycogen branching → increased solubility and enzyme-accessible ends → rapid glucose release.
 
 | Group | Test / positive result | Interpretation / limitation |
 |---|---|---|
@@ -372,7 +372,7 @@ R-C(=O)-LG + Nu-  <=>  R-C(O-)(Nu)(LG)  ->  R-C(=O)-Nu + LG-
 
 - Typical reactivity: \(RCOCl>(RCO)_2O>RCOOR'\approx RCO_2H>RCONH_2>RCO_2^-\).
 - A derivative reacts faster if its leaving group departs more easily or if resonance donation into the carbonyl is weaker.
-- Amides react more slowly because N donates electron density into \(C=O\). Also, \(NH_2^-\) is a poor leaving group.
+- Amides: slower reactions; N donates into \(C=O\), and \(NH_2^-\) is a poor leaving group.
 - Converting a more reactive derivative into a less reactive one is usually easier.
   - The reverse conversion needs activation or special reagents.
   - Conditions and protonation also matter.
@@ -665,7 +665,7 @@ flowchart LR
 - **Heme:** Fe is coordinated by porphyrin N atoms. Protein ligands bind at the axial positions and adjust redox and ligand binding. CO competes strongly with O₂.
 - Myoglobin: one globin/heme; muscle O₂ storage; hyperbolic binding.
 - Haemoglobin: \(\alpha_2\beta_2\) tetramer; cooperative O₂ binding is sigmoidal. 2,3-BPG, \(H^+\) and \(CO_2\) lower affinity and help tissue release (Bohr effect).
-- Nitrogenase is damaged by oxygen. Its standard overall equation is:
+- Nitrogenase: oxygen-sensitive. Standard overall equation:
   \[
   N_2+8H^++8e^-+16ATP\rightarrow2NH_3+H_2+16ADP+16P_i.
   \]

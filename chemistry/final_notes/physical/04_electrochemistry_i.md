@@ -1,25 +1,25 @@
 # Electrochemistry-I (Syllabus 1.c.iv)
 
-> - Conductivity \(\kappa\) is a property per volume; molar conductivity \(\Lambda_m\) is per mole.
+> - Conductivity \(\kappa\): per volume; molar conductivity \(\Lambda_m\): per mole.
 > - Use consistent units and distinguish electrolyte formula-unit concentration from equivalent concentration.
 
 ## 1. Electrical Conductance in Electrolytic Solutions
 
 ### 1.1 Metallic (Electronic) vs. Electrolytic (Ionic) Conduction
 
-- Metals conduct by electron motion; electrolytes conduct by cation/anion migration and carry matter/chemical change at electrodes.
-- Electrolytic conductivity depends on ion concentration, charge, mobility, solvent viscosity, temperature, and ion interactions.
+- Metallic conduction: electron motion. Electrolytic conduction: cation/anion migration; matter transfer and chemical change at electrodes.
+- Electrolytic conductivity depends on ion concentration, charge, mobility, solvent viscosity, temperature and ion interactions.
 
 ### 1.2 Resistance (\(R\)), Conductance (\(G\)), Resistivity (\(\rho\)), and Specific Conductance (\(\kappa\))
 
 - \(R=V/I\) in \(\Omega\); \(G=1/R\) in S; \(\rho=RA/l\) in \(\Omega\,{\rm m}\) or \(\Omega\,{\rm cm}\).
-- Conductivity \(\kappa=1/\rho=Gl/A\), units S m\(^{-1}\) or S cm\(^{-1}\). Higher \(\kappa\) means better conducting solution.
+- Conductivity \(\kappa=1/\rho=Gl/A\), units S m\(^{-1}\) or S cm\(^{-1}\). Higher \(\kappa\) → better conducting solution.
 
 ### 1.3 Cell Constant (\(G^* = l/A\)) and Experimental Measurement of Conductance
 
 - For parallel electrodes, cell constant \(K_{\rm cell}=l/A\) (cm\(^{-1}\) or m\(^{-1}\)); calibrate with standard electrolyte because real cell geometry is imperfect.
-- \(\kappa=K_{\rm cell}G=K_{\rm cell}/R\). AC bridge measurement reduces electrode polarization/electrolysis.
-- The full resistance → conductivity → molar-conductivity calculation is shown in §1.5.
+- \(\kappa=K_{\rm cell}G=K_{\rm cell}/R\). AC bridge: reduces electrode polarization/electrolysis.
+- Resistance → conductivity → molar-conductivity calculation: §1.5.
 
 ### 1.4 Equivalent Conductivity (\(\Lambda_{\rm eq}\)) and Molar Conductivity (\(\Lambda_m\))
 

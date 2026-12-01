@@ -6,18 +6,18 @@
 
 ### Naming, structure and properties
 
-- Choose the longest chain containing `–OH`; replace `-e` by `-ol`, number to give `–OH` the lowest locant: `CH₃CH(OH)CH₃` = propan-2-ol.
-- Alcohol: `R–OH` (O is bent, two lone pairs); distinguish from phenol `Ar–OH` and ether `R–O–R′`.
-- Hydrogen bonding raises boiling points above those of similar alkanes and ethers. Lower alcohols mix with water. Solubility falls as the water-repelling carbon chain grows.
+- Naming: longest chain containing `–OH`; `-e` → `-ol`; lowest `–OH` locant. `CH₃CH(OH)CH₃` = propan-2-ol.
+- Alcohol `R–OH`: bent O, two lone pairs; phenol `Ar–OH`; ether `R–O–R′`.
+- H-bonding → b.p. above similar alkanes/ethers. Lower alcohols mix with water; water solubility falls as carbon chain grows.
 - Primary alcohol oxidation: `RCH₂OH → RCHO → RCOOH`.
-  - To stop at aldehyde: use a controlled oxidant and distil the aldehyde as it forms.
-  - Stronger or excess aqueous oxidant usually gives the acid.
-  - Dehydrogenation over heated Cu gives aldehyde + `H₂`.
+  - Aldehyde: controlled oxidant; distil aldehyde as formed.
+  - Stronger/excess aqueous oxidant → usually acid.
+  - Heated Cu: dehydrogenation → aldehyde + `H₂`.
 - Other alcohol preparation routes:
-  - Add water to an alkene; the product position depends on the method.
-  - Hydrolyse a haloalkane.
-  - Reduce an aldehyde, acid or ester.
-  - React `RMgX + H₂C=O`, then add `H₃O⁺`: gives a primary alcohol with one extra carbon.
+  - Alkene hydration; product position depends on method.
+  - Haloalkane hydrolysis.
+  - Reduction of aldehyde, acid or ester.
+  - `RMgX + H₂C=O`, then `H₃O⁺` → primary alcohol with one extra carbon.
 
 ### Primary-alcohol reactions (core syllabus scope)
 
@@ -35,7 +35,7 @@
   - Tertiary alcohol: immediate cloudiness.
   - Secondary: cloudiness in minutes.
   - Primary: cloudiness only slowly or on heating.
-  - Cloudiness is insoluble alkyl chloride. Exceptions depend on structure and solubility.
+  - Cloudiness: insoluble alkyl chloride; exceptions depend on structure and solubility.
 - **Oxidation:** `1° → aldehyde → acid`; `2° → ketone`; `3°` resists mild oxidation because the carbinol carbon lacks H (vigorous cleavage is possible).
 - **Example:** oxidation gives a ketone → the starting alcohol was secondary; a carboxylic acid under exhaustive oxidation suggests a primary alcohol.
 - PYQ-style cues in the indexed 26018 paper ask for the product of primary-alcohol oxidation and which preparation yields a secondary alcohol (Q27, Q64); distinguish primary oxidation from `RMgX` addition to a carbonyl.
@@ -50,7 +50,7 @@
 | `I₂/NaOH` (iodoform) | Positive only for `CH₃CH(OH)R`, which oxidizes to `CH₃COR`; yellow `CHI₃` | Not a general 2°-alcohol test: most 2° alcohols are negative |
 | Conc. acid, heat | Dehydration → alkene(s); often E1 for 2° alcohol | Product pattern can reveal rearrangement/Zaitsev preference; not an oxidation test |
 
-**Worked discriminator:** propan-2-ol gives propanone with oxidant and a positive iodoform test; butan-2-ol also gives a ketone but not iodoform, because its oxidation product lacks `CH₃CO–`.
+**Worked discriminator:** propan-2-ol gives propanone with oxidant and a positive iodoform test; butan-2-ol also gives a ketone and a positive iodoform test: butanone contains `CH₃CO–`.
 
 ### Acid-catalysed dehydration mechanism
 
@@ -76,9 +76,9 @@
   - Benzenediazonium salt: `ArN₂⁺Cl⁻ + H₂O, warm → ArOH + N₂↑ + HCl`.
 - **Acidity:**
   - `ArOH ⇌ ArO⁻ + H⁺`; resonance stabilizes phenoxide.
-  - Phenol is more acidic than water/alcohols but less acidic than carboxylic acids.
+  - Acidity: carboxylic acids > phenol > water/alcohols.
   - `–NO₂` (especially o/p) raises acidity; alkyl and `–OCH₃` often lower it.
-  - Phenols do not liberate `CO₂` from bicarbonate.
+  - Phenols: no `CO₂` liberation from bicarbonate.
 - **Position comparison:**
   - `p-NO₂`: withdraws by `−I` and resonance; strongly stabilizes phenoxide.
   - `m-NO₂`: acts mainly by `−I`; its resonance effect cannot directly stabilize the O-centred charge.
@@ -92,16 +92,16 @@
 - **Tests:** neutral `FeCl₃` often gives a violet/blue/green complex (not universal); bromine water gives 2,4,6-tribromophenol white precipitate for phenol.
 - **Electrophilic substitution:**
   - `–OH` donates a lone pair, strongly activates the ring and directs mainly ortho/para.
-  - Bromination is fast.
+  - Bromination: fast.
   - Dilute `HNO₃` → o-/p-nitrophenols; concentrated `HNO₃` → picric acid (2,4,6-trinitrophenol).
 - **Named transformations:**
   - Kolbe–Schmitt: sodium phenoxide + `CO₂` (pressure, heat), acid work-up → mainly salicylic acid.
   - Reimer–Tiemann: phenol + `CHCl₃/NaOH`, then acid → mainly salicylaldehyde.
-- Other reactions: oxidation can give quinones.
-  - Ethers and esters form at O.
-  - Phenoxide is a strong nucleophile (electron-pair donor).
-  - Uses include resins, antiseptics and chemical manufacture.
-  - Some substituted phenols are antioxidants or reaction starting materials.
+- Other reactions: oxidation → quinones.
+  - Ether/ester formation at O.
+  - Phenoxide: strong nucleophile (electron-pair donor).
+  - Uses: resins, antiseptics, chemical manufacture.
+  - Some substituted phenols: antioxidants or reaction starting materials.
 
 ## 3. Ethers
 
@@ -110,7 +110,7 @@
 - **Williamson synthesis:** `RO⁻Na⁺ + R′X → ROR′ + NaX` by `S_N2`.
   - Best with methyl or primary halides; secondary and tertiary halides often give E2 elimination instead.
   - Use phenoxide to make aryl–O–alkyl ethers.
-  - Aryl halides do not react by ordinary `S_N2`.
+  - Aryl halides: no ordinary `S_N2`.
 - Intermolecular dehydration: `2ROH ⇌ ROR + H₂O` (acid, lower T; mainly symmetrical ether).
 - Ether cleavage with hot, excess `HI/HBr`:
   - First protonate ether O; then halide breaks a C–O bond.

@@ -143,7 +143,7 @@
   - Rayleigh: no energy change.
   - Stokes: molecule gains $h\nu_v$ ($\nu_s=\nu_0-\nu_v$).
   - Anti-Stokes: molecule begins excited and loses energy ($\nu_{as}=\nu_0+\nu_v$).
-  - Raman shift is independent of laser frequency.
+  - Raman shift: independent of laser frequency.
 - Anti-Stokes is weaker at room temperature: $I_{as}/I_s\approx[(\nu_0+\nu_v)/(\nu_0-\nu_v)]^4e^{-h\nu_v/k_BT}$.
 - **Raman selection rule:** vibration must change polarizability, $(\partial\alpha/\partial Q)_0\ne0$.
   - Classical derivation: $\mu_{ind}=\alpha E$.

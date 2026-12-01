@@ -4,7 +4,7 @@
 
 ## 1. Carbon bonding and structural notation
 
-- Carbon is tetravalent.
+- Carbon: tetravalent.
   - Single bond: one σ bond.
   - Double bond: one σ + one π bond.
   - Triple bond: one σ + two π bonds.
@@ -15,8 +15,8 @@
   - Greater s-character generally shortens/strengthens C–H and raises its acidity: `sp > sp² > sp³`.
 - Representations:
   - Complete structural or condensed, e.g. `CH₃CH₂OH`.
-  - Bond-line: each vertex/end is C; implied H completes valence.
-  - Wedge–dash: solid wedge points toward the viewer; hashed wedge points away.
+  - Bond-line: vertex/end = C; implied H completes valence.
+  - Wedge–dash: solid wedge toward viewer; hashed wedge away.
 - Classification:
   - Carbon skeleton: acyclic/cyclic, straight/branched or aliphatic/aromatic.
   - Functional group.
@@ -30,9 +30,9 @@
 - **Electrophile:** accepts an electron pair; e.g. `H⁺`, `BF₃`, `NO₂⁺`, a carbocation.
 - **Nucleophile:** donates an electron pair; e.g. `OH⁻`, `CN⁻`, `NH₃`, an enolate.
 - Electron movement arrows:
-  - A curved arrow starts at an electron pair/bond and points to where the pair goes.
-  - Fishhook arrows show one-electron radical steps.
-  - Never start an arrow at a positive charge.
+  - Curved arrow: electron pair/bond → destination.
+  - Fishhook arrow: one-electron radical step.
+  - Never start an arrow at positive charge.
 
 ## 2. IUPAC naming: compact procedure
 
@@ -84,20 +84,20 @@
 ## 3. Electronic effects
 
 - Inductive `I`
-  - **Simple meaning:** A σ bond is pulled toward the more electronegative atom. The effect weakens with distance.
+  - **Simple meaning:** σ-bond polarization toward more electronegative atom; effect weakens with distance.
   - **Direction and result:** `−I` groups withdraw electrons (`NO₂`, `CN`, `COOH`, halogens); alkyl groups donate by `+I`.
-    - This can change acidity, basicity and intermediate stability.
+    - Changes acidity, basicity and intermediate stability.
 - Electromeric `E`
-  - **Simple meaning:** When a reagent approaches, both π electrons briefly shift to one atom.
+  - **Simple meaning:** Approaching reagent: both π electrons shift briefly to one atom.
   - **Direction and result:** `+E`: electrons shift toward the electrophile. `−E`: electrons shift away from an approaching nucleophile. This describes a temporary shift.
 - Resonance / mesomeric `R/M`
-  - **Simple meaning:** Electrons spread across aligned p orbitals. Resonance forms keep the atoms in place and differ only in electron placement.
+  - **Simple meaning:** Electron delocalization across aligned p orbitals; resonance forms: same atom positions, different electron placement.
   - **Direction and result:** `+R`: `–OH, –OR, –NH₂` donate into a conjugated system. Halogens donate by `+R` but withdraw strongly by `−I`. `−R`: `–NO₂, –CN, –CHO, –COR, –COOH`.
 - Hyperconjugation `H`
-  - **Simple meaning:** A nearby σ bond can donate electron density into a p or π* orbital when the orbitals line up.
-  - **Direction and result:** Helps stabilize substituted alkenes, carbocations and radicals.
-    - Better alignment of an α-C–H bond can increase donation.
-    - Negative hyperconjugation can involve σ* orbitals, such as C–F.
+  - **Simple meaning:** Aligned nearby σ bond donates electron density into p or π* orbital.
+  - **Direction and result:** Stabilizes substituted alkenes, carbocations and radicals.
+    - Better α-C–H alignment can increase donation.
+    - Negative hyperconjugation: σ* orbitals, e.g. C–F.
 
 - Resonance forms:
   - Keep the same atoms and total charge; move only electron pairs.
@@ -168,7 +168,7 @@
   - “Carbonium” is used historically or loosely.
   - Modern usage: classical three-coordinate `R₃C⁺` = carbenium ion; carbonium ion = higher-coordinate, nonclassical cation.
   - Follow the course text if it uses “carbonium” broadly for carbocations.
-- A transition state is a maximum on a reaction coordinate; an intermediate is a local minimum and may sometimes be detected/trapped.
+- Transition state: reaction-coordinate maximum; intermediate: local minimum, sometimes detectable/trappable.
 - Hammond postulate: the transition state (TS) resembles the nearer-in-energy species.
   - Endothermic step: more product-like TS.
   - Exothermic step: more reactant-like TS.

@@ -66,7 +66,7 @@
 
 ### Michael versus direct carbonyl addition
 
-- In an α,β-unsaturated carbonyl, `O=C–Cα=Cβ`, resonance makes both the carbonyl carbon and β-carbon electron-poor. Both can accept an electron pair.
+- α,β-Unsaturated carbonyl `O=C–Cα=Cβ`: resonance makes carbonyl carbon and β-carbon electron-poor; both can accept an electron pair.
 - **1,2-addition:** the nucleophile attacks the carbonyl carbon. Strong, basic organolithium and Grignard reagents often react this way.
 - **1,4-addition:** a stabilized enolate/carbanion attacks the β-carbon. Proton transfer and tautomerization then restore the carbonyl.
 - Draw the new bond and show where the π bond moves. “Conjugate addition” means attack at the β-carbon.
@@ -131,16 +131,16 @@
 
 ### Epoxide-forming routes
 
-- **Prilezhaev:** alkene + peroxyacid → epoxide + carboxylic acid, one concerted step; alkene geometry is retained.
+- **Prilezhaev:** alkene + peroxyacid → epoxide + carboxylic acid; concerted, alkene geometry retained.
 - **Sharpless asymmetric epoxidation:** allylic alcohol + `Ti(OiPr)₄`, chiral diethyl tartrate (DET), `t-BuOOH` → enantioenriched epoxy alcohol; requires allylic OH for coordination/delivery control.
 - **Enone epoxidation:** `HOO⁻` adds 1,4 to electron-poor enone; enolate cyclizes to epoxide. It is stepwise, so do not infer peracid-like stereospecificity.
 
 ## Common exam traps
 
 - Michael = 1,4-addition; Aldol = carbonyl 1,2-addition followed by possible dehydration; Robinson = Michael + intramolecular aldol.
-- Dieckmann is intramolecular Claisen and gives a cyclic **β-ketoester**, not directly a cycloalkanone.
+- Dieckmann: intramolecular Claisen → cyclic **β-ketoester**, not directly cycloalkanone.
 - Mannich uses an **iminium** electrophile; Knoevenagel uses an **active-methylene** nucleophile and gives a C=C.
-- Benzoin is a catalytic umpolung of aldehyde polarity; it is not a standard aldol reaction.
+- Benzoin: catalytic umpolung of aldehyde polarity; not standard aldol.
 - Hydroboration–oxidation is anti-Markovnikov and syn overall; oxymercuration is Markovnikov and not the same sequence.
 - Hydrocarboxylation uses `CO + H₂O`; hydroformylation uses `CO + H₂` and produces aldehydes.
 - Base-promoted ester hydrolysis yields a carboxylate; protonate in work-up to isolate the acid.

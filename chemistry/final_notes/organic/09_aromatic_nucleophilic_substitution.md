@@ -30,7 +30,7 @@
 
 ### `S_NAr` (addition–elimination)
 
-- In the common case where nucleophile addition is the slow step, `v = k[ArX][Nu⁻]`.
+- Nucleophile addition slow (common case): `v = k[ArX][Nu⁻]`.
 - Mechanism:
   1. `Nu⁻` attacks the carbon bearing X; this is often the slow, rate-determining step.
   2. A non-aromatic σ-adduct (Meisenheimer complex) forms. Its negative charge spreads onto ortho/para electron-withdrawing groups.
@@ -69,7 +69,7 @@
   2. The nucleophile can add to either end of the aryne bond.
   3. Protonation gives the product.
 - Conditions: `NaNH₂`/liquid `NH₃`, often heat; industrial Dow process uses chlorobenzene + concentrated `NaOH` at about `300–350 °C` and high pressure.
-- A free ortho-H is essential. If all ortho positions are blocked, benzyne cannot form by the usual route.
+- Free ortho-H essential; all ortho positions blocked → no benzyne by usual route.
 - Chlorobenzene-1-`¹⁴C` gives both aniline-1-`¹⁴C` and aniline-2-`¹⁴C` in the classic label experiment; the isotope scrambling supports a symmetric benzyne intermediate.
 - For substituted benzynes, compare possible ortho deprotonations, aryne carbon polarization, sterics and protonation.
   - Expect mixtures unless symmetry or strong bias selects one site.

@@ -7,8 +7,8 @@
 
 ## 1. Orbitals, phase and the selection-rule shortcut
 
-- **Phase** is the sign (`+` or `−`) of the orbital wave, not electrical charge. A node is a boundary between opposite phases.
-- A conjugated chain with `N` p orbitals has `N` π molecular orbitals (MOs). Their energy generally rises with the number of nodes. Fill from the lowest MO; each holds 2 e⁻.
+- **Phase:** orbital-wave sign (`+` or `−`), not electrical charge. Node: boundary between opposite phases.
+- Conjugated chain: `N` p orbitals → `N` π molecular orbitals (MOs); energy generally rises with nodes. Fill lowest MO first; 2 e⁻ per MO.
 - Ethylene: `ψ₁(+ +)` bonding; `ψ₂(+ −)` antibonding. Two π electrons occupy `ψ₁`.
 - 1,3-butadiene: four π electrons occupy `ψ₁(++++)` and `ψ₂(++−−)`; `ψ₃(+−−+)` is the lowest unoccupied molecular orbital (LUMO).
 - 1,3,5-hexatriene: six π electrons occupy the three lowest MOs. Its highest occupied MO (HOMO) is `ψ₃(++−−++)`; its LUMO is `ψ₄(+−−++−)`.
@@ -28,7 +28,7 @@
 ![Schematic Woodward–Hoffmann orbital correlation for the thermal Diels–Alder reaction](images/12_diels_alder_correlation.svg)
 
 *The S/A labels are symmetry with respect to the conserved mirror plane. The level spacing is qualitative; the figure shows symmetry-preserving correlation and ground-state occupancy, not measured orbital energies.*
-- **Thermal vs photochemical:** light changes which orbitals contain electrons, so the allowed reaction can change.
+- **Thermal vs photochemical:** light changes orbital occupancy; allowed reaction can change.
   - Apply the matching electrocyclic or cycloaddition rule below after counting the electrons.
 
 ## 2. Electrocyclic reactions

@@ -3,18 +3,18 @@
 ## 1. Carbonyl structure and naming
 
 - **Structures / suffixes:** aldehyde `R–CHO` (`-al`, terminal); ketone `R–CO–R′` (`-one`); carboxylic acid `R–COOH` (`-oic acid`).
-- The carbonyl carbon is `sp²` and trigonal planar; `Cδ+ = Oδ−` is polarized.
+- Carbonyl carbon: `sp²`, trigonal planar; polarized `Cδ+ = Oδ−`.
 - **How carbonyls react:**
   - Aldehydes and ketones react by **nucleophilic addition**: an electron-pair donor adds to the carbonyl carbon.
-  - Aldehydes are usually more reactive than ketones because they have less steric crowding and less electron donation from alkyl groups.
+  - Aldehydes usually more reactive than ketones: less steric crowding and alkyl electron donation.
   - Electron-withdrawing substituents increase electrophilicity; conjugation to aryl/alkenyl groups can reduce it.
 - Examples: `CH₃CH₂CHO` = propanal; `CH₃COCH₂CH₃` = butan-2-one; `CH₃CH₂COOH` = propanoic acid.
 - **Physical properties:**
   - C=O gives dipole–dipole forces.
   - Aldehydes/ketones accept H-bonds from water but cannot donate them.
-  - Lower members are water-soluble.
-  - Their b.p. exceeds alkane/ether analogues but is generally below alcohols.
-  - Carboxylic acids form H-bonded dimers and have high b.p.; lower acids are water-soluble.
+  - Lower members: water-soluble.
+  - b.p.: above alkane/ether analogues; generally below alcohols.
+  - Carboxylic acids: H-bonded dimers, high b.p.; lower acids water-soluble.
 
 ## 2. Preparation and reactions of aldehydes/ketones
 
@@ -97,7 +97,7 @@
 - **Matched nitrobenzoic-acid comparison:**
   - Lower pKa means stronger acid; order: `p-NO₂ ≳ m-NO₂ > H`.
   - The similar meta/para values hide a mechanistic distinction: para nitro withdraws by resonance and induction; meta nitro acts mainly by induction because it cannot directly stabilize the carboxylate by resonance.
-  - Values are approximate and solvent-dependent.
+  - Values: approximate, solvent-dependent.
 - **Preparation:**
   - Oxidize 1° alcohols or aldehydes.
   - Hydrolyse nitriles, esters, amides or acyl halides.
@@ -105,7 +105,7 @@
 - **Reactions:**
   - Salt formation: `RCOOH + NaOH → RCOONa + H₂O`; bicarbonate releases `CO₂` (distinguishes typical carboxylic acid from phenol).
   - Esterification: `RCOOH + R′OH ⇌ RCOOR′ + H₂O` (`H⁺`, heat); equilibrium shifts with excess reagent/removal of water.
-  - Ester hydrolysis: acid (`H⁺/H₂O`) is reversible; base (`OH⁻`, heat) gives alcohol + carboxylate (saponification).
+  - Ester hydrolysis: acid (`H⁺/H₂O`), reversible; base (`OH⁻`, heat) → alcohol + carboxylate (saponification).
     - Nucleophilic addition gives a tetrahedral intermediate; elimination restores `C=O`.
     - Carboxylate formation drives the basic reaction forward.
   - Acyl substitution: `RCOOH → RCOCl` (`SOCl₂`); acid chloride gives ester/amide/anhydride with appropriate nucleophile.

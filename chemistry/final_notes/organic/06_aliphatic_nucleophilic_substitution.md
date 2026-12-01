@@ -25,11 +25,11 @@
   - Nucleophilicity describes attack rate and depends on the solvent.
   - Basicity describes an equilibrium.
   - In polar protic solvents, larger halides are often better nucleophiles: `I⁻ > Br⁻ > Cl⁻ > F⁻`.
-- **Stereochemical check:** an `S_N2` event inverts the tetrahedral arrangement; the R/S label may or may not change because CIP priorities can change.
+- **Stereochemistry:** `S_N2` inverts tetrahedral arrangement; R/S may or may not change if CIP priorities change.
 
 ## Borderline / mixed substitution
 
-- Secondary substrates can react through competing `S_N1` and `S_N2` channels.
+- Secondary substrates: competing `S_N1` and `S_N2` channels possible.
   - Report the conditions and evidence; “mixed” does not mean a single elementary mechanism halfway between the two.
 - During ionization, the ions may stay close together as an **ion pair** before they separate: covalent `RX ⇌ [R⁺···X⁻] ⇌ [R⁺ || X⁻] ⇌ R⁺ + X⁻`.
 - Return of the leaving anion can reduce solvolysis rate (**common-ion effect**); added salts can change ion-pair separation (**special salt effect**).
@@ -116,7 +116,7 @@
 - **Aliphatic trigonal (acyl) carbon:** nucleophilic acyl substitution is addition–elimination at `C=O`, not backside `S_N2`.
   - `Nu⁻ + RCO–LG → [R–C(O⁻)(Nu)(LG)] → RCONu + LG⁻`.
   - Carbonyl activation / proton transfers determine whether addition or leaving-group loss is rate-limiting.
-- **Vinylic carbon:** ordinary `S_N2` is strongly disfavoured at `sp²` carbon.
+- **Vinylic carbon:** ordinary `S_N2` strongly disfavoured at `sp²` carbon.
   - C–X is shorter / stronger; backside trajectory is blocked.
   - Replacement may need activated addition–elimination or harsh elimination–addition (e.g. aryne / vinyne chemistry).
   - Do not apply alkyl-halide trends blindly.

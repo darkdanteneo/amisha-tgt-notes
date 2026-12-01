@@ -10,8 +10,8 @@
 
 ### 1.1 Definitions, Chemical Potential, and Ideal Solution Model
 
-- An ideal solution follows Raoult's law for every component at every composition at the stated \(T,P\).
-- The model works when \(A-A\), \(B-B\), and \(A-B\) attractions are similar. Mixing then causes no net change in interaction energy or volume.
+- Ideal solution: Raoult's law for every component at every composition, at stated \(T,P\).
+- Ideal model: similar \(A-A\), \(B-B\), \(A-B\) attractions; mixing causes no net change in interaction energy or volume.
 - For component \(i\): \(a_i=x_i\), \(\gamma_i=1\), and \(\mu_i(l)=\mu_i^*(l)+RT\ln x_i\).
 - Ideal mixing: \(\Delta H_{\rm mix}=0\), \(\Delta V_{\rm mix}=0\), and \(\Delta S_{\rm mix}>0\). So \(\Delta G_{\rm mix}<0\) when both components are present.
 - Typical near-ideal pairs: benzene–toluene; \(n\)-hexane–\(n\)-heptane.
@@ -26,7 +26,7 @@
 - Therefore \(P=x_Ap_A^*+(1-x_A)p_B^*\). The \(P-x_A\) bubble curve is linear for an ideal mixture.
 - **Vapour composition:** \(1/P=y_A/p_A^*+y_B/p_B^*\).
   - Given \(x_A\), calculate partial pressures, then total pressure, then \(y_A=p_A/P\).
-  - Vapour is richer in the more volatile component, which has the larger \(p_i^*\).
+  - Vapour richer in more volatile component (larger \(p_i^*\)).
 - **Worked pattern at one temperature:**
   - Given: \(x_A=0.40\), \(p_A^*=80.0\ {\rm kPa}\), \(p_B^*=40.0\ {\rm kPa}\).
   - Partial pressures: \(p_A=32.0\ {\rm kPa}\), \(p_B=24.0\ {\rm kPa}\).
@@ -83,7 +83,7 @@
 ### 2.2 Positive Deviations from Raoult's Law
 
 - In a \(p_i\)-versus-\(x_i\) plot, actual partial-pressure curves lie above Raoult straight lines; total pressure may have a maximum.
-- A large enough positive deviation gives a maximum-pressure, minimum-boiling azeotrope.
+- Sufficient positive deviation → maximum-pressure, minimum-boiling azeotrope.
 
 ### 2.3 Negative Deviations from Raoult's Law
 
@@ -247,7 +247,7 @@
 ### 8.1 Thermodynamic Derivation and Statement of Nernst Distribution Law
 
 - At equilibrium, solute chemical potentials in immiscible phases are equal. For dilute solutions with the same molecular species, this gives constant partition ratio \(K_D=C_{\rm org}/C_{\rm aq}\) at fixed \(T\).
-- Use identical concentration units in numerator and denominator. Ratio is independent of total solute only in dilute solutions with unchanged molecular form.
+- Use identical concentration units in numerator and denominator. Ratio: independent of total solute only in dilute solutions with unchanged molecular form.
 
 ### 8.2 Limitations and Modifications for Association / Dissociation
 

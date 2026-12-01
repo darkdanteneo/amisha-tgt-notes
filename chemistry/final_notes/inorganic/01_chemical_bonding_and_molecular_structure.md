@@ -2,36 +2,36 @@
 
 ## 1. Topic map and prerequisites
 
-- A chemical bond is an energetically favourable interaction between atoms or ions.
-- Ionic models focus on attraction between oppositely charged ions; covalent models focus on electron sharing.
-- Real bonds commonly lie between these extremes.
+- Chemical bond: energetically favourable interaction between atoms or ions.
+- Ionic model: attraction between oppositely charged ions; covalent model: electron sharing.
+- Real bonds: commonly intermediate between these extremes.
 - **Lewis structure:** tracks valence electrons.
   - Add valence electrons from all atoms.
   - Add electrons for negative charge; subtract electrons for positive charge.
 - A single, double or triple bond represents one, two or three shared pairs.
 - Formal charge = valence electrons of free atom − nonbonding electrons − half the bonding electrons.
-- The sum of formal charges must equal the molecular charge.
+- Sum of formal charges = molecular charge.
 - Some molecules have incomplete octets, odd electrons, or more than eight electrons around a central atom.
 
 - **Bond properties:**
   - Bond length: equilibrium internuclear distance.
   - Bond dissociation enthalpy: energy needed for homolytic bond cleavage in the gas phase.
-- Higher bond order generally means a shorter, stronger bond for comparable species.
-- Unpaired electrons cause paramagnetism; a species with all electrons paired is diamagnetic.
+- Comparable species: higher bond order generally → shorter, stronger bond.
+- Unpaired electrons → paramagnetic; all electrons paired → diamagnetic.
 
 ## 2. Ionic bonding: characteristics and energetic framework
 
 - **Ionic solids**
-  - Form extended arrays of cations and anions.
-  - Electrostatic attraction holds the ions together in all directions.
+  - Extended arrays of cations and anions.
+  - Electrostatic attraction in all directions.
   - Typical properties:
-    - Hard and brittle; often have high melting points.
-    - Conduct electricity when molten or dissolved if mobile ions are present.
-    - Do not conduct as rigid solids.
+    - Hard, brittle; often high melting points.
+    - Conduct when molten or dissolved, if mobile ions are present.
+    - Rigid solids: nonconductors.
   - These are trends rather than universal rules.
 
 - Define lattice dissociation enthalpy U as positive for MX(s) → M⁺(g) + X⁻(g).
-- The reverse lattice formation enthalpy is −U.
+- Reverse lattice formation enthalpy = −U.
 - Attraction generally increases with ionic charges and decreases with distance.
 - Solvation stabilises separated ions through ion–solvent interactions; hydration is solvation by water.
 - For dissolution:
@@ -40,7 +40,7 @@ MX(s) → M⁺(g) + X⁻(g) → M⁺(aq) + X⁻(aq)
 
 $$\Delta H_{\mathrm{solution}}=U+\Delta H_{\mathrm{hyd}}(M^+)+\Delta H_{\mathrm{hyd}}(X^-)$$
 
-- Hydration enthalpies are normally negative.
+- Hydration enthalpies: normally negative.
 - Solubility cannot be inferred from enthalpy alone: ΔG = ΔH − TΔS and equilibrium must also be considered.
 
 ## 3. Born–Haber cycle and applications
@@ -58,13 +58,13 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 4. Polarisation, Fajans' rules and bond polarity
 
-- A cation polarises an anion by distorting its electron cloud.
-- Greater polarisation increases covalent character.
+- Cation polarisation: distortion of anion electron cloud.
+- Greater polarisation → greater covalent character.
 - Fajans' rules predict greater polarisation for a small, highly charged cation and a large, highly charged, easily distorted anion.
 - Cation electronic configuration can affect polarising power; comparisons must control the ions and charge as far as possible.
 
 - Bond dipole magnitude: $\mu=qr$.
-- Add the bond dipoles as vectors to find the molecular dipole.
+- Molecular dipole: vector sum of bond dipoles.
   - Symmetry can make polar bonds cancel. Linear CO₂, trigonal-planar BF₃ and tetrahedral CH₄ have zero molecular dipole in their ideal shapes.
   - Bent H₂O has a nonzero molecular dipole, so it is polar.
 - Approximate percentage ionic character = 100 × μ_observed/(e r), using consistent units and bond length r.
@@ -89,10 +89,10 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 6. VSEPR and molecular shapes
 
-- Electron domains around a central atom arrange themselves to minimise repulsions.
-- A multiple bond counts as one domain for determining the parent arrangement.
+- Electron domains around central atom arrange to minimise repulsion.
+- Multiple bond = one domain for parent arrangement.
 - Lone pairs normally occupy more space than bonding pairs: LP–LP > LP–BP > BP–BP.
-- Molecular shape describes atom positions, not lone-pair positions.
+- Molecular shape: atom positions, excluding lone-pair positions.
 
 | Domains | Formula | Shape and example | Ideal parent angle |
 |---|---|---|---|
@@ -156,7 +156,7 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 - The actual molecule is a resonance hybrid, not a molecule oscillating between drawings.
 - Contributors must preserve the total electron count and charge.
 - Structures with complete octets and less charge separation often contribute more, subject to electronegativity and other factors.
-- Equivalent contributors have equal weight by symmetry.
+- Equivalent contributors: equal weight by symmetry.
 
 - O₃ has two equivalent contributors with the double bond in alternate positions; its two O–O bonds are equivalent and intermediate between typical single and double bonds.
 - CO₃²⁻ and NO₃⁻ each have three equivalent principal contributors; their bonds are equal in the ideal structure.
@@ -171,13 +171,13 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
   - Constructive combination: lower-energy bonding MO with increased electron density between nuclei.
   - Destructive combination: antibonding MO, denoted *, with an internuclear node.
 - An orbital with no effective partner may remain nonbonding.
-- The number of MOs formed equals the number of AOs combined.
+- Number of MOs formed = number of AOs combined.
 
 - Fill MOs by Aufbau ordering, Pauli exclusion and Hund's rule.
 
 $$\text{Bond order}=\frac{N_b-N_a}{2}$$
 
-- Unpaired electrons imply paramagnetism.
+- Unpaired electrons → paramagnetism.
 - Bond order is a useful comparison within related species, but simple MO predictions have limits.
 
 ### Normalisation, overlap and LCAO

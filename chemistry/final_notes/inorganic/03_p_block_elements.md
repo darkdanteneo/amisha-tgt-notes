@@ -16,23 +16,23 @@
 | First member | B: small, covalent, electron-deficient | C: strong C–C bonds, catenation and multiple bonds |
 | Oxides | `B₂O₃` acidic; `Al₂O₃` amphoteric | `CO₂/SiO₂` acidic; heavier-member oxides become more amphoteric/basic |
 
-- **Inert-pair effect:** the `ns²` pair is less available for bonding down the group; lower oxidation states become more stable.
+- **Inert-pair effect:** `ns²` pair less available for bonding down the group → lower oxidation states more stable.
 - **Down the groups:**
-  - Group 13: `+3` becomes less stable relative to `+1`.
-  - Group 14: `+4` becomes less stable relative to `+2`.
-  - Metallic character increases in both groups.
+  - Group 13: `+3` less stable relative to `+1` down the group.
+  - Group 14: `+4` less stable relative to `+2` down the group.
+  - Metallic character increases down both groups.
 - **Catenation:**
   - Order: `C ≫ Si > Ge > Sn > Pb`.
-  - C–C bonds are strong; element–element bond strength declines down the group.
-  - Carbon forms stable multiple bonds much more readily than its heavier congeners.
+  - Strong C–C bonds; element–element bond strength declines down the group.
+  - Carbon forms stable multiple bonds much more readily than heavier congeners.
 - **Lewis acidity and electron deficiency:** boron trihalides accept an electron pair.
-- Many Group 14 compounds instead complete four bonds in a tetrahedral shape.
+- Many Group 14 compounds: four bonds, tetrahedral shape.
 - `BF₃` is a common Lewis acid. Its measured strength relative to other `BX₃` compounds depends on the electron-pair donor and the method used.
 - **B–Si diagonal relationship:** both show:
   - Hard, largely covalent elements with network structures.
   - Acidic oxides and covalent halides that hydrolyse.
   - Hard carbides: `B₄C` and `SiC`.
-  - The similarity reflects a similar size/charge-density balance.
+  - Similarity reflects a similar size/charge-density balance.
   - B remains electron-deficient and Si commonly forms four-coordinate tetrahedral structures, so the two elements are not identical.
 - Size and ionisation-energy changes are broadly periodic; subshell, relativistic and structural effects cause exceptions.
 
@@ -41,7 +41,7 @@
 ### Diborane and borohydrides
 
 - `B₂H₆` is electron-deficient: four terminal B–H bonds are `2c–2e`; two B–H–B bridges are `3c–2e` bonds.
-- A representative preparation is:
+- Preparation:
 
 `2NaBH₄ + I₂ → B₂H₆ + 2NaI + H₂`
 
