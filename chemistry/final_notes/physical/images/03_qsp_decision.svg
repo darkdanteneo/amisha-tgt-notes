@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="330" viewBox="0 0 920 330" role="img" aria-labelledby="t d">
+  <title id="t">Ion-product decision after mixing solutions</title>
+  <desc id="d">A calculation workflow converts initial volumes and concentrations to post-mixing concentrations, forms the stoichiometric ion product Q, and compares it with Ksp to determine whether precipitation is favored.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:21px;font-weight:700}.head{font-size:16px;font-weight:700}.lab{font-size:13px}.small{font-size:11px}.box{fill:#fff;stroke:#9fb4c7;stroke-width:1.5;rx:10}.blue{fill:#e8f3fb;stroke:#4281ad;stroke-width:1.8;rx:10}.green{fill:#e8f5eb;stroke:#398454;stroke-width:1.8;rx:10}.amber{fill:#fff4df;stroke:#c28b2a;stroke-width:1.8;rx:10}.red{fill:#fdebea;stroke:#b94a48;stroke-width:1.8;rx:10}.arrow{stroke:#526b82;stroke-width:2;fill:none}
+  </style><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#526b82"/></marker></defs>
+  <rect width="920" height="330" fill="#f7fafc"/><text x="460" y="30" text-anchor="middle" class="title">Q vs Ksp: always dilute after combining volumes</text>
+  <rect x="25" y="62" width="245" height="94" class="blue"/><text x="147" y="88" text-anchor="middle" class="head">1 · Convert each reagent to moles</text><text x="147" y="115" text-anchor="middle" class="lab">nᵢ = CᵢVᵢ</text><text x="147" y="137" text-anchor="middle" class="small">Use the reacting-ion stoichiometry.</text>
+  <path d="M272 109H315" class="arrow" marker-end="url(#arr)"/>
+  <rect x="325" y="62" width="270" height="94" class="blue"/><text x="460" y="88" text-anchor="middle" class="head">2 · Find post-mix concentrations</text><text x="460" y="115" text-anchor="middle" class="lab">[i]₀ = nᵢ / Vₜₒₜ</text><text x="460" y="137" text-anchor="middle" class="small">Include all final liquid volumes.</text>
+  <path d="M597 109H640" class="arrow" marker-end="url(#arr)"/>
+  <rect x="650" y="62" width="245" height="94" class="blue"/><text x="772" y="88" text-anchor="middle" class="head">3 · Form ion product Q</text><text x="772" y="115" text-anchor="middle" class="lab">AₘBₙ: Q = [A]ᵐ[B]ⁿ</text><text x="772" y="137" text-anchor="middle" class="small">Use current concentrations, not Ksp.</text>
+  <path d="M772 158V188H460 M460 188V210 M460 188H150V210 M460 188H770V210" class="arrow"/>
+  <rect x="25" y="214" width="250" height="83" class="green"/><text x="150" y="240" text-anchor="middle" class="head">Q &lt; Ksp</text><text x="150" y="264" text-anchor="middle" class="lab">Unsaturated; no precipitation</text><text x="150" y="283" text-anchor="middle" class="small">unless another reaction changes speciation.</text>
+  <rect x="335" y="214" width="250" height="83" class="amber"/><text x="460" y="240" text-anchor="middle" class="head">Q = Ksp</text><text x="460" y="264" text-anchor="middle" class="lab">Saturated equilibrium</text><text x="460" y="283" text-anchor="middle" class="small">At precipitation onset or equilibrium.</text>
+  <rect x="645" y="214" width="250" height="83" class="red"/><text x="770" y="240" text-anchor="middle" class="head">Q &gt; Ksp</text><text x="770" y="264" text-anchor="middle" class="lab">Precipitation is favored</text><text x="770" y="283" text-anchor="middle" class="small">Use mass balance + Ksp for residual ions.</text>
+  <path d="M150 188V210 M460 188V210 M770 188V210" class="arrow" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="650" viewBox="0 0 1160 650" role="img" aria-labelledby="t d">
+<title id="t">Electrocyclic orbital phases and thermal versus photochemical modes</title>
+<desc id="d">Four cards show frontier-orbital terminal phases and the electrocyclic selection rules: 4 pi thermal conrotatory and photochemical disrotatory; 6 pi thermal disrotatory and photochemical conrotatory.</desc>
+<rect width="1160" height="650" fill="#fff"/>
+<text x="580" y="36" text-anchor="middle" font-family="Arial" font-size="25" font-weight="700" fill="#17324d">Electrocyclic selection rules: terminal phases + state</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="24" y="70" width="540" height="250" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<rect x="596" y="70" width="540" height="250" rx="14" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<rect x="24" y="345" width="540" height="250" rx="14" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<rect x="596" y="345" width="540" height="250" rx="14" fill="#f3eff8" stroke="#7b61a8" stroke-width="2"/>
+<text x="294" y="107" font-size="20" font-weight="700">4π (4n) + heat</text>
+<text x="866" y="107" font-size="20" font-weight="700">4π (4n) + light</text>
+<text x="294" y="382" font-size="20" font-weight="700">6π (4n+2) + heat</text>
+<text x="866" y="382" font-size="20" font-weight="700">6π (4n+2) + light</text>
+</g>
+<!-- 4π thermal: ground-state HOMO terminal phases are opposite. -->
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M153 204H230M358 204H435"/><path d="M230 204H358"/>
+<path d="M725 204H802M930 204H1007"/><path d="M802 204H930"/>
+<path d="M153 479H230M358 479H435"/><path d="M230 479H358M435 479H512"/>
+<path d="M725 479H802M930 479H1007"/><path d="M802 479H930M930 479H1007"/>
+</g>
+<g fill="#dce9f3" stroke="#376b99" stroke-width="2">
+<ellipse cx="153" cy="185" rx="18" ry="24"/><ellipse cx="153" cy="223" rx="18" ry="24"/>
+<ellipse cx="435" cy="185" rx="18" ry="24"/><ellipse cx="435" cy="223" rx="18" ry="24"/>
+<ellipse cx="725" cy="185" rx="18" ry="24"/><ellipse cx="725" cy="223" rx="18" ry="24"/>
+<ellipse cx="1007" cy="185" rx="18" ry="24"/><ellipse cx="1007" cy="223" rx="18" ry="24"/>
+<ellipse cx="153" cy="460" rx="18" ry="24"/><ellipse cx="153" cy="498" rx="18" ry="24"/>
+<ellipse cx="512" cy="460" rx="18" ry="24"/><ellipse cx="512" cy="498" rx="18" ry="24"/>
+<ellipse cx="725" cy="460" rx="18" ry="24"/><ellipse cx="725" cy="498" rx="18" ry="24"/>
+<ellipse cx="1007" cy="460" rx="18" ry="24"/><ellipse cx="1007" cy="498" rx="18" ry="24"/>
+</g>
+<g font-family="Arial" font-size="18" font-weight="700" text-anchor="middle">
+<text x="153" y="191" fill="#376b99">+</text><text x="153" y="230" fill="#b8644c">−</text>
+<text x="435" y="191" fill="#b8644c">−</text><text x="435" y="230" fill="#376b99">+</text>
+<text x="725" y="191" fill="#376b99">+</text><text x="725" y="230" fill="#b8644c">−</text>
+<text x="1007" y="191" fill="#376b99">+</text><text x="1007" y="230" fill="#b8644c">−</text>
+<text x="153" y="466" fill="#376b99">+</text><text x="153" y="505" fill="#b8644c">−</text>
+<text x="512" y="466" fill="#376b99">+</text><text x="512" y="505" fill="#b8644c">−</text>
+<text x="725" y="466" fill="#376b99">+</text><text x="725" y="505" fill="#b8644c">−</text>
+<text x="1007" y="466" fill="#b8644c">−</text><text x="1007" y="505" fill="#376b99">+</text>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="294" y="271" font-size="18" font-weight="700">Conrotatory: ↻  ↻</text>
+<text x="866" y="271" font-size="18" font-weight="700">Disrotatory: ↻  ↺</text>
+<text x="294" y="546" font-size="18" font-weight="700">Disrotatory: ↻  ↺</text>
+<text x="866" y="546" font-size="18" font-weight="700">Conrotatory: ↻  ↻</text>
+<text x="294" y="296" font-size="14" fill="#526679">Ground HOMO ends: opposite phase</text>
+<text x="866" y="296" font-size="14" fill="#526679">Excitation changes frontier occupancy</text>
+<text x="294" y="571" font-size="14" fill="#526679">Ground HOMO ends: same phase</text>
+<text x="866" y="571" font-size="14" fill="#526679">Excitation changes frontier occupancy</text>
+</g>
+<text x="580" y="627" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Filled/empty phases are schematic terminal lobes; determine the count from the reacting π system before choosing the mode.</text>
+</svg>

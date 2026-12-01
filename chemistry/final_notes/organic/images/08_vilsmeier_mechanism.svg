@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="t d">
+<title id="t">Vilsmeier–Haack formylation mechanism</title>
+<desc id="d">DMF and phosphorus oxychloride generate a chloroiminium electrophile. An activated arene attacks, forms a sigma complex, loses a proton to restore aromaticity, and hydrolysis yields the aromatic aldehyde.</desc>
+<rect width="1100" height="470" fill="#fff"/>
+<text x="550" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Vilsmeier–Haack: electrophile → σ-complex → aldehyde</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="34" y="76" width="290" height="106" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="179" y="112" font-size="19" font-weight="700">1. Generate electrophile</text>
+<text x="179" y="148" font-size="18">(CH₃)₂N–CHO + POCl₃</text>
+<text x="179" y="171" font-size="16">→ [(CH₃)₂N=CHCl]⁺</text>
+<rect x="404" y="76" width="290" height="106" rx="12" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<text x="549" y="112" font-size="19" font-weight="700">2. Ring attack</text>
+<text x="549" y="148" font-size="18">Ar–H + [Me₂N=CHCl]⁺</text>
+<text x="549" y="171" font-size="16">→ Ar–CH=NMe₂⁺ (σ-complex)</text>
+<rect x="774" y="76" width="290" height="106" rx="12" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<text x="919" y="112" font-size="19" font-weight="700">3. Restore aromaticity</text>
+<text x="919" y="148" font-size="18">base removes H⁺</text>
+<text x="919" y="171" font-size="16">→ Ar–CH=NMe₂⁺</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none" marker-end="url(#a)">
+<path d="M326 128H390"/><path d="M696 128H760"/>
+</g>
+<path d="M919 204V251" stroke="#526679" stroke-width="3" marker-end="url(#a)"/>
+<rect x="270" y="270" width="560" height="118" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="550" y="309" font-size="20" font-weight="700">4. Aqueous hydrolysis</text>
+<text x="550" y="347" font-size="20">Ar–CH=N(CH₃)₂⁺  —H₂O→  Ar–CHO + HN(CH₃)₂</text>
+<text x="550" y="373" font-size="14" fill="#526679">The carbon introduced from DMF becomes the formyl carbon.</text>
+</g>
+<text x="550" y="430" text-anchor="middle" font-family="Arial" font-size="15" fill="#526679">Use an activated arene/heteroarene; draw deprotonation before work-up to show rearomatization.</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#526679"/></marker></defs>
+</svg>

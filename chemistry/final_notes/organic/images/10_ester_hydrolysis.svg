@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="t d">
+<title id="t">Tetrahedral intermediate in base-promoted ester hydrolysis</title>
+<desc id="d">Hydroxide attacks an ester carbonyl, forming a tetrahedral oxyanion; the carbonyl reforms and alkoxide leaves, followed by proton transfer to give carboxylate and alcohol.</desc>
+<rect width="1120" height="390" fill="#fff"/>
+<text x="560" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Base-promoted ester hydrolysis: addition then elimination</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="28" y="91" width="225" height="155" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="140" y="128" font-size="18" font-weight="700">Ester</text>
+<text x="140" y="176" font-size="23">R–C(=O)–OR′</text>
+<text x="140" y="217" font-size="17">+ OH⁻</text>
+<rect x="323" y="91" width="255" height="155" rx="12" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<text x="450" y="128" font-size="18" font-weight="700">Tetrahedral oxyanion</text>
+<text x="450" y="174" font-size="21">R–C(O⁻)(OH)(OR′)</text>
+<text x="450" y="215" font-size="15">C has four σ bonds; C=O opened</text>
+<rect x="648" y="91" width="205" height="155" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="750" y="128" font-size="18" font-weight="700">Collapse</text>
+<text x="750" y="176" font-size="21">R–C(=O)–OH</text>
+<text x="750" y="215" font-size="15">+ OR′⁻ leaves</text>
+<rect x="923" y="91" width="170" height="155" rx="12" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<text x="1008" y="128" font-size="18" font-weight="700">Products</text>
+<text x="1008" y="176" font-size="21">RCO₂⁻ + R′OH</text>
+<text x="1008" y="215" font-size="15">then acid work-up, if needed</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none" marker-end="url(#a)">
+<path d="M257 168H312"/><path d="M582 168H637"/><path d="M857 168H912"/>
+</g>
+<text x="560" y="291" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#b8644c">Electron flow: OH⁻ → carbonyl C; C=O π pair → O; O⁻ reforms C=O; C–OR′ bond pair → OR′.</text>
+<text x="560" y="332" text-anchor="middle" font-family="Arial" font-size="16" fill="#526679">Carboxylate formation makes base hydrolysis effectively irreversible under ordinary work-up.</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#526679"/></marker></defs>
+</svg>

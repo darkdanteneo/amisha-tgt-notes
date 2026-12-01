@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="t d">
+  <title id="t">Closo icosahedral dicarborane cage</title>
+  <desc id="d">A schematic twelve-vertex icosahedral cage for closo-C2B10H12, with two adjacent carbon vertices highlighted and the other ten vertices boron.</desc>
+  <rect width="900" height="410" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Closo-C₂B₁₀H₁₂: two CH vertices in a 12-vertex cage</text>
+  <g stroke="#60778a" stroke-width="2" fill="none">
+    <path d="M260 60L260 105 M260 60L322 135 M260 60L300 190 M260 60L220 190 M260 60L198 135 M260 105L322 135L300 190L220 190L198 135Z M300 235L322 290L260 320L198 290L220 235Z M260 365L300 235 M260 365L322 290 M260 365L260 320 M260 365L198 290 M260 365L220 235 M260 105L220 235 M260 105L300 235 M322 135L300 235 M322 135L322 290 M300 190L322 290 M300 190L260 320 M220 190L260 320 M220 190L198 290 M198 135L198 290 M198 135L220 235"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">
+    <g fill="#dceef8" stroke="#376b99" stroke-width="2.5">
+      <circle cx="260" cy="60" r="14"/><circle cx="260" cy="105" r="14"/>
+    </g>
+    <g fill="#f5e2d5" stroke="#b8644c" stroke-width="2.5">
+      <circle cx="322" cy="135" r="13"/><circle cx="300" cy="190" r="13"/><circle cx="220" cy="190" r="13"/><circle cx="198" cy="135" r="13"/>
+      <circle cx="300" cy="235" r="13"/><circle cx="322" cy="290" r="13"/><circle cx="260" cy="320" r="13"/><circle cx="198" cy="290" r="13"/><circle cx="220" cy="235" r="13"/><circle cx="260" cy="365" r="14"/>
+    </g>
+    <text x="260" y="65" fill="#17324d">C</text><text x="260" y="110" fill="#17324d">C</text>
+    <text x="322" y="140" fill="#17324d">B</text><text x="300" y="195" fill="#17324d">B</text><text x="220" y="195" fill="#17324d">B</text><text x="198" y="140" fill="#17324d">B</text>
+    <text x="300" y="240" fill="#17324d">B</text><text x="322" y="295" fill="#17324d">B</text><text x="260" y="325" fill="#17324d">B</text><text x="198" y="295" fill="#17324d">B</text><text x="220" y="240" fill="#17324d">B</text><text x="260" y="370" fill="#17324d">B</text>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#17324d">
+    <circle cx="510" cy="112" r="11" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="535" y="118" font-size="16">C cage vertex</text>
+    <circle cx="510" cy="148" r="11" fill="#f5e2d5" stroke="#b8644c" stroke-width="2"/><text x="535" y="154" font-size="16">B cage vertex</text>
+    <text x="500" y="213" font-size="18" font-weight="700">Wade count</text>
+    <text x="500" y="243" font-size="16">12 vertices → 13 skeletal pairs</text>
+    <text x="500" y="275" font-size="16">C₂B₁₀H₁₂ = closo (n + 1)</text>
+    <text x="500" y="318" font-size="18" font-weight="700">Carbon locants</text>
+    <text x="500" y="346" font-size="16">1,2 ortho · 1,7 meta · 1,12 para</text>
+  </g>
+  <text x="28" y="400" font-family="Arial,sans-serif" font-size="13" fill="#526679">Schematic projection of cage connectivity; bond lengths and angles are not to scale. Other positional isomers move the two highlighted carbon vertices.</text>
+</svg>

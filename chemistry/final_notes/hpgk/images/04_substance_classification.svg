@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="370" viewBox="0 0 1100 370" role="img" aria-labelledby="title desc">
+  <title id="title">Decision path for element, compound and mixture</title>
+  <desc id="desc">Physical separation identifies a mixture. For a pure substance, chemical decomposition distinguishes a compound from an element.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+  <rect width="1100" height="370" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">Classify by composition and separation evidence, not appearance</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="390" y="62" width="320" height="65" rx="12" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/>
+    <text x="550" y="89" font-size="16" font-weight="700" fill="#17324d">Can components be separated</text><text x="550" y="111" font-size="16" font-weight="700" fill="#17324d">by physical methods?</text>
+    <rect x="405" y="157" width="290" height="58" rx="12" fill="#f7e9f2" stroke="#9c4f7a" stroke-width="2"/>
+    <text x="550" y="181" font-size="15" font-weight="700" fill="#17324d">Pure substance: can it be</text><text x="550" y="201" font-size="15" font-weight="700" fill="#17324d">decomposed chemically?</text>
+    <rect x="35" y="248" width="310" height="86" rx="12" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/>
+    <text x="190" y="273" font-size="17" font-weight="700" fill="#17324d">MIXTURE · YES</text>
+    <text x="190" y="296" font-size="13" fill="#263b4d">variable composition · physically separated</text>
+    <text x="190" y="317" font-size="13" fill="#263b4d">salt water · brass · milk (colloid)</text>
+    <rect x="395" y="248" width="310" height="86" rx="12" fill="#f7e9f2" stroke="#9c4f7a" stroke-width="2"/>
+    <text x="550" y="273" font-size="17" font-weight="700" fill="#17324d">COMPOUND · YES</text>
+    <text x="550" y="296" font-size="13" fill="#263b4d">fixed ratio · chemically combined</text>
+    <text x="550" y="317" font-size="13" fill="#263b4d">decomposed chemically · water</text>
+    <rect x="755" y="248" width="310" height="86" rx="12" fill="#e6eef5" stroke="#66829a" stroke-width="2"/>
+    <text x="910" y="273" font-size="17" font-weight="700" fill="#17324d">ELEMENT · NO</text>
+    <text x="910" y="296" font-size="13" fill="#263b4d">one kind of atom</text>
+    <text x="910" y="317" font-size="13" fill="#263b4d">not decomposed chemically · copper</text>
+    <text x="252" y="224" font-size="14" font-weight="700" fill="#39836c">YES</text>
+    <text x="725" y="146" font-size="14" font-weight="700" fill="#476985">NO</text>
+    <text x="453" y="235" font-size="13" font-weight="700" fill="#9c4f7a">YES</text>
+    <text x="647" y="235" font-size="13" font-weight="700" fill="#66829a">NO</text>
+  </g>
+  <g stroke="#476985" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M430 127 C390 174 315 212 260 248"/>
+    <path d="M670 127 V157"/>
+    <path d="M500 215 L540 248"/>
+    <path d="M600 215 L870 248"/>
+  </g>
+  <text x="35" y="355" font-family="Arial, sans-serif" font-size="14" fill="#50677a">Visual uniformity is not a purity test; choose a separation / decomposition method suited to the sample.</text>
+</svg>

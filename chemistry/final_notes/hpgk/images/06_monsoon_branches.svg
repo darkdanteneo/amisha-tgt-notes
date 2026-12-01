@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img" aria-labelledby="title desc">
+  <title id="title">Southwest monsoon: source and branches</title>
+  <desc id="desc">Moist southwest winds from the Indian Ocean divide into an Arabian Sea branch along the west coast and a Bay of Bengal branch into northeast India and the Ganga plain. Conceptual flow diagram, not to scale.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#176b87"/>
+    </marker>
+    <style>
+      .title{font:700 22px Arial,sans-serif;fill:#17324d}.h{font:700 16px Arial,sans-serif;fill:#17324d}.t{font:15px Arial,sans-serif;fill:#253746}.small{font:13px Arial,sans-serif;fill:#526474}.box{fill:#f5f9fc;stroke:#4d718c;stroke-width:2}.sea{fill:#e4f4fa;stroke:#4593af;stroke-width:2}.line{fill:none;stroke:#176b87;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="820" height="300" fill="#ffffff"/>
+  <text x="32" y="36" class="title">Southwest monsoon: ocean moisture → two branches</text>
+  <rect x="36" y="105" width="208" height="106" rx="14" class="sea"/>
+  <text x="140" y="142" text-anchor="middle" class="h">Indian Ocean</text>
+  <text x="140" y="168" text-anchor="middle" class="t">moist air flows</text>
+  <text x="140" y="190" text-anchor="middle" class="t">toward summer low pressure</text>
+  <path d="M244 158 C280 158 293 118 334 118" class="line"/>
+  <rect x="337" y="76" width="198" height="84" rx="14" class="box"/>
+  <text x="436" y="108" text-anchor="middle" class="h">SW monsoon</text>
+  <text x="436" y="133" text-anchor="middle" class="t">branches over India</text>
+  <path d="M535 105 C572 84 581 76 609 76" class="line"/>
+  <path d="M535 139 C574 172 581 206 609 206" class="line"/>
+  <rect x="613" y="42" width="177" height="81" rx="14" class="box"/>
+  <text x="701" y="72" text-anchor="middle" class="h">Arabian Sea branch</text>
+  <text x="701" y="96" text-anchor="middle" class="t">west coast; windward rain</text>
+  <rect x="613" y="166" width="177" height="81" rx="14" class="box"/>
+  <text x="701" y="196" text-anchor="middle" class="h">Bay of Bengal branch</text>
+  <text x="701" y="220" text-anchor="middle" class="t">NE India → Ganga plain</text>
+  <text x="32" y="278" class="small">Rainfall varies with relief and rain-shadow effects. Diagram is conceptual; routes and timing are not to scale.</text>
+</svg>

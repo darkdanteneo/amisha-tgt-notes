@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+  <rect width="1200" height="450" fill="#ffffff"/>
+  <style>
+    .title{font:700 24px Arial,sans-serif;fill:#16243a}
+    .label{font:18px Arial,sans-serif;fill:#16243a}
+    .small{font:15px Arial,sans-serif;fill:#40516a}
+    .bond{stroke:#26384f;stroke-width:3;fill:none}
+    .coord{stroke:#455a75;stroke-width:2.5;stroke-dasharray:7 6;fill:none}
+  </style>
+  <line x1="400" y1="28" x2="400" y2="420" stroke="#cbd5e1" stroke-width="2"/>
+  <line x1="800" y1="28" x2="800" y2="420" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Methyllithium cubane-type tetramer -->
+  <text font-family="Arial" font-size="24" font-weight="700" fill="#16243a" x="200" y="42" text-anchor="middle">Methyllithium · (CH₃Li)₄</text>
+  <g stroke="#26384f" stroke-width="3" fill="none">
+    <path d="M105 155 L225 155 L225 275 L105 275 Z"/>
+    <path d="M155 112 L275 112 L275 232 L155 232 Z"/>
+    <path d="M105 155 L155 112 M225 155 L275 112 M225 275 L275 232 M105 275 L155 232"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="middle">
+    <circle cx="105" cy="155" r="23" fill="#7c3aed"/><text x="105" y="161" fill="#fff">Li</text>
+    <circle cx="225" cy="155" r="23" fill="#334155"/><text x="225" y="161" fill="#fff">C</text>
+    <circle cx="225" cy="275" r="23" fill="#7c3aed"/><text x="225" y="281" fill="#fff">Li</text>
+    <circle cx="105" cy="275" r="23" fill="#334155"/><text x="105" y="281" fill="#fff">C</text>
+    <circle cx="155" cy="112" r="23" fill="#334155"/><text x="155" y="118" fill="#fff">C</text>
+    <circle cx="275" cy="112" r="23" fill="#7c3aed"/><text x="275" y="118" fill="#fff">Li</text>
+    <circle cx="275" cy="232" r="23" fill="#334155"/><text x="275" y="238" fill="#fff">C</text>
+    <circle cx="155" cy="232" r="23" fill="#7c3aed"/><text x="155" y="238" fill="#fff">Li</text>
+  </g>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="200" y="327" text-anchor="middle">Li and carbon alternate at the cube corners</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="200" y="351" text-anchor="middle">C vertices carry three H atoms (omitted)</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="200" y="398" text-anchor="middle">Cubane-type core; aggregation varies with solvent</text>
+
+  <!-- Zeise's salt ethene coordination -->
+  <text font-family="Arial" font-size="24" font-weight="700" fill="#16243a" x="600" y="42" text-anchor="middle">Zeise’s salt · [PtCl₃(η²-C₂H₄)]⁻</text>
+  <path stroke="#26384f" stroke-width="3" fill="none" d="M600 230 L500 230 M600 230 L700 230 M600 230 L600 325"/>
+  <path stroke="#455a75" stroke-width="2.5" stroke-dasharray="7 6" fill="none" d="M585 217 L552 145 M615 217 L648 145"/>
+  <line x1="552" y1="145" x2="648" y2="145" stroke="#26384f" stroke-width="3" fill="none"/>
+  <circle cx="600" cy="230" r="29" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text font-family="Arial" font-size="18" fill="#16243a" x="600" y="237" text-anchor="middle" font-weight="700">Pt</text>
+  <g fill="#d1d5db" stroke="#64748b" stroke-width="2">
+    <circle cx="500" cy="230" r="24"/><circle cx="700" cy="230" r="24"/><circle cx="600" cy="325" r="24"/>
+    <circle cx="552" cy="145" r="21"/><circle cx="648" cy="145" r="21"/>
+  </g>
+  <g font-family="Arial" font-size="18" fill="#16243a" text-anchor="middle" font-weight="700">
+    <text x="500" y="236">Cl</text><text x="700" y="236">Cl</text><text x="600" y="331">Cl</text>
+    <text x="552" y="151">C</text><text x="648" y="151">C</text>
+  </g>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="600" y="101" text-anchor="middle">side-on η²-C₂H₄</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="600" y="375" text-anchor="middle">Two Pt–C contacts; nearly square-planar Pt(II)</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="600" y="398" text-anchor="middle">C=C donation and Pt→π* back-donation</text>
+
+  <!-- Ferrocene sandwich -->
+  <text font-family="Arial" font-size="24" font-weight="700" fill="#16243a" x="1000" y="42" text-anchor="middle">Ferrocene · Fe(η⁵-C₅H₅)₂</text>
+  <g fill="#fef3c7" stroke="#b45309" stroke-width="3">
+    <polygon points="930,158 950,120 990,120 1010,158 970,180"/>
+    <polygon points="930,328 950,290 990,290 1010,328 970,350"/>
+  </g>
+  <g fill="#b45309">
+    <circle cx="930" cy="158" r="4"/><circle cx="950" cy="120" r="4"/><circle cx="990" cy="120" r="4"/><circle cx="1010" cy="158" r="4"/><circle cx="970" cy="180" r="4"/>
+    <circle cx="930" cy="328" r="4"/><circle cx="950" cy="290" r="4"/><circle cx="990" cy="290" r="4"/><circle cx="1010" cy="328" r="4"/><circle cx="970" cy="350" r="4"/>
+  </g>
+  <path stroke="#455a75" stroke-width="2.5" stroke-dasharray="7 6" fill="none" d="M968 184 L968 201 M968 259 L968 278"/>
+  <circle cx="968" cy="230" r="30" fill="#dbeafe" stroke="#2563eb" stroke-width="3"/>
+  <text font-family="Arial" font-size="18" fill="#16243a" x="968" y="237" text-anchor="middle" font-weight="700">Fe</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="1060" y="151">η⁵ ring</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="1060" y="321">η⁵ ring</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="1000" y="385" text-anchor="middle">Fe²⁺ + 2 Cp⁻; two parallel five-carbon rings</text>
+  <text font-family="Arial" font-size="15" fill="#40516a" x="1000" y="408" text-anchor="middle">Schematic sandwich; not a metric structure</text>
+</svg>

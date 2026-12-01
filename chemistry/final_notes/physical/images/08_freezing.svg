@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
+  <title id="t">Freezing-point depression from solvent chemical potentials</title>
+  <desc id="d">At fixed pressure, pure liquid solvent and solid solvent chemical potentials cross at the pure freezing temperature. A nonvolatile solute lowers the liquid-solvent chemical potential, moving the liquid-solid crossing to a lower temperature.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.h{font-size:22px;font-weight:700}.l{font-size:16px}.s{font-size:13px}.axis{stroke:#243b53;stroke-width:2}.solid{stroke:#3b6e9b;stroke-width:3;fill:none}.pure{stroke:#e07a32;stroke-width:3;fill:none}.solution{stroke:#22916c;stroke-width:3;fill:none}.guide{stroke:#7d8b99;stroke-width:1.5;stroke-dasharray:5 5}
+  </style>
+  <marker id="up" markerWidth="9" markerHeight="9" refX="4" refY="4" orient="auto"><path d="M0 8L4 0L8 8Z" fill="#243b53"/></marker></defs>
+  <rect width="900" height="390" fill="#fff"/>
+  <text x="450" y="34" text-anchor="middle" class="h">Freezing-point depression is a solvent chemical-potential shift</text>
+  <line x1="95" y1="300" x2="800" y2="300" class="axis"/><line x1="95" y1="300" x2="95" y2="70" class="axis" marker-end="url(#up)"/>
+  <text x="450" y="344" text-anchor="middle" class="l">Temperature, T</text><text x="40" y="190" transform="rotate(-90 40 190)" text-anchor="middle" class="l">Chemical potential, μ (relative)</text>
+  <path d="M115 110 L760 220" class="solid"/><path d="M115 80 L760 260" class="pure"/><path d="M115 100 L760 280" class="solution"/>
+  <line x1="391" y1="157" x2="391" y2="300" class="guide"/><line x1="207" y1="126" x2="207" y2="300" class="guide"/>
+  <circle cx="391" cy="157" r="4.5" fill="#e07a32"/><circle cx="207" cy="126" r="4.5" fill="#22916c"/>
+  <text x="700" y="214" class="l" fill="#3b6e9b">μ(solid)</text><text x="700" y="254" class="l" fill="#e07a32">μ(liquid, pure)</text><text x="630" y="278" class="l" fill="#22916c">μ(solvent in solution)</text>
+  <text x="391" y="320" text-anchor="middle" class="s">T*f</text><text x="207" y="320" text-anchor="middle" class="s">Tf(solution)</text>
+  <text x="380" y="106" class="l">Solute lowers μ of liquid solvent</text><text x="380" y="128" class="s">Intersection with solid shifts left: Tf(solution) &lt; T*f</text>
+  <text x="450" y="382" text-anchor="middle" class="s">ΔTf = T*f − Tf(solution) &gt; 0; in dilute ideal solutions, ΔTf = Kf m (or iKf m).</text>
+</svg>

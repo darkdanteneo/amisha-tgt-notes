@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="340" viewBox="0 0 820 340" role="img" aria-labelledby="t d">
+  <title id="t">Ion-exchange separation of lanthanoids</title>
+  <desc id="d">A loaded mixture passes through a cation exchange column; different complexing strengths produce separated bands and collected fractions.</desc>
+  <rect width="820" height="300" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Ion-exchange separation: why adjacent Ln³⁺ ions resolve</text>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle">
+    <rect x="32" y="92" width="150" height="94" rx="12" fill="#eef5f8" stroke="#9bb7c8"/>
+    <text x="107" y="122" font-size="17" font-weight="700">Ln³⁺ mixture</text><text x="107" y="151" font-size="15">load onto resin</text>
+    <path d="M182 139h54" stroke="#526679" stroke-width="2"/><path d="M236 139l-10-6v12z" fill="#526679"/>
+    <rect x="240" y="70" width="145" height="138" rx="26" fill="#f8f7f1" stroke="#998f72" stroke-width="2"/>
+    <line x1="255" y1="91" x2="370" y2="91" stroke="#b4aa8e"/><line x1="255" y1="184" x2="370" y2="184" stroke="#b4aa8e"/>
+    <rect x="262" y="108" width="25" height="58" rx="12" fill="#8bbbd3"/><rect x="299" y="108" width="25" height="58" rx="12" fill="#e5bc69"/><rect x="336" y="108" width="25" height="58" rx="12" fill="#b9a1ce"/>
+    <text x="312" y="232" font-size="15">cation exchanger</text>
+    <path d="M385 139h62" stroke="#526679" stroke-width="2"/><path d="M447 139l-10-6v12z" fill="#526679"/>
+    <text x="530" y="82" font-size="15">complexing eluent</text><path d="M465 93h130" stroke="#3c7d6a" stroke-width="2"/><path d="M595 93l-10-6v12z" fill="#3c7d6a"/>
+    <rect x="470" y="108" width="118" height="25" rx="12" fill="#8bbbd3"/><rect x="518" y="143" width="118" height="25" rx="12" fill="#e5bc69"/><rect x="566" y="178" width="118" height="25" rx="12" fill="#b9a1ce"/>
+    <text x="748" y="121" font-size="14">fraction A</text><text x="748" y="157" font-size="14">fraction B</text><text x="748" y="193" font-size="14">fraction C</text>
+    <text x="580" y="246" font-size="14" fill="#526679">slightly different conditional complex stability</text>
+  </g>
+  <text x="28" y="280" font-family="Arial,sans-serif" font-size="14" fill="#526679">Elution order depends on both complexation and resin affinity; it is not universal without conditions.</text>
+  <text x="28" y="317" font-family="Arial,sans-serif" font-size="13" fill="#17324d">Example only: Cu²⁺-form sulfonated resin + buffered EDTA → Lu³⁺ first … La³⁺ last.</text>
+</svg>

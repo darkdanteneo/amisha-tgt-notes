@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" role="img" aria-labelledby="title desc">
+<title id="title">Electron flow and sigma-complex charge maps in fused heterocycle electrophilic substitution</title>
+<desc id="desc">Indole undergoes electrophilic attack at C3, with charge contributors at C2 and nitrogen, followed by deprotonation. Quinoline and isoquinoline are attacked at illustrative benzenoid C5 positions; positive charge is delocalized around the benzene ring without placing it on nitrogen, then deprotonation restores aromaticity.</desc>
+<defs>
+ <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#b94c37"/></marker>
+ <marker id="bluearrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z" fill="#355f91"/></marker>
+ <style>
+ .panel{fill:#f8fafc;stroke:#9aabba;stroke-width:2;rx:14}.ring{fill:none;stroke:#526679;stroke-width:3}.double{fill:none;stroke:#526679;stroke-width:2}.head{font:700 22px Arial,sans-serif;fill:#17324d;text-anchor:middle}.txt{font:16px Arial,sans-serif;fill:#24384a;text-anchor:middle}.mini{font:14px Arial,sans-serif;fill:#526679;text-anchor:middle}.site{font:700 16px Arial,sans-serif;fill:#b94c37;text-anchor:middle}.charge{font:700 17px Arial,sans-serif;fill:#b94c37;text-anchor:middle}.natom{font:700 17px Arial,sans-serif;fill:#355f91;text-anchor:middle}.step{font:700 16px Arial,sans-serif;fill:#17324d;text-anchor:middle}.arrow{fill:none;stroke:#b94c37;stroke-width:3;marker-end:url(#arrow)}.blue{fill:none;stroke:#355f91;stroke-width:2.5;marker-end:url(#bluearrow)}
+ </style>
+</defs>
+<rect width="1320" height="620" fill="#fff"/>
+<text x="660" y="35" class="head">Fused-ring EAS: draw attack → σ-complex contributors → deprotonation</text>
+<text x="660" y="60" class="mini">Charge labels show representative contributors; use curved arrows to move π/lone-pair electrons. C5 is an illustrative benzenoid site; substitution and conditions can alter regioselectivity.</text>
+<rect class="panel" x="18" y="82" width="416" height="516"/><rect class="panel" x="452" y="82" width="416" height="516"/><rect class="panel" x="886" y="82" width="416" height="516"/>
+<text x="226" y="116" class="head">Indole: EAS at C3</text><text x="660" y="116" class="head">Quinoline: benzenoid EAS</text><text x="1094" y="116" class="head">Isoquinoline: benzenoid EAS</text>
+
+<!-- Indole 6+5 skeleton -->
+<g class="ring"><path d="M60 223L101 157L179 157L220 223L179 289L101 289Z"/><path d="M220 223L179 289L245 326L302 278L283 204Z"/></g>
+<g class="double"><path d="M105 164L173 164"/><path d="M65 223L102 282"/><path d="M183 285L236 316"/><path d="M291 273L276 211"/></g>
+<text x="246" y="340" class="natom">N–H (1)</text><text x="300" y="198" class="site">C3</text><text x="283" y="293" class="txt">C2</text>
+<text x="350" y="169" class="site">E⁺</text><path class="arrow" d="M349 179Q330 197 307 216"/>
+<text x="226" y="369" class="step">Attack: π(C2=C3) → C3–E</text>
+<text x="226" y="398" class="txt">σ-complex contributors</text>
+<rect x="66" y="414" width="135" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/><rect x="252" y="414" width="135" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/>
+<text x="134" y="440" class="charge">C2⁺</text><text x="319" y="440" class="charge">N⁺</text><text x="226" y="440" class="charge">↔</text>
+<text x="226" y="477" class="txt">Delocalize into the pyrrole portion;</text><text x="226" y="500" class="txt">the fused benzene ring stays aromatic.</text>
+<text x="226" y="535" class="step">Base: → H–C3; C3–H e⁻ → C2=C3</text><text x="226" y="562" class="mini">Aromaticity restored; net substitution at C3.</text>
+
+<!-- quinoline 6+6 skeleton -->
+<g class="ring"><path d="M494 223L535 157L613 157L654 223L613 289L535 289Z"/><path d="M654 223L613 289L662 340L723 340L756 282L714 204Z"/></g>
+<g class="double"><path d="M539 164L607 164"/><path d="M499 223L536 282"/><path d="M617 285L652 249"/><path d="M667 333L716 333"/><path d="M748 278L710 211"/></g>
+<text x="714" y="205" class="natom">N1</text><text x="756" y="288" class="txt">C2</text><text x="650" y="301" class="txt">C4a</text><text x="613" y="303" class="txt">C5</text>
+<text x="790" y="173" class="site">E⁺</text><path class="arrow" d="M781 181Q746 192 626 217"/>
+<text x="660" y="369" class="step">Attack: π(C4=C5) → C5–E</text><text x="660" y="398" class="txt">Benzenoid σ-complex contributors</text>
+<rect x="486" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/><rect x="612" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/><rect x="738" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/>
+<text x="534" y="440" class="charge">C4⁺</text><text x="660" y="440" class="charge">C6⁺</text><text x="786" y="440" class="charge">C8a⁺</text><text x="597" y="440" class="charge">↔</text><text x="723" y="440" class="charge">↔</text>
+<text x="660" y="477" class="txt">Charge delocalizes around the benzene ring;</text><text x="660" y="500" class="txt">the contributor set does not place + on N.</text>
+<text x="660" y="535" class="step">Base: → H–C5; C5–H e⁻ → C4=C5</text><text x="660" y="562" class="mini">Aromaticity restored; C5/C8 ratio depends on substrate.</text>
+
+<!-- isoquinoline 6+6 skeleton, different numbering from quinoline -->
+<g class="ring"><path d="M928 223L969 157L1047 157L1088 223L1047 289L969 289Z"/><path d="M1088 223L1047 289L1096 340L1157 340L1190 282L1148 204Z"/></g>
+<g class="double"><path d="M973 164L1041 164"/><path d="M933 223L970 282"/><path d="M1051 285L1086 249"/><path d="M1101 333L1150 333"/><path d="M1182 278L1144 211"/></g>
+<text x="1148" y="205" class="natom">N2</text><text x="1190" y="288" class="txt">C1</text><text x="1084" y="301" class="txt">C4a</text><text x="1047" y="303" class="txt">C5</text>
+<text x="1224" y="173" class="site">E⁺</text><path class="arrow" d="M1215 181Q1180 192 1060 217"/>
+<text x="1094" y="369" class="step">Attack: π(C4=C5) → C5–E</text><text x="1094" y="398" class="txt">Benzenoid σ-complex contributors</text>
+<rect x="920" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/><rect x="1046" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/><rect x="1172" y="414" width="96" height="39" rx="10" fill="#fff0ec" stroke="#cf866e"/>
+<text x="968" y="440" class="charge">C4⁺</text><text x="1094" y="440" class="charge">C6⁺</text><text x="1220" y="440" class="charge">C8a⁺</text><text x="1031" y="440" class="charge">↔</text><text x="1157" y="440" class="charge">↔</text>
+<text x="1094" y="477" class="txt">Charge delocalizes around the benzene ring;</text><text x="1094" y="500" class="txt">N is in the other ring and remains uncharged.</text>
+<text x="1094" y="535" class="step">Base: → H–C5; C5–H e⁻ → C4=C5</text><text x="1094" y="562" class="mini">Numbering differs from quinoline; mark the N first.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="t d">
+<title id="t">Fischer projection and erythro threo</title><desc id="d">Fischer horizontal bonds project toward the viewer and vertical bonds away; identical groups on same side are erythro, opposite sides threo.</desc><rect width="900" height="330" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17324d">Fischer projections: orientation and relative descriptors</text>
+<g stroke="#60778a" stroke-width="3" fill="none"><path d="M180 95v180m-80-90h160M630 95v180m-80-90h160"/></g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="180" y="78" font-size="18">CHO</text><text x="180" y="303" font-size="18">CH₂OH</text><text x="92" y="190" font-size="18" fill="#48865b">H</text><text x="268" y="190" font-size="18" fill="#b8644c">OH</text>
+<text x="630" y="78" font-size="18">CHO</text><text x="630" y="303" font-size="18">CH₂OH</text><text x="542" y="190" font-size="18" fill="#48865b">OH</text><text x="718" y="190" font-size="18" fill="#b8644c">H</text>
+<text x="180" y="56" font-size="17" font-weight="700">Horizontal = toward you</text><text x="630" y="56" font-size="17" font-weight="700">Vertical = away</text>
+<text x="180" y="230" font-size="14">At one centre, left/right groups</text><text x="180" y="250" font-size="14">are both horizontal/toward.</text>
+<text x="450" y="130" font-size="16" font-weight="700">two adjacent centres</text><text x="450" y="162" font-size="15">same-side reference groups → erythro</text><text x="450" y="192" font-size="15">opposite-side reference groups → threo</text>
+<text x="630" y="230" font-size="14">In erythro/threo, compare</text><text x="630" y="250" font-size="14">the same pair of groups.</text>
+</g></svg>

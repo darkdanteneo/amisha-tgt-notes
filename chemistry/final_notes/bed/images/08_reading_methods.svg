@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="390" viewBox="0 0 1040 390" role="img" aria-labelledby="title desc">
+  <title id="title">Comparison of beginning-reading methods</title>
+  <desc id="desc">Five reading approaches shown by the first unit taught: letters, syllables, sound-letter links, whole words, or meaningful sentence/story.</desc>
+  <rect width="1040" height="390" rx="18" fill="#f8f9fc"/>
+  <text x="520" y="37" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#25314d">Reading methods: compare the starting unit</text>
+  <g font-family="Arial">
+    <g fill="#e6ebf8" stroke="#6276a3" stroke-width="2">
+      <rect x="45" y="78" width="180" height="240" rx="15"/><rect x="245" y="78" width="180" height="240" rx="15"/>
+      <rect x="445" y="78" width="180" height="240" rx="15"/><rect x="645" y="78" width="180" height="240" rx="15"/>
+      <rect x="845" y="78" width="150" height="240" rx="15"/>
+    </g>
+    <g fill="#25314d" text-anchor="middle">
+      <text x="135" y="112" font-size="17" font-weight="700">Alphabetic</text><text x="135" y="160" font-size="18">letters</text><text x="135" y="195" font-size="14">letters → syllables</text><text x="135" y="216" font-size="14">→ words → sentences</text><text x="135" y="274" font-size="12">Q6: letters first</text>
+      <text x="335" y="112" font-size="17" font-weight="700">Syllabic</text><text x="335" y="160" font-size="18">syllables</text><text x="335" y="195" font-size="14">syllables → words</text><text x="335" y="216" font-size="14">→ sentences</text><text x="335" y="274" font-size="12">Q6: syllables first</text>
+      <text x="535" y="112" font-size="17" font-weight="700">Phonic</text><text x="535" y="160" font-size="18">sound ↔ letter</text><text x="535" y="195" font-size="14">blend sounds</text><text x="535" y="216" font-size="14">to decode words</text><text x="535" y="274" font-size="12">explicit decoding</text>
+      <text x="735" y="112" font-size="17" font-weight="700">Whole-word</text><text x="735" y="160" font-size="18">whole word</text><text x="735" y="195" font-size="14">recognise → phrases</text><text x="735" y="216" font-size="14">→ sentences</text><text x="735" y="274" font-size="12">sight vocabulary</text>
+      <text x="920" y="112" font-size="16" font-weight="700">Sentence / story</text><text x="920" y="160" font-size="18">meaningful text</text><text x="920" y="195" font-size="13">sentence/story</text><text x="920" y="216" font-size="13">→ words → letters</text><text x="920" y="274" font-size="12">context first</text>
+    </g>
+  </g>
+  <text x="520" y="355" text-anchor="middle" font-family="Arial" font-size="13" fill="#454f68">Select and combine methods to fit the language, script, learner and reading goal.</text>
+</svg>

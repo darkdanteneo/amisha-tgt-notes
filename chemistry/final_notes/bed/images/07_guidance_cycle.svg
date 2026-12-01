@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-labelledby="title desc">
+  <title id="title">School guidance service cycle</title>
+  <desc id="desc">Appraisal informs information, counselling and placement; follow-up and research review outcomes and feed back into appraisal. A side path shows teacher referral to counsellor and specialist when needed.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#34556f"/></marker></defs>
+  <rect width="920" height="300" rx="18" fill="#f6f9fc"/>
+  <text x="460" y="35" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#16324f">School guidance: coordinated services + review</text>
+  <g font-family="Arial" text-anchor="middle">
+    <g fill="#dcecf7" stroke="#537c9b" stroke-width="2">
+      <rect x="45" y="90" width="145" height="65" rx="13"/><rect x="255" y="90" width="145" height="65" rx="13"/>
+      <rect x="465" y="90" width="145" height="65" rx="13"/><rect x="675" y="90" width="190" height="65" rx="13"/>
+    </g>
+    <text x="117" y="119" font-size="17" font-weight="700" fill="#16324f">Appraisal</text><text x="117" y="140" font-size="13" fill="#294b65">strengths + needs</text>
+    <text x="327" y="119" font-size="17" font-weight="700" fill="#16324f">Information</text><text x="327" y="140" font-size="13" fill="#294b65">accurate options</text>
+    <text x="537" y="119" font-size="17" font-weight="700" fill="#16324f">Counselling</text><text x="537" y="140" font-size="13" fill="#294b65">goals + support</text>
+    <text x="770" y="119" font-size="17" font-weight="700" fill="#16324f">Placement / follow-up</text><text x="770" y="140" font-size="13" fill="#294b65">fit, review, improve</text>
+    <g stroke="#34556f" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M190 122 H247"/><path d="M400 122 H457"/><path d="M610 122 H667"/><path d="M770 165 C770 220 117 220 117 163"/>
+    </g>
+    <text x="460" y="248" font-size="14" fill="#294b63">Teacher notices need → counsellor coordinates support → specialist referral when required</text>
+  </g>
+</svg>

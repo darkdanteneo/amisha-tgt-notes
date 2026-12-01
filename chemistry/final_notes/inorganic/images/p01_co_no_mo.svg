@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="465" viewBox="0 0 1140 465" role="img" aria-labelledby="title desc">
+  <title id="title">Valence molecular orbitals of CO, NO and NO plus</title>
+  <desc id="desc">Three qualitative valence molecular-orbital diagrams. CO and NO plus have ten valence electrons, bond order three, and are diamagnetic. NO has one electron in a pi antibonding orbital, bond order two point five, and is paramagnetic.</desc>
+  <rect width="1140" height="465" fill="#fff"/>
+  <text x="570" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">CO / NO / NO⁺: fill, count antibonding electrons, then compare</text>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle">
+    <text x="215" y="69" font-size="21" font-weight="700">CO</text><text x="570" y="69" font-size="21" font-weight="700">NO</text><text x="925" y="69" font-size="21" font-weight="700">NO⁺</text>
+  </g>
+  <g stroke="#d5dde5" stroke-width="2"><line x1="395" y1="55" x2="395" y2="395"/><line x1="750" y1="55" x2="750" y2="395"/></g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#526679" text-anchor="middle">
+    <text x="47" y="90" transform="rotate(-90 47 90)">energy increases</text><text x="402" y="90" transform="rotate(-90 402 90)">energy increases</text><text x="757" y="90" transform="rotate(-90 757 90)">energy increases</text>
+  </g>
+  <g stroke="#526679" stroke-width="2" fill="none"><path d="M58 355V105l-6 10m6-10 6 10"/><path d="M413 355V105l-6 10m6-10 6 10"/><path d="M768 355V105l-6 10m6-10 6 10"/></g>
+  <g stroke="#7890a3" stroke-width="2" fill="#eef4f7">
+    <!-- CO boxes -->
+    <rect x="173" y="333" width="54" height="25"/><rect x="173" y="293" width="54" height="25"/><rect x="143" y="248" width="54" height="25"/><rect x="203" y="248" width="54" height="25"/><rect x="173" y="203" width="54" height="25"/><rect x="143" y="158" width="54" height="25"/><rect x="203" y="158" width="54" height="25"/><rect x="173" y="113" width="54" height="25"/>
+    <!-- NO boxes -->
+    <rect x="528" y="333" width="54" height="25"/><rect x="528" y="293" width="54" height="25"/><rect x="528" y="248" width="54" height="25"/><rect x="498" y="203" width="54" height="25"/><rect x="558" y="203" width="54" height="25"/><rect x="498" y="158" width="54" height="25"/><rect x="558" y="158" width="54" height="25"/><rect x="528" y="113" width="54" height="25"/>
+    <!-- NO+ boxes -->
+    <rect x="883" y="333" width="54" height="25"/><rect x="883" y="293" width="54" height="25"/><rect x="853" y="248" width="54" height="25"/><rect x="913" y="248" width="54" height="25"/><rect x="883" y="203" width="54" height="25"/><rect x="853" y="158" width="54" height="25"/><rect x="913" y="158" width="54" height="25"/><rect x="883" y="113" width="54" height="25"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" fill="#175d78" text-anchor="middle">
+    <!-- CO electrons -->
+    <text x="188" y="353">↑</text><text x="211" y="353">↓</text><text x="188" y="313">↑</text><text x="211" y="313">↓</text><text x="188" y="223">↑</text><text x="211" y="223">↓</text><text x="158" y="268">↑</text><text x="181" y="268">↓</text><text x="218" y="268">↑</text><text x="241" y="268">↓</text>
+    <text x="543" y="353">↑</text><text x="566" y="353">↓</text><text x="543" y="313">↑</text><text x="566" y="313">↓</text><text x="543" y="268">↑</text><text x="566" y="268">↓</text><text x="513" y="223">↑</text><text x="536" y="223">↓</text><text x="573" y="223">↑</text><text x="596" y="223">↓</text><text x="513" y="178">↑</text>
+    <text x="898" y="353">↑</text><text x="921" y="353">↓</text><text x="898" y="313">↑</text><text x="921" y="313">↓</text><text x="898" y="223">↑</text><text x="921" y="223">↓</text><text x="868" y="268">↑</text><text x="891" y="268">↓</text><text x="928" y="268">↑</text><text x="951" y="268">↓</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#526679" text-anchor="end">
+    <text x="136" y="351">σ2s</text><text x="136" y="311">σ*2s</text><text x="136" y="266">π2p</text><text x="136" y="221">σ2p</text><text x="136" y="176">π*2p</text><text x="136" y="131">σ*2p</text>
+    <text x="491" y="351">σ2s</text><text x="491" y="311">σ*2s</text><text x="491" y="266">σ2p</text><text x="491" y="221">π2p</text><text x="491" y="176">π*2p</text><text x="491" y="131">σ*2p</text>
+    <text x="846" y="351">σ2s</text><text x="846" y="311">σ*2s</text><text x="846" y="266">π2p</text><text x="846" y="221">σ2p</text><text x="846" y="176">π*2p</text><text x="846" y="131">σ*2p</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="15" fill="#17324d" text-anchor="middle">
+    <text x="215" y="392">10 valence e⁻ · BO 3 · diamagnetic</text><text x="570" y="392">11 valence e⁻ · BO 2.5 · 1 unpaired</text><text x="925" y="392">10 valence e⁻ · BO 3 · diamagnetic</text>
+  </g>
+  <text x="570" y="438" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#526679">Qualitative occupancy diagrams; 2s–2p mixing can change the σ2p / π2p order. Energies are not to scale.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="510" viewBox="0 0 1380 510" role="img" aria-labelledby="title desc">
+<title id="title">Linkage structures and reducing ends of sucrose, maltose and lactose</title>
+<desc id="desc">Schematic Haworth ring structures show sucrose with both anomeric centres linked, maltose with alpha glucose C1 to glucose C4 and a free reducing C1, and lactose with beta galactose C1 to glucose C4 and a free reducing C1.</desc>
+<defs><style>
+  .panel{fill:#f7f9fc;stroke:#8da2b7;stroke-width:2;rx:14}
+  .ring{fill:#fff;stroke:#526679;stroke-width:3}
+  .bond{stroke:#b94c37;stroke-width:5;fill:none}
+  .atom{font:700 16px Arial,sans-serif;fill:#17324d;text-anchor:middle}
+  .title{font:700 23px Arial,sans-serif;fill:#17324d;text-anchor:middle}
+  .residue{font:700 17px Arial,sans-serif;fill:#355f91;text-anchor:middle}
+  .small{font:15px Arial,sans-serif;fill:#27394b;text-anchor:middle}
+  .red{font:700 15px Arial,sans-serif;fill:#b94c37;text-anchor:middle}
+  .tag{font:700 16px Arial,sans-serif;fill:#2c7248;text-anchor:middle}
+</style></defs>
+<rect width="1380" height="510" fill="#fff"/>
+<text x="690" y="35" class="title">Three syllabus disaccharides: locate the anomeric centres before deciding reducing behaviour</text>
+<text x="690" y="60" class="small">Schematic Haworth ring bonds; other OH groups omitted. Red marks the glycosidic link; α/β and locants specify its stereochemistry.</text>
+<rect class="panel" x="18" y="82" width="438" height="400"/>
+<rect class="panel" x="471" y="82" width="438" height="400"/>
+<rect class="panel" x="924" y="82" width="438" height="400"/>
+<text x="237" y="118" class="title">Sucrose</text>
+<text x="690" y="118" class="title">Maltose</text>
+<text x="1143" y="118" class="title">Lactose</text>
+
+<!-- sucrose: glucopyranose C1 to fructofuranose C2 -->
+<path class="ring" d="M108 208L144 180L188 194L188 242L144 261L108 239Z"/>
+<text x="144" y="184" class="atom">O</text>
+<text x="188" y="174" class="red">C1</text><text x="194" y="247" class="atom">C2</text><text x="144" y="278" class="atom">C3</text><text x="96" y="247" class="atom">C4</text><text x="96" y="204" class="atom">C5</text>
+<text x="144" y="303" class="residue">α-D-Glcp</text>
+<path class="ring" d="M267 204L300 177L343 190L350 235L308 260Z"/>
+<text x="300" y="180" class="atom">O</text><text x="280" y="222" class="red">C2</text><text x="309" y="277" class="atom">C3</text><text x="359" y="241" class="atom">C4</text><text x="346" y="187" class="atom">C5</text>
+<text x="307" y="303" class="residue">β-D-Fruf</text>
+<path class="bond" d="M188 194L209 206 M237 204L267 204"/><text x="223" y="211" class="red">O</text>
+<text x="237" y="337" class="small">α-D-Glcp-(1↔2)-β-D-Fruf</text>
+<text x="237" y="373" class="tag">Non-reducing</text>
+<text x="237" y="400" class="small">Glucose C1 and fructose C2 both linked</text>
+<text x="237" y="424" class="small">No free anomeric hemiacetal / hemiketal</text>
+
+<!-- maltose: glucose C1 to glucose C4; second C1 free -->
+<path class="ring" d="M548 208L584 180L628 194L628 242L584 261L548 239Z"/>
+<text x="584" y="184" class="atom">O</text><text x="628" y="174" class="red">C1</text><text x="634" y="247" class="atom">C2</text><text x="584" y="278" class="atom">C3</text><text x="536" y="247" class="atom">C4</text><text x="536" y="204" class="atom">C5</text>
+<text x="584" y="303" class="residue">α-D-Glcp</text>
+<path class="ring" d="M735 208L771 180L815 194L815 242L771 261L735 239Z"/>
+<text x="771" y="184" class="atom">O</text><text x="815" y="190" class="tag">C1–OH</text><text x="821" y="247" class="atom">C2</text><text x="771" y="278" class="atom">C3</text><text x="718" y="261" class="red">C4</text><text x="723" y="204" class="atom">C5</text>
+<text x="771" y="303" class="residue">D-Glcp</text>
+<path class="bond" d="M628 194L658 218 M690 224L735 239"/><text x="674" y="229" class="red">O</text>
+<text x="690" y="337" class="small">α-D-Glcp-(1→4)-D-Glcp</text>
+<text x="690" y="373" class="tag">Reducing</text>
+<text x="690" y="400" class="small">Donor C1 linked; second glucose C1–OH free</text>
+<text x="690" y="424" class="small">The free anomeric centre opens to a carbonyl</text>
+
+<!-- lactose: galactose C1 to glucose C4; glucose C1 free -->
+<path class="ring" d="M1001 208L1037 180L1081 194L1081 242L1037 261L1001 239Z"/>
+<text x="1037" y="184" class="atom">O</text><text x="1081" y="174" class="red">C1</text><text x="1087" y="247" class="atom">C2</text><text x="1037" y="278" class="atom">C3</text><text x="989" y="247" class="atom">C4</text><text x="989" y="204" class="atom">C5</text>
+<text x="1037" y="303" class="residue">β-D-Galp</text>
+<path class="ring" d="M1188 208L1224 180L1268 194L1268 242L1224 261L1188 239Z"/>
+<text x="1224" y="184" class="atom">O</text><text x="1268" y="190" class="tag">C1–OH</text><text x="1274" y="247" class="atom">C2</text><text x="1224" y="278" class="atom">C3</text><text x="1171" y="261" class="red">C4</text><text x="1176" y="204" class="atom">C5</text>
+<text x="1224" y="303" class="residue">D-Glcp</text>
+<path class="bond" d="M1081 194L1111 218 M1143 224L1188 239"/><text x="1127" y="229" class="red">O</text>
+<text x="1143" y="337" class="small">β-D-Galp-(1→4)-D-Glcp</text>
+<text x="1143" y="373" class="tag">Reducing</text>
+<text x="1143" y="400" class="small">Galactose C1 linked; glucose C1–OH free</text>
+<text x="1143" y="424" class="small">The free anomeric centre opens to a carbonyl</text>
+<text x="690" y="499" class="small">Glcp = glucopyranose · Galp = galactopyranose · Fruf = fructofuranose</text>
+</svg>

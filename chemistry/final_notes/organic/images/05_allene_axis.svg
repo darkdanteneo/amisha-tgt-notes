@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="t d">
+<title id="t">Axial chirality of an allene</title><desc id="d">Terminal substituent planes in an allene are perpendicular; different groups at both ends allow axial chirality.</desc><rect width="900" height="330" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17324d">Allene: perpendicular terminal substituent planes</text>
+<g stroke="#60778a" stroke-width="3" fill="none"><path d="M255 160L450 160L645 160"/><path d="M260 153L445 153M455 167L640 167"/><path d="M255 160L255 85M255 160L255 235"/><path d="M645 160L575 160M645 160L715 160"/></g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="255" y="64" font-size="18" fill="#376b99">A</text><text x="255" y="260" font-size="18" fill="#b8644c">B</text><text x="450" y="145" font-size="20" font-weight="700">C</text><text x="450" y="190" font-size="20" font-weight="700">C</text><text x="645" y="145" font-size="20" font-weight="700">C</text><text x="555" y="145" font-size="18" fill="#48865b">C</text><text x="740" y="145" font-size="18" fill="#7b61a8">D</text>
+<text x="255" y="294" font-size="14">left end: A ≠ B</text><text x="645" y="294" font-size="14">right end: C ≠ D</text><text x="450" y="235" font-size="16">C=C=C axis</text>
+<text x="450" y="82" font-size="15">left substituents lie in the vertical plane</text><text x="665" y="200" font-size="15">right substituents lie in the horizontal plane</text>
+<text x="450" y="318" font-size="13" fill="#526679">Both terminal carbons must carry two different groups for an allene to be axially chiral.</text>
+</g><g stroke="#7b61a8" stroke-width="2" stroke-dasharray="7 5" fill="none"><ellipse cx="255" cy="160" rx="46" ry="108"/><ellipse cx="645" cy="160" rx="108" ry="44"/></g></svg>

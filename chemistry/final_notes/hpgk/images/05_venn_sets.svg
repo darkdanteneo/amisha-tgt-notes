@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+  <title id="title">Venn diagrams for set statements</title>
+  <desc id="desc">All A are B as nested sets, no A are B as disjoint sets, some A are B as overlapping sets.</desc>
+  <rect width="900" height="330" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17324d">Translate quantifiers into set relations</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="150" y="80" font-size="17" font-weight="700">All A are B</text><text x="450" y="80" font-size="17" font-weight="700">No A are B</text><text x="750" y="80" font-size="17" font-weight="700">Some A are B</text>
+  </g>
+  <g fill="none" stroke-width="3">
+    <ellipse cx="150" cy="200" rx="95" ry="80" stroke="#267ba3"/><ellipse cx="150" cy="200" rx="42" ry="35" stroke="#c6533f"/>
+    <circle cx="410" cy="200" r="55" stroke="#267ba3"/><circle cx="530" cy="200" r="55" stroke="#c6533f"/>
+    <circle cx="710" cy="200" r="65" stroke="#267ba3"/><circle cx="790" cy="200" r="65" stroke="#c6533f"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#17324d"><text x="139" y="205">A</text><text x="205" y="150">B</text><text x="398" y="205">A</text><text x="530" y="205">B</text><text x="690" y="205">A</text><text x="804" y="205">B</text></g>
+  <text x="450" y="310" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#50677a">“All A are B” does not imply that A exists unless existence is stated or assumed by convention.</text>
+</svg>

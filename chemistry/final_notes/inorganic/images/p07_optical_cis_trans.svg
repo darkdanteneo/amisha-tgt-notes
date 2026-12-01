@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="title desc">
+  <title id="title">Octahedral cis trans and delta lambda optical isomer sketches</title>
+  <desc id="desc">Left panels compare adjacent chlorides in cis and opposite chlorides in trans octahedral [Co(NH3)4Cl2] plus. Right panels show the opposite right-handed delta and left-handed lambda helices formed by three bidentate ethylenediamine ligands around octahedral cobalt.</desc>
+  <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6e5a9b"/></marker></defs>
+  <rect width="1100" height="430" fill="#fff"/>
+  <text x="550" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17324d">Read ligand positions and handedness separately</text>
+  <g stroke="#d4dce2" stroke-width="2"><line x1="520" y1="55" x2="520" y2="405"/><line x1="800" y1="55" x2="800" y2="405"/></g>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle"><text x="160" y="72" font-size="19" font-weight="700">cis-[Co(NH₃)₄Cl₂]⁺</text><text x="410" y="72" font-size="19" font-weight="700">trans-[Co(NH₃)₄Cl₂]⁺</text><text x="660" y="72" font-size="19" font-weight="700">Δ-[Co(en)₃]³⁺</text><text x="950" y="72" font-size="19" font-weight="700">Λ-[Co(en)₃]³⁺</text></g>
+  <g stroke="#7890a3" stroke-width="2" fill="none">
+    <!-- cis octahedral six-coordinate projection -->
+    <path d="M160 205L160 127M160 205L160 283M160 205L87 205M160 205L233 205M160 205L108 252M160 205L212 158"/>
+    <!-- trans -->
+    <path d="M410 205L410 127M410 205L410 283M410 205L337 205M410 205L483 205M410 205L358 252M410 205L462 158"/>
+  </g>
+  <g fill="#eaf3f8" stroke="#6d94ad" stroke-width="2"><circle cx="160" cy="205" r="24"/><circle cx="410" cy="205" r="24"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle"><text x="160" y="210" fill="#17324d">Co</text><text x="410" y="210" fill="#17324d">Co</text></g>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <text x="160" y="119" fill="#9f442b">Cl</text><text x="241" y="209" fill="#9f442b">Cl</text><text x="160" y="303" fill="#526679">NH₃</text><text x="75" y="209" fill="#526679">NH₃</text><text x="96" y="267" fill="#526679">NH₃</text><text x="224" y="153" fill="#526679">NH₃</text>
+    <text x="410" y="119" fill="#9f442b">Cl</text><text x="491" y="209" fill="#526679">NH₃</text><text x="410" y="303" fill="#9f442b">Cl</text><text x="325" y="209" fill="#526679">NH₃</text><text x="346" y="267" fill="#526679">NH₃</text><text x="474" y="153" fill="#526679">NH₃</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="13" fill="#526679" text-anchor="middle"><text x="160" y="350">adjacent Cl positions: 90°</text><text x="410" y="350">opposite Cl positions: 180°</text></g>
+  <g stroke="#9e8bbf" stroke-width="5" fill="none" stroke-linecap="round">
+    <ellipse cx="660" cy="210" rx="78" ry="35" transform="rotate(-28 660 210)"/><ellipse cx="660" cy="210" rx="78" ry="35" transform="rotate(32 660 210)"/><ellipse cx="660" cy="210" rx="78" ry="35" transform="rotate(90 660 210)"/>
+    <ellipse cx="950" cy="210" rx="78" ry="35" transform="rotate(28 950 210)"/><ellipse cx="950" cy="210" rx="78" ry="35" transform="rotate(-32 950 210)"/><ellipse cx="950" cy="210" rx="78" ry="35" transform="rotate(90 950 210)"/>
+  </g>
+  <g fill="#eaf3f8" stroke="#6d94ad" stroke-width="2"><circle cx="660" cy="210" r="24"/><circle cx="950" cy="210" r="24"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#17324d"><text x="660" y="215">Co</text><text x="950" y="215">Co</text></g>
+  <g stroke="#6e5a9b" stroke-width="3" fill="none" marker-end="url(#arr)"><path d="M604 160 C626 127 690 128 713 161"/><path d="M1006 160 C984 127 920 128 897 161"/></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#526679" text-anchor="middle"><text x="660" y="320">three en chelate paths twist right-handed</text><text x="950" y="320">mirror-image, left-handed twist</text><text x="805" y="385">Schematic helicity cue: Δ is right-handed; Λ is left-handed for an octahedral tris-chelate.</text></g>
+  <text x="550" y="414" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#526679">Projection shows the relationship, not bond lengths or a unique crystallographic conformation.</text>
+</svg>

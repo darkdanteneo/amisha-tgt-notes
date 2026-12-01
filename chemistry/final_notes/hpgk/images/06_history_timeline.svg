@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+  <title id="title">Selected Class 10 history chronology</title>
+  <desc id="desc">Timeline of European nationalism, Indian anticolonial movements and world economic events.</desc>
+  <rect width="1120" height="420" fill="#f7fafc"/>
+  <text x="38" y="38" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#17324d">Three connected histories: nation-building, anti-colonialism, global change</text>
+  <g font-family="Arial, sans-serif" font-size="15" fill="#17324d">
+    <text x="48" y="102" font-weight="700">Europe</text><text x="48" y="211" font-weight="700">India</text><text x="48" y="320" font-weight="700">World</text>
+  </g>
+  <g stroke="#476985" stroke-width="4"><line x1="145" y1="95" x2="1060" y2="95"/><line x1="145" y1="205" x2="1060" y2="205"/><line x1="145" y1="315" x2="1060" y2="315"/></g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <g fill="#c6533f"><circle cx="210" cy="95" r="9"/><circle cx="545" cy="95" r="9"/><circle cx="815" cy="95" r="9"/></g>
+    <text x="210" y="74" font-size="16" font-weight="700" fill="#17324d">1789</text><text x="210" y="128" font-size="14" fill="#263b4d">French Revolution</text>
+    <text x="545" y="74" font-size="16" font-weight="700" fill="#17324d">1848</text><text x="545" y="128" font-size="14" fill="#263b4d">Liberal uprisings</text>
+    <text x="815" y="74" font-size="16" font-weight="700" fill="#17324d">1871</text><text x="815" y="128" font-size="14" fill="#263b4d">German Empire</text>
+    <g fill="#d68b2d"><circle cx="235" cy="205" r="9"/><circle cx="520" cy="205" r="9"/><circle cx="760" cy="205" r="9"/><circle cx="1000" cy="205" r="9"/></g>
+    <text x="235" y="184" font-size="16" font-weight="700" fill="#17324d">1919</text><text x="235" y="238" font-size="14" fill="#263b4d">Jallianwala / Rowlatt</text>
+    <text x="520" y="184" font-size="16" font-weight="700" fill="#17324d">1920–22</text><text x="520" y="238" font-size="14" fill="#263b4d">Non-Cooperation</text>
+    <text x="760" y="184" font-size="16" font-weight="700" fill="#17324d">1930</text><text x="760" y="238" font-size="14" fill="#263b4d">Salt March</text>
+    <text x="1000" y="184" font-size="16" font-weight="700" fill="#17324d">1942</text><text x="1000" y="238" font-size="14" fill="#263b4d">Quit India</text>
+    <g fill="#39836c"><circle cx="270" cy="315" r="9"/><circle cx="600" cy="315" r="9"/><circle cx="920" cy="315" r="9"/></g>
+    <text x="270" y="294" font-size="16" font-weight="700" fill="#17324d">1914–18</text><text x="270" y="348" font-size="14" fill="#263b4d">World War I</text>
+    <text x="600" y="294" font-size="16" font-weight="700" fill="#17324d">1929</text><text x="600" y="348" font-size="14" fill="#263b4d">Great Depression</text>
+    <text x="920" y="294" font-size="16" font-weight="700" fill="#17324d">1939–45</text><text x="920" y="348" font-size="14" fill="#263b4d">World War II</text>
+  </g>
+  <text x="560" y="395" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#50677a">Schematic chronology: use the chapter tables for causes, consequences and cross-group differences.</text>
+</svg>

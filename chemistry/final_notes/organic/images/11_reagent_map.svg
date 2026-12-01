@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="570" viewBox="0 0 1100 570" role="img" aria-labelledby="title desc">
+  <title id="title">Organic synthesis reagent map</title>
+  <desc id="desc">Syllabus reagents grouped as oxidants, reducing reagents, carbon-carbon bond formers, catalysts, and bases or coupling reagents.</desc>
+  <rect width="1100" height="570" fill="#ffffff"/>
+  <text x="40" y="48" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Choose by the bond change you need</text>
+  <g font-family="Arial,sans-serif" fill="#17324d">
+    <rect x="38" y="82" width="328" height="188" rx="16" fill="#e8f3fa" stroke="#376b99" stroke-width="2"/>
+    <text x="58" y="116" font-size="21" font-weight="700">Oxidize / add oxygen</text>
+    <text x="58" y="151" font-size="17">NBS: allylic / benzylic Br</text>
+    <text x="58" y="179" font-size="17">OsO₄: syn diol</text>
+    <text x="58" y="207" font-size="17">Prevost / Woodward: anti / syn diol</text>
+    <text x="58" y="235" font-size="17">Pb(OAc)₄: glycol cleavage; DDQ: dehydrogenate</text>
+
+    <rect x="386" y="82" width="328" height="188" rx="16" fill="#f2edf8" stroke="#745397" stroke-width="2"/>
+    <text x="406" y="116" font-size="21" font-weight="700">Reduce / hydrogenate</text>
+    <text x="406" y="151" font-size="17">NaBH₄: aldehyde / ketone</text>
+    <text x="406" y="179" font-size="17">LiAlH₄: stronger hydride donor</text>
+    <text x="406" y="207" font-size="17">Wilkinson: alkene + H₂</text>
+    <text x="406" y="235" font-size="17">Select by functional-group scope</text>
+
+    <rect x="734" y="82" width="328" height="188" rx="16" fill="#fff1e4" stroke="#b76b2c" stroke-width="2"/>
+    <text x="754" y="116" font-size="21" font-weight="700">Build C–C bonds</text>
+    <text x="754" y="151" font-size="17">RMgX / RLi: strong carbon nucleophiles</text>
+    <text x="754" y="179" font-size="17">RZnX: milder carbon nucleophile</text>
+    <text x="754" y="207" font-size="17">1,3-dithiane: carbonyl umpolung</text>
+    <text x="754" y="235" font-size="17">Grubbs: exchange alkene fragments</text>
+
+    <rect x="38" y="294" width="500" height="204" rx="16" fill="#e9f5ec" stroke="#4d8058" stroke-width="2"/>
+    <text x="58" y="330" font-size="21" font-weight="700">Activate / couple / deprotonate</text>
+    <text x="58" y="369" font-size="17">BF₃: Lewis-acid activation of O-containing groups</text>
+    <text x="58" y="399" font-size="17">DCC: carboxylic acid + amine → amide</text>
+    <text x="58" y="429" font-size="17">LDA: strong, hindered base → kinetic enolate</text>
+    <text x="58" y="459" font-size="17">Diazomethane: carboxylic acid → methyl ester + N₂</text>
+
+    <rect x="558" y="294" width="504" height="204" rx="16" fill="#fff6d9" stroke="#aa8a27" stroke-width="2"/>
+    <text x="578" y="330" font-size="21" font-weight="700">Before predicting the product</text>
+    <text x="578" y="369" font-size="17">1. Identify the reactive functional group.</text>
+    <text x="578" y="399" font-size="17">2. Check water / acid / base compatibility.</text>
+    <text x="578" y="429" font-size="17">3. State regioselectivity and stereochemistry.</text>
+    <text x="578" y="459" font-size="17">4. Include work-up; it often reveals the final product.</text>
+  </g>
+  <text x="40" y="540" font-family="Arial,sans-serif" font-size="15" fill="#526679">Schematic selection aid; actual chemoselectivity depends on substrate and conditions.</text>
+</svg>

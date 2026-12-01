@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+  <title id="title">Quantum harmonic oscillator potential and equally spaced energy levels</title>
+  <desc id="desc">An upward-opening parabolic potential is shown with an energy axis pointing upward and four equally spaced quantum levels. Each level meets the potential at its classical turning points.</desc>
+  <defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:21px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.axis{stroke:#334e68;stroke-width:2}.pot{stroke:#2879b9;stroke-width:3;fill:none}.lev{stroke:#c34d4d;stroke-width:2.5}.turn{fill:#17324d}.panel{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:10}</style><marker id="up" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#334e68"/></marker><marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#c34d4d"/></marker></defs>
+  <rect width="900" height="390" fill="#f4f7fa"/><text x="450" y="32" text-anchor="middle" class="title">Quantum harmonic oscillator: upward parabola, equal energy gaps</text>
+  <rect x="36" y="50" width="828" height="300" class="panel"/>
+  <line x1="88" y1="325" x2="88" y2="78" class="axis"/><path d="M82 84L88 70L94 84Z" fill="#334e68"/><text x="70" y="77" class="lab">E</text>
+  <line x1="88" y1="325" x2="830" y2="325" class="axis"/><text x="840" y="330" class="lab">x</text>
+  <path d="M130 108 Q475 542 820 108" class="pot"/>
+  <text x="680" y="145" class="lab">V(x)=½μω²x²</text>
+  <line x1="321" y1="282" x2="629" y2="282" class="lev"/><line x1="272" y1="250" x2="678" y2="250" class="lev"/><line x1="233" y1="218" x2="717" y2="218" class="lev"/><line x1="199" y1="186" x2="751" y2="186" class="lev"/>
+  <circle cx="321" cy="282" r="3.5" class="turn"/><circle cx="629" cy="282" r="3.5" class="turn"/>
+  <circle cx="272" cy="250" r="3.5" class="turn"/><circle cx="678" cy="250" r="3.5" class="turn"/>
+  <circle cx="233" cy="218" r="3.5" class="turn"/><circle cx="717" cy="218" r="3.5" class="turn"/>
+  <circle cx="199" cy="186" r="3.5" class="turn"/><circle cx="751" cy="186" r="3.5" class="turn"/>
+  <text x="106" y="287" class="small">v=0, E₀=½ℏω</text><text x="106" y="255" class="small">v=1</text><text x="106" y="223" class="small">v=2</text><text x="106" y="191" class="small">v=3</text>
+  <line x1="800" y1="282" x2="800" y2="250" class="lev" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="810" y="270" class="small">ℏω</text>
+  <text x="450" y="345" text-anchor="middle" class="small">Eᵥ=(v+½)ℏω; each ψᵥ has v nodes. Dots mark classical turning points.</text>
+</svg>

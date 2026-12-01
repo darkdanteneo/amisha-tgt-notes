@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="t d">
+<title id="t">Aryl diazonium synthetic map</title><desc id="d">Aniline is diazotized cold, then the diazonium group is replaced by common substituents or used in azo coupling.</desc><rect width="900" height="390" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17324d">Aryl diazonium salts: make cold, then choose the replacement</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="45" y="130" width="180" height="70" rx="12" fill="#e8f1f8" stroke="#376b99" stroke-width="2"/><text x="135" y="159" font-size="18" font-weight="700">Aniline</text><text x="135" y="183" font-size="15">Ar–NH₂</text>
+<rect x="348" y="130" width="210" height="70" rx="12" fill="#fff3df" stroke="#b27d26" stroke-width="2"/><text x="453" y="159" font-size="18" font-weight="700">Diazotize</text><text x="453" y="183" font-size="15">NaNO₂/HCl, 0–5 °C</text>
+<rect x="680" y="130" width="180" height="70" rx="12" fill="#f4eef9" stroke="#7b61a8" stroke-width="2"/><text x="770" y="159" font-size="18" font-weight="700">Ar–N₂⁺X⁻</text><text x="770" y="183" font-size="15">keep cold in solution</text>
+<text x="450" y="245" font-size="16" font-weight="700">Choose the bond made when N₂ leaves</text>
+<rect x="35" y="275" width="150" height="65" rx="10" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="110" y="302" font-size="16">CuCl / CuBr</text><text x="110" y="324" font-size="14">Ar–Cl / Ar–Br</text>
+<rect x="205" y="275" width="150" height="65" rx="10" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="280" y="302" font-size="16">KI / CuCN</text><text x="280" y="324" font-size="14">Ar–I / Ar–CN</text>
+<rect x="375" y="275" width="150" height="65" rx="10" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="450" y="302" font-size="16">H₂O / H₃PO₂</text><text x="450" y="324" font-size="14">Ar–OH / Ar–H</text>
+<rect x="545" y="275" width="150" height="65" rx="10" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="620" y="302" font-size="16">HBF₄, heat</text><text x="620" y="324" font-size="14">Ar–F (Schiemann)</text>
+<rect x="715" y="275" width="150" height="65" rx="10" fill="#f8e9e7" stroke="#b8644c" stroke-width="2"/><text x="790" y="302" font-size="16">Ar′–H, base</text><text x="790" y="324" font-size="14">Ar–N=N–Ar′ dye</text>
+</g><g stroke="#60778a" stroke-width="2.5" fill="none"><path d="M225 165h118m-8-8 8 8-8 8M558 165h118m-8-8 8 8-8 8M770 200v36m0 0H110v31m0-31h680v31"/></g>
+<text x="450" y="372" text-anchor="middle" font-family="Arial" font-size="13" fill="#526679">Aryl diazonium ions preserve the aromatic skeleton while enabling substitutions difficult to achieve directly.</text></svg>

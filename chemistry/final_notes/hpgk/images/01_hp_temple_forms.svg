@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1244" height="360" viewBox="0 0 1244 360" role="img" aria-labelledby="title desc">
+  <title id="title">Five Himachal Pradesh temple form cues</title>
+  <desc id="desc">Original schematic comparison of Nagara shikhara, pent roof, tiered pagoda, a pyramidal roof profile, and Indo-Mughal dome. Shapes are not to scale; pyramidal describes a roof profile and can overlap with pagoda.</desc>
+  <defs>
+    <style>
+      .bg{fill:#fbfaf6}.card{fill:#fff;stroke:#73808c;stroke-width:2}.roof{fill:#d9e7ee;stroke:#243746;stroke-width:5;stroke-linejoin:round}.wall{fill:#efe4d0;stroke:#243746;stroke-width:4}.line{fill:none;stroke:#243746;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.accent{fill:#d99b35;stroke:#243746;stroke-width:3}.text{font:700 20px sans-serif;fill:#172b3a}.small{font:16px sans-serif;fill:#263b4a}.note{font:14px sans-serif;fill:#435564}
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1000" height="360" rx="18"/>
+  <g transform="translate(18,18)">
+    <rect class="card" x="0" y="0" width="232" height="320" rx="14"/>
+    <path class="wall" d="M72 225h88v-70h-88z"/>
+    <path class="roof" d="M62 155Q64 106 116 69Q168 106 170 155z"/>
+    <path class="accent" d="M108 68l8-27 8 27z"/>
+    <path class="line" d="M65 155h102M82 225v-38h20v38M130 225v-38h20v38"/>
+    <text class="text" x="116" y="263" text-anchor="middle">Stone Nagara</text>
+    <text class="small" x="116" y="288" text-anchor="middle">curving shikhara</text>
+    <text class="note" x="116" y="310" text-anchor="middle">Baijnath • Kangra</text>
+  </g>
+  <g transform="translate(263,18)">
+    <rect class="card" x="0" y="0" width="232" height="320" rx="14"/>
+    <path class="wall" d="M70 225h92v-86H70z"/>
+    <path class="roof" d="M51 142L116 83l65 59v17H51z"/>
+    <path class="line" d="M62 142h108M77 225v-39h20v39M133 225v-39h20v39"/>
+    <text class="text" x="116" y="263" text-anchor="middle">Pent / chalet</text>
+    <text class="small" x="116" y="288" text-anchor="middle">single sloping roof</text>
+    <text class="note" x="116" y="310" text-anchor="middle">Lakshana Devi • Chamba</text>
+  </g>
+  <g transform="translate(508,18)">
+    <rect class="card" x="0" y="0" width="232" height="320" rx="14"/>
+    <path class="wall" d="M74 225h84v-64H74z"/>
+    <path class="roof" d="M60 164h112l-12-22H72zM68 140h96l-12-21H80zM78 117h76l-12-20H90zM89 95h54l-27-27z"/>
+    <path class="line" d="M73 164h86M87 225v-34h18v34M127 225v-34h18v34"/>
+    <text class="text" x="116" y="263" text-anchor="middle">Pagoda</text>
+    <text class="small" x="116" y="288" text-anchor="middle">diminishing stacked tiers</text>
+    <text class="note" x="116" y="310" text-anchor="middle">Hidimba • Kullu</text>
+  </g>
+  <g transform="translate(753,18)">
+    <rect class="card" x="0" y="0" width="232" height="320" rx="14"/>
+    <path class="wall" d="M70 225h92v-78H70z"/>
+    <path class="roof" d="M54 147L116 74l62 73z"/>
+    <path class="line" d="M64 147h104M79 225v-39h20v39M133 225v-39h20v39"/>
+    <text class="text" x="116" y="263" text-anchor="middle">Pyramidal</text>
+    <text class="small" x="116" y="288" text-anchor="middle">tapering roof profile</text>
+    <text class="note" x="116" y="310" text-anchor="middle">Vashisht • Manali</text>
+  </g>
+  <g transform="translate(998,18)">
+    <rect class="card" x="0" y="0" width="232" height="320" rx="14"/>
+    <path class="wall" d="M70 225h92v-74H70z"/>
+    <path class="roof" d="M66 151h100v-13H66z"/>
+    <path class="roof" d="M81 138Q82 95 116 78Q150 95 151 138z"/>
+    <path class="accent" d="M109 78q7-22 14 0z"/>
+    <path class="line" d="M78 225v-44q17-27 34 0v44M120 225v-44q17-27 34 0v44"/>
+    <text class="text" x="116" y="263" text-anchor="middle">Indo-Mughal</text>
+    <text class="small" x="116" y="288" text-anchor="middle">dome + temple form</text>
+    <text class="note" x="116" y="310" text-anchor="middle">Tarna Kali • Mandi</text>
+  </g>
+</svg>

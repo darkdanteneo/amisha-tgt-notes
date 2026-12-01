@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="420" viewBox="0 0 1080 420" role="img" aria-labelledby="title desc">
+  <title id="title">Radical polymerization stages</title>
+  <desc id="desc">Initiation, chain propagation, and termination or chain transfer.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+    <style>.b{rx:18;stroke-width:2}.h{font:700 22px Arial;fill:#0f172a}.s{font:16px Arial;fill:#334155}.a{stroke:#334155;stroke-width:2.5;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="1080" height="420" fill="white"/>
+  <text x="540" y="40" text-anchor="middle" class="h">Free-radical chain-growth polymerization</text>
+  <rect x="40" y="95" width="270" height="140" class="b" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="175" y="140" text-anchor="middle" class="h">Initiation</text>
+  <text x="175" y="178" text-anchor="middle" class="s">I → 2 R·</text>
+  <text x="175" y="207" text-anchor="middle" class="s">create active chain radicals</text>
+  <path d="M315 165H400" class="a"/>
+  <rect x="410" y="95" width="270" height="140" class="b" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="545" y="140" text-anchor="middle" class="h">Propagation</text>
+  <text x="545" y="178" text-anchor="middle" class="s">Pₙ· + M → Pₙ₊₁·</text>
+  <text x="545" y="207" text-anchor="middle" class="s">monomer adds to radical end</text>
+  <path d="M685 165H770" class="a"/>
+  <rect x="780" y="95" width="260" height="140" class="b" fill="#fef3c7" stroke="#d97706"/>
+  <text x="910" y="140" text-anchor="middle" class="h">Termination / transfer</text>
+  <text x="910" y="178" text-anchor="middle" class="s">combine · disproportionate</text>
+  <text x="910" y="207" text-anchor="middle" class="s">or transfer radical</text>
+  <rect x="120" y="290" width="840" height="75" class="b" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="540" y="323" text-anchor="middle" class="s">Steady state: [P·] ≈ √(f kᵈ[I] / kₜ)  →  Rₚ ∝ [M][I]½</text>
+  <text x="540" y="350" text-anchor="middle" class="s">Inhibitor scavenges radicals; transfer lowers chain length without necessarily stopping conversion.</text>
+</svg>

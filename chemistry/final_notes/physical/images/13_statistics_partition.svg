@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="510" viewBox="0 0 1160 510" role="img" aria-labelledby="t d">
+  <title id="t">MB, BE and FD occupancy distributions and ideal-gas partition-function factorization</title>
+  <desc id="d">Maxwell-Boltzmann, Bose-Einstein and finite-temperature Fermi-Dirac mean occupancies are plotted against the same dimensionless energy x. Bose-Einstein is shown only for x greater than zero and diverges as x approaches zero. A separate diagram factors a molecular partition function into translational, rotational, vibrational, electronic and nuclear contributions.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:23px;font-weight:700}.head{font-size:17px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.axis{stroke:#243b53;stroke-width:2}.grid{stroke:#d9e2ea;stroke-width:1}.mb{stroke:#2879b9;stroke-width:3;fill:none}.be{stroke:#d87b35;stroke-width:3;fill:none}.fd{stroke:#32916f;stroke-width:3;fill:none}.card{fill:#eef4f8;stroke:#9fb5c6;stroke-width:1.5;rx:8}.gold{fill:#fff2d2;stroke:#c69b3c;stroke-width:1.5;rx:8}
+  </style>
+  <marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 8L4 0L8 8Z" fill="#d87b35"/></marker></defs>
+  <rect width="1160" height="510" fill="#f4f7fa"/><text x="580" y="34" text-anchor="middle" class="title">Occupancy statistics and molecular partition functions</text>
+  <g transform="translate(25 55)">
+    <rect class="box" width="555" height="420"/><text x="277" y="29" text-anchor="middle" class="head">Mean occupancy per state: n̄ᵢ = nᵢ/gᵢ</text>
+    <text x="277" y="52" text-anchor="middle" class="small">Common variable x = (ε − μ)/(kBT); finite temperature</text>
+    <line x1="70" y1="330" x2="515" y2="330" class="axis"/><line x1="70" y1="330" x2="70" y2="82" class="axis"/>
+    <path d="M70 268H515 M70 206H515 M70 144H515 M70 82H515" class="grid"/>
+    <text x="60" y="334" text-anchor="end" class="small">0</text><text x="60" y="272" text-anchor="end" class="small">1</text><text x="60" y="210" text-anchor="end" class="small">2</text><text x="60" y="148" text-anchor="end" class="small">3</text><text x="60" y="86" text-anchor="end" class="small">4</text>
+    <text x="70" y="351" text-anchor="middle" class="small">0</text><text x="181" y="351" text-anchor="middle" class="small">1</text><text x="292" y="351" text-anchor="middle" class="small">2</text><text x="403" y="351" text-anchor="middle" class="small">3</text><text x="514" y="351" text-anchor="middle" class="small">4</text>
+    <text x="295" y="374" text-anchor="middle" class="lab">x = (ε − μ)/(kBT)</text><text x="26" y="205" transform="rotate(-90 26 205)" text-anchor="middle" class="lab">n̄</text>
+    <path class="mb" d="M70 268 L98 281 L125.5 292.4 L181 307.2 L236.5 316.2 L292 321.6 L403 326.9 L514 328.9"/>
+    <path class="be" d="M97.75 111.7 L125.5 234.5 L181 293.9 L236.5 312.2 L292 320.3 L403 326.7 L514 328.8"/>
+    <path class="fd" d="M70 299 L97.75 302.8 L125.5 305.9 L181 312.0 L236.5 317.9 L292 321.8 L403 327.1 L514 328.9"/>
+    <line x1="76" y1="113" x2="76" y2="85" class="be" marker-end="url(#arr)"/><text x="88" y="103" class="small" fill="#d87b35">BE diverges as x→0⁺</text>
+    <line x1="91" y1="394" x2="120" y2="394" class="mb"/><text x="128" y="398" class="small">MB: e⁻ˣ</text><line x1="215" y1="394" x2="244" y2="394" class="be"/><text x="252" y="398" class="small">BE: 1/(eˣ − 1), x &gt; 0</text><line x1="391" y1="394" x2="420" y2="394" class="fd"/><text x="428" y="398" class="small">FD: 1/(eˣ + 1)</text>
+    <text x="277" y="416" text-anchor="middle" class="small">At x≫1 all approach MB; FD is smooth at finite T (the 0 K step is not shown).</text>
+  </g>
+  <g transform="translate(600 55)">
+    <rect class="box" width="535" height="420"/><text x="267" y="29" text-anchor="middle" class="head">Independent molecular motions factorize</text>
+    <rect x="32" y="55" width="471" height="62" class="gold"/><text x="267" y="82" text-anchor="middle" class="lab">q = q_trans × q_rot × q_vib × q_elec × q_nuc</text><text x="267" y="103" text-anchor="middle" class="small">Energy terms add; independent state sums multiply.</text>
+    <line x1="267" y1="117" x2="267" y2="142" class="axis"/><line x1="82" y1="142" x2="452" y2="142" class="axis"/>
+    <line x1="82" y1="142" x2="82" y2="157" class="axis"/><line x1="175" y1="142" x2="175" y2="157" class="axis"/><line x1="267" y1="142" x2="267" y2="157" class="axis"/><line x1="359" y1="142" x2="359" y2="157" class="axis"/><line x1="452" y1="142" x2="452" y2="157" class="axis"/>
+    <rect x="28" y="157" width="108" height="84" class="card"/><rect x="141" y="157" width="108" height="84" class="card"/><rect x="255" y="157" width="108" height="84" class="card"/><rect x="368" y="157" width="136" height="84" class="card"/>
+    <text x="82" y="183" text-anchor="middle" class="lab">q_trans</text><text x="82" y="204" text-anchor="middle" class="small">V/Λ³</text><text x="82" y="224" text-anchor="middle" class="small">translation</text>
+    <text x="195" y="183" text-anchor="middle" class="lab">q_rot</text><text x="195" y="204" text-anchor="middle" class="small">rigid rotor</text><text x="195" y="224" text-anchor="middle" class="small">J-level sum</text>
+    <text x="309" y="183" text-anchor="middle" class="lab">q_vib</text><text x="309" y="204" text-anchor="middle" class="small">oscillators</text><text x="309" y="224" text-anchor="middle" class="small">normal modes</text>
+    <text x="436" y="183" text-anchor="middle" class="lab">q_elec, q_nuc</text><text x="436" y="204" text-anchor="middle" class="small">electronic states</text><text x="436" y="224" text-anchor="middle" class="small">nuclear spin states</text>
+    <rect x="31" y="269" width="472" height="55" class="gold"/><text x="267" y="292" text-anchor="middle" class="lab">Ideal indistinguishable gas: Q = qᴺ/N!</text><text x="267" y="312" text-anchor="middle" class="small">U, Cᵥ, S contributions add across active modes.</text>
+    <text x="267" y="354" text-anchor="middle" class="small">Monatomic: translation; diatomic: + 2 rotations, 1 vibration.</text><text x="267" y="375" text-anchor="middle" class="small">Nonlinear polyatomic: + 3 rotations, 3N − 6 vibrations.</text><text x="267" y="406" text-anchor="middle" class="small">Electronic excited states and nuclear-spin weights matter when thermally accessible.</text>
+  </g>
+</svg>

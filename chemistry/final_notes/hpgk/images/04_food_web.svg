@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="390" viewBox="0 0 1050 390" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified mountain ecosystem food web</title>
+  <desc id="desc">Energy-transfer arrows from plants to insects, herbivores, predators and decomposers.</desc>
+  <rect width="1050" height="390" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">Food-web arrows point from food to consumer</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="145" width="160" height="62" rx="10" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/><text x="140" y="183" font-size="17" font-weight="700" fill="#17324d">Grasses / herbs</text>
+    <rect x="320" y="80" width="150" height="62" rx="10" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/><text x="395" y="118" font-size="17" font-weight="700" fill="#17324d">Insects</text>
+    <rect x="320" y="220" width="150" height="62" rx="10" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/><text x="395" y="258" font-size="17" font-weight="700" fill="#17324d">Hare / pika</text>
+    <rect x="610" y="80" width="150" height="62" rx="10" fill="#e6eef5" stroke="#66829a" stroke-width="2"/><text x="685" y="118" font-size="17" font-weight="700" fill="#17324d">Small birds</text>
+    <rect x="610" y="220" width="150" height="62" rx="10" fill="#e6eef5" stroke="#66829a" stroke-width="2"/><text x="685" y="258" font-size="17" font-weight="700" fill="#17324d">Fox / raptor</text>
+    <rect x="855" y="145" width="145" height="62" rx="10" fill="#f9e8e5" stroke="#c6533f" stroke-width="2"/><text x="927" y="183" font-size="16" font-weight="700" fill="#17324d">Decomposers</text>
+    <text x="525" y="345" font-size="15" fill="#50677a">Nutrients return to soil; energy flows one way and is dissipated. Real ecosystems are more complex.</text>
+  </g>
+  <g stroke="#476985" stroke-width="3" fill="none" marker-end="url(#fw)">
+    <path d="M220 155 C270 125 285 110 310 110"/><path d="M220 180 C270 220 285 245 310 250"/><path d="M470 110 H600"/><path d="M470 115 C520 160 550 205 600 235"/><path d="M470 250 C520 225 550 160 600 120"/><path d="M470 250 H600"/><path d="M760 110 C815 130 825 150 845 165"/><path d="M760 250 C810 220 825 200 845 185"/><path d="M850 195 C750 315 300 315 220 205" stroke-dasharray="8 6"/>
+  </g>
+  <defs><marker id="fw" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+</svg>

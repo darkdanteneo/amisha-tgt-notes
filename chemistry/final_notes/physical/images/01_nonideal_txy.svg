@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+  <title id="title">Non-ideal temperature-composition diagrams with consistent phase endpoints</title>
+  <desc id="desc">At fixed pressure, bubble and dew curves meet at each pure-component endpoint and at the azeotrope. Tie-line endpoints lie on the bubble and dew curves for minimum- and maximum-boiling systems.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:21px;font-weight:700}.lab{font-size:15px}.small{font-size:12px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.axis{stroke:#334e68;stroke-width:2;fill:none}.bubble{stroke:#137c8b;stroke-width:3.5;fill:none}.dew{stroke:#e07a32;stroke-width:3.5;fill:none}.tie{stroke:#687b8c;stroke-width:1.5;stroke-dasharray:5 5}.pointA{fill:#137c8b}.pointB{fill:#e07a32}
+  </style></defs>
+  <rect width="1100" height="500" fill="#f4f7fa"/>
+  <g transform="translate(25 25)">
+    <rect class="box" width="510" height="430"/>
+    <text class="head" x="255" y="34" text-anchor="middle">Positive deviation</text>
+    <text class="small" x="255" y="56" text-anchor="middle">Minimum-boiling azeotrope: interior temperature minimum</text>
+    <path class="axis" d="M75 355V85 M75 355H475"/>
+    <path class="bubble" d="M80 130 C112 168 139 205 165 227 C195 252 235 305 275 305 C330 305 385 218 470 170"/>
+    <path class="dew" d="M80 130 C115 145 161 201 190 227 C219 252 245 305 275 305 C335 305 400 183 470 170"/>
+    <path class="tie" d="M165 227H190"/><circle class="pointA" cx="165" cy="227" r="4.5"/><circle class="pointB" cx="190" cy="227" r="4.5"/>
+    <circle cx="275" cy="305" r="5" fill="#744da9"/>
+    <text class="small" x="105" y="208" fill="#137c8b">bubble: T(x)</text><text class="small" x="205" y="218" fill="#e07a32">dew: T(y)</text>
+    <text class="small" x="161" y="249">xA</text><text class="small" x="188" y="249">yA</text><text class="small" x="282" y="323">azeotrope: xA = yA</text>
+    <text class="small" x="78" y="376">0 (pure B)</text><text class="small" x="470" y="376" text-anchor="end">1 (pure A)</text><text class="lab" x="275" y="405" text-anchor="middle">Liquid composition xA / vapour composition yA</text><text class="lab" x="37" y="220" transform="rotate(-90 37 220)" text-anchor="middle">Temperature</text>
+    <text class="small" x="275" y="342" text-anchor="middle">At both ends: bubble = dew (pure-component boiling point)</text>
+  </g>
+  <g transform="translate(565 25)">
+    <rect class="box" width="510" height="430"/>
+    <text class="head" x="255" y="34" text-anchor="middle">Negative deviation</text>
+    <text class="small" x="255" y="56" text-anchor="middle">Maximum-boiling azeotrope: interior temperature maximum</text>
+    <path class="axis" d="M75 355V85 M75 355H475"/>
+    <path class="bubble" d="M80 305 C120 275 155 240 165 210 C185 170 230 132 275 132 C325 132 390 220 470 270"/>
+    <path class="dew" d="M80 305 C120 250 165 227 190 210 C215 175 240 132 275 132 C330 132 405 240 470 270"/>
+    <path class="tie" d="M165 210H190"/><circle class="pointA" cx="165" cy="210" r="4.5"/><circle class="pointB" cx="190" cy="210" r="4.5"/>
+    <circle cx="275" cy="132" r="5" fill="#744da9"/>
+    <text class="small" x="103" y="258" fill="#137c8b">bubble: T(x)</text><text class="small" x="201" y="202" fill="#e07a32">dew: T(y)</text>
+    <text class="small" x="161" y="232">xA</text><text class="small" x="188" y="232">yA</text><text class="small" x="282" y="121">azeotrope: xA = yA</text>
+    <text class="small" x="78" y="376">0 (pure B)</text><text class="small" x="470" y="376" text-anchor="end">1 (pure A)</text><text class="lab" x="275" y="405" text-anchor="middle">Liquid composition xA / vapour composition yA</text><text class="lab" x="37" y="220" transform="rotate(-90 37 220)" text-anchor="middle">Temperature</text>
+    <text class="small" x="275" y="342" text-anchor="middle">At both ends: bubble = dew (pure-component boiling point)</text>
+  </g>
+  <text x="550" y="485" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#17324d">Each tie line joins coexisting phases at the same T; at the azeotrope xA = yA, so ordinary fractional distillation cannot cross it.</text>
+</svg>

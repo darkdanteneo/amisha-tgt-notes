@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic binary eutectic phase diagram</title>
+  <desc id="desc">Temperature versus composition plot with liquidus curves meeting at a eutectic temperature. Regions are liquid, liquid plus alpha, liquid plus beta, and alpha plus beta. At the eutectic, liquid transforms to two solid phases.</desc>
+  <rect width="900" height="520" fill="#ffffff"/>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#17324d}.title{font-size:21px;font-weight:bold}.label{font-size:16px}.small{font-size:13px}.axis{stroke:#17324d;stroke-width:2}.curve{stroke:#2575a8;stroke-width:4;fill:none}.guide{stroke:#73889b;stroke-width:1.5;stroke-dasharray:6 5}.solid{stroke:#c36543;stroke-width:3;fill:none}.point{fill:#c43d2f;stroke:#fff;stroke-width:2}
+  </style>
+  <text x="450" y="36" text-anchor="middle" class="title">Binary simple eutectic at fixed pressure (schematic)</text>
+  <line x1="115" y1="425" x2="805" y2="425" class="axis"/>
+  <line x1="115" y1="425" x2="115" y2="75" class="axis"/>
+  <text x="460" y="474" text-anchor="middle" class="label">overall mole fraction of B, z<tspan baseline-shift="sub">B</tspan>  (A-rich → B-rich)</text>
+  <text x="43" y="250" transform="rotate(-90 43,250)" text-anchor="middle" class="label">temperature, T</text>
+  <text x="112" y="449" text-anchor="middle" class="small">0 (pure A)</text>
+  <text x="805" y="449" text-anchor="middle" class="small">1 (pure B)</text>
+  <text x="155" y="115" class="label">L</text>
+  <path d="M115 145 C205 184 300 245 452 306" class="curve"/>
+  <path d="M805 145 C715 184 620 245 468 306" class="curve"/>
+  <line x1="115" y1="306" x2="805" y2="306" class="solid"/>
+  <line x1="115" y1="306" x2="452" y2="306" class="guide"/>
+  <line x1="468" y1="306" x2="805" y2="306" class="guide"/>
+  <line x1="460" y1="306" x2="460" y2="425" class="guide"/>
+  <text x="250" y="232" class="label">L + α</text>
+  <text x="655" y="232" class="label">L + β</text>
+  <text x="292" y="372" class="label">α + β</text>
+  <circle cx="460" cy="306" r="7" class="point"/>
+  <text x="476" y="295" class="label">E: L → α + β</text>
+  <text x="125" y="292" class="small">T<tspan baseline-shift="sub">E</tspan></text>
+  <text x="165" y="165" class="small">liquidus A</text>
+  <text x="674" y="165" class="small">liquidus B</text>
+  <rect x="132" y="488" width="14" height="4" class="curve"/><text x="154" y="494" class="small">liquidus</text>
+  <rect x="280" y="488" width="14" height="4" class="solid"/><text x="302" y="494" class="small">eutectic isotherm</text>
+  <text x="545" y="494" class="small">Use tie-line endpoints for phase compositions; lever rule gives phase amounts.</text>
+</svg>

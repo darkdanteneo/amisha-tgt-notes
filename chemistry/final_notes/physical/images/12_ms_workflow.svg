@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460">
+<rect width="960" height="460" fill="#fbfdff"/><style>text{font-family:Arial,sans-serif;fill:#17324d}.t{font-size:22px;font-weight:bold}.s{font-size:15px}.b{fill:#e7f1fa;stroke:#35698f;stroke-width:2}.g{fill:#fff4d6;stroke:#bb8b1f;stroke-width:2}.p{stroke:#d24b40;stroke-width:3;fill:none}.k{stroke:#426b87;stroke-width:2;fill:none}</style>
+<text x="30" y="35" class="t">Mass spectrometry: ion formation → mass sorting → structural clues</text>
+<rect x="35" y="95" width="130" height="60" rx="8" class="b"/><text x="55" y="121" class="s">sample inlet</text><text x="52" y="141" class="s">(vacuum)</text><path d="M165 125 H220" class="p"/>
+<rect x="220" y="95" width="150" height="60" rx="8" class="g"/><text x="241" y="121" class="s">ion source</text><text x="239" y="141" class="s">EI / CI / FAB / MALDI</text><path d="M370 125 H425" class="p"/>
+<rect x="425" y="95" width="160" height="60" rx="8" class="b"/><text x="449" y="121" class="s">analyzer</text><text x="439" y="141" class="s">sector / quad / TOF</text><path d="M585 125 H640" class="p"/>
+<rect x="640" y="95" width="130" height="60" rx="8" class="b"/><text x="668" y="132" class="s">detector</text><path d="M770 125 H815" class="k"/><rect x="815" y="95" width="110" height="60" rx="8" class="g"/><text x="833" y="120" class="s">spectrum</text><text x="838" y="141" class="s">m/z, %</text>
+<text x="35" y="215" class="s">EI (hard): M + e⁻ → M⁺· + 2e⁻ → fragments</text><text x="35" y="247" class="s">CI / FAB / MALDI (softer): often [M+H]⁺; MALDI pulse starts TOF clock</text>
+<line x1="40" y1="357" x2="920" y2="357" class="k"/><line x1="40" y1="357" x2="40" y2="275" class="k"/><text x="8" y="280" class="s">rel.</text><text x="8" y="298" class="s">int.</text>
+<path d="M70 357 V338 M130 357 V321 M190 357 V284 M250 357 V340 M310 357 V324 M370 357 V346 M430 357 V298 M490 357 V343 M550 357 V328 M610 357 V348 M670 357 V310 M730 357 V340 M790 357 V346 M850 357 V328" class="p"/>
+<text x="170" y="277" class="s">base peak</text><path d="M210 280 L190 286" class="k"/><text x="405" y="389" class="s">m/z →</text>
+<text x="45" y="430" class="s">Interpret in order: molecular/adduct ion → isotope pattern → exact formula/DBE → diagnostic neutral losses and rearrangements.</text>
+</svg>

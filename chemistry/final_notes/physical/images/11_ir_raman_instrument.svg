@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460">
+<rect width="960" height="460" fill="#fbfdff"/><style>text{font-family:Arial,sans-serif;fill:#17324d}.t{font-size:22px;font-weight:bold}.s{font-size:15px}.b{fill:#e7f1fa;stroke:#35698f;stroke-width:2}.g{fill:#fff4d6;stroke:#bb8b1f;stroke-width:2}.a{stroke:#d24b40;stroke-width:3;fill:none}.k{stroke:#426b87;stroke-width:2;fill:none}.dash{stroke:#426b87;stroke-width:2;stroke-dasharray:7 5;fill:none}</style>
+<text x="30" y="35" class="t">FTIR and Raman: two complementary measurement paths</text>
+<text x="34" y="78" class="s">IR absorption (dipole changes)</text>
+<rect x="35" y="100" width="105" height="54" rx="8" class="b"/><text x="54" y="132" class="s">IR source</text>
+<path d="M140 127 H205" class="a"/><rect x="205" y="100" width="120" height="54" rx="8" class="g"/><text x="218" y="124" class="s">Michelson</text><text x="226" y="143" class="s">interferometer</text>
+<path d="M325 127 H390" class="a"/><rect x="390" y="100" width="105" height="54" rx="8" class="b"/><text x="410" y="132" class="s">sample</text><path d="M495 127 H560" class="a"/><rect x="560" y="100" width="112" height="54" rx="8" class="b"/><text x="577" y="132" class="s">detector</text>
+<path d="M672 127 H720" class="k"/><rect x="720" y="92" width="195" height="70" rx="8" class="g"/><text x="738" y="120" class="s">interferogram → FFT</text><text x="740" y="142" class="s">→ absorbance spectrum</text>
+<text x="34" y="215" class="s">Raman scattering (polarizability changes)</text>
+<rect x="35" y="236" width="105" height="54" rx="8" class="b"/><text x="64" y="268" class="s">laser ν₀</text><path d="M140 263 H205" class="a"/><rect x="205" y="236" width="105" height="54" rx="8" class="b"/><text x="232" y="268" class="s">sample</text>
+<path d="M310 263 L365 232 M310 263 L365 263 M310 263 L365 294" class="a"/><rect x="365" y="208" width="128" height="48" rx="8" class="g"/><text x="385" y="238" class="s">Rayleigh ν₀</text><rect x="365" y="263" width="128" height="48" rx="8" class="g"/><text x="391" y="293" class="s">Stokes ν₀−νv</text><rect x="365" y="318" width="128" height="48" rx="8" class="g"/><text x="380" y="348" class="s">anti-Stokes ν₀+νv</text>
+<text x="545" y="234" class="s">IR active: (∂μ/∂Q)₀ ≠ 0</text><text x="545" y="270" class="s">Raman active: (∂α/∂Q)₀ ≠ 0</text><text x="545" y="306" class="s">Centrosymmetric molecule; derivatives still govern:</text><text x="545" y="330" class="s">mutual exclusion: g may be Raman; u may be IR</text>
+<line x1="34" y1="403" x2="920" y2="403" class="dash"/><text x="35" y="432" class="s">Read bands with selection rules first; use complementary IR/Raman activity to infer symmetry.</text>
+</svg>

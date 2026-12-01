@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+<title id="title">Rock-salt and cesium chloride structures</title><desc id="desc">Projected cubic unit cells show the NaCl/KCl face-centred anion framework, all octahedral cation sites, and the CsCl corner/body-centre basis. Rear or hidden projected sites are pale and dashed; formula-unit counts are shown.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:22px;font-weight:700}.lab{font-size:16px}.small{font-size:14px}.tiny{font-size:12px}.wire{stroke:#50677e;stroke-width:2;fill:none}.cation{fill:#f28e2b;stroke:#8d4f12;stroke-width:1.5}.anion{fill:#4e79a7;stroke:#24415e;stroke-width:1.5}.hidden{opacity:.36;stroke-dasharray:3 2}.panel{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.neigh{stroke:#8799aa;stroke-width:1.5;stroke-dasharray:4 4}
+</style></defs>
+<rect width="1100" height="500" fill="#f4f7fa"/>
+<g transform="translate(25 25)"><rect class="panel" width="510" height="440"/><text class="head" x="255" y="34" text-anchor="middle">Rock salt: NaCl and KCl</text><text class="small" x="255" y="59" text-anchor="middle">FCC Cl⁻ framework; Na⁺ fills all octahedral holes</text>
+<path class="wire" d="M135 150L325 150L325 340L135 340Z M135 150L195 105 M325 150L385 105 M325 340L385 295 M135 340L195 295 M165 128L355 128 M165 318L355 318"/>
+<path class="wire hidden" d="M195 105L385 105L385 295L195 295Z M195 105L195 295 M385 105L385 295"/>
+<path class="neigh" d="M260 223L230 245 M260 223L290 200 M260 223L260 128 M260 223L260 318 M260 223L165 223 M260 223L355 223"/>
+<circle class="anion" cx="135" cy="150" r="7"/><circle class="anion" cx="325" cy="150" r="7"/><circle class="anion" cx="325" cy="340" r="7"/><circle class="anion" cx="135" cy="340" r="7"/>
+<circle class="anion hidden" cx="195" cy="105" r="7"/><circle class="anion hidden" cx="385" cy="105" r="7"/><circle class="anion hidden" cx="385" cy="295" r="7"/><circle class="anion hidden" cx="195" cy="295" r="7"/>
+<circle class="anion" cx="230" cy="245" r="7"/><circle class="anion hidden" cx="290" cy="200" r="7"/><circle class="anion" cx="260" cy="128" r="7"/><circle class="anion" cx="260" cy="318" r="7"/><circle class="anion" cx="165" cy="223" r="7"/><circle class="anion" cx="355" cy="223" r="7"/>
+<circle class="cation" cx="230" cy="150" r="6"/><circle class="cation" cx="325" cy="245" r="6"/><circle class="cation" cx="230" cy="340" r="6"/><circle class="cation" cx="135" cy="245" r="6"/>
+<circle class="cation hidden" cx="290" cy="105" r="6"/><circle class="cation hidden" cx="385" cy="200" r="6"/><circle class="cation hidden" cx="290" cy="295" r="6"/><circle class="cation hidden" cx="195" cy="200" r="6"/>
+<circle class="cation" cx="165" cy="128" r="6"/><circle class="cation" cx="355" cy="128" r="6"/><circle class="cation" cx="355" cy="318" r="6"/><circle class="cation" cx="165" cy="318" r="6"/>
+<circle class="cation" cx="260" cy="223" r="9"/>
+<circle class="cation" cx="48" cy="375" r="6"/><text class="tiny" x="60" y="379">Na⁺/K⁺ sites</text><circle class="anion" cx="172" cy="375" r="6"/><text class="tiny" x="184" y="379">Cl⁻ sites</text><circle class="anion hidden" cx="285" cy="375" r="6"/><text class="tiny" x="297" y="379">rear/hidden sites</text>
+<text class="tiny" x="255" y="402" text-anchor="middle">Solid = front/visible; pale dashed = rear/hidden projection</text>
+<text class="tiny" x="255" y="427" text-anchor="middle">Na: 12 edge×¼ + 1 body = 4; Cl: 8 corner×⅛ + 6 face×½ = 4</text></g>
+<g transform="translate(565 25)"><rect class="panel" width="510" height="440"/><text class="head" x="255" y="34" text-anchor="middle">Cesium chloride: CsCl</text><text class="small" x="255" y="59" text-anchor="middle">Primitive cubic lattice + two-ion basis; coordination 8:8</text>
+<path class="wire" d="M130 155L320 155L320 345L130 345Z M190 110L380 110L380 300L190 300Z M130 155L190 110 M320 155L380 110 M320 345L380 300 M130 345L190 300"/>
+<circle class="cation" cx="130" cy="155" r="8"/><circle class="cation" cx="320" cy="155" r="8"/><circle class="cation" cx="130" cy="345" r="8"/><circle class="cation" cx="320" cy="345" r="8"/><circle class="cation hidden" cx="190" cy="110" r="8"/><circle class="cation hidden" cx="380" cy="110" r="8"/><circle class="cation hidden" cx="190" cy="300" r="8"/><circle class="cation hidden" cx="380" cy="300" r="8"/>
+<circle class="anion" cx="255" cy="227" r="15"/><path class="neigh" d="M255 227L130 155 M255 227L320 155 M255 227L130 345 M255 227L320 345 M255 227L190 110 M255 227L380 110 M255 227L190 300 M255 227L380 300"/>
+<text class="small" x="276" y="232">Cl⁻ centre</text><text class="small" x="330" y="360">corner Cs⁺</text><text class="tiny" x="255" y="395" text-anchor="middle">Z = 8×⅛ Cs⁺ + 1 body-centre Cl⁻ = 1 CsCl</text><text class="small" x="255" y="427" text-anchor="middle">Nearest-neighbour line: body diagonal</text></g>
+</svg>

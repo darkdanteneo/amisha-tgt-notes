@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="870" viewBox="0 0 1120 870" role="img" aria-labelledby="title desc">
+  <title id="title">Consistent binary solution vapour-pressure and temperature-composition diagrams</title>
+  <desc id="desc">Ideal P-x-y and T-x-y plots use the same volatile component A and pure-component endpoints. A positive-deviation pressure-composition plot shows partial pressures and total pressure joining the correct pure-component limits.</desc>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:25px;font-weight:700}.panel{font-size:19px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.axis{stroke:#243b53;stroke-width:2;fill:none}.grid{stroke:#d8e1ea;stroke-width:1}.ideal{stroke:#7c8b98;stroke-width:2;stroke-dasharray:7 5;fill:none}.a{stroke:#137c8b;stroke-width:3;fill:none}.b{stroke:#e07a32;stroke-width:3;fill:none}.total{stroke:#744da9;stroke-width:3.5;fill:none}.dew{stroke:#e07a32;stroke-width:3;fill:none}.bubble{stroke:#137c8b;stroke-width:3;fill:none}.tie{stroke:#536b82;stroke-width:1.7;stroke-dasharray:5 4}.pointA{fill:#137c8b}.pointB{fill:#e07a32}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}
+    </style>
+  </defs>
+  <rect width="1120" height="870" fill="#f4f7fa"/>
+  <text x="560" y="38" text-anchor="middle" class="title">Binary mixtures: one composition convention across P–x/y and T–x/y</text>
+
+  <g transform="translate(35 60)">
+    <rect class="box" width="515" height="365"/>
+    <text x="257" y="30" text-anchor="middle" class="panel">Ideal P–x/y at fixed T</text>
+    <text x="257" y="51" text-anchor="middle" class="small">Same ideal system: T ≈ 69.7°C; p*A = 152.4, p*B = 67.3 kPa</text>
+    <path class="grid" d="M70 247.5H465 M70 195H465 M70 142.5H465 M70 90H465"/>
+    <path class="axis" d="M70 90V300H465"/>
+    <text x="61" y="304" text-anchor="end" class="small">0</text><text x="61" y="251" text-anchor="end" class="small">40</text><text x="61" y="199" text-anchor="end" class="small">80</text><text x="61" y="146" text-anchor="end" class="small">120</text><text x="61" y="94" text-anchor="end" class="small">160</text>
+    <path class="bubble" d="M70 211.7 L465 100"/>
+    <path class="dew" d="M70 211.7 L168.75 197.4 L267.5 177.5 L307.7 167.1 L366.25 148.1 L465 100"/>
+    <path class="tie" d="M228 167.1H307.7"/><circle class="pointA" cx="228" cy="167.1" r="4.5"/><circle class="pointB" cx="307.7" cy="167.1" r="4.5"/>
+    <text x="178" y="160" class="small">xA = 0.400</text><text x="311" y="160" class="small">yA = 0.602</text>
+    <text x="286" y="118" class="lab" fill="#137c8b">bubble: P(x)</text><text x="365" y="191" class="lab" fill="#e07a32">dew: P(y)</text>
+    <text x="70" y="319" class="small">0 (pure B)</text><text x="465" y="319" text-anchor="end" class="small">1 (pure A)</text><text x="267" y="341" text-anchor="middle" class="lab">xA on bubble curve; yA on dew curve</text><text x="23" y="195" transform="rotate(-90 23 195)" text-anchor="middle" class="lab">Pressure (kPa)</text>
+    <text x="267" y="359" text-anchor="middle" class="small">At P = 101.3 kPa: pA = 60.9, pB = 40.4; both dots lie on curves.</text>
+  </g>
+
+  <g transform="translate(570 60)">
+    <rect class="box" width="515" height="365"/>
+    <text x="257" y="30" text-anchor="middle" class="panel">Positive deviation at fixed T</text>
+    <text x="257" y="51" text-anchor="middle" class="small">Symmetric Margules sketch; pure limits p*A = p*B = 60 kPa</text>
+    <path class="grid" d="M70 250H465 M70 200H465 M70 150H465 M70 100H465"/><path class="axis" d="M70 90V300H465"/>
+    <text x="61" y="304" text-anchor="end" class="small">0</text><text x="61" y="254" text-anchor="end" class="small">20</text><text x="61" y="204" text-anchor="end" class="small">40</text><text x="61" y="154" text-anchor="end" class="small">60</text><text x="61" y="104" text-anchor="end" class="small">80</text>
+    <path class="ideal" d="M70 150H465"/>
+    <path class="a" d="M70 300 C118 274 170 234 267.5 210.8 C355 190 419 169 465 150"/>
+    <path class="b" d="M70 150 C118 169 180 190 267.5 210.8 C360 235 416 274 465 300"/>
+    <path class="total" d="M70 150 C125 128 184 122 267.5 121.3 C348 122 416 132 465 150"/>
+    <circle cx="267.5" cy="121.3" r="4.5" fill="#744da9"/>
+    <text x="286" y="113" class="small" fill="#744da9">P maximum; xA = yA = 0.50</text>
+    <text x="83" y="287" class="small" fill="#137c8b">pA</text><text x="440" y="287" class="small" fill="#e07a32">pB</text><text x="390" y="126" class="small" fill="#744da9">total P</text><text x="345" y="163" class="small">ideal P</text>
+    <text x="70" y="319" class="small">0 (pure B)</text><text x="465" y="319" text-anchor="end" class="small">1 (pure A)</text><text x="267" y="341" text-anchor="middle" class="lab">Liquid mole fraction xA</text><text x="23" y="195" transform="rotate(-90 23 195)" text-anchor="middle" class="lab">Pressure (kPa)</text>
+    <text x="267" y="359" text-anchor="middle" class="small">Every actual partial-pressure curve reaches 0 for the absent component.</text>
+  </g>
+
+  <g transform="translate(302 450)">
+    <rect class="box" width="515" height="365"/>
+    <text x="257" y="30" text-anchor="middle" class="panel">Ideal T–x/y at fixed P</text>
+    <text x="257" y="51" text-anchor="middle" class="small">Same ideal system at P = 101.3 kPa; pure Tb,A = 60°C, Tb,B = 80°C</text>
+    <path class="grid" d="M70 250H465 M70 200H465 M70 150H465 M70 100H465"/><path class="axis" d="M70 90V300H465"/>
+    <text x="61" y="304" text-anchor="end" class="small">60</text><text x="61" y="254" text-anchor="end" class="small">65</text><text x="61" y="204" text-anchor="end" class="small">70</text><text x="61" y="154" text-anchor="end" class="small">75</text><text x="61" y="104" text-anchor="end" class="small">80</text>
+    <path class="bubble" d="M70 100 L149 157.5 L228 203.1 L307 240.6 L386 272.4 L465 300"/>
+    <path class="dew" d="M70 100 L149 130.5 L228 164.4 L307 202.7 L386 247.1 L465 300"/>
+    <path class="tie" d="M228 203.1H307.7"/><circle class="pointA" cx="228" cy="203.1" r="4.5"/><circle class="pointB" cx="307.7" cy="203.1" r="4.5"/>
+    <text x="177" y="196" class="small">xA = 0.400</text><text x="312" y="196" class="small">yA = 0.602</text>
+    <text x="310" y="252" class="lab" fill="#137c8b">bubble: T(x)</text><text x="362" y="226" class="lab" fill="#e07a32">dew: T(y)</text>
+    <text x="70" y="319" class="small">0 (pure B)</text><text x="465" y="319" text-anchor="end" class="small">1 (pure A)</text><text x="267" y="341" text-anchor="middle" class="lab">xA on bubble curve; yA on dew curve</text><text x="23" y="195" transform="rotate(-90 23 195)" text-anchor="middle" class="lab">Temperature (°C)</text>
+    <text x="267" y="359" text-anchor="middle" class="small">At T ≈ 69.7°C, xA = 0.400 and equilibrium yA = 0.602.</text>
+  </g>
+
+  <text x="560" y="850" text-anchor="middle" class="small">The two ideal panels use the same illustrative saturation-pressure model; pure ends and corresponding tie-line compositions agree. The symmetric non-ideal panel is schematic.</text>
+</svg>

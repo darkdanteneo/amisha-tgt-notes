@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="560" viewBox="0 0 1120 560" role="img" aria-labelledby="title desc">
+  <title id="title">Donor structures of named analytical chelators</title>
+  <desc id="desc">Marked donor-atom structures for dimethylglyoxime, EDTA, 8-hydroxyquinoline, 1,10-phenanthroline, a generic thiosemicarbazone, and dithizone.</desc>
+  <rect width="1120" height="560" fill="#fff"/>
+  <text x="560" y="31" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17324d">Named chelators: identify the donor atoms before predicting selectivity</text>
+  <g fill="#f8fafb" stroke="#cfdae1" stroke-width="1.5">
+    <rect x="25" y="52" width="520" height="145" rx="12"/><rect x="575" y="52" width="520" height="145" rx="12"/>
+    <rect x="25" y="211" width="520" height="145" rx="12"/><rect x="575" y="211" width="520" height="145" rx="12"/>
+    <rect x="25" y="370" width="520" height="145" rx="12"/><rect x="575" y="370" width="520" height="145" rx="12"/>
+  </g>
+  <g font-family="Arial,sans-serif" fill="#17324d">
+    <g text-anchor="start"><text x="45" y="80" font-size="18" font-weight="700">Dimethylglyoxime (H₂DMG)</text><text x="45" y="117" font-size="18">CH₃–C(=<tspan fill="#a36c00" font-weight="700">N</tspan>–OH)–C(=<tspan fill="#a36c00" font-weight="700">N</tspan>–OH)–CH₃</text><text x="45" y="156" font-size="14" fill="#526679">Two oxime N donors; deprotonation/pH affects Ni binding.</text></g>
+    <g text-anchor="start"><text x="595" y="80" font-size="18" font-weight="700">EDTA (Y⁴⁻)</text><text x="595" y="116" font-size="15">⁻<tspan fill="#a36c00" font-weight="700">O</tspan>OC–CH₂–<tspan fill="#a36c00" font-weight="700">N</tspan>(–CH₂–C<tspan fill="#a36c00" font-weight="700">O</tspan>O⁻)–CH₂–CH₂–<tspan fill="#a36c00" font-weight="700">N</tspan>(–CH₂–C<tspan fill="#a36c00" font-weight="700">O</tspan>O⁻)–CH₂–C<tspan fill="#a36c00" font-weight="700">O</tspan>O⁻</text><text x="595" y="147" font-size="15" fill="#526679">2 N + 1 representative O from each COO⁻.</text><text x="595" y="173" font-size="13" fill="#526679">Equivalent carboxylate O atoms share charge.</text></g>
+    <g text-anchor="start"><text x="45" y="239" font-size="18" font-weight="700">8-Hydroxyquinoline (oxine, HQ)</text></g>
+    <g stroke="#526679" stroke-width="2.4" fill="none"><path d="M148 279L179 261L210 279L210 315L179 333L148 315Z"/><path d="M210 279L241 261L272 279L272 315L241 333L210 315Z"/></g>
+    <g font-size="15" font-weight="700" text-anchor="middle"><text x="241" y="267" fill="#a36c00">N</text><text x="179" y="267" fill="#a36c00">OH</text></g>
+    <text x="305" y="292" font-size="15" fill="#526679">Adjacent N,O chelation</text><text x="305" y="317" font-size="14" fill="#526679">after phenol deprotonation;</text><text x="305" y="338" font-size="14" fill="#526679">pH controls the binding form.</text>
+    <g text-anchor="start"><text x="595" y="239" font-size="18" font-weight="700">1,10-Phenanthroline (phen)</text></g>
+    <g stroke="#526679" stroke-width="2.2" fill="none"><path d="M703 280L730 264L757 280L757 311L730 327L703 311Z"/><path d="M757 280L784 264L811 280L811 311L784 327L757 311Z"/><path d="M811 280L838 264L865 280L865 311L838 327L811 311Z"/></g>
+    <g font-size="15" font-weight="700" text-anchor="middle"><text x="730" y="270" fill="#a36c00">N</text><text x="838" y="270" fill="#a36c00">N</text></g>
+    <text x="891" y="295" font-size="15" fill="#526679">Rigid adjacent N,N</text><text x="891" y="318" font-size="14" fill="#526679">chelating pair; ring</text><text x="891" y="339" font-size="14" fill="#526679">geometry remains metal-dependent.</text>
+    <g text-anchor="start"><text x="45" y="398" font-size="18" font-weight="700">Generic thiosemicarbazone</text><text x="45" y="436" font-size="18">R₂C=<tspan fill="#a36c00" font-weight="700">N</tspan>–NH–C(=<tspan fill="#a36c00" font-weight="700">S</tspan>)–NH₂</text><text x="45" y="476" font-size="14" fill="#526679">Often imine N / thione S; tautomer, substituent and</text><text x="45" y="498" font-size="14" fill="#526679">pH can change donor set and stoichiometry.</text></g>
+    <g text-anchor="start"><text x="595" y="398" font-size="18" font-weight="700">Dithizone (diphenylthiocarbazone)</text><text x="595" y="436" font-size="17">Ph–N=<tspan fill="#a36c00" font-weight="700">N</tspan>–C(=<tspan fill="#a36c00" font-weight="700">S</tspan>)–NH–NH–Ph</text><text x="595" y="476" font-size="14" fill="#526679">N/S donor behaviour depends on medium,</text><text x="595" y="498" font-size="14" fill="#526679">deprotonation and tautomeric form.</text></g>
+  </g>
+  <text x="560" y="541" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#526679">Gold letters mark donor atoms; condensed formulas and ring sketches are connectivity guides, not fixed metal-complex geometries.</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-labelledby="t d">
+<title id="t">Polarimeter measurement</title><desc id="d">Plane polarized light passes through a chiral sample, rotates, and is measured by an analyzer.</desc><rect width="900" height="230" fill="#fff"/>
+<text x="450" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17324d">Optical rotation measurement</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="35" y="83" width="125" height="66" rx="10" fill="#fff3df" stroke="#b27d26" stroke-width="2"/><text x="97" y="111" font-size="16" font-weight="700">Source</text><text x="97" y="133" font-size="14">589 nm / λ</text>
+<rect x="220" y="83" width="130" height="66" rx="10" fill="#e8f1f8" stroke="#376b99" stroke-width="2"/><text x="285" y="111" font-size="16" font-weight="700">Polarizer</text><text x="285" y="133" font-size="14">plane light</text>
+<rect x="414" y="83" width="150" height="66" rx="10" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="489" y="111" font-size="16" font-weight="700">Sample tube</text><text x="489" y="133" font-size="14">length l, conc. c</text>
+<rect x="630" y="83" width="120" height="66" rx="10" fill="#f4eef9" stroke="#7b61a8" stroke-width="2"/><text x="690" y="111" font-size="16" font-weight="700">Analyzer</text><text x="690" y="133" font-size="14">turn to match</text>
+<rect x="805" y="83" width="70" height="66" rx="10" fill="#f8e9e7" stroke="#b8644c" stroke-width="2"/><text x="840" y="111" font-size="15" font-weight="700">αobs</text><text x="840" y="133" font-size="13">read</text>
+</g><g stroke="#60778a" stroke-width="2.5" fill="none"><path d="M160 116h52m-8-8 8 8-8 8M350 116h58m-8-8 8 8-8 8M564 116h60m-8-8 8 8-8 8M750 116h50m-8-8 8 8-8 8"/></g>
+<text x="450" y="190" text-anchor="middle" font-family="Arial" font-size="16" fill="#17324d">[α]ᵀλ = αobs / (l × c)  l in dm; c in g mL⁻¹</text><text x="450" y="215" text-anchor="middle" font-family="Arial" font-size="13" fill="#526679">Rotation sign is an observation; it does not reveal R/S or D/L without a reference measurement.</text></svg>

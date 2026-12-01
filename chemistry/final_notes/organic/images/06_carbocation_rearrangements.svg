@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img" aria-labelledby="title desc">
+<title id="title">Carbocation rearrangements: conditions and stereochemical cues</title>
+<desc id="desc">Four compact reaction panels summarize Wagner–Meerwein, pinacol, Demjanov, and Tiffeneau–Demjanov rearrangements, with representative conditions, products, and stereochemical caveats.</desc>
+<rect width="1200" height="530" fill="#fff"/>
+<text x="30" y="40" font-family="Arial" font-size="25" font-weight="700" fill="#17324d">Carbocation rearrangements: condition → shift → product cue</text>
+<g font-family="Arial" fill="#17324d">
+  <rect x="30" y="65" width="555" height="205" rx="13" fill="#e8f2f8" stroke="#467ca4" stroke-width="2"/>
+  <text x="52" y="98" font-size="20" font-weight="700">Wagner–Meerwein (1,2-carbon shift)</text>
+  <text x="52" y="132" font-size="16">(CH₃)₃C–CH₂⁺  →  (CH₃)₂C⁺–CH₂CH₃</text>
+  <text x="52" y="163" font-size="15">Neopentyl solvolysis; water capture gives 2-methyl-2-butanol.</text>
+  <text x="52" y="192" font-size="15">Migrating σ bond aligns with empty p; its stereogenic center</text>
+  <text x="52" y="215" font-size="15">retains configuration. Capture at planar C⁺ can racemize.</text>
+  <text x="52" y="246" font-size="14" fill="#526b80">Draw both cations before choosing the shift and product.</text>
+
+  <rect x="615" y="65" width="555" height="205" rx="13" fill="#fff1dc" stroke="#c48a36" stroke-width="2"/>
+  <text x="637" y="98" font-size="20" font-weight="700">Pinacol–pinacolone (acid, heat)</text>
+  <text x="637" y="132" font-size="14">(CH₃)₂C(OH)–C(OH)(CH₃)₂ → (CH₃)₃C–C(=O)–CH₃ + H₂O</text>
+  <text x="637" y="160" font-size="15">Protonate OH → lose H₂O → 1,2 shift as C=O reforms.</text>
+  <text x="637" y="189" font-size="15">Cyclic diols: bond anti to leaving OH migrates; trans alkyl</text>
+  <text x="637" y="212" font-size="15">migrates faster than cis. A stereogenic migrating center retains.</text>
+  <text x="637" y="243" font-size="14" fill="#526b80">Compare cation stability with migratory aptitude.</text>
+
+  <rect x="30" y="295" width="555" height="205" rx="13" fill="#e8f4e6" stroke="#598650" stroke-width="2"/>
+  <text x="52" y="328" font-size="20" font-weight="700">Demjanov (primary amine + HNO₂)</text>
+  <text x="52" y="362" font-size="16">cyclobutyl–CH₂NH₂ → cyclopentanol (ring expansion)</text>
+  <text x="52" y="390" font-size="15">cyclobutylamine → cyclopropylmethanol (contraction)</text>
+  <text x="52" y="419" font-size="15">NaNO₂/H⁺, water: N₂ loss → C–C shift → water capture.</text>
+  <text x="52" y="449" font-size="15">Unrearranged, expanded/contracted, elimination and stereoisomer</text>
+  <text x="52" y="472" font-size="15">products may compete; do not assume one stereospecific outcome.</text>
+
+  <rect x="615" y="295" width="555" height="205" rx="13" fill="#eee9f7" stroke="#795fa4" stroke-width="2"/>
+  <text x="637" y="328" font-size="20" font-weight="700">Tiffeneau–Demjanov (β-amino alcohol)</text>
+  <text x="637" y="362" font-size="16">1-(aminomethyl)cyclobutanol → cyclopentanone</text>
+  <text x="637" y="391" font-size="15">NaNO₂/H⁺: N₂ loss → ring C–C migration → carbonyl.</text>
+  <text x="637" y="420" font-size="15">Ring expansion to a ketone is the diagnostic cue; identify</text>
+  <text x="637" y="443" font-size="15">the migrating bond from the substrate’s geometry.</text>
+  <text x="637" y="473" font-size="14" fill="#526b80">Exact stereochemical outcome depends on substrate conformation.</text>
+</g>
+</svg>

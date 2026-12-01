@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="t d">
+<title id="t">Thermal cycloaddition allowed and forbidden suprafacial pathways</title>
+<desc id="d">A six-pi Diels–Alder cycloaddition is thermally allowed suprafacial on both components because terminal phases match constructively. A simple two-alkene four-pi suprafacial-suprafacial cycloaddition is thermally forbidden, but the same topology is photochemically allowed.</desc>
+<rect width="1100" height="430" fill="#fff"/>
+<text x="550" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Cycloaddition: same-face overlap at both ends</text>
+<rect x="32" y="72" width="500" height="300" rx="14" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<rect x="568" y="72" width="500" height="300" rx="14" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="282" y="110" font-size="19" font-weight="700">Thermal [4+2], 6π</text>
+<text x="282" y="145" font-size="16">s,s Diels–Alder: allowed</text>
+<text x="818" y="110" font-size="19" font-weight="700">Thermal [2+2], 4π</text>
+<text x="818" y="145" font-size="16">s,s alkene pair: forbidden</text>
+</g>
+<g stroke="#376b99" stroke-width="4">
+<path d="M120 214H250"/><path d="M120 224H250"/><path d="M302 214H432"/><path d="M302 224H432"/>
+<path d="M656 214H786"/><path d="M656 224H786"/><path d="M838 214H968"/><path d="M838 224H968"/>
+</g>
+<g font-family="Arial" text-anchor="middle" font-size="16" font-weight="700">
+<text x="112" y="204" fill="#376b99">+</text><text x="257" y="204" fill="#376b99">+</text><text x="294" y="204" fill="#376b99">+</text><text x="439" y="204" fill="#376b99">+</text>
+<text x="648" y="204" fill="#376b99">+</text><text x="793" y="204" fill="#376b99">+</text><text x="830" y="204" fill="#b8644c">+</text><text x="975" y="204" fill="#b8644c">−</text>
+</g>
+<path d="M255 218L300 218M791 218L835 218" stroke="#526679" stroke-width="3" stroke-dasharray="7 5"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="282" y="270" font-size="15">constructive phase overlap at both ends</text>
+<text x="818" y="270" font-size="15">one terminal interaction is out of phase</text>
+<text x="818" y="302" font-size="15">UV changes occupancy; s,s can then be allowed.</text>
+<text x="550" y="408" font-size="14" fill="#526679">For 4n thermal cycloaddition, s,a is the symmetry-allowed alternative but is usually geometrically difficult for simple alkenes.</text>
+</g>
+</svg>

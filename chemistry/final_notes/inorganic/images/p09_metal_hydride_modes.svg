@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="345" viewBox="0 0 1080 345" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal, bridging and dihydrogen metal coordination modes</title>
+  <desc id="desc">Three schematic bonding modes: a terminal metal-hydrogen bond, a hydrogen atom bridging two metals, and side-on coordination of an intact hydrogen molecule.</desc>
+  <rect width="1080" height="345" fill="#fff"/>
+  <text x="540" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17324d">Three structures that can give high-field hydrogen signals</text>
+  <g stroke="#d4dce2" stroke-width="2"><line x1="360" y1="52" x2="360" y2="320"/><line x1="720" y1="52" x2="720" y2="320"/></g>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle"><text x="180" y="72" font-size="18" font-weight="700">Terminal hydrido ligand</text><text x="540" y="72" font-size="18" font-weight="700">Bridging hydride (μ₂-H)</text><text x="900" y="72" font-size="18" font-weight="700">Dihydrogen ligand (η²-H₂)</text></g>
+  <g stroke="#526679" stroke-width="4" fill="none"><line x1="180" y1="186" x2="180" y2="133"/><line x1="505" y1="184" x2="540" y2="133"/><line x1="575" y1="184" x2="540" y2="133"/><line x1="879" y1="178" x2="900" y2="143"/><line x1="921" y1="178" x2="900" y2="143"/></g>
+  <g fill="#eaf3f8" stroke="#6d94ad" stroke-width="2"><circle cx="180" cy="207" r="36"/><circle cx="505" cy="207" r="36"/><circle cx="575" cy="207" r="36"/><circle cx="900" cy="208" r="40"/></g>
+  <g font-family="Arial,sans-serif" font-weight="700" fill="#17324d" text-anchor="middle"><text x="180" y="213" font-size="21">M</text><text x="505" y="213" font-size="21">M</text><text x="575" y="213" font-size="21">M</text><text x="900" y="214" font-size="19">M</text></g>
+  <g fill="#fff4cf" stroke="#c9a349" stroke-width="2"><circle cx="180" cy="118" r="21"/><circle cx="540" cy="118" r="21"/><circle cx="881" cy="136" r="18"/><circle cx="919" cy="136" r="18"/></g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" fill="#17324d" text-anchor="middle"><text x="180" y="124">H</text><text x="540" y="124">H</text><text x="881" y="142">H</text><text x="919" y="142">H</text></g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#526679" text-anchor="middle"><text x="180" y="280">one M–H bond</text><text x="540" y="280">one H shared by two metals</text><text x="900" y="280">intact H–H bond binds side-on</text><text x="180" y="306">terminal H⁻ notation: M–H</text><text x="540" y="306">μ₂-H; bent M–H–M is common</text><text x="900" y="306">η²-H₂; not two separate H⁻ ligands</text></g>
+</svg>

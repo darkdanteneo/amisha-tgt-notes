@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="t d">
+  <title id="t">Open-chain Fischer forms and anomers of D-glucose</title>
+  <desc id="d">Fischer projections of D-glucose and D-fructose, plus Haworth placement of substituents in alpha and beta D-glucopyranose.</desc>
+  <rect width="1120" height="590" fill="#fff"/>
+  <text x="30" y="42" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Open-chain configurations connect to cyclic anomers</text>
+  <rect x="25" y="68" width="360" height="480" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+  <text x="205" y="103" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#17324d">Fischer projections</text>
+  <text x="110" y="137" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#17324d">D-Glucose</text>
+  <text x="286" y="137" font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#17324d">D-Fructose</text>
+  <g stroke="#526679" stroke-width="2.2" fill="none">
+    <path d="M110 160V407M286 160V407"/>
+    <path d="M80 190H140M80 240H140M80 290H140M80 340H140"/>
+    <path d="M256 240H316M256 290H316M256 340H316"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#17324d">
+    <text x="110" y="171">CHO</text><text x="110" y="432">CH₂OH</text>
+    <text x="60" y="195">H</text><text x="160" y="195">OH</text>
+    <text x="160" y="245">H</text><text x="60" y="245">OH</text>
+    <text x="60" y="295">H</text><text x="160" y="295">OH</text>
+    <text x="60" y="345">H</text><text x="160" y="345">OH</text>
+    <text x="286" y="171">CH₂OH</text><text x="286" y="220">C=O</text><text x="286" y="432">CH₂OH</text>
+    <text x="316" y="245">H</text><text x="256" y="245">OH</text>
+    <text x="256" y="295">H</text><text x="316" y="295">OH</text>
+    <text x="256" y="345">H</text><text x="316" y="345">OH</text>
+    <text x="205" y="470" font-size="14" fill="#526679">D-glucose OH (C2→C5): R–L–R–R</text>
+    <text x="205" y="494" font-size="14" fill="#526679">D-fructose OH (C3→C5): L–R–R</text>
+  </g>
+  <text x="570" y="100" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#17324d">Haworth D-glucopyranose</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="700" y="144" font-size="17" font-weight="700">α anomer: C1–OH down</text>
+    <text x="945" y="144" font-size="17" font-weight="700">β anomer: C1–OH up</text>
+  </g>
+  <g stroke="#526679" stroke-width="3" fill="none">
+    <path d="M680 207L735 175L790 207L790 271L735 303L680 271Z"/>
+    <path d="M900 207L955 175L1010 207L1010 271L955 303L900 271Z"/>
+    <path d="M680 207V164M790 207V164M790 271V316M735 303V346M680 271V316M955 303V346M900 271V316"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#17324d">
+    <text x="735" y="182">O</text><text x="680" y="212">C5</text><text x="790" y="212">C1</text><text x="790" y="277">C2</text><text x="735" y="309">C3</text><text x="680" y="277">C4</text>
+    <text x="900" y="212">C5</text><text x="1010" y="212">C1</text><text x="1010" y="277">C2</text><text x="955" y="309">C3</text><text x="900" y="277">C4</text><text x="955" y="182">O</text>
+    <text x="680" y="158">CH₂OH ↑</text><text x="790" y="158">OH ↓</text><text x="790" y="338">OH ↓</text><text x="735" y="369">OH ↑</text><text x="680" y="338">OH ↓</text>
+    <text x="900" y="158">CH₂OH ↑</text><text x="1010" y="158">OH ↑</text><text x="1010" y="338">OH ↓</text><text x="955" y="369">OH ↑</text><text x="900" y="338">OH ↓</text>
+  </g>
+  <text x="750" y="420" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">D-glucose: Fischer OH on right → Haworth down; OH on left → up.</text>
+  <text x="750" y="444" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">C5–CH₂OH is up in both anomers. Haworth drawings are not chair conformations.</text>
+</svg>

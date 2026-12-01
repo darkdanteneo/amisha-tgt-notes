@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="270" viewBox="0 0 820 270" role="img" aria-labelledby="title desc">
+  <title id="title">One-fold paper hole reflection</title>
+  <desc id="desc">A sheet is folded once along a vertical centre line. One punch away from the crease makes two symmetric holes when the sheet is unfolded.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L10,5 L0,10 z" fill="#176b87"/></marker>
+    <style>
+      .title{font:700 21px Arial,sans-serif;fill:#17324d}.head{font:700 15px Arial,sans-serif;fill:#17324d}.txt{font:14px Arial,sans-serif;fill:#364b5b}.paper{fill:#f7fbfd;stroke:#53758c;stroke-width:2}.fold{stroke:#b36b32;stroke-width:2;stroke-dasharray:6 5}.hole{fill:#d85e4a;stroke:#852f25;stroke-width:1.5}.arr{stroke:#176b87;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="820" height="270" fill="#fff"/>
+  <text x="28" y="34" class="title">Paper-folding: mirror holes across each crease</text>
+  <text x="110" y="67" text-anchor="middle" class="head">Open sheet</text>
+  <rect x="30" y="80" width="160" height="130" class="paper"/>
+  <line x1="110" y1="80" x2="110" y2="210" class="fold"/>
+  <circle cx="72" cy="145" r="8" class="hole"/>
+  <text x="110" y="235" text-anchor="middle" class="txt">1 vertical fold; 1 punch</text>
+  <path d="M205 145 H285" class="arr"/>
+  <text x="340" y="67" text-anchor="middle" class="head">Folded</text>
+  <rect x="300" y="80" width="80" height="130" class="paper"/>
+  <line x1="300" y1="80" x2="300" y2="210" class="fold"/>
+  <circle cx="342" cy="145" r="8" class="hole"/>
+  <path d="M395 145 H480" class="arr"/>
+  <text x="600" y="67" text-anchor="middle" class="head">Unfolded</text>
+  <rect x="520" y="80" width="160" height="130" class="paper"/>
+  <line x1="600" y1="80" x2="600" y2="210" class="fold"/>
+  <circle cx="562" cy="145" r="8" class="hole"/><circle cx="638" cy="145" r="8" class="hole"/>
+  <text x="600" y="235" text-anchor="middle" class="txt">2 matching holes (unless punch lies on crease)</text>
+  <text x="28" y="258" class="txt">Each independent fold can double holes only when positions do not overlap or lie on a fold.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="560" viewBox="0 0 1150 560" role="img" aria-labelledby="title desc">
+<title id="title">Science product and process with curriculum organization</title><desc id="desc">The left panel links scientific knowledge products to inquiry processes through evidence. The right panel contrasts a concentric sequence with a spiral curriculum that revisits ideas at increasing complexity.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:23px;font-weight:700}.pt{font-size:18px;font-weight:700}.lab{font-size:15px}.small{font-size:13px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.product{fill:#e7f1f7;stroke:#57809a;stroke-width:1.5;rx:10}.process{fill:#e6f2ef;stroke:#368378;stroke-width:1.5;rx:10}.arrow{stroke:#526b80;stroke-width:2;fill:none;marker-end:url(#arr)}.line{stroke:#27828b;stroke-width:3;fill:none}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#526b80"/></marker></defs>
+<rect width="1150" height="560" fill="#f4f7fa"/><text class="head" x="575" y="38" text-anchor="middle">Science is both knowledge and a way of testing explanations</text>
+<g transform="translate(25 65)"><rect class="box" width="540" height="455"/><text class="pt" x="270" y="32" text-anchor="middle">Product ↔ process</text>
+<rect class="product" x="40" y="80" width="200" height="90"/><text class="lab" x="140" y="108" text-anchor="middle">Knowledge products</text><text class="small" x="140" y="133" text-anchor="middle">facts · concepts · laws</text><text class="small" x="140" y="153" text-anchor="middle">theories · models</text>
+<rect class="process" x="300" y="80" width="200" height="90"/><text class="lab" x="400" y="108" text-anchor="middle">Inquiry processes</text><text class="small" x="400" y="133" text-anchor="middle">observe · ask · model</text><text class="small" x="400" y="153" text-anchor="middle">test · analyse · communicate</text>
+<path class="arrow" d="M240 125H292"/><path class="arrow" d="M400 180V225H140V180"/>
+<rect class="product" x="92" y="225" width="355" height="70"/><text class="lab" x="270" y="254" text-anchor="middle">Evidence connects observations to explanations</text><text class="small" x="270" y="277" text-anchor="middle">replication · peer critique · revision</text>
+<text class="lab" x="270" y="340" text-anchor="middle">Chemistry learning links three representations</text>
+<rect class="process" x="45" y="365" width="135" height="68"/><text class="small" x="112" y="391" text-anchor="middle">Macroscopic</text><text class="small" x="112" y="413" text-anchor="middle">visible colour change</text>
+<rect class="product" x="202" y="365" width="135" height="68"/><text class="small" x="270" y="391" text-anchor="middle">Submicroscopic</text><text class="small" x="270" y="413" text-anchor="middle">ions / particles</text>
+<rect class="process" x="360" y="365" width="135" height="68"/><text class="small" x="427" y="391" text-anchor="middle">Symbolic</text><text class="small" x="427" y="413" text-anchor="middle">equation / graph</text>
+<path class="arrow" d="M180 399H195"/><path class="arrow" d="M337 399H353"/><path class="arrow" d="M430 443V467H110V443"/></g>
+<g transform="translate(590 65)"><rect class="box" width="535" height="455"/><text class="pt" x="267" y="32" text-anchor="middle">Curriculum progression</text>
+<text class="lab" x="145" y="75" text-anchor="middle">Concentric</text><text class="lab" x="390" y="75" text-anchor="middle">Spiral (Bruner)</text>
+<path d="M145 250 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 M145 250 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0 M145 250 m-90,0 a90,90 0 1,0 180,0 a90,90 0 1,0 -180,0" fill="none" stroke="#27828b" stroke-width="3"/>
+<text class="small" x="145" y="370" text-anchor="middle">Same core topic returns;</text><text class="small" x="145" y="391" text-anchor="middle">add depth/complexity</text>
+<path class="line" d="M300 340 C330 310 320 275 352 245 C385 215 366 182 400 152 C432 126 427 103 462 93"/><circle cx="300" cy="340" r="6" fill="#d97706"/><circle cx="352" cy="245" r="6" fill="#d97706"/><circle cx="400" cy="152" r="6" fill="#d97706"/><circle cx="462" cy="93" r="6" fill="#d97706"/>
+<text class="small" x="395" y="370" text-anchor="middle">Revisit + extend understanding</text><text class="small" x="395" y="391" text-anchor="middle">through inquiry and transfer</text>
+<text class="small" x="270" y="430" text-anchor="middle">Sequence from prior ideas to richer explanations, applications and models.</text></g>
+<text x="575" y="545" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#17324d">Schematic. Inquiry is iterative; a curriculum spiral needs planned progression, not simple repetition.</text>
+</svg>

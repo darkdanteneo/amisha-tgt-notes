@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" role="img" aria-labelledby="t d">
+  <title id="t">Choosing an analytical statistics method</title>
+  <desc id="d">A comparison map links one mean, paired data, independent means, variances, three or more means, and suspected outliers to their statistical methods.</desc>
+  <rect width="900" height="430" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Choose the question before the statistic</text>
+  <g font-family="Arial,sans-serif" font-size="14" text-anchor="middle">
+    <rect x="285" y="55" width="330" height="48" rx="12" fill="#eaf3f8" stroke="#6d94ad"/><text x="450" y="85" fill="#17324d">What is being compared or tested?</text>
+    <path d="M450 103v18M140 121h745M140 121v18M360 121v18M580 121v18M780 121v18M885 121v128M250 249h400M250 249v18M650 249v18" stroke="#6d94ad" stroke-width="2" fill="none"/>
+    <rect x="30" y="139" width="220" height="82" rx="10" fill="#f4f8fb" stroke="#9bb7c8"/><text x="140" y="166" fill="#17324d">One mean vs μ₀</text><text x="140" y="190" fill="#40566b">one-sample t</text><text x="140" y="210" fill="#40566b">df = n − 1</text>
+    <rect x="250" y="139" width="220" height="82" rx="10" fill="#f4f8fb" stroke="#9bb7c8"/><text x="360" y="166" fill="#17324d">Matched observations</text><text x="360" y="190" fill="#40566b">paired t on differences</text><text x="360" y="210" fill="#40566b">df = pairs − 1</text>
+    <rect x="470" y="139" width="220" height="82" rx="10" fill="#f4f8fb" stroke="#9bb7c8"/><text x="580" y="166" fill="#17324d">Two independent means</text><text x="580" y="190" fill="#40566b">pooled t or Welch t</text><text x="580" y="210" fill="#40566b">check variance assumption</text>
+    <rect x="690" y="139" width="180" height="82" rx="10" fill="#f4f8fb" stroke="#9bb7c8"/><text x="780" y="166" fill="#17324d">Two variances</text><text x="780" y="190" fill="#40566b">F = s₁²/s₂²</text><text x="780" y="210" fill="#40566b">normal samples</text>
+    <rect x="60" y="267" width="380" height="82" rx="10" fill="#fff8e8" stroke="#d4b86c"/><text x="250" y="295" fill="#17324d">Three or more independent means</text><text x="250" y="320" fill="#40566b">one-way ANOVA: F = MSbetween / MSwithin</text><text x="250" y="340" fill="#40566b">significant F means at least one mean differs</text>
+    <rect x="460" y="267" width="380" height="82" rx="10" fill="#fff8e8" stroke="#d4b86c"/><text x="650" y="295" fill="#17324d">Test a suspected outlier</text><text x="650" y="320" fill="#40566b">specified Q, 2.5d / 4d, or SD criterion</text><text x="650" y="340" fill="#40566b">preserve data; investigate before exclusion</text>
+  </g>
+  <text x="30" y="395" font-family="Arial,sans-serif" font-size="14" fill="#526679">Check independence, distribution, α, tail and degrees of freedom; statistical significance is not practical importance.</text>
+</svg>

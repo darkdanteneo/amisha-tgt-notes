@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" role="img" aria-labelledby="title desc">
+  <title id="title">Worked seven-box elimination</title>
+  <desc id="desc">Seven slots from top to bottom. C is fixed at slot 3. G can be 1 or 5, but is not at the top, so G is 5. F can be 2, 4 or 6; 4 conflicts with C and 6 makes A conflict with G. The final order is A, F, C, E, G, H, I.</desc>
+  <defs><style>
+    .title{font:700 22px Arial,sans-serif;fill:#17324d}.head{font:700 16px Arial,sans-serif;fill:#17324d}.txt{font:15px Arial,sans-serif;fill:#263746}.small{font:13px Arial,sans-serif;fill:#526474}.slot{fill:#f5f9fc;stroke:#51718a;stroke-width:2}.fixed{fill:#e6f4ee;stroke:#39815e;stroke-width:2}.answer{fill:#fff2d8;stroke:#bb7626;stroke-width:2}
+  </style></defs>
+  <rect width="820" height="390" fill="#fff"/>
+  <text x="30" y="35" class="title">Seven-box puzzle: place constraints, then fill</text>
+  <text x="52" y="72" class="head">Top</text>
+  <g class="txt" text-anchor="middle">
+    <rect x="42" y="84" width="142" height="36" rx="5" class="answer"/><text x="78" y="108">1</text><text x="144" y="108">A</text>
+    <rect x="42" y="126" width="142" height="36" rx="5" class="answer"/><text x="78" y="150">2</text><text x="144" y="150">F</text>
+    <rect x="42" y="168" width="142" height="36" rx="5" class="fixed"/><text x="78" y="192">3</text><text x="144" y="192">C</text>
+    <rect x="42" y="210" width="142" height="36" rx="5" class="slot"/><text x="78" y="234">4</text><text x="144" y="234">E</text>
+    <rect x="42" y="252" width="142" height="36" rx="5" class="fixed"/><text x="78" y="276">5</text><text x="144" y="276">G</text>
+    <rect x="42" y="294" width="142" height="36" rx="5" class="slot"/><text x="78" y="318">6</text><text x="144" y="318">H</text>
+    <rect x="42" y="336" width="142" height="36" rx="5" class="slot"/><text x="78" y="360">7</text><text x="144" y="360">I</text>
+  </g>
+  <text x="224" y="102" class="head">1. Anchor C = 3</text>
+  <text x="224" y="128" class="txt">G must be 1 or 5.</text>
+  <text x="224" y="152" class="txt">“Not at top” → G = 5.</text>
+  <text x="224" y="198" class="head">2. Test even F slots</text>
+  <text x="224" y="224" class="txt">F = 2, 4 or 6.</text>
+  <text x="224" y="248" class="txt">4 blocked by C; 6 puts A at G's 5.</text>
+  <text x="224" y="272" class="txt">So F = 2 and A = 1.</text>
+  <text x="224" y="318" class="head">3. Fill the remaining pair</text>
+  <text x="224" y="344" class="txt">H immediately above I → H6, I7; E4.</text>
+  <text x="224" y="372" class="small">Second from top = F. Every label is used once.</text>
+</svg>

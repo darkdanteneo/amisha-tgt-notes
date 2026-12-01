@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="520" viewBox="0 0 1080 520" role="img" aria-labelledby="title desc">
+  <title id="title">Conceptual ecological gradient of Himachal Pradesh</title>
+  <desc id="desc">Four broad, overlapping landscape belts from lower Shivalik foothills to the Trans-Himalayan cold desert, showing climate, vegetation, livelihoods and hazards. This is a concept diagram, not a map or a set of fixed elevation boundaries.</desc>
+  <defs>
+    <style>
+      .title { font: 700 25px Arial, sans-serif; fill: #17324d; }
+      .sub { font: 15px Arial, sans-serif; fill: #50677a; }
+      .head { font: 700 17px Arial, sans-serif; fill: #17324d; }
+      .body { font: 14px Arial, sans-serif; fill: #263b4d; }
+      .tag { font: 700 13px Arial, sans-serif; fill: #35566d; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1078" height="518" rx="18" fill="#f7fafc" stroke="#d7e1e8"/>
+  <text x="30" y="43" class="title">Himachal's broad landscape gradient</text>
+  <text x="30" y="70" class="sub">Conceptual belts from lower / warmer to higher / colder and rain-shadow conditions • overlaps vary with aspect, rainfall and river valley</text>
+  <text x="30" y="111" class="tag">LOWER / WARMER</text>
+  <line x1="175" y1="106" x2="905" y2="106" stroke="#7891a1" stroke-width="2"/>
+  <path d="M905 106 l-12 -7 v14 z" fill="#7891a1"/>
+  <text x="927" y="111" class="tag">HIGHER / COLDER</text>
+
+  <g>
+    <rect x="30" y="140" width="245" height="278" rx="14" fill="#fff3df" stroke="#e2bd78" stroke-width="2"/>
+    <rect x="290" y="140" width="245" height="278" rx="14" fill="#edf5df" stroke="#a8c27d" stroke-width="2"/>
+    <rect x="550" y="140" width="245" height="278" rx="14" fill="#e7f3f6" stroke="#88b5c2" stroke-width="2"/>
+    <rect x="810" y="140" width="240" height="278" rx="14" fill="#f0eafa" stroke="#ad9bc9" stroke-width="2"/>
+  </g>
+  <g>
+    <text x="50" y="174" class="head">1 · Shivalik / outer hills</text>
+    <text x="50" y="207" class="tag">Climate</text><text x="50" y="229" class="body">Subtropical; monsoon-influenced</text>
+    <text x="50" y="266" class="tag">Landscape</text><text x="50" y="288" class="body">Foothills, khads, erodible slopes</text>
+    <text x="50" y="325" class="tag">Examples</text><text x="50" y="347" class="body">Maize / wheat; citrus; settlements</text>
+    <text x="50" y="384" class="tag">Watch</text><text x="50" y="405" class="body">Runoff and soil erosion</text>
+
+    <text x="310" y="174" class="head">2 · Lesser / middle Himalaya</text>
+    <text x="310" y="207" class="tag">Climate</text><text x="310" y="229" class="body">Temperate; aspect changes exposure</text>
+    <text x="310" y="266" class="tag">Landscape</text><text x="310" y="288" class="body">Dhauladhar / Pir Panjal ranges;</text><text x="310" y="308" class="body">deep river valleys</text>
+    <text x="310" y="345" class="tag">Examples</text><text x="310" y="367" class="body">Orchards, terraces, pasture, tourism</text>
+    <text x="310" y="400" class="tag">Watch</text><text x="370" y="400" class="body">Slope / road instability</text>
+
+    <text x="570" y="174" class="head">3 · Greater Himalaya</text>
+    <text x="570" y="207" class="tag">Climate</text><text x="570" y="229" class="body">Cold; snow and glacier influence</text>
+    <text x="570" y="266" class="tag">Landscape</text><text x="570" y="288" class="body">High peaks, alpine meadows,</text><text x="570" y="308" class="body">snow-fed headwaters</text>
+    <text x="570" y="345" class="tag">Examples</text><text x="570" y="367" class="body">Seasonal grazing / transhumance</text>
+    <text x="570" y="400" class="tag">Watch</text><text x="630" y="400" class="body">Avalanche / glacial hazards</text>
+
+    <text x="830" y="174" class="head">4 · Trans-Himalayan desert</text>
+    <text x="830" y="207" class="tag">Climate</text><text x="830" y="229" class="body">Cold, dry rain-shadow valleys</text>
+    <text x="830" y="266" class="tag">Landscape</text><text x="830" y="288" class="body">Sparse alpine scrub; high plateaus</text>
+    <text x="830" y="325" class="tag">Examples</text><text x="830" y="347" class="body">Irrigated peas / barley; pastoralism</text>
+    <text x="830" y="384" class="tag">Watch</text><text x="830" y="405" class="body">Water access and seasonal isolation</text>
+  </g>
+  <text x="30" y="468" class="sub">Belts are broad revision cues, not rigid boundaries. Use a current district / relief map for exact locations and exam map work.</text>
+</svg>

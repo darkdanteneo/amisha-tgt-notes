@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Qualitative orbital diagrams for coordination complexes</title>
+  <desc id="desc">Four panels compare octahedral and tetrahedral sigma molecular orbitals, square-planar d8 filling, and Jahn-Teller splitting for an elongated octahedral d9 ion.</desc>
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="600" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#142b45">Coordination bonding: orbital diagrams (qualitative)</text>
+  <g font-family="Arial, sans-serif" fill="#142b45" stroke="#315b7d" stroke-width="2">
+    <rect x="24" y="55" width="565" height="320" rx="12" fill="#f5f9fc"/>
+    <rect x="611" y="55" width="565" height="320" rx="12" fill="#f5f9fc"/>
+    <rect x="24" y="395" width="565" height="340" rx="12" fill="#f5f9fc"/>
+    <rect x="611" y="395" width="565" height="340" rx="12" fill="#f5f9fc"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#142b45">
+    <text x="45" y="88" font-size="20" font-weight="bold">A. Octahedral ML₆, σ-only MO model</text>
+    <text x="632" y="88" font-size="20" font-weight="bold">B. Tetrahedral ML₄, σ-only MO model</text>
+    <text x="45" y="428" font-size="20" font-weight="bold">C. Square-planar d⁸ (common qualitative order)</text>
+    <text x="632" y="428" font-size="20" font-weight="bold">D. Octahedral d⁹ after axial elongation</text>
+  </g>
+  <!-- Oh levels -->
+  <g stroke="#315b7d" stroke-width="4" fill="none">
+    <line x1="210" y1="298" x2="300" y2="298"/><line x1="210" y1="225" x2="300" y2="225"/><line x1="210" y1="151" x2="300" y2="151"/>
+    <line x1="797" y1="298" x2="880" y2="298"/><line x1="797" y1="225" x2="880" y2="225"/><line x1="797" y1="151" x2="880" y2="151"/>
+    <line x1="85" y1="520" x2="180" y2="520"/><line x1="85" y1="565" x2="180" y2="565"/><line x1="85" y1="610" x2="180" y2="610"/><line x1="85" y1="660" x2="128" y2="660"/><line x1="137" y1="660" x2="180" y2="660"/>
+    <line x1="1000" y1="520" x2="1093" y2="520"/><line x1="1000" y1="576" x2="1093" y2="576"/><line x1="1000" y1="633" x2="1093" y2="633"/><line x1="1000" y1="672" x2="1093" y2="672"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#142b45">
+    <text x="313" y="298">σ-bonding set: a₁g + t₁u + e<tspan baseline-shift="sub" font-size="12">g</tspan></text>
+    <text x="313" y="317" font-size="14">filled by 12 ligand-donor e⁻</text>
+    <text x="313" y="231">t₂g: mostly nonbonding (σ-only)</text>
+    <text x="313" y="157">e<tspan baseline-shift="sub" font-size="12">g</tspan>*: σ-antibonding</text>
+    <text x="160" y="124" font-size="14">Energy ↑</text>
+    <path d="M185 218 L185 158 M179 166 L185 158 L191 166" fill="none" stroke="#b34b32" stroke-width="2"/>
+    <text x="112" y="191" fill="#b34b32">Δₒ</text>
+    <text x="892" y="304">σ-bonding: a₁ + t₂</text>
+    <text x="892" y="231">e: mostly nonbonding; lower</text>
+    <text x="892" y="157">t₂*: σ-antibonding; higher</text>
+    <text x="747" y="124" font-size="14">Energy ↑</text>
+    <path d="M772 218 L772 158 M766 166 L772 158 L778 166" fill="none" stroke="#b34b32" stroke-width="2"/>
+    <text x="699" y="191" fill="#b34b32">Δₜ</text>
+    <text x="204" y="525">d<tspan baseline-shift="sub" font-size="12">x²−y²</tspan></text>
+    <text x="204" y="570">d<tspan baseline-shift="sub" font-size="12">xy</tspan></text>
+    <text x="204" y="615">d<tspan baseline-shift="sub" font-size="12">z²</tspan></text>
+    <text x="204" y="665">d<tspan baseline-shift="sub" font-size="12">xz</tspan>, d<tspan baseline-shift="sub" font-size="12">yz</tspan></text>
+    <text x="70" y="500" font-size="14">Energy ↑</text>
+    <text x="300" y="525">empty</text><text x="300" y="570">↑↓</text><text x="300" y="615">↑↓</text><text x="300" y="665">↑↓</text><text x="337" y="665">↑↓</text>
+    <text x="375" y="525">0 e⁻</text><text x="375" y="570">2 e⁻</text><text x="375" y="615">2 e⁻</text><text x="400" y="665">4 e⁻ total</text>
+    <text x="693" y="500" font-size="14">Energy ↑</text>
+    <text x="805" y="525">d<tspan baseline-shift="sub" font-size="12">x²−y²</tspan>: ↑</text><text x="805" y="581">d<tspan baseline-shift="sub" font-size="12">z²</tspan>: ↑↓</text>
+    <text x="805" y="638">d<tspan baseline-shift="sub" font-size="12">xy</tspan>: ↑↓</text><text x="805" y="677">d<tspan baseline-shift="sub" font-size="12">xz</tspan>, d<tspan baseline-shift="sub" font-size="12">yz</tspan>: each ↑↓</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#4c5d6c">
+    <text x="44" y="344">Symmetry permits mixing; plotted states are metal-rich.</text><text x="44" y="363">Detailed order varies with ligand energies and π bonding.</text>
+    <text x="632" y="344">SALC and metal labels share symmetry symbols only;</text><text x="632" y="363">they are not the same physical orbitals.</text>
+    <text x="44" y="710">[Ni(CN)₄]²⁻: d⁸ count = 2 + 2 + 2 + 2; d<tspan baseline-shift="sub" font-size="12">x²−y²</tspan> stays empty.</text>
+    <text x="44" y="729">All electrons pair (diamagnetic); π bonding may shift detailed spacings.</text>
+    <text x="632" y="715">Jahn–Teller splitting removes eg degeneracy; relative shifts are schematic, not to scale.</text>
+  </g>
+</svg>

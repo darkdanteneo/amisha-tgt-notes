@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Dale's Cone of Experience and chemistry PCK</title><desc id="desc">The left panel lists the eleven experience forms in Dale's cone from direct experience to verbal symbols. The right panel links content knowledge, pedagogy and learner/curriculum knowledge to pedagogical content knowledge and three chemistry representations.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:24px;font-weight:700}.pt{font-size:18px;font-weight:700}.lab{font-size:15px}.small{font-size:13px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.band{stroke:#fff;stroke-width:2}.arrow{stroke:#48647b;stroke-width:2;fill:none;marker-end:url(#arr)}
+</style><marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#48647b"/></marker></defs>
+<rect width="1200" height="720" fill="#f4f7fa"/><text class="head" x="600" y="40" text-anchor="middle">Choose a representation for the objective, then connect it to the chemical idea</text>
+<g transform="translate(25 65)"><rect class="box" width="650" height="595"/><text class="pt" x="325" y="32" text-anchor="middle">Dale's Cone of Experience (11 levels)</text>
+<polygon class="band" fill="#c4dfe7" points="300,82 350,82 362,121 288,121"/><text class="small" x="325" y="107" text-anchor="middle">Verbal symbols</text>
+<polygon class="band" fill="#b1d6e0" points="288,122 362,122 374,161 276,161"/><text class="small" x="325" y="147" text-anchor="middle">Visual symbols</text>
+<polygon class="band" fill="#a4cfda" points="276,162 374,162 386,201 264,201"/><text class="small" x="325" y="187" text-anchor="middle">Still pictures</text>
+<polygon class="band" fill="#91c4d0" points="264,202 386,202 398,241 252,241"/><text class="small" x="325" y="227" text-anchor="middle">Motion pictures</text>
+<polygon class="band" fill="#7eb8c7" points="252,242 398,242 410,281 240,281"/><text class="small" x="325" y="267" text-anchor="middle">Educational television</text>
+<polygon class="band" fill="#72acbb" points="240,282 410,282 422,321 228,321"/><text class="small" x="325" y="307" text-anchor="middle">Exhibits</text>
+<polygon class="band" fill="#68a0ad" points="228,322 422,322 434,361 216,361"/><text class="small" x="325" y="347" text-anchor="middle">Study trips</text>
+<polygon class="band" fill="#61949f" points="216,362 434,362 446,401 204,401"/><text class="small" x="325" y="387" text-anchor="middle">Demonstrations</text>
+<polygon class="band" fill="#578892" points="204,402 446,402 458,441 192,441"/><text class="small" x="325" y="427" text-anchor="middle">Dramatized experiences</text>
+<polygon class="band" fill="#4d7b83" points="192,442 458,442 470,481 180,481"/><text class="small" x="325" y="467" text-anchor="middle">Contrived / improvised experiences</text>
+<polygon class="band" fill="#416c73" points="180,482 470,482 487,537 163,537"/><text class="small" x="325" y="505" text-anchor="middle" fill="#ffffff">Direct purposeful experience</text><text class="small" x="325" y="524" text-anchor="middle" fill="#ffffff">e.g., measure a safe reaction yourself</text>
+<text class="small" x="325" y="568" text-anchor="middle">Planning heuristic—not a fixed ranking of learning quality.</text></g>
+<g transform="translate(705 65)"><rect class="box" width="470" height="595"/><text class="pt" x="235" y="32" text-anchor="middle">PCK: make subject ideas learnable</text>
+<circle cx="235" cy="150" r="70" fill="#e1edf4" stroke="#5d8297" stroke-width="2"/><circle cx="185" cy="220" r="70" fill="#e7f2ed" fill-opacity=".9" stroke="#5d9277" stroke-width="2"/><circle cx="285" cy="220" r="70" fill="#f7eddb" fill-opacity=".9" stroke="#b8893d" stroke-width="2"/>
+<text class="small" x="235" y="104" text-anchor="middle">Subject</text><text class="small" x="235" y="123" text-anchor="middle">knowledge</text><text class="small" x="130" y="252" text-anchor="middle">Pedagogy</text><text class="small" x="340" y="252" text-anchor="middle">Learner +</text><text class="small" x="340" y="270" text-anchor="middle">curriculum</text>
+<rect x="110" y="300" width="250" height="48" rx="12" fill="#e9e1f4" stroke="#7451a6" stroke-width="2"/><text class="lab" x="235" y="330" text-anchor="middle">Pedagogical Content Knowledge</text>
+<text class="lab" x="235" y="386" text-anchor="middle">Chemistry explanation moves across:</text>
+<rect x="25" y="412" width="125" height="65" rx="9" fill="#e4f1f3" stroke="#27828b"/><text class="small" x="87" y="438" text-anchor="middle">Macroscopic</text><text class="small" x="87" y="459" text-anchor="middle">colour / precipitate</text>
+<rect x="172" y="412" width="125" height="65" rx="9" fill="#e8eef8" stroke="#5976a1"/><text class="small" x="234" y="438" text-anchor="middle">Particle model</text><text class="small" x="234" y="459" text-anchor="middle">ions / molecules</text>
+<rect x="320" y="412" width="125" height="65" rx="9" fill="#fbefdd" stroke="#b47b27"/><text class="small" x="382" y="438" text-anchor="middle">Symbolic</text><text class="small" x="382" y="459" text-anchor="middle">equation / graph</text>
+<path class="arrow" d="M150 444H164 M297 444H312 M382 482V514H87V482"/>
+<text class="small" x="235" y="548" text-anchor="middle">Use a model/analogy, state its limits,</text><text class="small" x="235" y="568" text-anchor="middle">then test understanding in a new context.</text></g>
+<text x="600" y="695" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#17324d">Adapt media and models to the learning outcome, safety, accessibility and students' prior knowledge.</text>
+</svg>

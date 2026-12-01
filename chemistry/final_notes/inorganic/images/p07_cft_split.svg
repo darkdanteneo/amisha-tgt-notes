@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="330" viewBox="0 0 820 330" role="img" aria-labelledby="t d">
+  <title id="t">Crystal-field splitting in octahedral and tetrahedral fields</title>
+  <desc id="d">The d orbitals split with t2g below eg in octahedral geometry and e below t2 in tetrahedral geometry; barycenter equations are shown.</desc>
+  <rect width="820" height="330" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">d-orbital splitting: geometry reverses the order</text>
+  <g font-family="Arial,sans-serif" fill="#17324d">
+    <text x="203" y="74" font-size="19" font-weight="700" text-anchor="middle">Octahedral (Oₕ)</text>
+    <text x="617" y="74" font-size="19" font-weight="700" text-anchor="middle">Tetrahedral (Tᵈ)</text>
+    <line x1="190" y1="105" x2="190" y2="240" stroke="#526679" stroke-width="2"/>
+    <line x1="604" y1="105" x2="604" y2="240" stroke="#526679" stroke-width="2"/>
+    <line x1="130" y1="224" x2="260" y2="224" stroke="#9aa9b5" stroke-dasharray="6 5" stroke-width="2"/>
+    <line x1="544" y1="224" x2="674" y2="224" stroke="#9aa9b5" stroke-dasharray="6 5" stroke-width="2"/>
+    <line x1="142" y1="199" x2="238" y2="199" stroke="#376b99" stroke-width="5"/><text x="247" y="204" font-size="16">t₂g (−0.4Δₒ)</text>
+    <line x1="142" y1="135" x2="238" y2="135" stroke="#b36b36" stroke-width="5"/><text x="247" y="140" font-size="16">eᵍ (+0.6Δₒ)</text>
+    <line x1="556" y1="199" x2="652" y2="199" stroke="#376b99" stroke-width="5"/><text x="660" y="204" font-size="16">t₂ (+0.4Δₜ)</text>
+    <line x1="556" y1="135" x2="652" y2="135" stroke="#b36b36" stroke-width="5"/><text x="660" y="140" font-size="16">e (−0.6Δₜ)</text>
+    <path d="M118 135v64M110 143l8-8 8 8M110 191l8 8 8-8" fill="none" stroke="#526679" stroke-width="2"/>
+    <path d="M532 135v64M524 143l8-8 8 8M524 191l8 8 8-8" fill="none" stroke="#526679" stroke-width="2"/>
+    <text x="203" y="270" font-size="15" text-anchor="middle">Δₒ = 10Dq</text>
+    <text x="617" y="270" font-size="15" text-anchor="middle">Δₜ ≈ 4Δₒ/9 (similar systems)</text>
+    <text x="410" y="307" font-size="14" text-anchor="middle" fill="#526679">Both sets conserve the barycenter: total weighted energy shift = 0.</text>
+  </g>
+</svg>

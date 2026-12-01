@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430" role="img" aria-labelledby="title desc">
+<title id="title">Temperature-composition diagrams for UCST, LCST, and closed-loop miscibility</title>
+<desc id="desc">Three schematic temperature-composition phase diagrams show a UCST dome with a two-liquid region below, an LCST minimum with a two-liquid region above, and a closed miscibility loop with both critical temperatures.</desc>
+<defs><style>
+.bg{fill:#f4f7fb}.panel{fill:#fff;stroke:#cbd5e1;stroke-width:1.5}.head{font:700 20px Arial,sans-serif;fill:#17324d}.lab{font:15px Arial,sans-serif;fill:#334e68}.small{font:13px Arial,sans-serif;fill:#52677c}.axis{stroke:#334e68;stroke-width:2;fill:none}.curve{stroke:#0f766e;stroke-width:3;fill:none}.gap{fill:#fef3c7;fill-opacity:.85;stroke:none}.tie{stroke:#d97706;stroke-width:2;stroke-dasharray:6 4}.dot{fill:#b45309}
+</style></defs>
+<rect class="bg" width="1180" height="430" rx="16"/>
+
+<g transform="translate(20 20)">
+ <rect class="panel" width="365" height="360" rx="12"/>
+ <text class="head" x="182" y="32" text-anchor="middle">UCST: phenol–water</text>
+ <path class="gap" d="M73 280 L102 221 A80 141 0 0 1 262 221 L291 280 Z"/>
+ <path class="axis" d="M64 280V72 M64 280H310"/>
+ <path class="curve" d="M102 221 A80 141 0 0 1 262 221"/>
+ <circle class="dot" cx="182" cy="80" r="5"/>
+ <text class="small" x="190" y="80">UCST</text>
+ <path class="tie" d="M121 130H243"/>
+ <text class="small" x="182" y="120" text-anchor="middle">tie line</text>
+ <text class="lab" x="184" y="250" text-anchor="middle">two liquid layers</text>
+ <text class="small" x="184" y="302" text-anchor="middle">Below dome: L₁ + L₂</text>
+ <text class="small" x="183" y="323" text-anchor="middle">Above dome: one liquid</text>
+ <text class="small" x="50" y="92" transform="rotate(-90 50 92)">T</text>
+ <text class="small" x="185" y="348" text-anchor="middle">composition, x(phenol) →</text>
+</g>
+
+<g transform="translate(407 20)">
+ <rect class="panel" width="365" height="360" rx="12"/>
+ <text class="head" x="182" y="32" text-anchor="middle">LCST: triethylamine–water</text>
+ <path class="gap" d="M93 85 A89 175 0 0 0 271 85 L271 60H93Z"/>
+ <path class="axis" d="M64 280V72 M64 280H310"/>
+ <path class="curve" d="M93 85 A89 175 0 0 0 271 85"/>
+ <circle class="dot" cx="182" cy="260" r="5"/>
+ <text class="small" x="190" y="250">LCST</text>
+ <path class="tie" d="M104 170H260"/>
+ <text class="small" x="182" y="160" text-anchor="middle">tie line</text>
+ <text class="lab" x="182" y="112" text-anchor="middle">two liquid layers</text>
+ <text class="small" x="182" y="302" text-anchor="middle">Below curve: one liquid</text>
+ <text class="small" x="182" y="323" text-anchor="middle">Above curve: L₁ + L₂</text>
+ <text class="small" x="50" y="92" transform="rotate(-90 50 92)">T</text>
+ <text class="small" x="185" y="348" text-anchor="middle">composition, x(triethylamine) →</text>
+</g>
+
+<g transform="translate(794 20)">
+ <rect class="panel" width="365" height="360" rx="12"/>
+ <text class="head" x="182" y="32" text-anchor="middle">Both: nicotine–water</text>
+ <path class="gap" d="M92 162 C92 116 132 78 182 78 C232 78 272 116 272 162 C272 208 232 246 182 246 C132 246 92 208 92 162Z"/>
+ <path class="axis" d="M64 280V72 M64 280H310"/>
+ <path class="curve" d="M92 162 C92 116 132 78 182 78 C232 78 272 116 272 162 C272 208 232 246 182 246 C132 246 92 208 92 162Z"/>
+ <circle class="dot" cx="182" cy="78" r="5"/>
+ <circle class="dot" cx="182" cy="246" r="5"/>
+ <text class="small" x="190" y="78">UCST</text>
+ <text class="small" x="190" y="250">LCST</text>
+ <text class="lab" x="182" y="169" text-anchor="middle">L₁ + L₂</text>
+ <text class="small" x="182" y="302" text-anchor="middle">Inside loop: two liquids</text>
+ <text class="small" x="182" y="323" text-anchor="middle">Outside loop: one liquid</text>
+ <text class="small" x="50" y="92" transform="rotate(-90 50 92)">T</text>
+ <text class="small" x="185" y="348" text-anchor="middle">composition, x(nicotine) →</text>
+</g>
+<text class="small" x="590" y="411" text-anchor="middle">Schematic only; boundaries and tie-line endpoints depend on pressure and composition.</text>
+</svg>

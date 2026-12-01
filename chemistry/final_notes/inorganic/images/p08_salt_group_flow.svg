@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="390" viewBox="0 0 920 390" role="img" aria-labelledby="t d">
+  <title id="t">Classical qualitative cation group-analysis flow</title>
+  <desc id="d">A filtrate sequence for the NCERT group scheme: dilute hydrochloric acid, acidic hydrogen sulfide, ammonium chloride and hydroxide, alkaline hydrogen sulfide, ammonium carbonate, then magnesium tests.</desc>
+  <rect width="920" height="390" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Cation group analysis: follow the filtrate</text>
+  <text x="28" y="62" font-family="Arial,sans-serif" font-size="14" fill="#526679">NCERT-style groups; cation membership differs among laboratory schemes.</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="35" y="94" width="150" height="58" rx="10" fill="#eef5f8" stroke="#9bb7c8"/><text x="110" y="120" font-size="16" font-weight="700">Original solution</text><text x="110" y="140" font-size="13">test NH₄⁺ separately</text>
+    <path d="M185 123h32" stroke="#526679" stroke-width="2"/><path d="M217 123l-9-5v10z" fill="#526679"/>
+    <rect x="220" y="94" width="150" height="58" rx="10" fill="#f7eff0" stroke="#c79a9f"/><text x="295" y="120" font-size="16" font-weight="700">Add dilute HCl</text><text x="295" y="140" font-size="13">Group I precipitate</text>
+    <path d="M370 123h32" stroke="#526679" stroke-width="2"/><path d="M402 123l-9-5v10z" fill="#526679"/>
+    <rect x="405" y="94" width="150" height="58" rx="10" fill="#f8f5eb" stroke="#c9ba83"/><text x="480" y="120" font-size="16" font-weight="700">Acidic H₂S</text><text x="480" y="140" font-size="13">Group II sulfides</text>
+    <path d="M555 123h32" stroke="#526679" stroke-width="2"/><path d="M587 123l-9-5v10z" fill="#526679"/>
+    <rect x="590" y="94" width="150" height="58" rx="10" fill="#f2f0f8" stroke="#a99bbe"/><text x="665" y="120" font-size="16" font-weight="700">NH₄Cl + NH₄OH</text><text x="665" y="140" font-size="13">Group III hydroxides</text>
+    <path d="M740 123h32" stroke="#526679" stroke-width="2"/><path d="M772 123l-9-5v10z" fill="#526679"/>
+    <rect x="775" y="94" width="110" height="58" rx="10" fill="#eef6ef" stroke="#9eb89e"/><text x="830" y="120" font-size="16" font-weight="700">Alkaline H₂S</text><text x="830" y="140" font-size="13">Group IV</text>
+    <path d="M830 152v42H695" fill="none" stroke="#526679" stroke-width="2"/><path d="M695 194l9-5v10z" fill="#526679"/>
+    <rect x="540" y="168" width="150" height="58" rx="10" fill="#f8f5eb" stroke="#c9ba83"/><text x="615" y="194" font-size="16" font-weight="700">(NH₄)₂CO₃</text><text x="615" y="214" font-size="13">Group V carbonates</text>
+    <path d="M540 197h-42" stroke="#526679" stroke-width="2"/><path d="M498 197l9-5v10z" fill="#526679"/>
+    <rect x="348" y="168" width="150" height="58" rx="10" fill="#eef5f8" stroke="#9bb7c8"/><text x="423" y="194" font-size="16" font-weight="700">Filtrate</text><text x="423" y="214" font-size="13">Group VI: Mg²⁺ tests</text>
+  </g>
+  <rect x="38" y="264" width="844" height="76" rx="12" fill="#fff8e8" stroke="#d4b86c"/>
+  <text x="60" y="291" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#17324d">Why the sequence works</text>
+  <text x="60" y="316" font-family="Arial,sans-serif" font-size="15" fill="#40566b">Acid suppresses [S²⁻]; buffered NH₄⁺/NH₃ controls [OH⁻]; precipitation occurs when ion product &gt; Ksp.</text>
+  <text x="38" y="370" font-family="Arial,sans-serif" font-size="13" fill="#526679">Use confirmatory tests on separated fractions. The flow chart identifies group precipitations, not individual ions by itself.</text>
+</svg>

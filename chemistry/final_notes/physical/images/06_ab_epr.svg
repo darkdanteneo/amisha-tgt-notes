@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="500" viewBox="0 0 1160 500" role="img" aria-labelledby="t d">
+  <title id="t">Second-order NMR, EPR hyperfine splitting and spin-one zero-field splitting</title>
+  <desc id="d">The left panel compares equal-intensity first-order AX doublets with a roofed AB pattern. The middle panel shows a proton quartet and nitrogen-14 triplet on a magnetic-field axis. The right panel shows axial and rhombic zero-field splitting of an S equals one state.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:22px;font-weight:700}.head{font-size:18px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.axis{stroke:#334e68;stroke-width:2}.nmr{stroke:#1677b8;stroke-width:3}.epr{stroke:#27855d;stroke-width:3}.level{stroke:#334e68;stroke-width:3}.guide{stroke:#8b99a8;stroke-dasharray:4 4;stroke-width:1.5}
+  </style></defs>
+  <rect width="1160" height="500" fill="#f4f7fa"/><text x="580" y="34" text-anchor="middle" class="title">Recognize line mixing and electron-spin splitting patterns</text>
+
+  <g transform="translate(20 55)"><rect width="380" height="410" class="box"/><text x="190" y="31" text-anchor="middle" class="head">NMR: AX vs AB</text>
+    <text x="58" y="72" class="lab">AX, Δν/J ≫ 1: first-order doublets</text><line x1="58" y1="174" x2="345" y2="174" class="axis"/>
+    <line x1="110" y1="174" x2="110" y2="116" class="nmr"/><line x1="130" y1="174" x2="130" y2="116" class="nmr"/><line x1="260" y1="174" x2="260" y2="116" class="nmr"/><line x1="280" y1="174" x2="280" y2="116" class="nmr"/>
+    <text x="120" y="195" text-anchor="middle" class="small">A</text><text x="270" y="195" text-anchor="middle" class="small">B</text>
+    <text x="58" y="230" class="lab">AB, Δν/J = 2: second-order “roofing”</text><line x1="58" y1="341" x2="345" y2="341" class="axis"/>
+    <line x1="120" y1="341" x2="120" y2="305" class="nmr"/><line x1="160" y1="341" x2="160" y2="260" class="nmr"/><line x1="215" y1="341" x2="215" y2="260" class="nmr"/><line x1="255" y1="341" x2="255" y2="305" class="nmr"/>
+    <text x="190" y="377" text-anchor="middle" class="small">unequal intensities; inner lines roof toward the partner</text><text x="190" y="397" text-anchor="middle" class="small">A₂: no mutual splitting; magnetic equivalents share outside J.</text>
+  </g>
+
+  <g transform="translate(420 55)"><rect width="390" height="410" class="box"/><text x="195" y="31" text-anchor="middle" class="head">EPR hyperfine</text>
+    <text x="195" y="66" text-anchor="middle" class="lab">3 equivalent ¹H (I=½): quartet, 1:3:3:1</text><line x1="55" y1="196" x2="345" y2="196" class="axis"/>
+    <line x1="105" y1="196" x2="105" y2="162" class="epr"/><line x1="175" y1="196" x2="175" y2="94" class="epr"/><line x1="245" y1="196" x2="245" y2="94" class="epr"/><line x1="315" y1="196" x2="315" y2="162" class="epr"/>
+    <text x="195" y="219" text-anchor="middle" class="small">B (mT), fixed microwave frequency</text>
+    <text x="195" y="260" text-anchor="middle" class="lab">one ¹⁴N (I=1): triplet, 1:1:1</text><line x1="55" y1="370" x2="345" y2="370" class="axis"/>
+    <line x1="120" y1="370" x2="120" y2="320" class="epr"/><line x1="200" y1="370" x2="200" y2="320" class="epr"/><line x1="280" y1="370" x2="280" y2="320" class="epr"/>
+    <text x="195" y="394" text-anchor="middle" class="small">equal spacing a; heights show hyperfine intensity ratios</text>
+  </g>
+
+  <g transform="translate(830 55)"><rect width="310" height="410" class="box"/><text x="155" y="31" text-anchor="middle" class="head">S = 1 zero-field splitting</text><text x="155" y="56" text-anchor="middle" class="small">axial spin Hamiltonian; no external field</text>
+    <line x1="52" y1="350" x2="145" y2="350" class="axis"/><line x1="52" y1="350" x2="52" y2="92" class="axis"/><text x="25" y="215" transform="rotate(-90 25 215)" class="small">energy</text>
+    <line x1="75" y1="145" x2="143" y2="145" class="level"/><text x="149" y="150" class="small">mₛ=±1, D/3</text>
+    <line x1="75" y1="302" x2="143" y2="302" class="level"/><text x="149" y="307" class="small">mₛ=0, −2D/3</text>
+    <line x1="107" y1="153" x2="107" y2="294" class="guide"/><text x="112" y="225" class="small">gap D</text>
+    <text x="155" y="345" text-anchor="middle" class="small">E=0: ±1 remain degenerate</text>
+    
+    <text x="155" y="382" text-anchor="middle" class="small">rhombic E≠0 splits ±1 by 2E</text><text x="155" y="400" text-anchor="middle" class="small">Half-integer spins retain Kramers pairs.</text>
+  </g>
+  <text x="580" y="490" text-anchor="middle" class="small">NMR horizontal axis is frequency/chemical shift; EPR horizontal axis is field. Stick heights are schematic except the labelled hyperfine ratios.</text>
+</svg>

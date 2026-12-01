@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="510" viewBox="0 0 1120 510" role="img" aria-labelledby="t d">
+  <title id="t">Peptide bond and nucleic acid structure</title>
+  <desc id="d">A peptide bond with its resonance contributor and an antiparallel DNA ladder showing complementary base pairs beside an RNA strand.</desc>
+  <rect width="1120" height="510" fill="#fff"/>
+  <text x="30" y="42" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Protein and nucleic-acid structure cues</text>
+  <rect x="25" y="70" width="505" height="400" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+  <text x="277" y="107" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#17324d">Peptide bond</text>
+  <g font-family="Arial,sans-serif" font-size="20" text-anchor="middle" fill="#17324d">
+    <text x="277" y="171">H₂N–CH(R)–C(=O)–NH–CH(R′)–CO₂H</text>
+    <rect x="250" y="143" width="111" height="38" rx="6" fill="#fff0dc" stroke="#c27832" stroke-width="2"/>
+    <text x="305" y="170" font-weight="700">C(=O)–NH</text>
+    <text x="277" y="218" font-size="16">resonance → partial C–N double bond</text>
+  </g>
+  <text x="277" y="274" font-family="Arial,sans-serif" font-size="19" font-weight="700" text-anchor="middle" fill="#17324d">R–C(=O)–NH–R′ ↔ R–C(–O⁻)=N⁺H–R′</text>
+  <text x="277" y="409" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#526679">Planar peptide unit; restricted rotation. Proteins are read N → C.</text>
+
+  <rect x="555" y="70" width="540" height="400" rx="14" fill="#f1f7ec" stroke="#668348" stroke-width="2"/>
+  <text x="825" y="107" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#17324d">DNA is antiparallel; RNA is usually single-stranded</text>
+  <g stroke="#52845c" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M650 145L650 345M1000 145L1000 345"/>
+  </g>
+  <g stroke="#526679" stroke-width="3">
+    <path d="M650 170H1000M650 215H1000M650 260H1000M650 305H1000"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#17324d">
+    <text x="735" y="164">A</text><text x="915" y="164">T</text>
+    <text x="735" y="209">G</text><text x="915" y="209">C</text>
+    <text x="735" y="254">C</text><text x="915" y="254">G</text>
+    <text x="735" y="299">T</text><text x="915" y="299">A</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="17" fill="#17324d">
+    <text x="596" y="140">5′</text><text x="596" y="365">3′</text>
+    <text x="1020" y="140">3′</text><text x="1020" y="365">5′</text>
+    <text x="815" y="190" text-anchor="middle" font-size="15" fill="#526679">A–T: 2 H bonds</text>
+    <text x="815" y="235" text-anchor="middle" font-size="15" fill="#526679">G–C: 3 H bonds</text>
+  </g>
+  <text x="825" y="400" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#17324d">RNA: ribose 2′-OH; U replaces T; mRNA, tRNA, rRNA have distinct roles.</text>
+  <text x="560" y="493" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">Schematic only; hydrogen bonds and double-helix twist are not drawn to scale.</text>
+</svg>

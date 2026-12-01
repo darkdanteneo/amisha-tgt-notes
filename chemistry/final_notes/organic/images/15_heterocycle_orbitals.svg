@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-labelledby="t d">
+  <title id="t">Aromatic orbital and lone-pair comparison for common heterocycles</title>
+  <desc id="d">Pyrrole, furan and thiophene each use one heteroatom lone pair in the aromatic pi sextet; pyridine uses one p electron from nitrogen and keeps its lone pair in plane.</desc>
+  <rect width="1120" height="500" fill="#fff"/>
+  <text x="30" y="42" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Which lone pair belongs to the aromatic π system?</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="165" y="94" font-size="20" font-weight="700">Pyrrole</text>
+    <text x="420" y="94" font-size="20" font-weight="700">Furan</text>
+    <text x="675" y="94" font-size="20" font-weight="700">Thiophene</text>
+    <text x="930" y="94" font-size="20" font-weight="700">Pyridine</text>
+  </g>
+  <g stroke="#526679" stroke-width="4" fill="none" stroke-linejoin="round">
+    <path d="M165 130L225 170L202 240L128 240L105 170Z"/>
+    <path d="M420 130L480 170L457 240L383 240L360 170Z"/>
+    <path d="M675 130L735 170L712 240L638 240L615 170Z"/>
+    <path d="M930 130L982 160L982 220L930 250L878 220L878 160Z"/>
+  </g>
+  <g fill="#fff">
+    <circle cx="165" cy="130" r="16"/><circle cx="420" cy="130" r="16"/>
+    <circle cx="675" cy="130" r="16"/><circle cx="930" cy="130" r="16"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle" fill="#17324d">
+    <text x="165" y="137">NH</text><text x="420" y="137">O</text><text x="675" y="137">S</text><text x="930" y="137">N</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="17" text-anchor="middle" fill="#17324d">
+    <text x="165" y="291">N lone pair → p orbital</text><text x="165" y="318">4 C e⁻ + 2 N e⁻ = 6π</text>
+    <text x="420" y="291">one O lone pair → p orbital</text><text x="420" y="318">4 C e⁻ + 2 O e⁻ = 6π</text>
+    <text x="675" y="291">one S lone pair → p orbital</text><text x="675" y="318">4 C e⁻ + 2 S e⁻ = 6π</text>
+    <text x="930" y="291">one N p electron joins π ring</text><text x="930" y="318">5 C e⁻ + 1 N e⁻ = 6π</text>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="16" text-anchor="middle">
+    <rect x="98" y="352" width="135" height="54" rx="10" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="165" y="376" fill="#17324d">LP is aromatic</text><text x="165" y="397" fill="#17324d">N weak base</text>
+    <rect x="353" y="352" width="135" height="54" rx="10" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="420" y="376" fill="#17324d">2nd LP in plane</text><text x="420" y="397" fill="#17324d">π-rich ring</text>
+    <rect x="608" y="352" width="135" height="54" rx="10" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="675" y="376" fill="#17324d">2nd LP in plane</text><text x="675" y="397" fill="#17324d">π-rich ring</text>
+    <rect x="863" y="352" width="135" height="54" rx="10" fill="#fff1e4" stroke="#b76b2c" stroke-width="2"/><text x="930" y="376" fill="#17324d">N LP stays in-plane</text><text x="930" y="397" fill="#17324d">available for H⁺</text>
+  </g>
+  <text x="560" y="462" font-family="Arial,sans-serif" font-size="15" text-anchor="middle" fill="#526679">All four rings have a 6π aromatic system; the location of the heteroatom lone pair explains their different basicity/reactivity.</text>
+</svg>

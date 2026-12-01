@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" role="img" aria-labelledby="title desc">
+  <title id="title">Normal-mode motion and IR/Raman activity in carbon dioxide and water</title>
+  <desc id="desc">Qualitative arrows show the three carbon dioxide modes and the three water modes. CO2 has mutual exclusion from its centre of symmetry; all water fundamentals can be both IR and Raman active.</desc>
+  <defs>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#187ca7"/></marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#172033}.title{font-size:20px;font-weight:700}.head{font-size:16px;font-weight:700}.mode{font-size:13px;font-weight:700}.note{font-size:12px}.atomO{fill:#db5a4a;stroke:#9e3128;stroke-width:2}.atomC{fill:#4a576c;stroke:#29354a;stroke-width:2}.atomH{fill:#f5f7fa;stroke:#506078;stroke-width:2}.bond{stroke:#46556c;stroke-width:4}.motion{stroke:#187ca7;stroke-width:2.5;marker-end:url(#arr)}.panel{fill:#f7f9fc;stroke:#d7dee8;stroke-width:1.5}
+    </style>
+  </defs>
+  <rect width="1040" height="460" rx="14" fill="#fff"/>
+  <text x="520" y="30" text-anchor="middle" class="title">Normal-mode motion and IR/Raman selection rules</text>
+  <rect x="24" y="48" width="535" height="400" rx="10" class="panel"/>
+  <rect x="575" y="48" width="440" height="400" rx="10" class="panel"/>
+  <text x="291" y="73" text-anchor="middle" class="head">CO₂ — linear, centrosymmetric</text>
+  <text x="795" y="73" text-anchor="middle" class="head">H₂O — bent, no inversion centre</text>
+  <!-- CO2 symmetric stretch -->
+  <text x="45" y="112" class="mode">Symmetric stretch</text>
+  <line x1="132" y1="137" x2="282" y2="137" class="bond"/>
+  <circle cx="132" cy="137" r="17" class="atomO"/><circle cx="207" cy="137" r="13" class="atomC"/><circle cx="282" cy="137" r="17" class="atomO"/>
+  <text x="132" y="141" text-anchor="middle" class="note" fill="#fff">O</text><text x="207" y="141" text-anchor="middle" class="note" fill="#fff">C</text><text x="282" y="141" text-anchor="middle" class="note" fill="#fff">O</text>
+  <line x1="115" y1="137" x2="78" y2="137" class="motion"/><line x1="299" y1="137" x2="336" y2="137" class="motion"/>
+  <text x="365" y="132" class="note">Raman active</text><text x="365" y="149" class="note">IR inactive</text>
+  <!-- CO2 asymmetric stretch -->
+  <text x="45" y="184" class="mode">Asymmetric stretch</text>
+  <line x1="132" y1="207" x2="282" y2="207" class="bond"/>
+  <circle cx="132" cy="207" r="17" class="atomO"/><circle cx="207" cy="207" r="13" class="atomC"/><circle cx="282" cy="207" r="17" class="atomO"/>
+  <text x="132" y="211" text-anchor="middle" class="note" fill="#fff">O</text><text x="207" y="211" text-anchor="middle" class="note" fill="#fff">C</text><text x="282" y="211" text-anchor="middle" class="note" fill="#fff">O</text>
+  <line x1="149" y1="207" x2="177" y2="207" class="motion"/><line x1="194" y1="226" x2="168" y2="226" class="motion"/><line x1="299" y1="207" x2="336" y2="207" class="motion"/>
+  <text x="365" y="202" class="note">IR active</text><text x="365" y="219" class="note">Raman inactive</text>
+  <!-- CO2 bend -->
+  <text x="45" y="255" class="mode">Bending (doubly degenerate)</text>
+  <line x1="132" y1="283" x2="207" y2="283" class="bond"/><line x1="207" y1="283" x2="282" y2="283" class="bond"/>
+  <circle cx="132" cy="283" r="17" class="atomO"/><circle cx="207" cy="283" r="13" class="atomC"/><circle cx="282" cy="283" r="17" class="atomO"/>
+  <text x="132" y="287" text-anchor="middle" class="note" fill="#fff">O</text><text x="207" y="287" text-anchor="middle" class="note" fill="#fff">C</text><text x="282" y="287" text-anchor="middle" class="note" fill="#fff">O</text>
+  <line x1="132" y1="266" x2="132" y2="237" class="motion"/><line x1="207" y1="298" x2="207" y2="320" class="motion"/><line x1="282" y1="266" x2="282" y2="237" class="motion"/>
+  <text x="365" y="278" class="note">IR active</text><text x="365" y="295" class="note">Raman inactive</text>
+  <text x="42" y="425" class="note">Centrosymmetric CO₂: mutual exclusion: g may be Raman; u may be IR.</text>
+  <!-- H2O symmetric / asymmetric -->
+  <text x="600" y="116" class="mode">Symmetric stretch</text>
+  <line x1="772" y1="159" x2="742" y2="117" class="bond"/><line x1="772" y1="159" x2="802" y2="117" class="bond"/>
+  <circle cx="772" cy="159" r="16" class="atomO"/><circle cx="742" cy="117" r="12" class="atomH"/><circle cx="802" cy="117" r="12" class="atomH"/>
+  <text x="772" y="163" text-anchor="middle" class="note" fill="#fff">O</text><text x="742" y="121" text-anchor="middle" class="note">H</text><text x="802" y="121" text-anchor="middle" class="note">H</text>
+  <line x1="733" y1="108" x2="715" y2="90" class="motion"/><line x1="811" y1="108" x2="829" y2="90" class="motion"/><line x1="772" y1="176" x2="772" y2="194" class="motion"/>
+  <text x="865" y="137" class="note">IR + Raman</text>
+  <text x="600" y="220" class="mode">Asymmetric stretch</text>
+  <line x1="772" y1="264" x2="742" y2="222" class="bond"/><line x1="772" y1="264" x2="802" y2="222" class="bond"/>
+  <circle cx="772" cy="264" r="16" class="atomO"/><circle cx="742" cy="222" r="12" class="atomH"/><circle cx="802" cy="222" r="12" class="atomH"/>
+  <text x="772" y="268" text-anchor="middle" class="note" fill="#fff">O</text><text x="742" y="226" text-anchor="middle" class="note">H</text><text x="802" y="226" text-anchor="middle" class="note">H</text>
+  <line x1="730" y1="211" x2="753" y2="234" class="motion"/><line x1="814" y1="211" x2="836" y2="189" class="motion"/><line x1="756" y1="264" x2="735" y2="264" class="motion"/>
+  <text x="865" y="234" class="note">IR + Raman</text>
+  <text x="600" y="310" class="mode">Bending (angle changes)</text>
+  <line x1="772" y1="365" x2="742" y2="323" class="bond"/><line x1="772" y1="365" x2="802" y2="323" class="bond"/>
+  <circle cx="772" cy="365" r="16" class="atomO"/><circle cx="742" cy="323" r="12" class="atomH"/><circle cx="802" cy="323" r="12" class="atomH"/>
+  <text x="772" y="369" text-anchor="middle" class="note" fill="#fff">O</text><text x="742" y="327" text-anchor="middle" class="note">H</text><text x="802" y="327" text-anchor="middle" class="note">H</text>
+  <line x1="733" y1="314" x2="715" y2="297" class="motion"/><line x1="811" y1="314" x2="829" y2="297" class="motion"/><line x1="772" y1="382" x2="772" y2="404" class="motion"/>
+  <text x="865" y="354" class="note">IR + Raman</text>
+  <text x="600" y="425" class="note">Arrows show directions; amplitudes are not to scale.</text>
+</svg>

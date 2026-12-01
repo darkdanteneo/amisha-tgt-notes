@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620" role="img" aria-labelledby="title desc">
+  <title id="title">Ethane Newman projections and torsional-energy profile</title>
+  <desc id="desc">Staggered ethane has rear hydrogens offset by 60 degrees and lower energy. Eclipsed ethane has aligned hydrogens and higher energy. Three maxima and minima occur in one full rotation.</desc>
+  <defs>
+    <style>
+      .title{font:700 26px Arial,sans-serif;fill:#0f172a}
+      .head{font:700 21px Arial,sans-serif;fill:#0f172a}
+      .txt{font:17px Arial,sans-serif;fill:#334155}
+      .small{font:15px Arial,sans-serif;fill:#475569}
+      .front{stroke:#2563eb;stroke-width:4;stroke-linecap:round}
+      .rear{stroke:#ea580c;stroke-width:4;stroke-linecap:round}
+      .axis{stroke:#64748b;stroke-width:2}
+      .energy{fill:none;stroke:#7c3aed;stroke-width:4}
+    </style>
+  </defs>
+  <rect width="1100" height="620" fill="#ffffff"/>
+  <text x="550" y="42" text-anchor="middle" class="title">Ethane rotation: Newman views and torsional strain</text>
+  <text x="280" y="86" text-anchor="middle" class="head">Staggered · dihedral 60°</text>
+  <text x="820" y="86" text-anchor="middle" class="head">Eclipsed · dihedral 0°</text>
+  <!-- Staggered Newman projection: front bonds at -90, 30, 150 degrees; rear bonds offset by 60 degrees. -->
+  <circle cx="280" cy="220" r="31" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="280" cy="220" r="7" fill="#2563eb"/>
+  <line x1="280" y1="220" x2="280" y2="122" class="front"/>
+  <line x1="280" y1="220" x2="365" y2="269" class="front"/>
+  <line x1="280" y1="220" x2="195" y2="269" class="front"/>
+  <line x1="264" y1="193" x2="220" y2="117" class="rear"/>
+  <line x1="307" y1="220" x2="395" y2="220" class="rear"/>
+  <line x1="264" y1="247" x2="220" y2="323" class="rear"/>
+  <text x="280" y="112" text-anchor="middle" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="378" y="286" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="158" y="286" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="199" y="108" class="small" fill="#c2410c">Hʳ</text>
+  <text x="402" y="226" class="small" fill="#c2410c">Hʳ</text>
+  <text x="199" y="340" class="small" fill="#c2410c">Hʳ</text>
+  <text x="280" y="380" text-anchor="middle" class="txt">Rear H atoms lie between front H atoms.</text>
+  <text x="280" y="406" text-anchor="middle" class="small">Lower torsional repulsion · energy minimum</text>
+  <!-- Eclipsed Newman projection: rear and front bonds share azimuths. -->
+  <circle cx="820" cy="220" r="31" fill="#fff7ed" stroke="#ea580c" stroke-width="3"/>
+  <circle cx="820" cy="220" r="7" fill="#2563eb"/>
+  <line x1="820" y1="220" x2="820" y2="122" class="front"/>
+  <line x1="820" y1="220" x2="905" y2="269" class="front"/>
+  <line x1="820" y1="220" x2="735" y2="269" class="front"/>
+  <line x1="820" y1="189" x2="820" y2="105" class="rear"/>
+  <line x1="847" y1="235" x2="905" y2="269" class="rear"/>
+  <line x1="793" y1="235" x2="735" y2="269" class="rear"/>
+  <text x="820" y="96" text-anchor="middle" class="small" fill="#c2410c">Hʳ</text>
+  <text x="920" y="286" class="small" fill="#c2410c">Hʳ</text>
+  <text x="711" y="286" class="small" fill="#c2410c">Hʳ</text>
+  <text x="820" y="159" text-anchor="middle" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="869" y="248" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="756" y="248" class="small" fill="#1d4ed8">Hᶠ</text>
+  <text x="820" y="380" text-anchor="middle" class="txt">Rear H atoms align with front H atoms.</text>
+  <text x="820" y="406" text-anchor="middle" class="small">Greater torsional repulsion · energy maximum</text>
+  <!-- Energy curve: maxima at eclipsed 0, 120, 240, 360 degrees; minima at staggered 60, 180, 300 degrees. -->
+  <line x1="110" y1="550" x2="1000" y2="550" class="axis"/>
+  <line x1="110" y1="445" x2="110" y2="550" class="axis"/>
+  <path d="M110 455 C158 455,197 535,258 535 C319 535,347 455,407 455 C466 455,495 535,555 535 C614 535,644 455,703 455 C762 455,792 535,852 535 C912 535,941 455,1000 455" class="energy"/>
+  <text x="72" y="456" text-anchor="end" class="small">high</text>
+  <text x="72" y="540" text-anchor="end" class="small">low</text>
+  <text x="550" y="588" text-anchor="middle" class="txt">Rotation angle φ · three maxima and three minima per 360° turn</text>
+  <text x="1008" y="454" class="small">eclipsed</text>
+  <text x="1008" y="536" class="small">staggered</text>
+  <text x="550" y="469" text-anchor="middle" class="small">Barrier ≈ 12 kJ mol⁻¹ (≈ 2.9 kcal mol⁻¹)</text>
+</svg>

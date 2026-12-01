@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="570" viewBox="0 0 1080 570" role="img" aria-labelledby="t d">
+  <title id="t">Polymer chain architectures and physical behavior</title>
+  <desc id="d">Linear, branched and cross-linked chains, plus crystalline and amorphous regions in a polymer.</desc>
+  <rect width="1080" height="570" fill="#fff"/>
+  <text x="35" y="45" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Architecture controls packing and mechanical response</text>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="5">
+    <path d="M55 125H335M55 155H335M55 185H335" stroke="#376b99"/>
+    <path d="M405 125H685M465 125V88M550 155V198M625 185V220" stroke="#a45a36"/>
+    <path d="M760 120H1010M760 165H1010M760 210H1010M805 120V165M885 165V210M965 120V165" stroke="#4c8057"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="195" y="245" font-size="20" font-weight="700">Linear</text><text x="195" y="274" font-size="16">packs regularly; can crystallize</text>
+    <text x="545" y="245" font-size="20" font-weight="700">Branched</text><text x="545" y="274" font-size="16">packing is hindered; often less dense</text>
+    <text x="885" y="245" font-size="20" font-weight="700">Cross-linked network</text><text x="885" y="274" font-size="16">resists flow; thermoset if highly cross-linked</text>
+  </g>
+  <rect x="48" y="330" width="984" height="184" rx="14" fill="#f8fafb" stroke="#c6d0d8" stroke-width="2"/>
+  <text x="75" y="368" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#17324d">Elastomer: flexible chains with sparse cross-links</text>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M80 432C130 385 168 477 218 430S305 388 348 433" stroke="#376b99"/>
+    <path d="M80 468C130 420 168 510 218 466S305 425 348 470" stroke="#b8644c"/>
+    <path d="M218 430L218 466" stroke="#4c8057"/>
+    <path d="M470 450H610" stroke="#526679" marker-end="url(#arrow)"/>
+    <path d="M680 432C730 424 865 424 915 432" stroke="#376b99"/>
+    <path d="M680 468C730 476 865 476 915 468" stroke="#b8644c"/>
+    <path d="M800 432L800 468" stroke="#4c8057"/>
+  </g>
+  <text x="395" y="456" font-family="Arial,sans-serif" font-size="16" fill="#17324d">stretch</text>
+  <text x="830" y="498" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#526679">Chains extend, then recoil; cross-links limit permanent sliding.</text>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#526679"/></marker></defs>
+</svg>

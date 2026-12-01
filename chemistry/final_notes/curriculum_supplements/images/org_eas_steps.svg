@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="330" viewBox="0 0 1150 330" role="img" aria-labelledby="title desc">
+  <title id="title">Electrophilic aromatic substitution three-step mechanism</title>
+  <desc id="desc">Electrophile generation, sigma-complex formation, and deprotonation restoring aromaticity.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+    <style>
+      .b{rx:16;stroke:#94a3b8;stroke-width:2}.head{font:700 21px Arial;fill:#0f172a}.txt{font:17px Arial;fill:#334155}.arr{stroke:#334155;stroke-width:2.5;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1150" height="330" fill="white"/>
+  <text x="575" y="38" text-anchor="middle" class="head">Electrophilic aromatic substitution (EAS)</text>
+  <rect x="35" y="78" width="300" height="190" class="b" fill="#eff6ff"/>
+  <text x="185" y="118" text-anchor="middle" class="head">1 · Generate E⁺</text>
+  <text x="185" y="158" text-anchor="middle" class="txt">Reagent / Lewis acid</text>
+  <text x="185" y="190" text-anchor="middle" class="txt">creates a strong</text>
+  <text x="185" y="222" text-anchor="middle" class="txt">electrophile</text>
+  <path d="M340 173H405" class="arr"/>
+  <rect x="415" y="78" width="320" height="190" class="b" fill="#fef3c7"/>
+  <text x="575" y="118" text-anchor="middle" class="head">2 · Form σ-complex</text>
+  <text x="575" y="158" text-anchor="middle" class="txt">π electrons bond to E</text>
+  <text x="575" y="190" text-anchor="middle" class="txt">aromaticity is temporarily lost</text>
+  <text x="575" y="222" text-anchor="middle" class="txt">positive charge is delocalized</text>
+  <path d="M740 173H805" class="arr"/>
+  <rect x="815" y="78" width="300" height="190" class="b" fill="#dcfce7"/>
+  <text x="965" y="118" text-anchor="middle" class="head">3 · Restore aromaticity</text>
+  <text x="965" y="158" text-anchor="middle" class="txt">Base removes H⁺ from</text>
+  <text x="965" y="190" text-anchor="middle" class="txt">the E-bearing carbon</text>
+  <text x="965" y="222" text-anchor="middle" class="txt">→ Ar–E product</text>
+  <text x="575" y="305" text-anchor="middle" class="txt">Regioselectivity reflects substituent effects on the σ-complex and steric access.</text>
+</svg>

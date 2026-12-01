@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="455" viewBox="0 0 1180 455" role="img" aria-labelledby="t d">
+<title id="t">Perkin condensation of salicylaldehyde to coumarin</title>
+<desc id="d">Salicylaldehyde and acetic anhydride form open-chain ortho-hydroxycinnamic acid, which gives a ferric chloride phenol response; acid and heat lactonize it to coumarin, consuming the free phenolic hydroxyl.</desc>
+<rect width="1180" height="455" fill="#fff"/>
+<text x="590" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Salicylaldehyde Perkin sequence: intermediate → ring closure</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<rect x="25" y="78" width="330" height="180" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="190" y="116" font-size="18" font-weight="700">Start</text>
+<text x="190" y="157" font-size="19">o-HO–C₆H₄–CHO</text>
+<text x="190" y="193" font-size="16">+ (CH₃CO)₂O</text>
+<text x="190" y="224" font-size="16">NaOAc, heat</text>
+<rect x="425" y="78" width="330" height="180" rx="12" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<text x="590" y="116" font-size="18" font-weight="700">Open-chain product</text>
+<text x="590" y="157" font-size="18">o-HO–C₆H₄–CH=CH–CO₂H</text>
+<text x="590" y="193" font-size="15">o-hydroxycinnamic acid</text>
+<text x="590" y="224" font-size="15" fill="#48865b">free phenolic OH → FeCl₃ colour possible</text>
+<rect x="825" y="78" width="330" height="180" rx="12" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<text x="990" y="116" font-size="18" font-weight="700">Lactonize</text>
+<text x="990" y="157" font-size="18">acid, heat; intramolecular</text>
+<text x="990" y="188" font-size="18">esterification → coumarin</text>
+<text x="990" y="224" font-size="15" fill="#b8644c">O–H becomes ring O; no free phenol</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none" marker-end="url(#a)">
+<path d="M359 167H414"/><path d="M759 167H814"/>
+</g>
+<rect x="118" y="302" width="944" height="90" rx="12" fill="#f7f9fb" stroke="#b9cbd8"/>
+<text x="590" y="339" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#17324d">Why the FeCl₃ cue changes</text>
+<text x="590" y="369" text-anchor="middle" font-family="Arial" font-size="16" fill="#526679">Fe³⁺ responds to a free phenolic donor; cyclization consumes that OH. The final coumarin is a lactone, not a free phenol.</text>
+<text x="590" y="430" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Sequence is shown schematically; actual Perkin reaction includes anhydride enolate addition, dehydration and hydrolysis before lactonization.</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#526679"/></marker></defs>
+</svg>

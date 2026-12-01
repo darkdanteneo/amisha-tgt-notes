@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="390" viewBox="0 0 820 390" role="img" aria-labelledby="t d">
+  <title id="t">Simplified D-term Orgel correlation in octahedral and tetrahedral fields</title>
+  <desc id="d">A qualitative diagram shows a free-ion doublet D term splitting to T2g and Eg in an octahedral field and to E and T2 in a tetrahedral field; the splitting is Delta-o or Delta-t.</desc>
+  <rect width="820" height="390" fill="#fff"/>
+  <text x="26" y="36" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#17324d">Orgel-type correlation: a free-ion ²D term</text>
+  <text x="26" y="60" font-family="Arial,sans-serif" font-size="14" fill="#526679">Qualitative D-term example; lines indicate symmetry correlation, not quantitative term energies.</text>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle">
+    <text x="218" y="97" font-size="17" font-weight="700">Octahedral field (Oh)</text>
+    <text x="602" y="97" font-size="17" font-weight="700">Tetrahedral field (Td)</text>
+    <line x1="92" y1="320" x2="344" y2="320" stroke="#526679" stroke-width="2"/><line x1="92" y1="320" x2="92" y2="118" stroke="#526679" stroke-width="2"/>
+    <line x1="476" y1="320" x2="728" y2="320" stroke="#526679" stroke-width="2"/><line x1="476" y1="320" x2="476" y2="118" stroke="#526679" stroke-width="2"/>
+    <text x="220" y="353" font-size="14">Increasing field strength →</text><text x="604" y="353" font-size="14">Increasing field strength →</text>
+    <text x="75" y="211" font-size="13" transform="rotate(-90 75 211)">Energy</text><text x="459" y="211" font-size="13" transform="rotate(-90 459 211)">Energy</text>
+    <line x1="98" y1="230" x2="150" y2="230" stroke="#526679" stroke-width="3"/><text x="122" y="215" font-size="16">²D</text>
+    <path d="M150 230L290 270" fill="none" stroke="#376b99" stroke-width="3"/><path d="M150 230L290 166" fill="none" stroke="#b36b36" stroke-width="3"/>
+    <line x1="290" y1="270" x2="340" y2="270" stroke="#376b99" stroke-width="3"/><line x1="290" y1="166" x2="340" y2="166" stroke="#b36b36" stroke-width="3"/>
+    <text x="316" y="293" font-size="15">²T₂g</text><text x="316" y="151" font-size="15">²Eᵍ</text><text x="350" y="223" font-size="13">Δₒ</text>
+    <line x1="482" y1="230" x2="534" y2="230" stroke="#526679" stroke-width="3"/><text x="508" y="215" font-size="16">²D</text>
+    <path d="M534 230L674 270" fill="none" stroke="#b36b36" stroke-width="3"/><path d="M534 230L674 166" fill="none" stroke="#376b99" stroke-width="3"/>
+    <line x1="674" y1="270" x2="724" y2="270" stroke="#b36b36" stroke-width="3"/><line x1="674" y1="166" x2="724" y2="166" stroke="#376b99" stroke-width="3"/>
+    <text x="700" y="293" font-size="15">²E</text><text x="700" y="151" font-size="15">²T₂</text><text x="736" y="223" font-size="13">Δₜ</text>
+  </g>
+  <text x="26" y="380" font-family="Arial,sans-serif" font-size="13" fill="#526679">For d¹: lower state is ²T₂g in Oh and ²E in Td. Add parity labels only in centrosymmetric Oh complexes.</text>
+</svg>

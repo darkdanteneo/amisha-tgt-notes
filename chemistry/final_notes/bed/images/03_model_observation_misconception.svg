@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Model, observation and misconception check</title>
+  <desc id="desc">A chemistry teaching cycle: predict with a particle model, observe conductivity, then revise the explanation against evidence.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#365f91"/></marker>
+    <style>
+      .card{fill:#f5f8fc;stroke:#365f91;stroke-width:2;rx:18}
+      .head{font:700 22px Arial,sans-serif;fill:#17365d}
+      .body{font:17px Arial,sans-serif;fill:#202b38}
+      .small{font:15px Arial,sans-serif;fill:#34495e}
+      .arrow{stroke:#365f91;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1200" height="360" fill="#ffffff"/>
+  <rect class="card" x="35" y="55" width="335" height="245"/>
+  <rect class="card" x="432" y="55" width="335" height="245"/>
+  <rect class="card" x="829" y="55" width="335" height="245"/>
+  <text class="head" x="65" y="94">1 · Predict with a model</text>
+  <text class="body" x="65" y="129">Draw NaCl(s) as an ion lattice.</text>
+  <text class="body" x="65" y="158">Predict what changes in water.</text>
+  <g fill="#b84a45" stroke="#7d2929" stroke-width="1.5">
+    <circle cx="98" cy="220" r="17"/><circle cx="145" cy="220" r="17"/><circle cx="192" cy="220" r="17"/>
+  </g>
+  <g fill="#4d77a6" stroke="#244b73" stroke-width="1.5">
+    <circle cx="122" cy="260" r="14"/><circle cx="169" cy="260" r="14"/><circle cx="216" cy="260" r="14"/>
+  </g>
+  <text class="small" x="248" y="225">Na⁺</text><text class="small" x="248" y="264">Cl⁻</text>
+  <text class="head" x="462" y="94">2 · Observe evidence</text>
+  <text class="body" x="462" y="129">Compare solid and solution</text>
+  <text class="body" x="462" y="158">in a teacher-approved low-voltage</text>
+  <text class="body" x="462" y="187">conductivity test.</text>
+  <path d="M520 238 H670" stroke="#34495e" stroke-width="5"/>
+  <circle cx="568" cy="238" r="22" fill="#fff2cc" stroke="#a87800" stroke-width="3"/>
+  <path d="M660 217 l18 21 -18 21" fill="none" stroke="#365f91" stroke-width="4"/>
+  <text class="small" x="500" y="278">solution: mobile ions → current</text>
+  <text class="head" x="859" y="94">3 · Check / revise</text>
+  <text class="body" x="859" y="129">If a learner says “ions vanish”:</text>
+  <text class="body" x="859" y="158">ask where charge carriers come from.</text>
+  <text class="body" x="859" y="196">Revise: ions remain dispersed;</text>
+  <text class="body" x="859" y="225">they move in solution, but stay fixed</text>
+  <text class="body" x="859" y="254">in the solid lattice.</text>
+  <path class="arrow" d="M374 178 H421"/><text class="small" x="375" y="157">test</text>
+  <path class="arrow" d="M771 178 H818"/><text class="small" x="765" y="157">compare</text>
+  <path class="arrow" d="M997 311 C820 370 380 370 203 311"/>
+  <text class="small" x="486" y="332">new prediction checks the revised explanation</text>
+</svg>

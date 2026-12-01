@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
+  <title id="title">Constitutional structure of Indian government</title>
+  <desc id="desc">Diagram of citizens electing representatives, Union and State governments, local bodies, and constitutional checks.</desc>
+  <rect width="1100" height="470" fill="#f7fafc"/>
+  <text x="40" y="42" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Democratic representation and constitutional checks</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="410" y="70" width="280" height="60" rx="12" fill="#e6eef5" stroke="#66829a" stroke-width="2"/>
+    <text x="550" y="107" font-size="20" font-weight="700" fill="#17324d">People / citizens</text>
+
+    <rect x="100" y="190" width="250" height="78" rx="12" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/>
+    <text x="225" y="222" font-size="18" font-weight="700" fill="#17324d">Union level</text>
+    <text x="225" y="246" font-size="15" fill="#263b4d">Parliament + Union executive</text>
+
+    <rect x="425" y="190" width="250" height="78" rx="12" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/>
+    <text x="550" y="222" font-size="18" font-weight="700" fill="#17324d">State level</text>
+    <text x="550" y="246" font-size="15" fill="#263b4d">Legislature + state executive</text>
+
+    <rect x="750" y="190" width="250" height="78" rx="12" fill="#f9e8e5" stroke="#c6533f" stroke-width="2"/>
+    <text x="875" y="222" font-size="18" font-weight="700" fill="#17324d">Local level</text>
+    <text x="875" y="246" font-size="15" fill="#263b4d">Panchayats + municipalities</text>
+
+    <rect x="250" y="345" width="260" height="70" rx="12" fill="#e9e7f4" stroke="#7568a6" stroke-width="2"/>
+    <text x="380" y="374" font-size="18" font-weight="700" fill="#17324d">Courts</text>
+    <text x="380" y="398" font-size="15" fill="#263b4d">Review law; enforce rights</text>
+
+    <rect x="590" y="345" width="260" height="70" rx="12" fill="#e9e7f4" stroke="#7568a6" stroke-width="2"/>
+    <text x="720" y="374" font-size="18" font-weight="700" fill="#17324d">Constitutional bodies</text>
+    <text x="720" y="398" font-size="15" fill="#263b4d">Elections, audit, finance</text>
+  </g>
+  <g fill="none" stroke="#476985" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M505 130 C440 155 330 163 270 190"/><path d="M550 130 L550 190"/><path d="M595 130 C660 155 770 163 830 190"/>
+    <path d="M310 268 C330 302 350 317 370 345"/><path d="M790 268 C760 302 745 317 730 345"/>
+  </g>
+  <text x="550" y="449" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#50677a">The Constitution distributes powers and gives institutions checks; this is a simplified teaching diagram.</text>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+</svg>

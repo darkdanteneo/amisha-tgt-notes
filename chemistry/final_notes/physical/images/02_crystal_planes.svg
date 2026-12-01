@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="500" viewBox="0 0 1100 500" role="img" aria-labelledby="title desc">
+<title id="title">Miller indexing and Bragg diffraction geometry</title><desc id="desc">The left panel shows a plane with intercepts a, 2b and an infinite c intercept. The right panel shows path difference of two X-rays reflected by parallel planes separated by d.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:22px;font-weight:700}.lab{font-size:16px}.small{font-size:14px}.axis{stroke:#334e68;stroke-width:2;fill:none}.plane{stroke:#25818c;stroke-width:3;fill:#5bc0be;fill-opacity:.14}.ray1{stroke:#d97706;stroke-width:3;fill:none}.ray2{stroke:#7451a6;stroke-width:3;fill:none}.dash{stroke:#687b8c;stroke-width:1.5;stroke-dasharray:5 5;fill:none}.panel{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}
+</style><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#d97706"/></marker></defs>
+<rect width="1100" height="500" fill="#f4f7fa"/>
+<g transform="translate(25 25)"><rect class="panel" width="510" height="440"/><text class="head" x="255" y="34" text-anchor="middle">Intercepts → Miller indices</text>
+<path class="axis" d="M95 360L390 360 M95 360L95 100 M95 360L255 420"/><text class="lab" x="397" y="366">a-axis</text><text class="lab" x="75" y="93">b-axis</text><text class="lab" x="263" y="431">c-axis</text>
+<path class="plane" d="M205 360L205 190L313 232L313 402Z"/><path class="dash" d="M205 190L95 147 M313 232L203 189"/><path class="dash" d="M205 360L313 402"/>
+<circle cx="205" cy="360" r="5" fill="#17324d"/><circle cx="205" cy="190" r="5" fill="#17324d"/>
+<text class="lab" x="170" y="386">a</text><text class="lab" x="172" y="181">2b</text><text class="small" x="322" y="409">∞c (parallel)</text>
+<text class="lab" x="255" y="72" text-anchor="middle">Intercepts: (1, 2, ∞)</text><text class="lab" x="255" y="100" text-anchor="middle">Reciprocals: (1, ½, 0) → multiply by 2</text><text class="lab" x="460" y="242" text-anchor="end">Plane (210)</text></g>
+<g transform="translate(565 25)"><rect class="panel" width="510" height="440"/><text class="head" x="255" y="34" text-anchor="middle">Bragg reflection geometry</text>
+<path class="axis" d="M70 200H450 M70 300H450"/><text class="small" x="450" y="204">plane 1</text><text class="small" x="450" y="304">plane 2</text>
+<path class="ray1" d="M92 122L210 200L328 122" marker-end="url(#arrow)"/><path class="ray2" d="M210 222L328 300L446 222" marker-end="url(#arrow)"/>
+<path class="axis" d="M380 201V299"/><path class="dash" d="M370 200H390 M370 300H390"/><text class="lab" x="390" y="255">d</text>
+<path class="dash" d="M210 200H246 M210 200L239 181"/><text class="lab" x="230" y="194">θ</text>
+<text class="small" x="100" y="108" fill="#d97706">incident beam</text><text class="small" x="330" y="108" fill="#7451a6">reflected beam</text>
+<text class="small" x="255" y="346" text-anchor="middle">Adjacent reflected waves gain extra path on both legs:</text><text class="lab" x="255" y="373" text-anchor="middle">AB + BC = d sin θ + d sin θ = 2d sin θ</text><text class="head" x="255" y="410" text-anchor="middle">Constructive: nλ = 2d sin θ</text><text class="small" x="255" y="433" text-anchor="middle">θ is measured from the planes; instrument reports 2θ</text></g>
+</svg>

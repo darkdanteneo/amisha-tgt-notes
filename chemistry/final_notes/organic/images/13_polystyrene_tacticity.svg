@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="t d">
+<title id="t">Polystyrene tacticity comparison</title>
+<desc id="d">Three polystyrene backbone sketches compare isotactic phenyl groups on the same side, syndiotactic groups alternating sides, and atactic groups randomly arranged.</desc>
+<rect width="1100" height="420" fill="#fff"/>
+<text x="550" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Polystyrene tacticity: same repeat unit, different side-group order</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="185" y="82" font-size="19" font-weight="700">Isotactic</text>
+<text x="550" y="82" font-size="19" font-weight="700">Syndiotactic</text>
+<text x="915" y="82" font-size="19" font-weight="700">Atactic</text>
+<text x="185" y="340" font-size="15">Ph groups on the same relative side</text>
+<text x="550" y="340" font-size="15">Ph groups alternate regularly</text>
+<text x="915" y="340" font-size="15">Ph groups have no regular pattern</text>
+</g>
+<g stroke="#526679" stroke-width="4" fill="none">
+<path d="M60 220L120 185L180 220L240 185L300 220"/>
+<path d="M425 220L485 185L545 220L605 185L665 220"/>
+<path d="M790 220L850 185L910 220L970 185L1030 220"/>
+</g>
+<g stroke="#b8644c" stroke-width="3">
+<path d="M120 185V125M240 185V125"/>
+<path d="M485 185V125M605 185V255"/>
+<path d="M850 185V125M910 220V290M970 185V255"/>
+</g>
+<g font-family="Arial" text-anchor="middle" font-size="16" fill="#b8644c">
+<text x="120" y="116">Ph</text><text x="240" y="116">Ph</text>
+<text x="485" y="116">Ph</text><text x="605" y="280">Ph</text>
+<text x="850" y="116">Ph</text><text x="910" y="315">Ph</text><text x="970" y="280">Ph</text>
+</g>
+<g fill="#17324d">
+<circle cx="120" cy="185" r="5"/><circle cx="240" cy="185" r="5"/>
+<circle cx="485" cy="185" r="5"/><circle cx="605" cy="185" r="5"/>
+<circle cx="850" cy="185" r="5"/><circle cx="970" cy="185" r="5"/>
+</g>
+<rect x="90" y="365" width="920" height="32" rx="6" fill="#edf5fb"/>
+<text x="550" y="386" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Regular tacticity can aid packing/crystallinity; it does not change the polymer’s repeat-unit formula.</text>
+</svg>

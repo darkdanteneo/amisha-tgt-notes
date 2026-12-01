@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+<title id="title">Weston standard cell and reference electrodes</title><desc id="desc">The left schematic shows a saturated H-tube Weston cell with cadmium amalgam, saturated cadmium sulfate crystals and solution, mercurous sulfate paste, and mercury. The right panel compares standard calomel and silver/silver chloride reference electrode parts.</desc>
+<defs><style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.head{font-size:23px;font-weight:700}.lab{font-size:16px}.small{font-size:13px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.glass{stroke:#59738a;stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}.solution{fill:#dceef4}.crystal{fill:#f0c95a;stroke:#997a24;stroke-width:1}.paste{fill:#6d7075;stroke:#45474a;stroke-width:1}.hg{fill:#b9c3ce;stroke:#657585;stroke-width:1.5}.wire{stroke:#405b73;stroke-width:2;fill:none}
+</style></defs>
+<rect width="1100" height="520" fill="#f4f7fa"/>
+<g transform="translate(25 25)"><rect class="box" width="600" height="465"/><text class="head" x="300" y="35" text-anchor="middle">Saturated Weston standard cell</text>
+<path class="solution" d="M132 120V310 Q132 375 195 375 H405 Q468 375 468 310V120Z"/><path class="glass" d="M125 105V310 Q125 385 195 385H405 Q475 385 475 310V105"/>
+<path class="solution" d="M132 190H468V310 Q468 375 405 375H195 Q132 375 132 310Z"/><rect class="hg" x="155" y="305" width="68" height="48" rx="12"/><rect class="paste" x="377" y="306" width="64" height="38" rx="12"/><rect class="hg" x="377" y="344" width="64" height="16" rx="7"/>
+<path class="wire" d="M188 305V95H215 M409 306V95H443"/><circle cx="215" cy="95" r="4" fill="#405b73"/><circle cx="443" cy="95" r="4" fill="#405b73"/>
+<text class="small" x="133" y="85">− terminal</text><text class="small" x="418" y="85">+ terminal</text>
+<circle class="crystal" cx="277" cy="330" r="8"/><circle class="crystal" cx="299" cy="344" r="7"/><circle class="crystal" cx="321" cy="326" r="9"/><circle class="crystal" cx="347" cy="347" r="8"/><circle class="crystal" cx="256" cy="358" r="6"/>
+<path class="wire" d="M150 325H58V170H104 M443 325H555V255H495"/><text class="lab" x="45" y="150">Cd(Hg)</text><text class="small" x="42" y="169">amalgam anode</text><text class="lab" x="485" y="235">Hg₂SO₄</text><text class="small" x="485" y="253">paste (depolarizer)</text><text class="lab" x="485" y="290">Hg(l)</text><path class="wire" d="M455 285H485"/>
+<path class="wire" d="M290 347L250 420H56"/><text class="lab" x="58" y="443">CdSO₄ solution + CdSO₄·8/3H₂O crystals</text><text class="small" x="300" y="420">H-shaped glass vessel</text>
+<text class="small" x="300" y="470" text-anchor="middle">Low-current reference; EMF ≈1.0186 V at 293 K</text></g>
+<g transform="translate(650 25)"><rect class="box" width="425" height="465"/><text class="head" x="212" y="35" text-anchor="middle">Reference electrodes</text>
+<text class="lab" x="212" y="77" text-anchor="middle">Saturated calomel (SCE)</text>
+<rect x="95" y="100" width="230" height="122" rx="26" fill="#eef3f6" stroke="#59738a" stroke-width="3"/><rect x="103" y="125" width="214" height="89" fill="#dceef4"/><rect class="paste" x="120" y="181" width="80" height="24" rx="8"/><rect class="hg" x="120" y="204" width="80" height="10" rx="4"/><path class="wire" d="M160 204V89H195"/><text class="small" x="210" y="129">KCl(aq)</text><text class="small" x="105" y="177">Hg₂Cl₂ + Hg paste</text><text class="small" x="112" y="240">porous frit → sample</text><path class="wire" d="M160 222V236"/>
+<text class="lab" x="212" y="283" text-anchor="middle">Silver / silver chloride</text>
+<rect x="95" y="305" width="230" height="122" rx="26" fill="#eef3f6" stroke="#59738a" stroke-width="3"/><rect x="103" y="330" width="214" height="89" fill="#dceef4"/><path d="M175 335V411" stroke="#a9b4c1" stroke-width="14"/><path d="M175 335V411" stroke="#fafcff" stroke-width="5"/><path class="wire" d="M175 335V291H210"/><text class="small" x="221" y="357">KCl(aq)</text><text class="small" x="198" y="399">AgCl-coated Ag wire</text><text class="small" x="115" y="448">porous frit → sample</text><path class="wire" d="M150 427V441"/>
+<text class="small" x="212" y="475" text-anchor="middle">Cl⁻ activity fixes reference potential</text></g>
+</svg>

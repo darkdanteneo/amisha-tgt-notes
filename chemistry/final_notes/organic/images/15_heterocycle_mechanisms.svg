@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="530" viewBox="0 0 1200 530" role="img" aria-labelledby="t d">
+<title id="t">Indole and quinoline electrophilic and nucleophilic substitution sites</title>
+<desc id="d">Indole electrophilic attack at C3 forms a sigma complex stabilized in the pyrrole portion while preserving the fused benzene ring. On quinoline, electrophilic attack at C2 is disfavored because positive charge can reach nitrogen, whereas nucleophilic attack at C2 allows negative charge to delocalize onto nitrogen.</desc>
+<rect width="1200" height="530" fill="#fff"/>
+<text x="600" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Site choice follows where the σ-complex can place charge</text>
+<rect x="26" y="66" width="360" height="420" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<rect x="420" y="66" width="360" height="420" rx="12" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<rect x="814" y="66" width="360" height="420" rx="12" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="206" y="102" font-size="19" font-weight="700">Indole: EAS at C3</text>
+<text x="600" y="102" font-size="19" font-weight="700">Quinoline: EAS at C2</text>
+<text x="994" y="102" font-size="19" font-weight="700">Quinoline: Nu at C2</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M98 225L140 155L222 155L264 225L222 295L140 295Z"/>
+<path d="M264 225L222 295L292 335L352 285L332 205Z"/>
+<path d="M492 225L534 155L616 155L658 225L616 295L534 295Z"/>
+<path d="M658 225L616 295L666 350L720 350L750 285L710 205Z"/>
+<path d="M886 225L928 155L1010 155L1052 225L1010 295L928 295Z"/>
+<path d="M1052 225L1010 295L1060 350L1114 350L1144 285L1104 205Z"/>
+</g>
+<path d="M1144 285L1161 316" stroke="#526679" stroke-width="3" fill="none"/><text x="1162" y="329" font-family="Arial" font-size="15" font-weight="700" text-anchor="middle" fill="#17324d">X</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d" font-size="15">
+<text x="292" y="350">N–H (1)</text><text x="333" y="202" font-weight="700" fill="#b8644c">C3</text><text x="352" y="292">C2</text>
+<text x="750" y="282" font-weight="700">C2</text><text x="710" y="210">N</text>
+<text x="1144" y="282" font-weight="700" fill="#48865b">C2</text><text x="1104" y="210">N</text>
+</g>
+<path d="M352 169L332 195" stroke="#b8644c" stroke-width="3" marker-end="url(#r)"/>
+<text x="348" y="148" font-family="Arial" font-size="15" fill="#b8644c">E⁺</text>
+<path d="M742 169L750 268" stroke="#b8644c" stroke-width="3" marker-end="url(#r)"/>
+<text x="742" y="148" font-family="Arial" font-size="15" fill="#b8644c">E⁺</text>
+<path d="M1146 169L1144 268" stroke="#48865b" stroke-width="3" marker-end="url(#g)"/>
+<text x="1146" y="148" font-family="Arial" font-size="15" fill="#48865b">Nu⁻</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="206" y="392" font-size="16" font-weight="700">C3–E σ-complex</text>
+<text x="206" y="420" font-size="15">σ contributors: C2⁺ ↔ N⁺</text>
+<text x="206" y="444" font-size="15">delocalize in the pyrrole portion;</text>
+<text x="206" y="468" font-size="15">fused benzene stays aromatic.</text>
+<text x="600" y="392" font-size="16" font-weight="700">C2–E σ-complex</text>
+<text x="600" y="420" font-size="15">positive charge reaches N⁺</text>
+<text x="600" y="444" font-size="15">in a resonance contributor;</text>
+<text x="600" y="468" font-size="15">EAS instead favours benzenoid C.</text>
+<text x="994" y="392" font-size="16" font-weight="700">C2–Nu σ-complex</text>
+<text x="994" y="420" font-size="15">C2–X: Nu adds; X⁻ leaves.</text>
+<text x="994" y="444" font-size="15">C2–H: Chichibabin adds NH₂⁻,</text>
+<text x="994" y="468" font-size="15">then H⁻ loss restores aromaticity.</text>
+</g>
+<text x="600" y="514" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Site arrows point to target atoms; use the adjacent figure for actual curved electron flow and fused-ring contributors.</text>
+<defs>
+<marker id="r" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#b8644c"/></marker>
+<marker id="g" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#48865b"/></marker>
+</defs>
+</svg>

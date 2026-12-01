@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="430" viewBox="0 0 1080 430" role="img" aria-labelledby="t d">
+<title id="t">Stereospecific Simmons–Smith cyclopropanation</title>
+<desc id="d">The zinc carbenoid adds methylene to one face of each alkene. Cis-2-butene gives cis-dimethylcyclopropane, while trans-2-butene gives trans product; the alkene substituent relationship is retained.</desc>
+<rect width="1080" height="430" fill="#fff"/>
+<text x="540" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Simmons–Smith: alkene geometry is retained</text>
+<text x="540" y="68" text-anchor="middle" font-family="Arial" font-size="16" fill="#526679">ICH₂ZnI (from CH₂I₂/Zn–Cu) transfers CH₂ concertedly to one alkene face.</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="245" y="111" font-size="19" font-weight="700">cis-2-butene</text>
+<text x="245" y="314" font-size="18" font-weight="700" fill="#48865b">cis-1,2-dimethylcyclopropane</text>
+<text x="835" y="111" font-size="19" font-weight="700">trans-2-butene</text>
+<text x="835" y="314" font-size="18" font-weight="700" fill="#b8644c">trans-1,2-dimethylcyclopropane</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M160 190H330M160 197H330M245 184L205 145M245 203L205 242M245 184L285 145M245 203L285 242"/>
+<path d="M750 190H920M750 197H920M835 184L795 145M835 203L795 242M835 184L875 242M835 203L875 145"/>
+</g>
+<g font-family="Arial" font-size="17" fill="#17324d" text-anchor="middle">
+<text x="184" y="137">CH₃</text><text x="184" y="266">CH₃</text><text x="306" y="137">H</text><text x="306" y="266">H</text>
+<text x="774" y="137">CH₃</text><text x="774" y="266">H</text><text x="896" y="137">H</text><text x="896" y="266">CH₃</text>
+<text x="540" y="197" font-size="18" font-weight="700">CH₂ / Zn–Cu</text>
+</g>
+<g stroke="#b8644c" stroke-width="3" fill="none" marker-end="url(#a)">
+<path d="M365 195H425"/><path d="M655 195H715"/>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M245 356L200 278L290 278Z"/><path d="M835 356L790 278L880 278Z"/>
+<path d="M200 278L170 255M290 278L320 255M790 278L760 255M880 278L910 255"/>
+</g>
+<g font-family="Arial" font-size="16" text-anchor="middle" fill="#17324d">
+<text x="169" y="252">▲CH₃</text><text x="322" y="252">▲CH₃</text>
+<text x="760" y="252">▲CH₃</text><text x="912" y="252">▼CH₃</text>
+<text x="540" y="382" font-size="14" fill="#526679">cis product is meso for identical substituents; trans product is an enantiomeric pair. No free carbene rotation scrambles the alkene geometry.</text>
+</g>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#b8644c"/></marker></defs>
+</svg>

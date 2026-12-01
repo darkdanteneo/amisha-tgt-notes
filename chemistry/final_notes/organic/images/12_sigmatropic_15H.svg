@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="t d">
+<title id="t">Thermal suprafacial [1,5]-hydrogen sigmatropic shift</title>
+<desc id="d">A hydrogen atom transfers between the termini of a five-carbon conjugated array. The C–H sigma pair and two pi pairs reorganize in one six-electron cyclic pathway, suprafacially at both termini.</desc>
+<rect width="1100" height="430" fill="#fff"/>
+<text x="550" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Thermal [1,5]-H shift: six-electron, suprafacial topology</text>
+<text x="550" y="72" text-anchor="middle" font-family="Arial" font-size="17" fill="#526679">Heat: the migrating H and π bonds move around one continuous cyclic array.</text>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M190 194L320 194M320 194L450 194M450 194L580 194M580 194L710 194"/>
+<path d="M190 186L320 186M450 186L580 186"/>
+<path d="M710 194L752 144"/>
+<path d="M190 194L145 144"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d" font-size="18">
+<text x="190" y="228">C1</text><text x="320" y="228">C2</text><text x="450" y="228">C3</text><text x="580" y="228">C4</text><text x="710" y="228">C5</text>
+<text x="142" y="137" fill="#48865b">H (new bond)</text>
+<text x="757" y="137" fill="#b8644c">H (migrates)</text>
+<text x="255" y="162" fill="#376b99">π</text><text x="515" y="162" fill="#376b99">π</text>
+</g>
+<path d="M752 144 C660 92 300 92 145 144" fill="none" stroke="#b8644c" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#a)"/>
+<g stroke="#48865b" stroke-width="2.5" fill="none" marker-end="url(#b)">
+<path d="M255 173C300 148 345 148 385 173"/>
+<path d="M515 173C560 148 605 148 645 173"/>
+</g>
+<rect x="111" y="275" width="878" height="92" rx="12" fill="#edf5fb" stroke="#b9cbd8"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="550" y="310" font-size="17" font-weight="700">Bond changes (number the atoms before moving anything)</text>
+<text x="550" y="341" font-size="16">C5–H breaks; C1–H forms; C1=C2 → C2=C3; C3=C4 → C4=C5.</text>
+<text x="550" y="391" font-size="14" fill="#526679">The drawing emphasizes topology; check valence and substituents on the actual substrate before assigning product stereochemistry.</text>
+</g>
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#b8644c"/></marker>
+<marker id="b" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#48865b"/></marker>
+</defs>
+</svg>

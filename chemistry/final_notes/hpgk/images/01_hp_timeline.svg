@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="465" viewBox="0 0 1400 465" role="img" aria-labelledby="title desc">
+  <title id="title">Himachal Pradesh formation and statehood timeline</title>
+  <desc id="desc">The upper timeline shows formation in 1948, Part C status in 1950, Bilaspur merger in 1954, Union Territory status in 1956, Punjab hill-area transfer in 1966, statehood in 1971 and district reorganisation in 1972. The lower timeline distinguishes parliamentary passage on 18 December 1970, the Act date and assent on 25 December, notification on 6 January 1971, and the appointed day and statehood on 25 January 1971.</desc>
+  <rect width="1400" height="465" fill="#f7fafc"/>
+  <text x="48" y="40" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Himachal Pradesh: formation, status and territory changed in stages</text>
+  <line x1="82" y1="142" x2="1318" y2="142" stroke="#476985" stroke-width="5"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <circle cx="100" cy="142" r="13" fill="#c6533f"/>
+    <text x="100" y="86" font-size="17" font-weight="700" fill="#17324d">15 Apr 1948</text>
+    <text x="100" y="180" font-size="15" fill="#263b4d"><tspan x="100">Chief Commissioner's</tspan><tspan x="100" dy="20">Province formed</tspan></text>
+
+    <circle cx="300" cy="142" r="13" fill="#d68b2d"/>
+    <text x="300" y="86" font-size="17" font-weight="700" fill="#17324d">26 Jan 1950</text>
+    <text x="300" y="180" font-size="15" fill="#263b4d"><tspan x="300">Part C State under</tspan><tspan x="300" dy="20">the Constitution</tspan></text>
+
+    <circle cx="500" cy="142" r="13" fill="#39836c"/>
+    <text x="500" y="86" font-size="17" font-weight="700" fill="#17324d">1 Jul 1954</text>
+    <text x="500" y="180" font-size="15" fill="#263b4d"><tspan x="500">Bilaspur merged</tspan><tspan x="500" dy="20">with Himachal</tspan></text>
+
+    <circle cx="700" cy="142" r="13" fill="#d68b2d"/>
+    <text x="700" y="86" font-size="17" font-weight="700" fill="#17324d">1 Nov 1956</text>
+    <text x="700" y="180" font-size="15" fill="#263b4d"><tspan x="700">Union Territory</tspan><tspan x="700" dy="20">status begins</tspan></text>
+
+    <circle cx="900" cy="142" r="13" fill="#39836c"/>
+    <text x="900" y="86" font-size="17" font-weight="700" fill="#17324d">1 Nov 1966</text>
+    <text x="900" y="180" font-size="15" fill="#263b4d"><tspan x="900">Punjab hill areas</tspan><tspan x="900" dy="20">transfer; UT continues</tspan></text>
+
+    <circle cx="1100" cy="142" r="13" fill="#c6533f"/>
+    <text x="1100" y="86" font-size="17" font-weight="700" fill="#17324d">25 Jan 1971</text>
+    <text x="1100" y="180" font-size="15" fill="#263b4d"><tspan x="1100">Himachal becomes</tspan><tspan x="1100" dy="20">a full state</tspan></text>
+
+    <circle cx="1300" cy="142" r="13" fill="#c6533f"/>
+    <text x="1300" y="86" font-size="17" font-weight="700" fill="#17324d">1 Sep 1972</text>
+    <text x="1300" y="180" font-size="15" fill="#263b4d"><tspan x="1300">Districts reorganised;</tspan><tspan x="1300" dy="20">12-district framework</tspan></text>
+  </g>
+
+  <text x="700" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#17324d">STATEHOOD: FOUR DISTINCT LEGAL DATES</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="48" y="272" width="280" height="112" rx="10" fill="#e5edf4" stroke="#9bb0c2" stroke-width="2"/>
+    <text x="188" y="303" font-size="18" font-weight="700" fill="#17324d">18 Dec 1970</text>
+    <text x="188" y="331" font-size="15" fill="#263b4d"><tspan x="188">Parliamentary passage</tspan><tspan x="188" dy="21">of the Bill / Act</tspan></text>
+
+    <path d="M337 322 H365 L355 314 M365 322 L355 330" fill="none" stroke="#476985" stroke-width="3"/>
+    <rect x="374" y="272" width="280" height="112" rx="10" fill="#e5edf4" stroke="#9bb0c2" stroke-width="2"/>
+    <text x="514" y="303" font-size="18" font-weight="700" fill="#17324d">25 Dec 1970</text>
+    <text x="514" y="331" font-size="15" fill="#263b4d"><tspan x="514">Act 53 of 1970</tspan><tspan x="514" dy="21">dated / assented</tspan></text>
+
+    <path d="M663 322 H691 L681 314 M691 322 L681 330" fill="none" stroke="#476985" stroke-width="3"/>
+    <rect x="700" y="272" width="280" height="112" rx="10" fill="#e5edf4" stroke="#9bb0c2" stroke-width="2"/>
+    <text x="840" y="303" font-size="18" font-weight="700" fill="#17324d">6 Jan 1971</text>
+    <text x="840" y="331" font-size="15" fill="#263b4d"><tspan x="840">Notification appointed</tspan><tspan x="840" dy="21">25 Jan as the effective day</tspan></text>
+
+    <path d="M989 322 H1017 L1007 314 M1017 322 L1007 330" fill="none" stroke="#476985" stroke-width="3"/>
+    <rect x="1026" y="272" width="326" height="112" rx="10" fill="#f6e5e1" stroke="#c6533f" stroke-width="2"/>
+    <text x="1189" y="303" font-size="18" font-weight="700" fill="#8f3528">25 Jan 1971</text>
+    <text x="1189" y="331" font-size="15" fill="#263b4d"><tspan x="1189">Appointed day:</tspan><tspan x="1189" dy="21">statehood; 18th state</tspan></text>
+  </g>
+  <text x="700" y="432" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#17324d">Formation ≠ merger ≠ UT status ≠ statehood ≠ district reorganisation</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="560" viewBox="0 0 1250 560" role="img" aria-labelledby="t d">
+<title id="t">D-fructose Fischer projection mapped to alpha and beta fructofuranose</title>
+<desc id="d">The Fischer drawing gives the D-fructose C3 to C5 hydroxyl pattern left, right, right. C5 hydroxyl attacks C2 to make a five-membered hemiketal. In Haworth form the C3 hydroxyl is up, C4 hydroxyl down, C5-side CH2OH up; alpha C2-OH is down and beta C2-OH is up.</desc>
+<rect width="1250" height="560" fill="#fff"/>
+<text x="625" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">D-fructose: Fischer configuration → fructofuranose Haworth forms</text>
+<rect x="25" y="65" width="300" height="430" rx="12" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="175" y="100" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#17324d">Open-chain Fischer</text>
+<g stroke="#526679" stroke-width="3">
+<path d="M175 139V416M105 209H245M105 286H245M105 363H245"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="175" y="135" font-size="17">CH₂OH (C1)</text>
+<text x="175" y="180" font-size="17" font-weight="700">C2=O</text>
+<text x="195" y="205" font-size="14">C3</text><text x="195" y="282" font-size="14">C4</text><text x="195" y="359" font-size="14">C5</text>
+<text x="105" y="215" font-size="17" fill="#376b99">OH</text><text x="245" y="215" font-size="17" fill="#b8644c">H</text>
+<text x="105" y="292" font-size="17" fill="#b8644c">H</text><text x="245" y="292" font-size="17" fill="#376b99">OH</text>
+<text x="105" y="369" font-size="17" fill="#b8644c">H</text><text x="245" y="369" font-size="17" fill="#376b99">OH</text>
+<text x="175" y="447" font-size="17">CH₂OH (C6)</text>
+<text x="175" y="477" font-size="14" fill="#526679">C3–C5 OH: left–right–right</text>
+</g>
+<path d="M338 276H398" stroke="#526679" stroke-width="3" marker-end="url(#a)"/>
+<text x="368" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">C5–OH</text>
+<text x="368" y="270" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">attacks C2</text>
+<rect x="420" y="65" width="390" height="480" rx="12" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<rect x="830" y="65" width="390" height="480" rx="12" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<text x="615" y="100" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#17324d">α-D-fructofuranose</text>
+<text x="1025" y="100" text-anchor="middle" font-family="Arial" font-size="19" font-weight="700" fill="#17324d">β-D-fructofuranose</text>
+<g fill="none" stroke="#526679" stroke-width="3" stroke-linejoin="round">
+<path d="M560 183L640 210L620 300L515 300L490 210Z"/>
+<path d="M970 183L1050 210L1030 300L925 300L900 210Z"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="560" y="177" font-size="15" font-weight="700">O5</text><text x="640" y="216" font-size="16" font-weight="700">C2*</text><text x="620" y="323" font-size="15">C3</text><text x="515" y="323" font-size="15">C4</text><text x="490" y="216" font-size="15">C5</text>
+<text x="970" y="177" font-size="15" font-weight="700">O5</text><text x="1050" y="216" font-size="16" font-weight="700">C2*</text><text x="1030" y="323" font-size="15">C3</text><text x="925" y="323" font-size="15">C4</text><text x="900" y="216" font-size="15">C5</text>
+</g>
+<g stroke="#376b99" stroke-width="3" fill="none">
+<path d="M640 210L696 154M640 210L696 263M620 300L620 356M515 300L515 356M490 210L456 154"/>
+<path d="M1050 210L1105 154M1050 210L1105 263M1030 300L1030 356M925 300L925 356M900 210L865 154"/>
+</g>
+<g font-family="Arial" text-anchor="middle" font-size="15">
+<text x="723" y="150" fill="#376b99">CH₂OH (C1) up</text><text x="721" y="283" fill="#b8644c">OH down (α)</text>
+<text x="620" y="382" fill="#376b99">OH up (C3)</text><text x="515" y="382" fill="#b8644c">OH down (C4)</text><text x="447" y="149" fill="#376b99">CH₂OH up (C6)</text>
+<text x="1131" y="150" fill="#b8644c">CH₂OH (C1) down</text><text x="1130" y="283" fill="#376b99">OH up (β)</text>
+<text x="1030" y="382" fill="#376b99">OH up (C3)</text><text x="925" y="382" fill="#b8644c">OH down (C4)</text><text x="856" y="149" fill="#376b99">CH₂OH up (C6)</text>
+</g>
+<text x="615" y="530" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">C2 is anomeric; α-OH is trans to the C5-side reference group.</text>
+<text x="1025" y="530" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">β-OH is cis; D-sugar: Fischer right → down, left → up.</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#526679"/></marker></defs>
+</svg>

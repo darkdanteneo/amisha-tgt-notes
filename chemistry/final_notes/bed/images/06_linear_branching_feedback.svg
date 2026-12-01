@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="400" viewBox="0 0 1160 400" role="img" aria-labelledby="title desc">
+  <title id="title">Linear and branching programmed instruction</title>
+  <desc id="desc">Linear instruction advances through a fixed sequence after each response. In Crowder branching instruction, correct answers advance; incorrect answers receive a targeted explanation, then retry the choice question.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#355f91"/></marker>
+    <marker id="branchArrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9c6b00"/></marker>
+    <style>
+      .card{fill:#f7f9fc;stroke:#355f91;stroke-width:2;rx:16}
+      .node{fill:#e8f0fa;stroke:#355f91;stroke-width:2;rx:12}
+      .rem{fill:#fff1d6;stroke:#9c6b00;stroke-width:2;rx:12}
+      .h{font:700 23px Arial,sans-serif;fill:#17365d}
+      .t{font:17px Arial,sans-serif;fill:#233142}
+      .s{font:15px Arial,sans-serif;fill:#34495e}
+      .a{stroke:#355f91;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+      .branch{stroke:#9c6b00;stroke-width:2.5;fill:none;marker-end:url(#branchArrow)}
+    </style>
+  </defs>
+  <rect width="1160" height="400" fill="#fff"/>
+  <rect class="card" x="28" y="28" width="1104" height="145"/>
+  <rect class="card" x="28" y="194" width="1104" height="178"/>
+  <text class="h" x="54" y="66">Skinner · linear programmed instruction</text>
+  <rect class="node" x="55" y="91" width="180" height="52"/><text class="t" x="82" y="123">Small frame</text>
+  <rect class="node" x="310" y="91" width="180" height="52"/><text class="t" x="348" y="123">Learner response</text>
+  <rect class="node" x="565" y="91" width="220" height="52"/><text class="t" x="587" y="123">Immediate feedback</text>
+  <rect class="node" x="860" y="91" width="220" height="52"/><text class="t" x="884" y="123">Next fixed frame</text>
+  <path class="a" d="M237 117 H302"/><path class="a" d="M492 117 H557"/><path class="a" d="M787 117 H852"/>
+  <text class="s" x="55" y="158">Same main route for all; self-paced practice and frequent response.</text>
+  <text class="h" x="54" y="235">Crowder · branching programmed instruction</text>
+  <rect class="node" x="55" y="270" width="180" height="56"/><text class="t" x="80" y="304">Choice question</text>
+  <polygon points="365,263 430,298 365,333 300,298" fill="#e8f0fa" stroke="#355f91" stroke-width="2"/>
+  <text class="s" x="340" y="303">Correct?</text>
+  <rect class="node" x="515" y="255" width="210" height="55"/><text class="t" x="540" y="288">Advance / new item</text>
+  <rect class="rem" x="515" y="316" width="300" height="42"/><text class="s" x="533" y="343">Wrong path → targeted explanation / hint</text>
+  <rect class="node" x="875" y="316" width="200" height="42"/><text class="s" x="911" y="343">Retry / reassess</text>
+  <path class="a" d="M235 298 H292"/><path class="a" d="M430 285 C465 276 480 278 507 280"/>
+  <text class="s" x="450" y="270">yes</text>
+  <path class="branch" d="M430 311 C467 326 481 333 507 336"/><text class="s" x="451" y="337">no</text>
+  <path class="branch" d="M815 337 H867"/>
+  <path class="branch" d="M875 337 C850 362 830 365 800 365 H270 C245 365 245 345 245 326 V306 H235"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="340" viewBox="0 0 1080 340" role="img" aria-labelledby="t d">
+<title id="t">Thermodynamic potentials and Maxwell relations</title>
+<desc id="d">Four cards list the natural variables and differentials for internal energy, enthalpy, Helmholtz energy and Gibbs energy. A lower band lists the four Maxwell relations derived from mixed second derivatives.</desc>
+<defs><style>
+.h{font:700 22px Arial,sans-serif;fill:#17324d;text-anchor:middle}.card{fill:#f1f6fb;stroke:#537697;stroke-width:2;rx:12}.name{font:700 20px Arial,sans-serif;fill:#17324d;text-anchor:middle}.body{font:16px Arial,sans-serif;fill:#26394b;text-anchor:middle}.band{fill:#fff7e8;stroke:#c18b34;stroke-width:2;rx:12}.rel{font:15px Arial,sans-serif;fill:#26394b;text-anchor:middle}
+</style></defs>
+<rect width="1080" height="340" fill="#fff"/><text x="540" y="34" class="h">Natural variables generate four Maxwell relations</text>
+<rect x="20" y="58" width="250" height="112" class="card"/><rect x="285" y="58" width="250" height="112" class="card"/><rect x="550" y="58" width="250" height="112" class="card"/><rect x="815" y="58" width="245" height="112" class="card"/>
+<text x="145" y="87" class="name">U(S,V)</text><text x="145" y="119" class="body">dU = T dS − P dV</text><text x="145" y="146" class="body">T = (∂U/∂S)V ; −P = (∂U/∂V)S</text>
+<text x="410" y="87" class="name">H(S,P)</text><text x="410" y="119" class="body">dH = T dS + V dP</text><text x="410" y="146" class="body">T = (∂H/∂S)P ; V = (∂H/∂P)S</text>
+<text x="675" y="87" class="name">A(T,V)</text><text x="675" y="119" class="body">dA = −S dT − P dV</text><text x="675" y="146" class="body">−S = (∂A/∂T)V ; −P = (∂A/∂V)T</text>
+<text x="937" y="87" class="name">G(T,P)</text><text x="937" y="119" class="body">dG = −S dT + V dP</text><text x="937" y="146" class="body">−S = (∂G/∂T)P ; V = (∂G/∂P)T</text>
+<rect x="20" y="185" width="1040" height="130" class="band"/><text x="540" y="213" class="name">Equality of mixed second derivatives</text>
+<text x="270" y="248" class="rel">(∂T/∂V)S = −(∂P/∂S)V</text><text x="790" y="248" class="rel">(∂T/∂P)S = (∂V/∂S)P</text>
+<text x="270" y="281" class="rel">(∂S/∂V)T = (∂P/∂T)V</text><text x="790" y="281" class="rel">(∂S/∂P)T = −(∂V/∂T)P</text>
+</svg>

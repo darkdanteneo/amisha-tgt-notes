@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="390" viewBox="0 0 940 390" role="img" aria-labelledby="t d">
+<title id="t">Syn and anti addition on cyclopentene</title>
+<desc id="d">Syn dihydroxylation of cyclopentene produces cis-1,2-cyclopentanediol with both hydroxyls on one ring face; anti dihydroxylation produces the trans diol with hydroxyls on opposite faces.</desc>
+<rect width="940" height="390" fill="#fff"/>
+<text x="470" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Cyclopentene stereochemistry: same face versus opposite faces</text>
+<rect x="25" y="66" width="425" height="270" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<rect x="490" y="66" width="425" height="270" rx="14" fill="#fff7e8" stroke="#c59038" stroke-width="2"/>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="237" y="103" font-size="19" font-weight="700">Syn addition → cis-1,2-diol</text>
+<text x="702" y="103" font-size="19" font-weight="700">Anti addition → trans-1,2-diol</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none" stroke-linejoin="round">
+<path d="M152 188L237 140L322 188L290 276L184 276Z"/>
+<path d="M617 188L702 140L787 188L755 276L649 276Z"/>
+</g>
+<g stroke="#376b99" stroke-width="2.5">
+<path d="M152 188L115 153M237 140L270 127M617 188L580 153M702 140L735 127"/>
+</g>
+<g stroke="#b8644c" stroke-width="2.5" stroke-dasharray="5 4">
+<path d="M702 140L735 127"/>
+</g>
+<g font-family="Arial" text-anchor="middle" font-size="17" font-weight="700">
+<text x="152" y="187" fill="#17324d">C1</text><text x="237" y="140" fill="#17324d">C2</text>
+<text x="617" y="187" fill="#17324d">C1</text><text x="702" y="140" fill="#17324d">C2</text>
+<text x="115" y="153" fill="#376b99">▲OH</text><text x="270" y="127" fill="#376b99">▲OH</text>
+<text x="580" y="153" fill="#376b99">▲OH</text><text x="735" y="127" fill="#b8644c">▼OH</text>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#526679">
+<text x="237" y="312" font-size="15">both OH groups point toward the same face</text>
+<text x="702" y="312" font-size="15">OH groups point to opposite ring faces</text>
+<text x="470" y="372" font-size="14">▲ / ▼ denote face relative to the ring plane; the sketch omits conformational detail.</text>
+</g>
+</svg>

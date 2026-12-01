@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="t d">
+<title id="t">E and Z configurations of acetophenone oxime</title>
+<desc id="d">The carbon-side priority is phenyl over methyl; on nitrogen, OH is higher than the lone pair. The two drawings show these higher-priority groups opposite for E and together for Z.</desc>
+<rect width="1000" height="390" fill="#fff"/>
+<text x="500" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Oxime E/Z: assign CIP priorities at both ends of C=N</text>
+<g font-family="Arial" fill="#17324d" text-anchor="middle">
+<text x="250" y="76" font-size="20" font-weight="700">E-acetophenone oxime</text>
+<text x="750" y="76" font-size="20" font-weight="700">Z-acetophenone oxime</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M250 142V252M250 142L153 91M250 252L153 303M250 142L347 142M250 150L347 150"/>
+<path d="M750 142V252M750 142L653 91M750 252L653 303M750 142L847 142M750 150L847 150"/>
+</g>
+<g stroke="#526679" stroke-width="2.5" fill="none">
+<path d="M347 146L380 201"/><path d="M847 146L880 128"/>
+</g>
+<g fill="#526679"><circle cx="380" cy="99" r="2.5"/><circle cx="388" cy="99" r="2.5"/><circle cx="880" cy="201" r="2.5"/><circle cx="888" cy="201" r="2.5"/></g>
+<g stroke="#b8644c" stroke-width="2.5" fill="none">
+<path d="M355 145L420 145"/><path d="M855 145L920 145"/>
+</g>
+<g font-family="Arial" font-size="18" fill="#17324d" text-anchor="middle">
+<text x="124" y="91">Ph (1)</text><text x="124" y="318">CH₃ (2)</text>
+<text x="378" y="118">LP (2)</text><text x="380" y="191">OH (1)</text>
+<text x="624" y="91">Ph (1)</text><text x="624" y="318">CH₃ (2)</text>
+<text x="877" y="118">OH (1)</text><text x="880" y="191">LP (2)</text>
+</g>
+<g font-family="Arial" fill="#17324d" text-anchor="middle">
+<text x="500" y="347" font-size="16">C side: Ph &gt; CH₃; N side: OH &gt; lone pair</text>
+<text x="250" y="284" font-size="16" font-weight="700" fill="#b8644c">Higher groups opposite → E</text>
+<text x="750" y="284" font-size="16" font-weight="700" fill="#48865b">Higher groups same side → Z</text>
+<text x="500" y="374" font-size="14" fill="#526679">The C=N bond restricts rotation; define syn/anti separately because those labels depend on the named reference group.</text>
+</g>
+</svg>

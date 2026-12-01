@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="590" viewBox="0 0 1100 590" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic river systems of Himachal Pradesh</title>
+  <desc id="desc">A non-scale schematic showing the five river systems, key tributaries, confluences, and reservoirs.</desc>
+  <rect width="1100" height="520" fill="#f7fafc"/>
+  <text x="40" y="42" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Himachal drainage: trace confluence → main river → basin</text>
+  <text x="45" y="77" font-family="Arial, sans-serif" font-size="15" fill="#50677a">Schematic only; positions and distances are not to scale.</text>
+  <g font-family="Arial, sans-serif" fill="#17324d">
+    <text x="60" y="128" font-size="17" font-weight="700">Chenab (Indus)</text>
+    <text x="62" y="165" font-size="16">Chandra</text>
+    <text x="62" y="205" font-size="16">Bhaga</text>
+    <text x="330" y="185" font-size="16" font-weight="700">Tandi confluence</text>
+    <text x="615" y="185" font-size="16">Chenab → Pangi / Chamba</text>
+
+    <text x="60" y="258" font-size="17" font-weight="700">Ravi (Indus)</text>
+    <text x="62" y="292" font-size="16">Bara Bhangal highlands</text>
+    <text x="410" y="292" font-size="16">Chamba valley</text>
+    <text x="770" y="292" font-size="16">Chamera projects</text>
+
+    <text x="60" y="357" font-size="17" font-weight="700">Beas (Indus)</text>
+    <text x="62" y="391" font-size="16">Beas Kund</text>
+    <text x="300" y="391" font-size="16">Kullu + Parvati / Sainj / Tirthan</text>
+    <text x="700" y="391" font-size="16">Mandi / Uhl</text>
+    <text x="900" y="391" font-size="16">Pong reservoir</text>
+
+    <text x="60" y="449" font-size="17" font-weight="700">Sutlej (Indus)</text>
+    <text x="62" y="483" font-size="16">Tibet / Shipki La</text>
+    <text x="300" y="483" font-size="16">Kinnaur + Baspa / Spiti</text>
+    <text x="655" y="483" font-size="16">Nathpa Jhakri / Rampur</text>
+    <text x="930" y="483" font-size="16">Bhakra</text>
+
+    <text x="60" y="540" font-size="17" font-weight="700">Yamuna system (Ganga)</text>
+  </g>
+  <g fill="none" stroke="#267ba3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M150 158 C235 158 250 177 315 180"/><path d="M150 198 C235 198 250 183 315 180"/><path d="M440 180 C560 180 565 180 630 180"/>
+    <path d="M150 300 C280 300 300 300 395 300"/><path d="M540 300 C650 300 665 300 755 300"/>
+    <path d="M145 399 C245 399 260 399 290 399"/><path d="M605 399 C675 399 690 399 750 399"/><path d="M830 399 C865 399 880 399 895 399"/>
+    <path d="M180 491 C240 491 260 491 292 491"/><path d="M525 491 C580 491 610 491 648 491"/><path d="M850 491 C885 491 900 491 925 491"/>
+  </g>
+  <g fill="#c6533f">
+    <circle cx="315" cy="180" r="8"/><circle cx="750" cy="399" r="8"/><circle cx="925" cy="491" r="8"/>
+  </g>
+  <rect x="780" y="105" width="275" height="135" rx="12" fill="#e7f0f5" stroke="#b4cad8"/>
+  <text x="800" y="135" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#17324d">Ganga basin tributaries</text>
+  <text x="800" y="164" font-family="Arial, sans-serif" font-size="15" fill="#263b4d">Giri + Pabbar drain SE HP;</text>
+  <text x="800" y="187" font-family="Arial, sans-serif" font-size="15" fill="#263b4d">Pabbar → Tons → Yamuna</text>
+  <text x="800" y="214" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#263b4d">Sawra Kuddu · 111 MW · HPPCL</text>
+  <path d="M805 246 C750 258 715 258 680 267" fill="none" stroke="#8396a5" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="42" y="575" font-family="Arial, sans-serif" font-size="14" fill="#50677a">Blue lines = simplified river route; red dots = selected confluence / reservoir association.</text>
+</svg>

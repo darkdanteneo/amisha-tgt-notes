@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img" aria-labelledby="t d">
+  <title id="t">Overtone, combination and Fermi-resonance vibrational bands</title>
+  <desc id="d">Three labelled energy-level sketches distinguish a weak overtone within one mode, a combination transition exciting two modes, and coupled near-degenerate same-symmetry states that split and share intensity.</desc>
+  <defs><style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.h{font-size:19px;font-weight:700}.sub{font-size:15px;font-weight:700}.l{font-size:13px}.s{font-size:11px}.box{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:12}.ax{stroke:#334e68;stroke-width:2}.lev{stroke:#17324d;stroke-width:3}.fund{stroke:#1677b8;stroke-width:2.5}.weak{stroke:#bd4d4d;stroke-width:2.5;stroke-dasharray:5 4}.couple{stroke:#7b61a8;stroke-width:1.7;stroke-dasharray:4 4}
+  </style>
+  <marker id="blue" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#1677b8"/></marker>
+  <marker id="red" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#bd4d4d"/></marker>
+  <marker id="energy" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#334e68"/></marker></defs>
+  <rect width="1040" height="420" fill="#f4f7fa"/><text x="520" y="31" text-anchor="middle" class="h">Three different origins of extra vibrational bands</text>
+  <g transform="translate(20 50)"><rect class="box" width="320" height="335"/><text x="160" y="28" text-anchor="middle" class="sub">Overtone: one mode</text><text x="160" y="48" text-anchor="middle" class="s">anharmonic levels converge</text>
+    <line x1="55" y1="285" x2="286" y2="285" class="ax"/><line x1="55" y1="285" x2="55" y2="76" class="ax"/><path d="M49 80L55 68L61 80Z" fill="#334e68"/><text x="35" y="180" transform="rotate(-90 35 180)" class="s">energy</text>
+    <line x1="90" y1="260" x2="255" y2="260" class="lev"/><line x1="90" y1="202" x2="255" y2="202" class="lev"/><line x1="90" y1="156" x2="255" y2="156" class="lev"/>
+    <text x="65" y="264" class="s">v=0</text><text x="65" y="206" class="s">v=1</text><text x="65" y="160" class="s">v=2</text>
+    <line x1="120" y1="255" x2="120" y2="207" class="fund" marker-end="url(#blue)"/><line x1="276" y1="255" x2="276" y2="161" class="weak" marker-end="url(#red)"/>
+    <text x="128" y="232" class="s">0→1</text><text x="221" y="190" class="s">0→2</text><text x="160" y="314" text-anchor="middle" class="l">Overtone: Δv=2; weak</text><text x="160" y="333" text-anchor="middle" class="s">ΔE(0→2) &lt; 2ΔE(0→1)</text>
+  </g>
+  <g transform="translate(360 50)"><rect class="box" width="320" height="335"/><text x="160" y="28" text-anchor="middle" class="sub">Combination: two modes</text><text x="160" y="48" text-anchor="middle" class="s">one quantum in each mode</text>
+    <line x1="55" y1="285" x2="286" y2="285" class="ax"/><line x1="55" y1="285" x2="55" y2="76" class="ax"/><path d="M49 80L55 68L61 80Z" fill="#334e68"/><text x="35" y="180" transform="rotate(-90 35 180)" class="s">energy</text>
+    <line x1="90" y1="260" x2="255" y2="260" class="lev"/><line x1="90" y1="210" x2="255" y2="210" class="lev"/><line x1="90" y1="180" x2="255" y2="180" class="lev"/><line x1="90" y1="108" x2="255" y2="108" class="lev"/>
+    <text x="62" y="264" class="s">|0,0⟩</text><text x="62" y="214" class="s">|1,0⟩</text><text x="62" y="184" class="s">|0,1⟩</text><text x="62" y="112" class="s">|1,1⟩</text>
+    <line x1="280" y1="255" x2="280" y2="113" class="fund" marker-end="url(#blue)"/><text x="228" y="174" class="s">ν₁ + ν₂</text><text x="160" y="314" text-anchor="middle" class="l">Combination band</text><text x="160" y="333" text-anchor="middle" class="s">ΔE = h(ν₁ + ν₂), from |0,0⟩ to |1,1⟩</text>
+  </g>
+  <g transform="translate(700 50)"><rect class="box" width="320" height="335"/><text x="160" y="28" text-anchor="middle" class="sub">Fermi resonance: coupled states</text><text x="160" y="48" text-anchor="middle" class="s">near-degenerate; same symmetry required</text>
+    <line x1="55" y1="285" x2="286" y2="285" class="ax"/><line x1="55" y1="285" x2="55" y2="76" class="ax"/><path d="M49 80L55 68L61 80Z" fill="#334e68"/><text x="35" y="180" transform="rotate(-90 35 180)" class="s">energy</text>
+    <line x1="80" y1="260" x2="135" y2="260" class="lev"/><text x="78" y="278" class="s">ground</text>
+    <line x1="93" y1="160" x2="145" y2="160" class="couple"/><line x1="93" y1="170" x2="145" y2="170" class="couple"/><text x="79" y="146" class="s">ν₁</text><text x="79" y="190" class="s">2ν₂</text>
+    <line x1="205" y1="125" x2="275" y2="125" class="lev"/><line x1="205" y1="205" x2="275" y2="205" class="lev"/><line x1="175" y1="160" x2="200" y2="125" class="couple"/><line x1="175" y1="170" x2="200" y2="205" class="couple"/>
+    <line x1="286" y1="255" x2="286" y2="130" class="fund" marker-end="url(#blue)"/><line x1="302" y1="255" x2="302" y2="210" class="weak" marker-end="url(#red)"/><text x="213" y="111" class="s">E+</text><text x="213" y="224" class="s">E−</text>
+    <text x="160" y="314" text-anchor="middle" class="l">Level repulsion + shared intensity</text><text x="160" y="333" text-anchor="middle" class="s">two observed bands; not simply a third transition</text>
+  </g>
+  <text x="520" y="407" text-anchor="middle" class="s">All level spacings are schematic; confirm assignments using symmetry, temperature, intensity and other spectral evidence.</text>
+</svg>

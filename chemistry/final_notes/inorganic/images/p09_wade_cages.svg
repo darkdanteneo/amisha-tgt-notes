@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320" role="img" aria-labelledby="t d">
+  <title id="t">Wade cage families: closo, nido and arachno</title>
+  <desc id="d">A five-vertex trigonal-bipyramidal parent is shown closed, with one vertex omitted for nido and two for arachno.</desc>
+  <rect width="900" height="320" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Wade families: count skeletal pairs, then match cage opening</text>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="170" y="76" font-size="19" font-weight="700">closo · n+1 pairs</text>
+    <text x="450" y="76" font-size="19" font-weight="700">nido · n+2 pairs</text>
+    <text x="730" y="76" font-size="19" font-weight="700">arachno · n+3 pairs</text>
+    <g stroke="#60778a" stroke-width="2.5" fill="none">
+      <path d="M170 105L108 175L170 175L232 175Z M108 175L232 175 M170 105L170 245 M108 175L170 245 M170 175L170 245 M232 175L170 245"/>
+      <path d="M450 105L388 175L450 175L512 175Z M388 175L512 175"/>
+      <path d="M730 105L668 175L730 175Z"/>
+    </g>
+    <g stroke="#c35c4b" stroke-width="2.5" stroke-dasharray="6 5" fill="none">
+      <path d="M450 105L450 245 M388 175L450 245 M450 175L450 245 M512 175L450 245"/>
+      <path d="M730 105L792 175 M668 175L792 175 M730 175L792 175 M668 175L730 245 M730 175L730 245 M792 175L730 245"/>
+    </g>
+    <g fill="#fff" stroke="#376b99" stroke-width="3">
+      <circle cx="170" cy="105" r="8"/><circle cx="108" cy="175" r="8"/><circle cx="170" cy="175" r="8"/><circle cx="232" cy="175" r="8"/><circle cx="170" cy="245" r="8"/>
+      <circle cx="450" cy="105" r="8"/><circle cx="388" cy="175" r="8"/><circle cx="450" cy="175" r="8"/><circle cx="512" cy="175" r="8"/>
+      <circle cx="730" cy="105" r="8"/><circle cx="668" cy="175" r="8"/><circle cx="730" cy="175" r="8"/>
+    </g>
+    <circle cx="450" cy="245" r="9" fill="#fff" stroke="#c35c4b" stroke-width="3" stroke-dasharray="4 3"/>
+    <circle cx="730" cy="245" r="9" fill="#fff" stroke="#c35c4b" stroke-width="3" stroke-dasharray="4 3"/>
+    <circle cx="792" cy="175" r="9" fill="#fff" stroke="#c35c4b" stroke-width="3" stroke-dasharray="4 3"/>
+  </g>
+  <text x="170" y="280" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">5-vertex parent, closed</text>
+  <text x="450" y="280" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">4 vertices remain; 1 omitted</text>
+  <text x="730" y="280" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">3 vertices remain; 2 omitted</text>
+  <text x="28" y="307" font-family="Arial,sans-serif" font-size="13" fill="#526679">Schematic trigonal-bipyramid parent: exact deltahedral geometry depends on vertex count; apply Wade rules to the actual cluster.</text>
+</svg>

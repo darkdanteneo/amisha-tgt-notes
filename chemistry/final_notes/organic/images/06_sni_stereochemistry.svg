@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="390" viewBox="0 0 1050 390" role="img" aria-labelledby="t d">
+<title id="t">SNi retention and SN2 inversion in alcohol chlorination</title>
+<desc id="d">An idealized chiral alcohol-to-chloride comparison: thionyl chloride without pyridine can give retention through internal return, whereas pyridine promotes external chloride attack and inversion.</desc>
+<rect width="1050" height="390" fill="#fff"/>
+<text x="525" y="35" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Same substrate, different chloride delivery</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="270" y="78" font-size="20" font-weight="700">No pyridine: SNi internal return</text>
+<text x="780" y="78" font-size="20" font-weight="700">Pyridine: external SN2 attack</text>
+<text x="270" y="319" font-size="15" font-weight="700" fill="#48865b">Product: R¹–C*(▲Cl)–R² — retention</text>
+<text x="780" y="319" font-size="15" font-weight="700" fill="#b8644c">Product: R¹–C*(▼Cl)–R² — inversion</text>
+</g>
+<g stroke="#526679" stroke-width="3" fill="none">
+<path d="M270 169L205 118M270 169L337 118M270 169L270 244"/>
+<path d="M780 169L715 118M780 169L847 118M780 169L780 244"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d" font-size="18">
+<text x="190" y="111">R¹</text><text x="352" y="111">R²</text><text x="270" y="268">▲OH</text><text x="270" y="191">C*</text>
+<text x="700" y="111">R¹</text><text x="862" y="111">R²</text><text x="780" y="268">▲OH</text><text x="780" y="191">C*</text>
+</g>
+<path d="M405 173H628" stroke="#b8644c" stroke-width="3" marker-end="url(#a)"/>
+<text x="517" y="148" text-anchor="middle" font-family="Arial" font-size="15" fill="#526679">SOCl₂</text>
+<text x="270" y="284" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Cl returns from the same ion-pair face*</text>
+<text x="780" y="284" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Cl⁻ attacks opposite the leaving group</text>
+<rect x="55" y="339" width="940" height="32" rx="6" fill="#fff7e8"/>
+<text x="525" y="360" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">▲ / ▼ mean toward / away. *Idealized SNi; solvent and substrate can change the observed course.</text>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0V6L9 3Z" fill="#b8644c"/></marker></defs>
+</svg>

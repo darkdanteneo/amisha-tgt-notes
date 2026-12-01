@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="520" viewBox="0 0 1100 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pentan-2-one McLafferty rearrangement and mass spectrum</title>
+  <desc id="desc">The gamma hydrogen transfers to oxygen in a six-membered rearrangement while the alpha-beta bond cleaves, forming an enol radical cation at m/z 58 and neutral ethene. The schematic EI spectrum labels m/z 43, 58, 86 and the carbon-13 M+1 isotope at 87.</desc>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:22px;font-weight:700}.head{font-size:17px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.tiny{font-size:11px}.panel{fill:#fff;stroke:#d1dce6;stroke-width:1.5;rx:12}.bond{stroke:#17324d;stroke-width:2.5}.transfer{stroke:#31826c;stroke-width:2.5;fill:none}.cut{stroke:#c34d4d;stroke-width:3;stroke-dasharray:6 4}.axis{stroke:#334e68;stroke-width:1.8}.peak{stroke:#2879b9;stroke-width:4}.peakM{stroke:#d17b35;stroke-width:4}.peakIso{stroke:#8a61a8;stroke-width:3}
+    </style>
+    <marker id="arrowGreen" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#31826c"/></marker>
+    <marker id="arrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#2879b9"/></marker>
+  </defs>
+  <rect width="1100" height="520" fill="#f3f7fa"/>
+  <text x="550" y="34" text-anchor="middle" class="title">Pentan-2-one: McLafferty rearrangement + diagnostic EI-MS</text>
+
+  <g transform="translate(22 55)">
+    <rect width="610" height="430" class="panel"/>
+    <text x="305" y="30" text-anchor="middle" class="head">γ-H transfer and α–β cleavage (concerted)</text>
+    <text x="305" y="53" text-anchor="middle" class="small">Six-membered rearrangement; electron reorganization occurs as bonds form/break.</text>
+
+    <!-- Pentan-2-one molecular ion -->
+    <text x="74" y="157" text-anchor="middle" class="lab">CH₃</text>
+    <text x="177" y="157" text-anchor="middle" class="lab">C</text>
+    <line x1="99" y1="151" x2="152" y2="151" class="bond"/>
+    <line x1="178" y1="137" x2="178" y2="99" class="bond"/>
+    <line x1="185" y1="137" x2="185" y2="99" class="bond"/>
+    <text x="181" y="88" text-anchor="middle" class="lab">O</text>
+    <line x1="198" y1="151" x2="244" y2="151" class="bond"/>
+    <text x="275" y="157" text-anchor="middle" class="lab">CH₂</text>
+    <text x="275" y="181" text-anchor="middle" class="small">α</text>
+    <line x1="301" y1="151" x2="344" y2="151" class="cut"/>
+    <text x="365" y="157" text-anchor="middle" class="lab">CH₂</text>
+    <text x="365" y="181" text-anchor="middle" class="small">β</text>
+    <line x1="391" y1="151" x2="435" y2="151" class="bond"/>
+    <text x="466" y="157" text-anchor="middle" class="lab">CH₃</text>
+    <text x="466" y="181" text-anchor="middle" class="small">γ</text>
+    <line x1="466" y1="137" x2="466" y2="114" class="bond"/>
+    <text x="466" y="106" text-anchor="middle" class="small">Hγ</text>
+    <text x="510" y="131" class="small">M⁺• = 86</text>
+
+    <path d="M462 97 C402 54 276 54 190 76" class="transfer" marker-end="url(#arrowGreen)"/>
+    <text x="326" y="96" text-anchor="middle" class="small" fill="#31826c">γ-H transfers to carbonyl O</text>
+    <text x="321" y="205" text-anchor="middle" class="small" fill="#b84343">break Cα—Cβ</text>
+
+    <rect x="36" y="216" width="538" height="48" fill="#f1f7f4" stroke="#b8d5c9" rx="6"/>
+    <text x="305" y="235" text-anchor="middle" class="tiny">Electron flow: :O → Hγ; σ(Cγ–H) → π(Cβ=Cγ)</text>
+    <text x="305" y="253" text-anchor="middle" class="tiny">σ(Cα–Cβ) → π(C₀=Cα); π(C=O) → O</text>
+    <line x1="305" y1="270" x2="305" y2="300" class="axis" marker-end="url(#arrowBlue)"/>
+
+    <rect x="36" y="308" width="538" height="82" fill="#edf5f8" stroke="#cbd9e3" rx="8"/>
+    <text x="70" y="341" class="lab">[CH₃—C(OH)=CH₂]⁺•</text>
+    <text x="70" y="366" class="small">C₃H₆O⁺• enol radical cation, m/z 58</text>
+    <text x="340" y="350" class="head">+</text>
+    <text x="376" y="341" class="lab">CH₂=CH₂</text>
+    <text x="376" y="366" class="small">neutral ethene, 28 u</text>
+    <text x="305" y="413" text-anchor="middle" class="small">86 → 58 + 28; the α–β bond is the bond cleaved.</text>
+  </g>
+
+  <g transform="translate(650 55)">
+    <rect width="428" height="430" class="panel"/>
+    <text x="214" y="30" text-anchor="middle" class="head">Illustrative EI stick spectrum</text>
+    <text x="214" y="51" text-anchor="middle" class="small">Pentan-2-one, C₅H₁₀O; schematic fragment intensities</text>
+    <line x1="42" y1="335" x2="395" y2="335" class="axis"/>
+    <line x1="42" y1="335" x2="42" y2="86" class="axis"/>
+    <text x="218" y="366" text-anchor="middle" class="lab">m/z</text>
+    <text x="16" y="212" transform="rotate(-90 16 212)" text-anchor="middle" class="small">relative abundance</text>
+    <line x1="72" y1="335" x2="72" y2="329" class="axis"/><text x="72" y="353" text-anchor="middle" class="tiny">40</text>
+    <line x1="132" y1="335" x2="132" y2="329" class="axis"/><text x="132" y="353" text-anchor="middle" class="tiny">50</text>
+    <line x1="192" y1="335" x2="192" y2="329" class="axis"/><text x="192" y="353" text-anchor="middle" class="tiny">60</text>
+    <line x1="252" y1="335" x2="252" y2="329" class="axis"/><text x="252" y="353" text-anchor="middle" class="tiny">70</text>
+    <line x1="312" y1="335" x2="312" y2="329" class="axis"/><text x="312" y="353" text-anchor="middle" class="tiny">80</text>
+    <line x1="372" y1="335" x2="372" y2="329" class="axis"/><text x="372" y="353" text-anchor="middle" class="tiny">90</text>
+    <line x1="90" y1="335" x2="90" y2="112" class="peak"/>
+    <line x1="180" y1="335" x2="180" y2="220" class="peak"/>
+    <line x1="336" y1="335" x2="336" y2="262" class="peakM"/>
+    <line x1="342" y1="335" x2="342" y2="331" class="peakIso"/>
+    <text x="90" y="100" text-anchor="middle" class="lab">43 (base)</text>
+    <text x="180" y="207" text-anchor="middle" class="lab">58</text>
+    <text x="324" y="247" text-anchor="end" class="lab">86 M⁺•</text>
+    <text x="354" y="309" class="small">87 M+1</text>
+    <text x="211" y="392" text-anchor="middle" class="small">43: CH₃CO⁺ acylium · 58: McLafferty ion</text>
+    <text x="211" y="414" text-anchor="middle" class="small">I(87)/I(86) ≈ 5.5% from five ¹³C atoms</text>
+  </g>
+</svg>

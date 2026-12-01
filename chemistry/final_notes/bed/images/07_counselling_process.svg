@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Counselling process</title>
+  <desc id="desc">Six stages: rapport, exploration, shared goal, plan and intervention, review, closure and follow-up.</desc>
+  <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 Z" fill="#5d477a"/></marker></defs>
+  <rect width="900" height="260" rx="18" fill="#faf8fc"/>
+  <text x="450" y="38" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#302345">A learner-centred counselling sequence</text>
+  <g font-family="Arial" text-anchor="middle" font-size="15">
+    <g fill="#eee5f5" stroke="#7e6498" stroke-width="2">
+      <rect x="24" y="93" width="126" height="78" rx="14"/><rect x="174" y="93" width="126" height="78" rx="14"/>
+      <rect x="324" y="93" width="126" height="78" rx="14"/><rect x="474" y="93" width="126" height="78" rx="14"/>
+      <rect x="624" y="93" width="126" height="78" rx="14"/><rect x="774" y="93" width="102" height="78" rx="14"/>
+    </g>
+    <g fill="#302345" font-weight="700">
+      <text x="87" y="125">Rapport</text><text x="87" y="147" font-size="12" font-weight="400">roles + privacy</text>
+      <text x="237" y="125">Explore</text><text x="237" y="147" font-size="12" font-weight="400">listen + clarify</text>
+      <text x="387" y="125">Shared goal</text><text x="387" y="147" font-size="12" font-weight="400">learner choice</text>
+      <text x="537" y="125">Plan / act</text><text x="537" y="147" font-size="12" font-weight="400">support + steps</text>
+      <text x="687" y="125">Review</text><text x="687" y="147" font-size="12" font-weight="400">check progress</text>
+      <text x="825" y="125">Close</text><text x="825" y="147" font-size="12" font-weight="400">follow-up</text>
+    </g>
+    <g stroke="#5d477a" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M150 132 H166"/><path d="M300 132 H316"/><path d="M450 132 H466"/><path d="M600 132 H616"/><path d="M750 132 H766"/>
+    </g>
+  </g>
+  <text x="450" y="215" text-anchor="middle" font-family="Arial" font-size="13" fill="#514562">Revisit goals when needed; refer when needs exceed the counsellor's competence.</text>
+</svg>

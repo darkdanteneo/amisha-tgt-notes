@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img" aria-labelledby="t d">
+<title id="t">Fischer projection and R/S configurations of D-glucose</title>
+<desc id="d">The Fischer projection shows the D-glucose hydroxyl pattern right, left, right, right and labels the configurations at C2 through C5 as R, S, R, R. Horizontal groups point toward the viewer; priority four is horizontal at each centre so the apparent direction is reversed.</desc>
+<rect width="900" height="590" fill="#fff"/>
+<text x="450" y="36" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">D-glucose: read each Fischer stereocentre separately</text>
+<text x="450" y="74" text-anchor="middle" font-family="Arial" font-size="17" fill="#526679">Horizontal bonds project toward you; vertical bonds project away.</text>
+<g stroke="#526679" stroke-width="3">
+<path d="M450 118V492"/>
+<path d="M355 168H545M355 252H545M355 336H545M355 420H545"/>
+</g>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<text x="450" y="111" font-size="18" font-weight="700">CHO (C1)</text>
+<text x="450" y="516" font-size="18" font-weight="700">CH₂OH (C6)</text>
+<text x="450" y="163" font-size="16" font-weight="700">C2</text><text x="450" y="247" font-size="16" font-weight="700">C3</text>
+<text x="450" y="331" font-size="16" font-weight="700">C4</text><text x="450" y="415" font-size="16" font-weight="700">C5</text>
+<text x="330" y="174" font-size="18" fill="#b8644c">H</text><text x="566" y="174" font-size="18" fill="#376b99">OH</text>
+<text x="330" y="258" font-size="18" fill="#376b99">OH</text><text x="566" y="258" font-size="18" fill="#b8644c">H</text>
+<text x="330" y="342" font-size="18" fill="#b8644c">H</text><text x="566" y="342" font-size="18" fill="#376b99">OH</text>
+<text x="330" y="426" font-size="18" fill="#b8644c">H</text><text x="566" y="426" font-size="18" fill="#376b99">OH</text>
+<text x="702" y="175" font-size="17" font-weight="700">C2: R</text><text x="702" y="259" font-size="17" font-weight="700">C3: S</text>
+<text x="702" y="343" font-size="17" font-weight="700">C4: R</text><text x="702" y="427" font-size="17" font-weight="700">C5: R</text>
+</g>
+<rect x="90" y="532" width="720" height="38" rx="8" fill="#edf5fb" stroke="#b9cbd8"/>
+<text x="450" y="557" text-anchor="middle" font-family="Arial" font-size="15" fill="#17324d">OH pattern C2→C5: right–left–right–right; configuration (2R,3S,4R,5R).</text>
+</svg>

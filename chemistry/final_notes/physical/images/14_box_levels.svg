@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title desc">
+  <title id="title">Infinite one-dimensional box wavefunctions and energy levels</title>
+  <desc id="desc">The first three sine eigenfunctions meet zero at both infinite walls, with one, two and three half-waves. Their endpoint and interior nodes are marked. The energy ladder follows n squared.</desc>
+  <defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#17324d}.title{font-size:21px;font-weight:700}.lab{font-size:14px}.small{font-size:12px}.axis{stroke:#334e68;stroke-width:2}.wall{stroke:#17324d;stroke-width:4}.wave{stroke:#c34d4d;stroke-width:2.5;fill:none}.base{stroke:#9aaab8;stroke-width:1;stroke-dasharray:4 4}.level{stroke:#2879b9;stroke-width:3}.node{fill:#17324d}.panel{fill:#fff;stroke:#d5dee8;stroke-width:1.5;rx:10}</style><marker id="up" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#334e68"/></marker></defs>
+  <rect width="900" height="390" fill="#f4f7fa"/>
+  <text x="450" y="32" text-anchor="middle" class="title">1D infinite box: sine states vanish at both walls</text>
+  <rect x="24" y="50" width="470" height="310" class="panel"/>
+  <text x="250" y="75" text-anchor="middle" class="lab">Wavefunctions ψₙ(x), vertically offset by energy</text>
+  <line x1="68" y1="328" x2="68" y2="98" class="axis"/><path d="M62 103L68 90L74 103Z" fill="#334e68"/><text x="51" y="95" class="lab">E</text>
+  <line x1="103" y1="105" x2="103" y2="314" class="wall"/><line x1="427" y1="105" x2="427" y2="314" class="wall"/>
+  <line x1="103" y1="290" x2="427" y2="290" class="base"/><line x1="103" y1="230" x2="427" y2="230" class="base"/><line x1="103" y1="130" x2="427" y2="130" class="base"/>
+  <path d="M103 290 C175 246 355 246 427 290" class="wave"/>
+  <path d="M103 230 C143 194 213 194 265 230 C317 266 387 266 427 230" class="wave"/>
+  <path d="M103 130 C138 101 178 101 211 130 C244 159 284 159 319 130 C352 101 392 101 427 130" class="wave"/>
+  <circle cx="103" cy="290" r="3.5" class="node"/><circle cx="427" cy="290" r="3.5" class="node"/>
+  <circle cx="103" cy="230" r="3.5" class="node"/><circle cx="265" cy="230" r="3.5" class="node"/><circle cx="427" cy="230" r="3.5" class="node"/>
+  <circle cx="103" cy="130" r="3.5" class="node"/><circle cx="211" cy="130" r="3.5" class="node"/><circle cx="319" cy="130" r="3.5" class="node"/><circle cx="427" cy="130" r="3.5" class="node"/>
+  <text x="300" y="281" class="small">n=1</text><text x="438" y="236" class="small">n=2</text><text x="438" y="136" class="small">n=3</text>
+  <text x="103" y="341" text-anchor="middle" class="small">0</text><text x="427" y="341" text-anchor="middle" class="small">L</text>
+  <text x="250" y="356" text-anchor="middle" class="small">Nodes: endpoints for every n; n−1 interior nodes</text>
+
+  <rect x="510" y="50" width="370" height="310" class="panel"/>
+  <text x="695" y="75" text-anchor="middle" class="lab">Energy ladder: Eₙ = n²h²/(8mL²)</text>
+  <line x1="552" y1="328" x2="552" y2="96" class="axis"/><path d="M546 101L552 88L558 101Z" fill="#334e68"/><text x="536" y="94" class="lab">E</text>
+  <line x1="575" y1="310" x2="852" y2="310" class="level"/><line x1="575" y1="250" x2="852" y2="250" class="level"/><line x1="575" y1="150" x2="852" y2="150" class="level"/>
+  <text x="590" y="302" class="lab">E₁</text><text x="590" y="242" class="lab">4E₁</text><text x="590" y="142" class="lab">9E₁</text>
+  <text x="712" y="196" text-anchor="middle" class="small">gaps: 3 : 5</text>
+  <text x="695" y="342" text-anchor="middle" class="small">No n=0 state; ground energy E₁ &gt; 0.</text>
+</svg>

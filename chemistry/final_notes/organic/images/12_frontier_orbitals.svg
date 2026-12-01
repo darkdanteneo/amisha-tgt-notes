@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="660" viewBox="0 0 1160 660" role="img" aria-labelledby="t d">
+  <title id="t">Frontier orbital phase patterns in common pericyclic systems</title>
+  <desc id="d">HOMO and LUMO phase patterns for ethylene, butadiene and hexatriene, plus allyl cation, radical and anion orbital occupancy.</desc>
+  <rect width="1160" height="660" fill="#fff"/>
+  <text x="35" y="44" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#17324d">Frontier orbitals: count nodes and match terminal phases</text>
+  <g font-family="Arial,sans-serif" fill="#17324d">
+    <rect x="30" y="72" width="520" height="235" rx="15" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+    <text x="52" y="108" font-size="21" font-weight="700">Ethylene: 2 π electrons</text>
+    <text x="56" y="151" font-size="17">HOMO ψ₁</text><text x="190" y="151" font-size="17" font-weight="700">+  +</text><text x="315" y="151" font-size="17">bonding; occupied</text>
+    <text x="56" y="192" font-size="17">LUMO ψ₂</text><text x="190" y="192" font-size="17" font-weight="700">+  −</text><text x="315" y="192" font-size="17">antibonding; 1 node</text>
+    <text x="56" y="251" font-size="16" fill="#526679">Two adjacent alkene termini meet with matched phases in a 6π [4+2] reaction.</text>
+
+    <rect x="575" y="72" width="555" height="235" rx="15" fill="#f5eff9" stroke="#805c9e" stroke-width="2"/>
+    <text x="598" y="108" font-size="21" font-weight="700">1,3-Butadiene: 4 π electrons</text>
+    <text x="605" y="151" font-size="17">HOMO ψ₂</text><text x="735" y="151" font-size="17" font-weight="700">+  + | −  −</text><text x="910" y="151" font-size="17">1 node</text>
+    <text x="605" y="192" font-size="17">LUMO ψ₃</text><text x="735" y="192" font-size="17" font-weight="700">+ | −  − | +</text><text x="930" y="192" font-size="17">2 nodes</text>
+    <text x="605" y="251" font-size="16" fill="#526679">ψ₁ = ++++ and ψ₂ are occupied; ψ₃ is the first empty π MO.</text>
+
+    <rect x="30" y="332" width="520" height="235" rx="15" fill="#fff5e8" stroke="#bb7a32" stroke-width="2"/>
+    <text x="52" y="368" font-size="21" font-weight="700">1,3,5-Hexatriene: 6 π electrons</text>
+    <text x="56" y="411" font-size="17">HOMO ψ₃</text><text x="190" y="411" font-size="17" font-weight="700">+  + | −  − | +  +</text>
+    <text x="56" y="452" font-size="17">LUMO ψ₄</text><text x="190" y="452" font-size="17" font-weight="700">+ | −  − | +  + | −</text>
+    <text x="56" y="511" font-size="16" fill="#526679">ψ₁, ψ₂, ψ₃ are filled; ψ₄ is the first empty π MO.</text>
+
+    <rect x="575" y="332" width="555" height="235" rx="15" fill="#edf7ee" stroke="#52845c" stroke-width="2"/>
+    <text x="598" y="368" font-size="21" font-weight="700">Allyl system: three p orbitals</text>
+    <text x="607" y="410" font-size="17">ψ₁ bonding</text><text x="755" y="410" font-size="17" font-weight="700">+  +  +</text><text x="900" y="410" font-size="16">2 e⁻ in all three forms</text>
+    <text x="607" y="449" font-size="17">ψ₂ nonbonding</text><text x="755" y="449" font-size="17" font-weight="700">+  0  −</text><text x="900" y="449" font-size="16">cation: empty; radical: 1 e⁻</text>
+    <text x="755" y="478" font-size="17" font-weight="700">anion: 2 e⁻ in ψ₂</text>
+    <text x="607" y="521" font-size="17">ψ₃ antibonding</text><text x="755" y="521" font-size="17" font-weight="700">+  −  +</text>
+  </g>
+  <text x="32" y="615" font-family="Arial,sans-serif" font-size="15" fill="#526679">Signs mark wavefunction phase; vertical bars mark nodes. They are not formal charges. Simplified Hückel phase patterns.</text>
+</svg>

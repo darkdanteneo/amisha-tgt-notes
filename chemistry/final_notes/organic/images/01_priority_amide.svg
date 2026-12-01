@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="430" viewBox="0 0 1100 430" role="img" aria-labelledby="t d">
+<title id="t">Functional-group priority and amide resonance</title>
+<desc id="d">A marked-up 3-oxobutanoic acid structure shows carboxylic acid as the suffix and ketone as oxo prefix; a paired amide resonance drawing shows nitrogen lone-pair donation into carbonyl.</desc>
+<rect width="1100" height="430" fill="#fff"/>
+<text x="550" y="34" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#17324d">Two marked structures for common naming and resonance questions</text>
+<rect x="28" y="64" width="510" height="315" rx="14" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+<text x="283" y="98" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#17324d">A. Principal-group priority</text>
+<text x="283" y="162" text-anchor="middle" font-family="Arial" font-size="26" font-weight="700" fill="#17324d">HOOC–CH₂–C(=O)–CH₃</text>
+<text x="115" y="200" font-family="Arial" font-size="15" fill="#b84e45">C1</text>
+<text x="223" y="200" font-family="Arial" font-size="15" fill="#b84e45">C2</text>
+<text x="332" y="200" font-family="Arial" font-size="15" fill="#b84e45">C3</text>
+<text x="435" y="200" font-family="Arial" font-size="15" fill="#b84e45">C4</text>
+<path d="M80 215H460" stroke="#a5b6c4" stroke-width="1.5"/>
+<text x="283" y="244" text-anchor="middle" font-family="Arial" font-size="17" font-weight="700" fill="#376b99">3-oxobutanoic acid</text>
+<text x="283" y="276" text-anchor="middle" font-family="Arial" font-size="15" fill="#17324d">CO₂H has suffix priority → acid is the parent suffix</text>
+<text x="283" y="302" text-anchor="middle" font-family="Arial" font-size="15" fill="#17324d">C=O at C3 is named as the oxo- prefix</text>
+<text x="283" y="346" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">Number from the carboxyl carbon; do not name the ketone as suffix.</text>
+<rect x="562" y="64" width="510" height="315" rx="14" fill="#f4f7ef" stroke="#668348" stroke-width="2"/>
+<text x="817" y="98" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#17324d">B. Amide resonance</text>
+<text x="697" y="181" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#17324d">H₂N–C(=O)–R</text>
+<path d="M747 194 C760 225 778 225 790 194" fill="none" stroke="#b8644c" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="769" y="254" text-anchor="middle" font-family="Arial" font-size="14" fill="#b8644c">N lone pair → C=O</text>
+<text x="941" y="181" text-anchor="middle" font-family="Arial" font-size="27" font-weight="700" fill="#17324d">H₂N⁺=C(–O⁻)–R</text>
+<text x="817" y="292" text-anchor="middle" font-family="Arial" font-size="15" fill="#17324d">Both are contributors; the real molecule is a resonance hybrid.</text>
+<text x="817" y="321" text-anchor="middle" font-family="Arial" font-size="15" fill="#17324d">C–N gains partial double-bond character; C=O bond order falls.</text>
+<text x="817" y="350" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">The atom framework is unchanged; only electron pairs move.</text>
+<defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0 0V6L8 3Z" fill="#b8644c"/></marker></defs>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">Hindi sentence roles</title>
+  <desc id="desc">Example sentence showing subject, object and verb with a postposition.</desc>
+  <rect width="1000" height="300" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">वाक्य में पद-क्रम: कर्ता → कर्म / पूरक → क्रिया</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="105" width="220" height="74" rx="12" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/><text x="170" y="137" font-size="18" font-weight="700" fill="#17324d">सीमा ने</text><text x="170" y="160" font-size="14" fill="#263b4d">कर्ता + कारक-चिह्न</text>
+    <rect x="390" y="105" width="220" height="74" rx="12" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/><text x="500" y="137" font-size="18" font-weight="700" fill="#17324d">पत्र</text><text x="500" y="160" font-size="14" fill="#263b4d">कर्म</text>
+    <rect x="720" y="105" width="220" height="74" rx="12" fill="#e6eef5" stroke="#66829a" stroke-width="2"/><text x="830" y="137" font-size="18" font-weight="700" fill="#17324d">लिखा</text><text x="830" y="160" font-size="14" fill="#263b4d">क्रिया</text>
+  </g>
+  <g stroke="#476985" stroke-width="3" fill="none" marker-end="url(#hi)"><path d="M280 142 H380"/><path d="M610 142 H710"/></g>
+  <text x="500" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#17324d">“सीमा ने पत्र लिखा।”</text>
+  <text x="500" y="270" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#50677a">कारक-चिह्न और प्रसंग से वाक्य का संबंध पहचानें।</text>
+  <defs><marker id="hi" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+</svg>

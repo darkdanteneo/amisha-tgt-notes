@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="t d">
+  <title id="t">Syn and anti dihydroxylation of cyclohexene</title>
+  <desc id="d">Syn addition gives cis-1,2-cyclohexanediol with both hydroxyl groups on one face; anti addition gives the trans diol with substituents on opposite faces.</desc>
+  <rect width="900" height="420" fill="#fff"/>
+  <text x="30" y="42" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#17324d">Stereochemical outcome on a cyclohexene ring</text>
+  <rect x="30" y="70" width="400" height="300" rx="16" fill="#edf5fb" stroke="#47789f" stroke-width="2"/>
+  <rect x="470" y="70" width="400" height="300" rx="16" fill="#fff3e7" stroke="#b76b2c" stroke-width="2"/>
+  <text x="230" y="108" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#17324d">Syn addition → cis diol</text>
+  <text x="670" y="108" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#17324d">Anti addition → trans diol</text>
+  <g stroke="#526679" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M150 182L230 145L310 182L310 272L230 309L150 272Z"/>
+    <path d="M590 182L670 145L750 182L750 272L670 309L590 272Z"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="150" y="187" fill="#17324d">C1</text><text x="230" y="150" fill="#17324d">C2</text>
+    <text x="590" y="187" fill="#17324d">C1</text><text x="670" y="150" fill="#17324d">C2</text>
+    <text x="150" y="154" fill="#376b99">▲OH</text><text x="230" y="123" fill="#376b99">▲OH</text>
+    <text x="590" y="154" fill="#376b99">▲OH</text><text x="670" y="123" fill="#b76b2c">▼OH</text>
+  </g>
+  <text x="230" y="346" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#17324d">Same face; cis-1,2-diol</text>
+  <text x="670" y="346" font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#17324d">Opposite faces; trans-1,2-diol</text>
+  <text x="450" y="402" font-family="Arial,sans-serif" font-size="14" text-anchor="middle" fill="#526679">▲ / ▼ indicate opposite faces of the ring; simplified flat-ring stereochemical sketch.</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">Organic IUPAC naming workflow</title><desc id="d">Five-step flow from parent selection through stereodescriptors.</desc>
+<rect width="900" height="300" fill="#fff"/><text x="450" y="34" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700" fill="#17324d">Name the structure in five passes</text>
+<g font-family="Arial" text-anchor="middle" fill="#17324d">
+<g><rect x="20" y="80" width="155" height="120" rx="12" fill="#e8f1f8" stroke="#376b99" stroke-width="2"/><text x="97" y="112" font-size="17" font-weight="700">1. Parent</text><text x="97" y="141" font-size="14">senior function</text><text x="97" y="163" font-size="14">+ longest suitable</text><text x="97" y="183" font-size="14">chain/ring</text></g>
+<g><rect x="195" y="80" width="155" height="120" rx="12" fill="#e8f1f8" stroke="#376b99" stroke-width="2"/><text x="272" y="112" font-size="17" font-weight="700">2. Number</text><text x="272" y="141" font-size="14">suffix → multiple</text><text x="272" y="163" font-size="14">bonds → substituents</text></g>
+<g><rect x="370" y="80" width="155" height="120" rx="12" fill="#e9f4ed" stroke="#48865b" stroke-width="2"/><text x="447" y="112" font-size="17" font-weight="700">3. Prefixes</text><text x="447" y="141" font-size="14">alphabetize; add</text><text x="447" y="163" font-size="14">locants and multipliers</text></g>
+<g><rect x="545" y="80" width="155" height="120" rx="12" fill="#fff3df" stroke="#b27d26" stroke-width="2"/><text x="622" y="112" font-size="17" font-weight="700">4. Parent name</text><text x="622" y="141" font-size="14">root + unsaturation</text><text x="622" y="163" font-size="14">+ senior suffix</text></g>
+<g><rect x="720" y="80" width="155" height="120" rx="12" fill="#f8e9e7" stroke="#b8644c" stroke-width="2"/><text x="797" y="112" font-size="17" font-weight="700">5. Stereo</text><text x="797" y="141" font-size="14">(R)/(S), (E)/(Z),</text><text x="797" y="163" font-size="14">then punctuation</text></g>
+</g>
+<g stroke="#60778a" stroke-width="3" fill="none"><path d="M175 140h18m-7-7 7 7-7 7M350 140h18m-7-7 7 7-7 7M525 140h18m-7-7 7 7-7 7M700 140h18m-7-7 7 7-7 7"/></g>
+<text x="450" y="245" text-anchor="middle" font-family="Arial" font-size="14" fill="#526679">At every numbering tie, compare locants point-by-point; do not choose the largest/smallest sum by itself.</text></svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="390" viewBox="0 0 980 390" role="img" aria-labelledby="t d">
+  <title id="t">Geometric isomer examples in square-planar and octahedral complexes</title>
+  <desc id="d">Square-planar cis and trans M A two B two patterns, and fac and mer A three B three patterns in octahedral complexes.</desc>
+  <rect width="980" height="390" fill="#fff"/>
+  <text x="28" y="38" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#17324d">Geometric isomers: which ligands are opposite?</text>
+  <g font-family="Arial,sans-serif" fill="#17324d" text-anchor="middle">
+    <text x="245" y="78" font-size="19" font-weight="700">Square planar MA₂B₂</text>
+    <text x="175" y="112" font-size="16">cis</text><text x="345" y="112" font-size="16">trans</text>
+    <g stroke="#60778a" stroke-width="2.5" fill="none">
+      <path d="M175 205L175 145M175 205L113 205M175 205L237 205M175 205L175 265M345 205L345 145M345 205L283 205M345 205L407 205M345 205L345 265"/>
+    </g>
+    <g font-size="15" font-weight="700">
+      <circle cx="175" cy="145" r="21" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="175" y="150">A</text>
+      <circle cx="113" cy="205" r="21" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="113" y="210">A</text>
+      <circle cx="237" cy="205" r="21" fill="#f7e5df" stroke="#b8644c" stroke-width="2"/><text x="237" y="210">B</text>
+      <circle cx="175" cy="265" r="21" fill="#f7e5df" stroke="#b8644c" stroke-width="2"/><text x="175" y="270">B</text>
+      <circle cx="345" cy="145" r="21" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="345" y="150">A</text>
+      <circle cx="283" cy="205" r="21" fill="#f7e5df" stroke="#b8644c" stroke-width="2"/><text x="283" y="210">B</text>
+      <circle cx="407" cy="205" r="21" fill="#f7e5df" stroke="#b8644c" stroke-width="2"/><text x="407" y="210">B</text>
+      <circle cx="345" cy="265" r="21" fill="#dceef8" stroke="#376b99" stroke-width="2"/><text x="345" y="270">A</text>
+      <circle cx="175" cy="205" r="18" fill="#fff" stroke="#526679" stroke-width="2"/><text x="175" y="210">M</text>
+      <circle cx="345" cy="205" r="18" fill="#fff" stroke="#526679" stroke-width="2"/><text x="345" y="210">M</text>
+    </g>
+    <text x="175" y="306" font-size="13">A–A adjacent</text><text x="345" y="306" font-size="13">A–A opposite</text>
+    <text x="700" y="78" font-size="19" font-weight="700">Octahedral MA₃B₃</text>
+    <text x="625" y="112" font-size="16">fac: all A mutually cis</text><text x="820" y="112" font-size="16">mer: one A–A trans pair</text>
+  </g>
+  <g stroke="#60778a" stroke-width="2.2" fill="none">
+    <path d="M625 150L675 178L675 226L625 254L575 226L575 178Z M625 150L625 254 M675 178L575 226 M675 226L575 178"/>
+    <path d="M820 150L870 178L870 226L820 254L770 226L770 178Z M820 150L820 254 M870 178L770 226 M870 226L770 178"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <g fill="#dceef8" stroke="#376b99" stroke-width="2"><circle cx="625" cy="150" r="18"/><circle cx="675" cy="178" r="18"/><circle cx="675" cy="226" r="18"/></g>
+    <g fill="#f7e5df" stroke="#b8644c" stroke-width="2"><circle cx="625" cy="254" r="18"/><circle cx="575" cy="226" r="18"/><circle cx="575" cy="178" r="18"/></g>
+    <text x="625" y="155" fill="#17324d">A</text><text x="675" y="183" fill="#17324d">A</text><text x="675" y="231" fill="#17324d">A</text><text x="625" y="259" fill="#17324d">B</text><text x="575" y="231" fill="#17324d">B</text><text x="575" y="183" fill="#17324d">B</text>
+    <g fill="#dceef8" stroke="#376b99" stroke-width="2"><circle cx="820" cy="150" r="18"/><circle cx="870" cy="178" r="18"/><circle cx="820" cy="254" r="18"/></g>
+    <g fill="#f7e5df" stroke="#b8644c" stroke-width="2"><circle cx="870" cy="226" r="18"/><circle cx="770" cy="226" r="18"/><circle cx="770" cy="178" r="18"/></g>
+    <text x="820" y="155" fill="#17324d">A</text><text x="870" y="183" fill="#17324d">A</text><text x="820" y="259" fill="#17324d">A</text><text x="870" y="231" fill="#17324d">B</text><text x="770" y="231" fill="#17324d">B</text><text x="770" y="183" fill="#17324d">B</text>
+  </g>
+  <text x="28" y="350" font-family="Arial,sans-serif" font-size="14" fill="#526679">Schematic ligand placement only; assign optical isomers separately from Δ/Λ helicity or a structure.</text>
+</svg>
