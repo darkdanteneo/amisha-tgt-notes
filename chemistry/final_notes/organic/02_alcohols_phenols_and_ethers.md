@@ -8,7 +8,7 @@
 
 - Naming: longest chain with `–OH`; `-e` → `-ol`; lowest `–OH` locant. Example: `CH₃CH(OH)CH₃` = propan-2-ol.
 - Alcohol `R–OH`: bent O, two lone pairs; phenol `Ar–OH`; ether `R–O–R′`.
-- H-bonding → b.p. > comparable alkanes/ethers. Lower alcohols: water-miscible; longer carbon chain → lower solubility.
+- Hydrogen bonding gives alcohols higher boiling points than comparable alkanes or ethers. Lower alcohols mix with water; solubility falls as the carbon chain lengthens.
 - Primary alcohol oxidation: $\mathrm{RCH_2OH\rightarrow RCHO\rightarrow RCOOH}$.
   - Aldehyde: controlled oxidant; distil as formed.
   - Excess/strong aqueous oxidant → usually acid.
@@ -31,14 +31,14 @@
 
 ### Distinguishing 1°, 2° and 3° alcohols
 
-- **Lucas test:** concentrated `HCl/ZnCl₂`.
+- **Lucas test:** concentrated `HCl/ZnCl₂` converts an alcohol to an alkyl chloride; the time to cloudiness helps distinguish alcohol classes.
   - `3°`: immediate cloudiness.
   - `2°`: cloudiness in minutes.
   - `1°`: slow cloudiness or on heating.
   - Cloudiness: insoluble alkyl chloride; exceptions: structure/solubility.
 - **Oxidation:** `1° → aldehyde → acid`; `2° → ketone`; `3°`: resistant to mild oxidation (no carbinol C–H); vigorous cleavage possible.
 - **Example:** oxidation → ketone: `2°`; exhaustive oxidation → carboxylic acid: suggests `1°`.
-- PYQ cues (26018 Q27/Q64): primary alcohol oxidation product; secondary alcohol preparation. Distinguish oxidation from `RMgX` addition to carbonyl.
+- **Exam cues:** primary-alcohol oxidation product; secondary-alcohol preparation. Distinguish oxidation from `RMgX` addition to a carbonyl.
 
 ### Secondary-alcohol reagent/product grid
 
@@ -87,7 +87,7 @@
   - **Close comparison:** aqueous pKa ≈ 10.21 (4-methoxyphenol), 10.26 (4-methylphenol/p-cresol).
     - Both weaker acids than phenol.
     - Acidity: p-cresol < 4-methoxyphenol < phenol < 4-nitrophenol.
-    - First two values close: resonance rules alone cannot rank confidently. [Aqueous pKa data, Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10376140/)
+    - First two values close: resonance rules alone cannot rank confidently. 
   - Ortho effects/solvation shift values; compare at same solvent and conditions.
 - **Tests:** neutral `FeCl₃` → often violet/blue/green complex (not universal); phenol + bromine water → white 2,4,6-tribromophenol precipitate.
 - **Electrophilic substitution:**
@@ -106,9 +106,9 @@
 ## 3. Ethers
 
 - General formula `R–O–R′`; bent O. Alkoxyalkane: `CH₃OCH₂CH₃` = methoxyethane. Common name: alkyl groups + ether.
-- Lower ethers: volatile, less water-soluble than alcohols. No self H-bond donor → b.p. below corresponding alcohol. O lone pairs → weak Lewis bases.
+- Lower ethers are volatile and less water-soluble than alcohols. They cannot donate hydrogen bonds to each other, so their boiling points are below those of corresponding alcohols. Oxygen lone pairs make ethers weak Lewis bases.
 - **Williamson synthesis:** `RO⁻Na⁺ + R′X → ROR′ + NaX` by `S_N2`.
-  - Methyl/primary halides preferred; secondary/tertiary halides often give E2.
+  - Methyl or primary halides are preferred; secondary or tertiary halides often undergo E2 elimination instead.
   - Phenoxide → aryl–O–alkyl ethers.
   - Aryl halides: no ordinary `S_N2`.
 - Intermolecular dehydration: `2ROH ⇌ ROR + H₂O` (acid, lower T; mainly symmetrical ether).
@@ -116,14 +116,6 @@
   - Protonate ether O → halide cleaves C–O.
   - Aryl–alkyl ether: aryl–O does not undergo `S_N2`; first products phenol + alkyl halide.
   - Further reaction may convert remaining alkyl group to halide.
-- Uses: solvents (diethyl ether, THF), anesthetic history, extraction and synthesis; peroxides can accumulate in ethers stored in air/light.
+- Uses: solvents (diethyl ether, tetrahydrofuran or THF), anesthetic history, extraction and synthesis; peroxides can accumulate in ethers stored in air/light.
 
 ![Representative preparation and interconversion routes for alcohols, phenols and ethers](images/02_alcohol_phenol_ether_map.svg)
-
-## Syllabus check
-
-- Alcohol naming, preparation and primary-alcohol physical/chemical properties; 1°/2°/3° tests; dehydration mechanism; methanol/ethanol uses; ethylene glycol and glycerol: §1.
-- Phenol naming/preparation/properties/acidity/EAS/uses: §2.
-- Ether naming/preparation/properties/uses: §3.
-
-**Sources:** [NCERT Class XII, Alcohols, Phenols and Ethers](../../raw_data/02_organic_chemistry/ncert_12_part2/lech202.pdf); [LibreTexts Morsch, Alcohols and Phenols](../../raw_data/02_organic_chemistry/lt_organic_morsch/18_17_Alcohols_and_Phenols.md); [LibreTexts Morsch, Ethers and Epoxides](<../../raw_data/02_organic_chemistry/lt_organic_morsch/19_18_Ethers_and_Epoxides;_Thiols_and_Sulfides.md>); [chapter outline](../../organic_outline/02_alcohols_phenols_and_ethers.md). PYQ-style practice: [26018 question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md), Q27/Q64 (different post code; extracted index, not answer key).

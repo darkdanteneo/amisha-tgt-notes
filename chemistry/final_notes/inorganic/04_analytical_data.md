@@ -9,7 +9,7 @@
   - Precision: agreement among replicate measurements.
   - Precision does not exclude shared systematic bias.
 - **Systematic error:** consistent shift from calibration, blank, method, matrix or endpoint; check standards, blanks, recovery spikes, independent method.
-- **Random error:** unpredictable variation; estimate via independent repeats, SD, confidence intervals.
+- **Random error:** unpredictable variation. Estimate it using independent repeats, standard deviation (SD) and confidence intervals (CIs).
 - **Gross error:** mistake, e.g. wrong dilution / transcription; investigate and document.
 - **Replication:** random uncertainty ↓; shared bias remains.
   - Repeatability: same defined conditions.
@@ -24,11 +24,13 @@
 For $n$ independent results $x_i$:
 
 $$\bar{x}=\frac{\sum x_i}{n},\qquad s^2=\frac{\sum(x_i-\bar{x})^2}{n-1},\qquad s=\sqrt{s^2}$$
+
 $$d=\frac{\sum|x_i-\bar{x}|}{n},\qquad \mathrm{RSD}=100\frac{s}{|\bar{x}|},\qquad SE(\bar{x})=\frac{s}{\sqrt n}$$
 
 - Units: $s^2$ in squared measurement units; $s,d$ in original units.
-- RSD: compare precision across scales; avoid near-zero mean.
-- Two-sided CI: independent, approximately normal data; unknown population SD:
+- Relative standard deviation (RSD) compares precision across scales; avoid it when the mean is near zero.
+- Standard error (SE) estimates the uncertainty in the sample mean.
+- Two-sided confidence interval (CI), for independent, approximately normal data with unknown population SD:
 
 $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
 
@@ -37,7 +39,7 @@ $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
   - $s=\sqrt{0.10/4}=0.1581$ mg/L.
   - $SE=0.07071$ mg/L.
 - 95%: $t_{0.975,4}=2.776$; CI $=10.00\pm0.196=[9.80,10.20]$ mg/L.
-- CI: random uncertainty in mean under model; hidden common bias remains.
+- The CI describes random uncertainty in the mean under the model; a shared systematic bias may remain.
 
 ## 3. Variance comparison and one-way ANOVA
 
@@ -48,9 +50,10 @@ $$\bar{x}\pm t_{1-\alpha/2,n-1}\frac{s}{\sqrt n}$$
 - Between-group / within-group sums of squares:
 
 $$SS_B=\sum_j n_j(\bar{x}_j-\bar{x})^2,\quad SS_W=\sum_j\sum_i(x_{ij}-\bar{x}_j)^2$$
+
 $$F=\frac{MS_B}{MS_W}=\frac{SS_B/(k-1)}{SS_W/(N-k)}$$
 
-- Significant F → ≥1 mean differs; pair not identified.
+- A significant F result indicates that at least one mean differs, but does not identify which pair differs.
 
 **Small example:** groups A=(1,2,3), B=(2,3,4) and C=(3,4,5).
 - Group means: 2, 3, 4; grand mean 3; $SS_B=6$, $SS_W=6$, $df=(2,6)$.
@@ -145,18 +148,3 @@ $$b=\frac{\sum(x_i-\bar{x})(y_i-\bar{y})}{\sum(x_i-\bar{x})^2},\qquad a=\bar{y}-
   - Check residuals and calibration range; high correlation alone proves neither linearity nor absence of bias.
   - Changing response variance with concentration → weighted fit may be needed.
 - Point estimate ≠ full uncertainty interval; include calibration, signal, blank, dilution, matrix contributions where required.
-
-## 8. Syllabus coverage check
-
-- Error types/sources, accuracy/precision, detection/minimization, mean, average deviation, variance, SD, RSD and confidence interval: §§1–2.
-- Variance comparison, one-way ANOVA, F, one-sample, independent and paired t tests: §§3 and 5.
-- Propagation of errors: §4. Rejection: §6. Least squares: §7.
-
-- **Sources:** [Harvey, Analytical Chemistry](<../../raw_data/01_inorganic_chemistry/lt_analytical_harvey/01_Analytical_Chemistry_2.1_(Harvey).md>);
-- e-PG Pathshala, *Evaluation and processing of analytical data*, module 39;
-- [local 2.5d/4d/Q-rule compilation](../../raw_data/01_inorganic_chemistry/specialized_topics/4d_2.5d_Q_test_data_rejection.md).
-- The latter's 2.5d/4d convention is presented as a classroom rule, not an independently established confidence test.
-
-- **Previous-paper practice:** the indexed 26018 response sheet includes a product-uncertainty question and an accuracy/precision interpretation item.
-- It is a different post code; its marked responses are not an authenticated key.
-- See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).

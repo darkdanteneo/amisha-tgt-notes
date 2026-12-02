@@ -97,7 +97,7 @@
   - Small, usually heterogeneous groups work toward a shared goal.
   - Include **positive interdependence** and **individual accountability**.
   - Assign roles and assess both the group process and each learner's progress.
-- Structures: Think–Pair–Share, Jigsaw, Numbered Heads Together, STAD, Round Robin, Gallery Walk.
+- Structures: Think–Pair–Share, Jigsaw, Numbered Heads Together, Student Teams–Achievement Divisions (STAD), Round Robin and Gallery Walk.
 - Chemistry: jigsaw groups each teach one periodic trend; pairs balance equations; teams present an organic mechanism.
 - **Q8 teacher role:**
   - Set the open question and norms; allocate roles and time.
@@ -126,7 +126,7 @@
   - Demonstration makes a process observable.
   - Inquiry gives learners structured responsibility for testing a question.
   - Sequence them when useful (predict → demonstrate/experiment → discuss evidence); they are not mutually exclusive.
-- For syllabus-style reading-method detail, use the full [alphabetic, syllabic, phonic, whole-word and sentence/story comparison](08_teaching_of_lsrw_skills.md#42-beginning-reading-methods-q6); here retain the Q6 starting-unit cue.
+- For syllabus-style reading-method detail, use the full ; here retain the Q6 starting-unit cue.
 
 ### 3.7 Concept Attainment Model (Bruner)
 
@@ -163,7 +163,7 @@
 
 ### 5.2 Integrated Approach
 
-- Connect disciplines and real problems: STEM design; environmental chemistry with geography/civics; chemistry, industry, health and sustainability.
+- Connect disciplines and real problems: science, technology, engineering and mathematics (STEM) design; environmental chemistry with geography/civics; chemistry, industry, health and sustainability.
 - Thematic units make links visible while preserving accurate subject concepts.
 
 ### 5.3 Play-Way / Activity Method
@@ -199,7 +199,7 @@
 ### 6.3 Other Reading/Language Methods
 
 - **Whole word/look-and-say:** recognise frequent words visually; helpful for irregular sight words, but needs decoding support.
-- **Phonic:** teach grapheme–sound relationships and blending; supports decoding unfamiliar words.
+- **Phonic:** teach the links between written letters or letter groups (graphemes) and sounds, then blend the sounds to read unfamiliar words.
 - **Sentence/story/whole-language:** begin with meaningful connected text, then analyse its parts; supports context, but pair with explicit decoding.
 
 ## 7. Differentiated Instruction
@@ -227,19 +227,3 @@
   - “Concrete to abstract” = *maxim of teaching*.
   - **Visualization** = representing an abstract idea in a visible form, such as showing ion movement with a model or demonstration.
   - A stem may combine them; select the category it asks for rather than treating the terms as synonyms.
-
-## Syllabus coverage check
-
-- [x] Teacher- and learner-centred methods; laboratory, problem solving, project, inquiry, cooperative and discussion approaches.
-- [x] Concept attainment, advance organisers, Joyce–Weil model families and constructivist/integrated/flipped approaches.
-- [x] Language methods including alphabetic vs syllabic; full reading-method comparison cross-linked to Unit 8; differentiated instruction and chemistry examples.
-- [x] Paired discussion, demonstration and guided-inquiry scenarios specify why to select each and how the teacher checks learning (Q8/Q10 cues).
-
-## Local sources
-
-- [Detailed chapter outline](../../bed_outline/05_methods_and_approaches.md)
-- [Science education: chemistry pedagogy](../../raw_data/04_bed_pedagogy/specialized_topics/Science_education.md)
-- [Constructivism and cooperative learning](<../../raw_data/04_bed_pedagogy/specialized_topics/Constructivism_(philosophy_of_education).md>)
-- [Educational technology and learning theories](../../raw_data/04_bed_pedagogy/specialized_topics/Educational_technology.md)
-- [Language education](../../raw_data/04_bed_pedagogy/specialized_topics/Language_education.md)
-- [WBSNOU Unit 5: diverse learners (PDF)](../../raw_data/04_bed_pedagogy/university_pdfs/A3_Unit_1-5.pdf)

@@ -12,7 +12,7 @@
   - Near/quartz UV: 185–400 nm; visible: 400–800 nm.
   - Far UV <~185 nm: strong absorption by air/common solvents.
   - $\Delta E=h\nu=hc/\lambda$: shorter wavelength → larger energy gap.
-- Born–Oppenheimer approximation: separate electronic, vibrational and rotational energy scales.
+- Born–Oppenheimer approximation: electronic motion is treated separately from slower nuclear motion, separating electronic, vibrational and rotational energy scales.
   - Electronic excitation ~ $10^{-15}$ s → nuclei nearly fixed during absorption: **vertical transition** on potential-energy diagram.
 - **Franck–Condon principle:** band intensity depends on vibrational-wavefunction overlap $|\langle v'|v''\rangle|^2$. Solution: closely spaced vibronic lines merge into broad bands.
 - Common transitions (approximate ranges; substitution/environment shift values):
@@ -29,8 +29,8 @@
   - Laporte rule: centrosymmetric molecule favors $g\leftrightarrow u$.
   - Vibrational coupling can make forbidden transitions weakly visible.
 - **Chromophore:** light-absorbing group; examples C=C, C=O, N=N, NO$_2$.
-- **Auxochrome:** lone pairs alter conjugation/intensity; examples OH, OR, NH$_2$, NR$_2$, SH, halogens.
-- Conjugation often decreases HOMO–LUMO gap.
+- **Auxochrome:** a group whose lone pairs alter conjugation and absorption intensity; examples OH, OR, NH$_2$, NR$_2$, SH and halogens.
+- Conjugation often decreases the gap between the highest occupied molecular orbital (HOMO) and lowest unoccupied molecular orbital (LUMO).
 - **Spectral changes:**
   - Bathochromic/red shift: $\lambda_{max}\uparrow$.
   - Hypsochromic/blue shift: $\lambda_{max}\downarrow$.
@@ -77,14 +77,14 @@
 ## 4. Carbonyls, conjugated dienes and polyenes
 
 - Saturated aldehydes/ketones: weak $n\to\pi^*$ R-band ~270–300 nm ($\epsilon\sim10$–30); strong $\pi\to\pi^*$ usually <190 nm. Carbonyl lone pairs: weak R-band.
-- C=C conjugated with C=O: orbital mixing → narrower transition gaps.
+- When C=C is conjugated with C=O, orbital mixing narrows the transition energy gaps.
   - Intense $\pi\to\pi^*$ band: ~215–250 nm ($\epsilon\sim10^4$–$2\times10^4$).
   - Weak $n\to\pi^*$ band: ~310–350 nm ($\epsilon\sim50$–100).
   - More conjugation → generally red shift.
 - **Conjugated hydrocarbon guide:**
   - Ethylene ~170 nm → 1,3-butadiene ~217 nm → 1,3,5-hexatriene ~258 nm → β-carotene ~455 nm.
   - Long polyenes: visible absorption → color; observed wavelengths complementary to absorbed light.
-- Steric twisting of adjacent p orbitals → reduced conjugation.
+- Steric twisting reduces overlap of adjacent p orbitals and thus reduces conjugation.
   - Unsubstituted biphenyl: absorption near 249 nm ($\epsilon\sim18{,}000$).
   - Ortho substituents twist rings → often shorter-wavelength shift, lower intensity.
   - Approximate overlap effect: $\epsilon/\epsilon_0\approx\cos^2\theta$ (angle $\theta$ between rings).
@@ -177,7 +177,7 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
   - Main UV–visible bands: $\pi\to\pi^*$, not simple lone-pair $n\to\pi^*$.
   - Approximate strong maxima: furan 200–207 nm, pyrrole ~210 nm, thiophene ~231 nm.
 - Pyridine has a $\pi\to\pi^*$ band near 251 nm ($\epsilon\sim2{,}000$) and a weaker $n\to\pi^*$ feature near 270 nm ($\epsilon\sim450$).
-  - Pyridinium protonation uses N lone pair → removes $n\to\pi^*$ transition; $\pi\to\pi^*$ intensifies.
+- Protonation to pyridinium uses the N lone pair, removing the $n\to\pi^*$ transition; the $\pi\to\pi^*$ band intensifies.
 
 ## 7. Organic and quantitative applications
 
@@ -192,21 +192,3 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
   $$pK_a=pH+\log_{10}\frac{A_{In^-}-A}{A-A_{HIn}}.$$
   $A_{In^-},A_{HIn}$: limiting pure-form absorbances.
 - **Other uses:** charge-transfer donor–acceptor complexes form new intense bands (e.g. benzene–I$_2$); DNA melting increases absorbance at 260 nm (hyperchromic effect), allowing $T_m$ estimation.
-
-## Syllabus coverage check
-
-- [x] 185–800 nm transitions, Franck–Condon/selection rules, chromophores/auxochromes and Beer–Lambert law with deviations.
-- [x] Solvent effects for $n\to\pi^*$ and $\pi\to\pi^*$ plus a measured-wavelength solvent-cutoff selection scenario.
-- [x] Carbonyls, unsaturated carbonyls, dienes/polyenes, biphenyl twisting and Woodward–Fieser calculations, including the fully counted mesityl-oxide enone estimate.
-- [x] Benzene aromatic bands, Scott-type aromatic rules, pyrrole/furan/thiophene/pyridine spectra.
-- [x] Structural, quantitative, kinetic, p$K_a$, charge-transfer and DNA applications.
-
-## Local sources
-
-- [Chapter outline/source map](../../physical_outline/10_uv_visible_spectroscopy.md)
-- [e-PG Pathshala: UV–Visible spectroscopy and instrumentation (PDF)](../../raw_data/02_organic_chemistry/epgp/P12_Organic_Spectroscopy/01_M-01._UV-Visible_Spectroscopy_and_Instrumentation_Technique.pdf)
-- [e-PG Pathshala: applications of UV spectroscopy (PDF)](../../raw_data/02_organic_chemistry/epgp/P12_Organic_Spectroscopy/05_M-05._Applications_of_UV_spectroscopy.pdf)
-- [e-PG Pathshala: transition types and solvent effects (PDF)](../../raw_data/03_physical_chemistry/epgp/P08_Physical_Spectroscopy/31_M-31._Polyatomic_molecules__integrated_absorption_coefficient._Oscillator_strengths._Types_of_transitions._Sol.pdf)
-- [e-PG Pathshala: HMO and electronic spectra (PDF)](../../raw_data/03_physical_chemistry/epgp/P08_Physical_Spectroscopy/32_M-32._Applications_of_Free_Electron_Model_and_HMO_theory_to_electronic_spectra_of_some_representative_molecule.pdf)
-- [LibreTexts: conjugated compounds and UV spectroscopy](../../raw_data/02_organic_chemistry/lt_organic_spectroscopy/04_3_Conjugated_Compounds_and_Ultraviolet_Spectroscopy.md)
-- [Woodward–Fieser diene rules](../../raw_data/03_physical_chemistry/specialized_topics/Woodward's_rules.md)

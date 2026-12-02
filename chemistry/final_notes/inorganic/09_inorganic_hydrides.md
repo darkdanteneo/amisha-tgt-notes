@@ -30,19 +30,17 @@
 | 1,2-carborane | Decaborane is converted through a Lewis-base adduct and reaction with acetylene; idealized net balance: `B₁₀H₁₄ + C₂H₂ → closo-C₂B₁₀H₁₂ + 2H₂`. This is a multistep route, not a single elementary reaction. |
 
 - General routes are cross-referenced to:
-  - [Barron, hydrides §2.6](<../../raw_data/01_inorganic_chemistry/lt_main_group_barron/03_2_Hydrogen.md>).
-  - [Ghosh, metal hydrides §7.2](<../../raw_data/01_inorganic_chemistry/lt_organometallic_ghosh/08_7_Metal_Alkyls_and_Metal_Hydrides.md>).
-  - [e-PG module 21, PDF pp. 4–5](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/21_M-21._Bonding_in_higher_boranes.pdf>).
-  - [Carborane preparation module 22, PDF pp. 4–6](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/22_M-22._Carboranes_and_general_routes_for_their_preparation.pdf>).
-- Exact preparations depend on controlled conditions; use the source for a named procedure.
+  - .
+  - .
+  - .
+  - .
+- Preparation conditions depend on the hydride and reagent set.
 
 - Diborane(6), decaborane(14): prefix = B count; parenthesised number = **all** H including bridges, not skeletal electron pairs.
-- closo / nido / arachno: idealised cage families; `μ`: bridge.
-- [e-PG module 19, PDF pp. 4–8](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/19_M-19._Nomenclature_and_classification_of_higher_boranes.pdf>).
+- Closo, nido and arachno describe idealised cage families. The prefix `μ` marks a bridging atom or ligand.
 
-- `B₂H₆`: 12 valence e⁻ = 8 in four terminal B–H 2c–2e bonds + 4 in two B–H–B 3c–2e bridges.
+- `B₂H₆`: 12 valence electrons: 8 in four terminal B–H two-centre, two-electron (2c–2e) bonds and 4 in two B–H–B three-centre, two-electron (3c–2e) bridges.
 - Each bridge: delocalised B–H–B bonding MO, not separate ordinary 2e bonds to both B atoms.
-- The image below was extracted from [e-PG bonding in higher boranes, PDF p. 4](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/21_M-21._Bonding_in_higher_boranes.pdf>); it labels terminal and bridge B–H distances and the 3D arrangement.
 
 ![Diborane geometry and approximate bond distances](images/epgp_diborane.png)
 
@@ -65,14 +63,12 @@
 | `C2B10H12` | `2×3 + 10×2 = 26` | 13; n=12 | closo: n+1; 12-vertex icosahedral cage |
 | `C2B4H8` | `2×3 + 4×2 + 2 = 16` | 8; n=6 | nido: n+2; 7-vertex parent less one vertex |
 
-- See [e-PG module 20, PDF pp. 9–10](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/20_M-20._STYX_rules_and_structure_of_higher_boranes.pdf>) and [module 23, PDF pp. 7–8](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/23_M-23._Structure_and_bonding_of_carboranes.pdf>).
 - Module 20 p. 10 says arachno parent has `n+3` vertices; its figure/arithmetic give **n+2** for two omitted vertices. Here `n` = remaining vertices; arachno electron pairs = `n+3`.
 
 - **Vertex check:** `BH` contributes 2 skeletal e⁻; `CH` contributes 3. `C₂B₄H₈`: `2×3 + 4×2 + 2 = 16` e⁻ = 8 pairs; counting C vertices as BH gives incorrect 14 e⁻ / 7 pairs and wrong classification.
 
 - Carborane locants = carbon-vertex positions. Icosahedral `C₂B₁₀H₁₂`: 1,2- ortho; 1,7- meta; 1,12- para. Cage locants, not benzene substitution positions.
 - 1,2-isomer: decaborane → Lewis-base adduct + acetylene; thermal isomerisation can yield other isomers.
-- The source details the route and conditions on [e-PG module 22, PDF pp. 4–6](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/22_M-22._Carboranes_and_general_routes_for_their_preparation.pdf>).
 
 ![Icosahedral closo-carborane with two carbon vertices highlighted](images/p09_carborane_icosahedron.svg)
 
@@ -82,7 +78,6 @@
   - `y`: ordinary B–B 2-center, 2-electron bonds.
   - `x`: terminal `BH₂` groups.
 - Delocalised electron density permits other bonding descriptions.
-- The summary of e-PG module 20 p. 11 misprints `y` as a 3-center B–B bond; module 21, PDF p. 5 defines it as a 2-center 2-electron B–B bond ([source](<../../raw_data/01_inorganic_chemistry/epgp/P11_Inorganic_III/21_M-21._Bonding_in_higher_boranes.pdf>)).
 
 ## Transition-metal hydrides: recognition and chemistry
 
@@ -101,8 +96,8 @@
 
 | Signal pattern | Likely assignment cue | Check / caveat |
 |---|---|---|
-| Weak IR band near `1900 cm⁻¹` plus a metal-bound H `¹H NMR` resonance | Compatible with a classical `M–H` stretch and hydrido ligand; local source gives a broad `M–H` range of about `1500–2200 cm⁻¹`. | Overlap and weak intensity are common. The band alone does not tell terminal from bridging; use structure, isotope substitution, coupling or diffraction evidence. |
-| Broad `¹H` feature from `0` to about `−10 ppm`, an `H–H` stretch around `2300–2900 cm⁻¹`, and `J(HD)≈20–34 Hz` after H/D substitution | Supports a coordinated, intact `η²-H₂` ligand rather than a classical M–H. | These are source-reported ranges, not universal limits; ligand/metal and temperature affect the signal. A broad peak alone is insufficient. |
+| Weak IR band near `1900 cm⁻¹` plus a metal-bound H `¹H NMR` resonance | Compatible with a classical `M–H` stretch and hydrido ligand; typical `M–H` range is about `1500–2200 cm⁻¹`. | Bands can overlap and be weak. The band alone cannot distinguish terminal from bridging; use structure, isotope substitution, coupling or diffraction evidence. |
+| Broad `¹H` feature from `0` to about `−10 ppm`, an `H–H` stretch around `2300–2900 cm⁻¹`, and `J(HD)≈20–34 Hz` after H/D substitution | Supports a coordinated, intact `η²-H₂` ligand rather than a classical M–H. | Ranges vary with ligand, metal and temperature; a broad peak alone is insufficient. |
 
 - **Shift sign:** negative δ (ppm) = upfield of reference (often TMS), not negative oxidation state or proof of H⁻. Hydride shifts are broad, metal-dependent and may overlap; state reference, solvent, temperature.
 - **Example:** `δH=−6 ppm` alone cannot distinguish M–H / η²-H₂. `2600 cm⁻¹` H–H + `J(HD)=28 Hz` support η²-H₂; separate `1900 cm⁻¹` M–H band supports classical hydride but does not distinguish terminal / μ₂ bridge.
@@ -113,16 +108,5 @@
 - **`[HFe(CO)₄]⁻`:** Fe(0) d⁸ + H⁻ 2e + 4 CO 8e = 18e, as for neutral `HCo(CO)₄`.
 - Complex hydride anions: `[BH₄]⁻`, `[AlH₄]⁻`, `[FeH(CO)₄]⁻`; balance charge and oxidation state. “Hydride anion” can mean free H⁻ or H bonded in complex anion.
 
-### Coverage check
 
-- Hydride classification, preparation, bonding and applications: classification table and reactions above.
-- Transition-metal M–H compounds, carbonyl hydrides and hydrido anions: dedicated sections above.
-- Borane/carborane classification, nomenclature, Wade counting, preparation, structure and bonding: preceding sections and counting recipe.
-
-- **References:** e-PG Pathshala P11 Inorganic III, modules 17–23;
-- [borane](../../raw_data/01_inorganic_chemistry/specialized_topics/Borane.md), [carborane](../../raw_data/01_inorganic_chemistry/specialized_topics/Carborane.md), [Wade rules](../../raw_data/01_inorganic_chemistry/specialized_topics/Polyhedral_skeletal_electron_pair_theory.md);
-- [chapter outline](../../inorganic_outline/09_inorganic_hydrides.md).
-
-- **Previous-paper practice:** the indexed 26018 paper asks for an example of a saline hydride (Q26) and the meaning of a terminal hydride ligand (Q67).
-- Use these to rehearse class identification and M–H notation; the post code differs from the current syllabus, and marked choices are not authenticated.
-- See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).
+- **Previous-paper practice:** example of a saline hydride (Q26) and the meaning of a terminal hydride ligand (Q67).

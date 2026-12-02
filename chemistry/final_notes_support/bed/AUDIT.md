@@ -50,16 +50,16 @@ All eight B.Ed. syllabus units have a complete, source-linked note file. The cha
 
 | Q | Notes | What decides the answer |
 |---:|---|---|
-| 1 | [ICT](06_ict_in_teaching_learning_process.md), [Guidance](07_guidance_and_counselling.md) | Radio provides teaching reach where connectivity or facilities are limited. |
-| 2 | [Guidance](07_guidance_and_counselling.md) | A research interview gathers specific information from respondents. |
-| 3 | [Guidance](07_guidance_and_counselling.md) | Personal guidance supports overall personal and social adjustment and development. |
-| 4 | [Learning](01_learning_and_teaching.md) | Regularly following planned study goals is systematic achievement behaviour. |
-| 5 | [Assessment](02_assessment_for_learning_and_evaluation.md) | Formative assessment feeds back into ongoing instruction. Summative assessment judges attainment after a period of learning. |
-| 6 | [LSRW](08_teaching_of_lsrw_skills.md) | Syllabic instruction starts with a spoken syllable, while alphabetic instruction starts with letters. |
-| 7 | [ICT](06_ict_in_teaching_learning_process.md) | Adaptive interactive software is the CAI option. Feedback and individualised practice explain the choice. |
-| 8 | [Methods](05_methods_and_approaches.md) | The teacher facilitates participation and helps distribute speaking opportunities. |
-| 9 | [Physical science](03_teaching_of_physical_science.md) | Varied aids improve access and representation. The response sheet uses “learning styles” loosely. The notes explain the benefit through observed access needs and multiple representations. |
-| 10 | [Methods](05_methods_and_approaches.md) | The offered approach is visualization. Demonstration is the method and a physical model is the aid. The cue now makes the exam option explicit. |
+| 1 | [ICT](../../final_notes/bed/06_ict_in_teaching_learning_process.md), [Guidance](../../final_notes/bed/07_guidance_and_counselling.md) | Radio provides teaching reach where connectivity or facilities are limited. |
+| 2 | [Guidance](../../final_notes/bed/07_guidance_and_counselling.md) | A research interview gathers specific information from respondents. |
+| 3 | [Guidance](../../final_notes/bed/07_guidance_and_counselling.md) | Personal guidance supports overall personal and social adjustment and development. |
+| 4 | [Learning](../../final_notes/bed/01_learning_and_teaching.md) | Regularly following planned study goals is systematic achievement behaviour. |
+| 5 | [Assessment](../../final_notes/bed/02_assessment_for_learning_and_evaluation.md) | Formative assessment feeds back into ongoing instruction. Summative assessment judges attainment after a period of learning. |
+| 6 | [LSRW](../../final_notes/bed/08_teaching_of_lsrw_skills.md) | Syllabic instruction starts with a spoken syllable, while alphabetic instruction starts with letters. |
+| 7 | [ICT](../../final_notes/bed/06_ict_in_teaching_learning_process.md) | Adaptive interactive software is the CAI option. Feedback and individualised practice explain the choice. |
+| 8 | [Methods](../../final_notes/bed/05_methods_and_approaches.md) | The teacher facilitates participation and helps distribute speaking opportunities. |
+| 9 | [Physical science](../../final_notes/bed/03_teaching_of_physical_science.md) | Varied aids improve access and representation. The response sheet uses “learning styles” loosely. The notes explain the benefit through observed access needs and multiple representations. |
+| 10 | [Methods](../../final_notes/bed/05_methods_and_approaches.md) | The offered approach is visualization. Demonstration is the method and a physical model is the aid. The cue now makes the exam option explicit. |
 
 ### HPPSC Lecturer Chemistry 2024 · all 20 pedagogy questions
 

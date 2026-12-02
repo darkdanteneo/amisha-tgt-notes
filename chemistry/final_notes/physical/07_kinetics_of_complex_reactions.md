@@ -3,19 +3,19 @@
 **Exam map:**
 - Elementary rates and intermediate balances.
 - Reversible, consecutive and parallel limits.
-- Product selection: rate vs stability.
+- Product selection: kinetic control by formation rate versus thermodynamic control by product stability.
 - Radical-chain laws via steady state.
 - Rates, equilibrium, Arrhenius activation energy and activated-complex theory.
 
 ## 1. Elementary rates, intermediates and approximations
 
 - **Rate convention:** for $aA+bB\to pP$, $r=-\frac1a\frac{d[A]}{dt}=-\frac1b\frac{d[B]}{dt}=\frac1p\frac{d[P]}{dt}$.
-  - Elementary-step orders = stoichiometric exponents.
-  - Overall order: experimental or mechanism-derived.
-- Complex reaction: elementary-step sequence. Write each intermediate's differential balance before simplifying; rate-determining-step shortcut requires valid prior equilibrium/steady-state assumption.
+  - For an elementary step, rate-law exponents equal the reactant stoichiometric coefficients.
+  - Overall reaction order must come from experiment or a valid mechanism.
+- A complex reaction occurs through a sequence of elementary steps. Write a differential balance for each intermediate before simplifying; a rate-determining-step shortcut needs a valid prior-equilibrium or steady-state assumption.
 - **Steady-state approximation (SSA/Bodenstein):**
-  - Low-concentration intermediate, after initial transient: $d[I]/dt\approx0$.
-  - Formation ≈ consumption; no equilibrium assumption.
+  - After the initial transient, the low-concentration intermediate changes slowly: $d[I]/dt\approx0$.
+  - Its formation and consumption rates are approximately equal; this does not require equilibrium.
 - **Pre-equilibrium:** $A\rightleftharpoons I\to P$. If $k_{-1}\gg k_2$, $K_1=[I]/[A]=k_1/k_{-1}$ and $r=k_2K_1[A]$. Otherwise SSA gives $[I]\approx k_1[A]/(k_{-1}+k_2)$ and $r=k_1k_2[A]/(k_{-1}+k_2)$.
 
 ## 2. Reversible and consecutive first-order reactions
@@ -64,7 +64,7 @@
   - Irreversible products, or cooling/removal before interconversion.
   - Product ratio reflects rate constants/activation barriers.
   - Smaller $\Delta G^\ddagger$ → faster product.
-- **Thermodynamic control:** reversible paths reach equilibrium; lower final $G$ product predominates; ratio from equilibrium constants.
+- **Thermodynamic control:** reversible paths reach equilibrium. The product with lower final Gibbs energy $G$ predominates; equilibrium constants determine the ratio.
 - Example: HBr + 1,3-butadiene → 1,2- and 1,4-addition products.
   - 1,2 product: often kinetic at low temperature.
   - More substituted 1,4 product: often favored after warm, reversible equilibration.
@@ -77,8 +77,8 @@
 
 - **Chain steps:**
   - **Initiation:** radicals form.
-  - **Propagation:** consume one carrier, regenerate another, form product.
-  - **Branching:** multiply carriers; **termination:** remove carriers; **inhibition:** scavenge carrier or reverse productive step.
+  - **Propagation:** one chain carrier is consumed and another regenerated while product forms.
+  - **Branching:** increases carriers; **termination:** removes carriers; **inhibition:** scavenges carriers or reverses a productive step.
 - Chain length $\nu$ = mean propagation cycles / initiation event.
 - Quantum yield $\Phi$ = molecules transformed / photon absorbed; long chain can give $\Phi\gg1$.
   - State whether counting product molecules or cycles.
@@ -89,8 +89,8 @@
 2. Propagation: $Br\cdot+H_2\xrightarrow{k_2}HBr+H\cdot$; $H\cdot+Br_2\xrightarrow{k_3}HBr+Br\cdot$.
 3. Inhibition: $H\cdot+HBr\xrightarrow{k_4}H_2+Br\cdot$; consumes product; competes with second propagation step.
 4. Termination: $2Br\cdot\xrightarrow{k_t}Br_2$ (often wall/third-body assisted).
-- SSA for H atoms: $[H\cdot]=k_2[Br\cdot][H_2]/(k_3[Br_2]+k_4[HBr])$. With $[Br\cdot]\propto[Br_2]^{1/2}$ under bimolecular termination, the familiar rate form is
-  $$r_{HBr}\propto\frac{[H_2][Br_2]^{1/2}}{1+K[HBr]/[Br_2]},\qquad K=k_4/k_3.$$
+- SSA for H atoms: $[H\cdot]=k_2Br\cdot/(k_3[Br_2]+k_4[HBr])$. With $[Br\cdot]\propto[Br_2]^{1/2}$ under bimolecular termination, the familiar rate form is
+  $$r_{HBr}\propto\frac{H_2^{1/2}}{1+K[HBr]/[Br_2]},\qquad K=k_4/k_3.$$
   Ignore denominator only for small product inhibition. Bromine half-order and HBr inhibition → mechanistic clues.
 
 ### Photochemical $H_2+Cl_2\to2HCl$
@@ -112,7 +112,7 @@
 2. Chain transfer: $CH_3\cdot+C_2H_6\xrightarrow{k_2}CH_4+C_2H_5\cdot$ (minor methane).
 3. Propagation: $C_2H_5\cdot\xrightarrow{k_3}C_2H_4+H\cdot$; $H\cdot+C_2H_6\xrightarrow{k_4}H_2+C_2H_5\cdot$.
 4. Cross-termination: $H\cdot+C_2H_5\cdot\xrightarrow{k_5}C_2H_6$.
-- Methyl-radical SSA: $k_2[CH_3\cdot][C_2H_6]\approx2k_1[C_2H_6]$. H + ethyl SSA balances: $k_1[C_2H_6]=k_5[H\cdot][C_2H_5\cdot]$. Long-chain limit: $[H\cdot]\approx k_3[C_2H_5\cdot]/(k_4[C_2H_6])$.
+- Methyl-radical SSA: $k_2CH_3\cdot\approx2k_1[C_2H_6]$. H + ethyl SSA balances: $k_1[C_2H_6]=k_5H\cdot$. Long-chain limit: $[H\cdot]\approx k_3[C_2H_5\cdot]/(k_4[C_2H_6])$.
 - Combining:
   $$[C_2H_5\cdot]\approx\left(\frac{k_1k_4}{k_3k_5}\right)^{1/2}[C_2H_6],\qquad
   r_{C_2H_4}=k_3[C_2H_5\cdot]\propto[C_2H_6]^1.$$
@@ -124,14 +124,14 @@
 1. Initiation: $CH_3CHO\xrightarrow{k_1}CH_3\cdot+CHO\cdot$.
 2. Propagation: $CH_3\cdot+CH_3CHO\xrightarrow{k_2}CH_4+CH_3CO\cdot$; $CH_3CO\cdot\xrightarrow{k_3}CH_3\cdot+CO$.
 3. Standard termination: $2CH_3\cdot\xrightarrow{k_4}C_2H_6$.
-- Acetyl-radical SSA: $[CH_3CO\cdot]=k_2[CH_3\cdot][CH_3CHO]/k_3$. Methyl + acetyl SSA balances: $k_1[CH_3CHO]=2k_4[CH_3\cdot]^2$, so $[CH_3\cdot]=(k_1/(2k_4))^{1/2}[CH_3CHO]^{1/2}$.
+- Acetyl-radical SSA: $[CH_3CO\cdot]=k_2CH_3\cdot/k_3$. Methyl + acetyl SSA balances: $k_1[CH_3CHO]=2k_4[CH_3\cdot]^2$, so $[CH_3\cdot]=(k_1/(2k_4))^{1/2}[CH_3CHO]^{1/2}$.
 - Propagation cycle: methane (step 2) and CO (step 3) formation rates equal:
-  $$r_{CH_4}=k_2[CH_3\cdot][CH_3CHO]
+  $$r_{CH_4}=k_2CH_3\cdot
   =k_2\left(\frac{k_1}{2k_4}\right)^{1/2}[CH_3CHO]^{3/2};\qquad
   r_{CO}=k_3[CH_3CO\cdot]=r_{CH_4}.$$
 - **Alternate $\mu\mu$ termination, giving half order:**
   - Acetyl termination $2CH_3CO\cdot\xrightarrow{k_t}(CH_3CO)_2$: acetyl balance
-    $$k_2[CH_3\cdot][CH_3CHO]-k_3[CH_3CO\cdot]-2k_t[CH_3CO\cdot]^2=0.$$
+    $$k_2CH_3\cdot-k_3[CH_3CO\cdot]-2k_t[CH_3CO\cdot]^2=0.$$
   - Add methyl-radical balance; propagation terms cancel: $k_1[CH_3CHO]=2k_t[CH_3CO\cdot]^2$.
   - Thus $[CH_3CO\cdot]=(k_1/(2k_t))^{1/2}[CH_3CHO]^{1/2}$.
   - **CO formation:** $r_{CO}=k_3[CH_3CO\cdot]\propto[CH_3CHO]^{1/2}$.
@@ -141,7 +141,7 @@
 
 | System / product measured | Key steady-state / termination assumption | Predicted cue | What changes the result |
 |---|---|---|---|
-| $H_2+Br_2\to2HBr$ | H-atom SSA; $Br\cdot$ loss is bimolecular | $r_{HBr}\propto[H_2][Br_2]^{1/2}/(1+K[HBr]/[Br_2])$ | Product HBr inhibits; wall loss changes radical scaling |
+| $H_2+Br_2\to2HBr$ | H-atom SSA; $Br\cdot$ loss is bimolecular | $r_{HBr}\proptoH_2^{1/2}/(1+K[HBr]/[Br_2])$ | Product HBr inhibits; wall loss changes radical scaling |
 | Photochemical $H_2+Cl_2\to2HCl$ | Radical recombination; absorbed photons initiate chains | Large quantum yield; often radical pool $\propto I_{abs}^{1/2}$ | Different termination changes intensity exponent; state product-per-photon convention |
 | Ethane $\to C_2H_4$ (Rice–Herzfeld) | Long chain with H/ethyl cross-termination | $r_{C_2H_4}\propto[C_2H_6]^1$ | Ethyl self-termination can give half-order in the stated low-pressure limit |
 | Acetaldehyde $\to CH_4+CO$ | Methyl-radical recombination termination | Both propagation products have $3/2$ order | Acetyl self-termination gives $1/2$ order for CO; report the product-specific rate |
@@ -154,9 +154,9 @@
   - Thermodynamic $K$: dimensionless, standard-state based.
   - Catalyst lowers forward/reverse barriers → rates change; $K$ unchanged.
 - **Microscopic reversibility/detailed balance:**
-  - Equilibrium: each elementary pathway balanced by reverse along same transition-state path.
-  - Multistep mechanism: elementary $k_f/k_r$ ratios combine consistently to overall $K$.
-  - Equilibrium: no sustained cyclic net flux.
+  - At equilibrium, each elementary pathway is balanced by its reverse through the same transition-state path.
+  - In a multistep mechanism, elementary $k_f/k_r$ ratios combine consistently to give the overall $K$.
+  - At equilibrium there is no sustained cyclic net flux.
 - **Arrhenius equation:** $k=Ae^{-E_a/RT}$. $\ln k$ vs $1/T$: slope $=-E_a/R$. Two temperatures:
   $$E_a=\frac{R\ln(k_2/k_1)}{1/T_1-1/T_2}.$$
   $T$: K; $E_a$: J mol$^{-1}$ (÷1000 for kJ mol$^{-1}$).
@@ -171,21 +171,3 @@
 - **Example:** $k_1=1.0\times10^{-3}$ and $k_2=4.0\times10^{-3}\ \mathrm{s^{-1}}$ at 300 and 320 K gives $E_a\approx55.3\ \mathrm{kJ\ mol^{-1}}$.
 
 ![Energy profiles for kinetic and thermodynamic control](images/07_control_profiles.svg)
-
-## Syllabus coverage check
-
-- [x] Consecutive and competitive first-order reactions, equations, branching and worked examples.
-- [x] Kinetic vs thermodynamic control and a conjugated-addition example.
-- [x] Thermal $H_2-Br_2$ and photochemical $H_2-Cl_2$ radical mechanisms, SSA and quantum yield.
-- [x] Rice–Herzfeld ethane dissociation; acetaldehyde $3/2$ and explicit $1/2$-order derivations with product rates.
-- [x] Rate/equilibrium relation, microscopic reversibility, activation energy and activated-complex theory.
-
-## Local sources
-
-- [Chapter outline/source map](../../physical_outline/07_kinetics_of_complex_reactions.md)
-- [LibreTexts: reaction mechanisms](../../raw_data/03_physical_chemistry/lt_physical_libretexts/30_29_Chemical_Kinetics_II-_Reaction_Mechanisms.md)
-- [Kinetics chapter: consecutive and parallel reactions](../../raw_data/03_physical_chemistry/github_pchem1/_bookdown-archive/15_Kinetics.Rmd)
-- [Chain-reaction mechanisms](../../raw_data/03_physical_chemistry/specialized_topics/Chain_reaction.md)
-- [Rice–Herzfeld acetaldehyde/ethane source](../../raw_data/03_physical_chemistry/specialized_topics/Rice_Herzfeld_Mechanism_Acetaldehyde.md)
-- [e-PG Pathshala: thermodynamic transition-state theory (PDF)](../../raw_data/03_physical_chemistry/epgp/P06_Physical_II_StatThermo_Dynamics_Electro_Polymers/18_M-18._Transition_State_Theory__Thermodynamic_Approach.pdf)
-- [Microscopic reversibility](../../raw_data/03_physical_chemistry/specialized_topics/Microscopic_reversibility.md)

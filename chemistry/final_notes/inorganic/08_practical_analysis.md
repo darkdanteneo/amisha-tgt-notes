@@ -6,11 +6,11 @@
 
 - Keep original sample, precipitate, filtrate, extract separate. Colour/gas → clue; confirm each ion separately.
 - Cation separation: selective precipitation; use one consistent scheme (group names/numbers differ by manual).
-- Precipitation expected when $Q_{sp}>K_{sp}$; acid/base/complex equilibria change sulfide, hydroxide and free-metal concentrations; pH controls separation.
+- Precipitation is thermodynamically favoured when the ion product $Q_{sp}$ exceeds the solubility product $K_{sp}$. Acid–base and complex equilibria change free ion concentrations, so pH helps control separation.
 
 ### Lassaigne extract and functional groups
 
-- Sodium fusion: covalent N, S, halogens → soluble `CN⁻`, `S²⁻`, `X⁻` for testing.
+- In sodium fusion, covalently bound nitrogen, sulfur and halogens are converted into soluble `CN⁻`, `S²⁻` and halide ions (`X⁻`) for testing.
 - **Nitrogen:** iron-salt treatment followed by acidification forms Prussian-blue iron cyanide species.
 - **Sulfur:** sodium nitroprusside can give violet colour; lead salt can give black PbS.
 - **N + S:** possible SCN⁻ → blood-red Fe³⁺ complex; interferes with separate tests.
@@ -99,9 +99,6 @@ Additional preliminary acid-radical cues from the salt-analysis scheme:
 3. Cool filtrate → PbCl₂ crystals; separate portion + iodide → yellow PbI₂. Residue AgCl + aqueous NH₃ → `[Ag(NH₃)₂]⁺`; acidification reprecipitates AgCl.
 4. Incomplete hot extraction leaves PbCl₂ in residue; cooling before filtration crystallises PbCl₂ into wrong fraction. Label fractions and temperatures.
 
-- For organic analysis, see the [practical and reagents reference](../../extracted_reference/01_inorganic_chemistry/04_practical_hydrides_and_reagents.md) for Lassaigne extraction, phenols, acids and carbohydrates.
-- The NCERT XII manual's [functional-group chapter](../../raw_data/01_inorganic_chemistry/ncert_lab_manual_xi_xii/XII_lelm108.pdf) and [carbohydrate chapter](../../raw_data/01_inorganic_chemistry/ncert_lab_manual_xi_xii/XII_lelm111.pdf) supply the source experiments and conditions.
-
 
 ## Organic qualitative tests
 
@@ -137,24 +134,5 @@ Additional preliminary acid-radical cues from the salt-analysis scheme:
   $$\mathrm{mg/L\ as\ CaCO_3}=c_{\rm divalent\ metal}(\mathrm{mol/L})\times100090\ \mathrm{mg/mol}$$
   - Report included ions.
 
-## Safe interpretation and syllabus coverage
 
-- **NCERT cation-group sequence:** keep the group reagents separate.
-  - Group I: HCl precipitates chlorides.
-  - Group II: acidic H₂S precipitates sulfides.
-  - Group III: NH₄Cl/NH₄OH controls hydroxide precipitation.
-  - Group IV: alkaline sulfide precipitates sulfides.
-  - Group V: ammonium carbonate precipitates alkaline-earth carbonates.
-  - Group VI: soluble cations such as Mg²⁺.
-- Confirm cations in separated fractions; one result cannot identify an unknown mixture. Original NCERT flow chart assumes a single cation.
-- Salt analysis and flame clues: “Salt analysis,” “Why group separations work,” the cation table and the S-block flame table.
-- Lassaigne nitrogen/sulfur/halogen tests: “Lassaigne extract and functional groups.” Phenol, carboxylic-acid and carbohydrate tests: “Organic qualitative tests.”
-- Acid–base titration: “Acid–base titration: endpoint and calculation.” EDTA titration: “Complexometric titrations with EDTA.”
-
-- **Sources:** NCERT Class XI/XII Laboratory Manuals, salt-analysis and titration experiments;
-- Malik, *Qualitative Analysis of Cations*;
-- [Sodium fusion test](../../raw_data/01_inorganic_chemistry/specialized_topics/Sodium_fusion_test.md);
-- [chapter outline](../../inorganic_outline/08_practical_analysis.md).
-
-- **Previous-paper practice:** the indexed 26018 paper asks when precipitation is favored relative to `Ksp` (Q1) and includes a qualitative-test matching item (Q23).
-- It is a different post code; use these as practice prompts and check the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md), not as a guaranteed pattern or answer key.
+- **Previous-paper practice:** when precipitation is favored relative to `Ksp` (Q1) and includes a qualitative-test matching item (Q23).

@@ -4,9 +4,9 @@ These companion notes extend the compact HPRCA-first chapter notes with the name
 
 | Supplement | Coverage |
 |---|---|
-| [Inorganic](inorganic.md) | HPBOSE atomic/periodic/redox foundations; hydrogen and Born–Landé; coordination applications; HPU group theory, non-aqueous solvents, magnetochemistry, metal–π bonding, PES/nuclear chemistry; analytical and inorganic practicals; representative inorganic-industry and advanced organometallic examples. |
-| [Organic](organic.md) | HPBOSE purification, elemental analysis, hydrocarbons, haloalkanes, carbohydrate extensions and practicals; HPU core reaction bridges; optional PAH/dye, polymer, biomolecule, fuel/cosmetic, pesticide/pharmaceutical and fermentation topics; M.Sc. mechanisms, stereochemistry and spectroscopy. |
-| [Physical](physical.md) | HPBOSE/B.Sc. thermodynamics, equilibrium, solutions, electrochemistry, kinetics, gases and practicals; phase rule and molecular spectra; non-equilibrium thermodynamics/colloids; historical CHEM302 industrial chemistry/environment and CHEM307 technology/society/business/IP. |
+| [Inorganic](../../final_notes/curriculum_supplements/inorganic.md) | HPBOSE atomic/periodic/redox foundations; hydrogen and Born–Landé; coordination applications; HPU group theory, non-aqueous solvents, magnetochemistry, metal–π bonding, PES/nuclear chemistry; analytical and inorganic practicals; representative inorganic-industry and advanced organometallic examples. |
+| [Organic](../../final_notes/curriculum_supplements/organic.md) | HPBOSE purification, elemental analysis, hydrocarbons, haloalkanes, carbohydrate extensions and practicals; HPU core reaction bridges; optional PAH/dye, polymer, biomolecule, fuel/cosmetic, pesticide/pharmaceutical and fermentation topics; M.Sc. mechanisms, stereochemistry and spectroscopy. |
+| [Physical](../../final_notes/curriculum_supplements/physical.md) | HPBOSE/B.Sc. thermodynamics, equilibrium, solutions, electrochemistry, kinetics, gases and practicals; phase rule and molecular spectra; non-equilibrium thermodynamics/colloids; historical CHEM302 industrial chemistry/environment and CHEM307 technology/society/business/IP. |
 
 ## Coverage map
 

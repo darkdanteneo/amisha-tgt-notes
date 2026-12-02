@@ -19,8 +19,8 @@
 | Daily lesson plan | One class period (often 40–45 min) | Prior learning, measurable outcomes, activities, timing, checks, follow-up | Exit item/practical evidence for each objective; next period begins from the gap |
 
 - Lower-level plans unpack the broader outcomes while keeping sequence and assessment aligned.
-- **Lesson plan:** written teaching–learning route for one lesson: intended learning → experiences → evidence.
-- Need: purposeful sequence; suitable methods/TLM; learner participation; realistic timing; confidence and a basis for reflection.
+- A **lesson plan** is a written guide for one lesson. It states what learners should learn, the experiences that support learning and the evidence used to check it.
+- A plan provides a purposeful sequence, suitable methods and teaching–learning materials (TLM), learner participation, realistic timing and a basis for confidence and reflection.
 - **A good plan includes:**
   - Specific, measurable outcomes suited to age and prior knowledge.
   - Varied activities and inclusive participation.
@@ -36,7 +36,7 @@
 | Morrison unit | Exploration → Presentation → Assimilation → Organisation → Recitation | Diagnose → teach → study/process → structure → explain back |
 | Bloom / objective-centred | Objectives → learning experiences → evaluation | Decide intended outcome, then learning and evidence |
 | Backward design (UbD) | Desired results → acceptable evidence → learning plan | Outcomes first; assessment before activities |
-| RCEM | Input → process → output | Learner/teacher/content inputs; interaction and strategies; specified outcomes |
+| Regional College of Education, Mysore (RCEM) | Input → process → output | Learner/teacher/content inputs; interaction and strategies; specified outcomes |
 | Constructivist 5E | Engage → Explore → Explain → Elaborate → Evaluate | Elicit curiosity; investigate; formalise; transfer; check |
 | 7E (Eisenkraft) | Elicit → Engage → Explore → Explain → Elaborate → Evaluate → Extend | 5E made explicit at the start and beyond the lesson |
 | ICON (Black & McClintock) | Observation → Interpretation Construction → Contextualization → Cognitive Apprenticeship → Collaboration → Multiple Interpretation → Multiple Manifestation | Learners build and test interpretations from evidence, connect them to context, and communicate understanding in more than one form. |
@@ -114,7 +114,7 @@
 - **B — Behaviour:** observable action (identify, balance, calculate, draw, justify).
 - **C — Condition:** resources/situation (given a cell diagram and standard potentials).
 - **D — Degree:** acceptable quality/criterion (correctly, in 4 of 5 items, with units).
-- Example: “Given \(E^\circ\) values for two half-cells, a learner will calculate \(E^\circ_{\mathrm{cell}}\), identify the spontaneous direction and show correct sign and unit in 4/5 cases.”
+- Example: “Given $E^\circ$ values for two half-cells, a learner will calculate $E^\circ_{\mathrm{cell}}$, identify the spontaneous direction and show correct sign and unit in 4/5 cases.”
 - Prefer observable verbs; “know/appreciate” alone cannot be directly assessed.
 
 ### 3.2 Domains and action verbs
@@ -128,7 +128,7 @@
 - Revised Bloom's six cognitive levels are a planning aid, not a rigid ladder; tasks may involve more than one process.
 - **Gronlund:** state a broad outcome, then list specific observable indicators.
   - Example outcome: *understand electrolysis*.
-  - Indicators: identify anode/cathode; write half-reactions; use \(m=MIt/(nF)\) with units.
+  - Indicators: identify anode/cathode; write half-reactions; use $m=MIt/(nF)$ with units.
 
 ## 4. Pedagogical Analysis
 
@@ -146,12 +146,12 @@
 
 | Element | Planning decisions |
 |---|---|
-| Content web | Valence electrons → Lewis structures → ionic/covalent bonding → bond polarity → molecular shape (VSEPR) → hybridisation / introductory molecular-orbital (MO) model |
+| Content web | Valence electrons → Lewis structures → ionic/covalent bonding → bond polarity → molecular shape using valence-shell electron-pair repulsion (VSEPR) → hybridisation / introductory molecular-orbital (MO) model |
 | Prerequisites | Atomic number; electronic configuration; valence shell; electrostatic attraction; Lewis dot representation |
-| Outcomes | Given simple species, draw Lewis structures; compare ionic/covalent bonding; use electron domains to predict basic shapes; use \(BO=(N_b-N_a)/2\) to compare simple MO bond orders; state one limitation of a model |
+| Outcomes | Given simple species, draw Lewis structures; compare ionic/covalent bonding; use electron domains to predict basic shapes; use $BO=(N_b-N_a)/2$ to compare simple MO bond orders; state one limitation of a model |
 | Method/TLM | Diagnostic prompt; card sorting; particle/ball-and-stick models; diagrams or simulation; teacher explanation after student predictions |
 | Misconceptions to probe | “Ionic compounds are molecules”; “all bonds are fully ionic or fully covalent”; “a Lewis structure is the actual 3-D shape”; “hybrid orbitals are directly observed objects”; “bond strength follows one simple ionic/covalent ranking” |
-| Assessment | Classify NaCl, HCl and Cl₂ with reasons; predict NH₃ shape from electron domains; for H₂/H₂⁺, count bonding (\(N_b\)) and antibonding (\(N_a\)) electrons and find \(BO\); explain what the model does and does not show |
+| Assessment | Classify NaCl, HCl and Cl₂ with reasons; predict NH₃ shape from electron domains; for H₂/H₂⁺, count bonding ($N_b$) and antibonding ($N_a$) electrons and find $BO$; explain what the model does and does not show |
 
 - Use representations deliberately: macroscopic properties ↔ particle model ↔ symbolic equation/structure.
 - Avoid treating hybridisation as a directly photographed physical object; teach it as a useful bonding model with a defined scope.
@@ -208,7 +208,7 @@
 |---|---|---|
 | 1 | Distinguish galvanic and electrolytic cells | Compare diagrams; annotate energy/electron flow |
 | 2 | Use electrode and cell notation | Assemble/interpret a Daniell cell diagram; exit label check |
-| 3 | Predict cell direction and calculate \(E^\circ_{\rm cell}\) | Use reduction-potential table; solve one sign-convention problem |
+| 3 | Predict cell direction and calculate $E^\circ_{\rm cell}$ | Use reduction-potential table; solve one sign-convention problem |
 | 4 | Explain concentration effects with Nernst equation | Guided substitution, units and prediction; peer-check result |
 | 5 | Relate electrolysis to quantitative deposition | Analyse mass/current/time data; solve Faraday problem; unit quiz |
 
@@ -241,7 +241,7 @@
 - Calculate deposited mass or required time, showing formula, substitution and units.
 - Explain one electroplating application.
 
-- **Prior knowledge:** current \(I\), charge \(Q=It\), mole concept and redox half-reaction.
+- **Prior knowledge:** current $I$, charge $Q=It$, mole concept and redox half-reaction.
 - **Teaching/learning materials:** supervised low-voltage electrolysis demonstration or simulation, data table, balance, timer and board.
 - Do not connect classroom student apparatus to mains electricity.
 
@@ -249,8 +249,8 @@
 |---|---|
 | Engage — 5 min | Show a plated object; learners predict what electrical charge does at the surface. Record initial ideas. |
 | Explore — 10 min | Observe a teacher-supervised demonstration or simulation / compare supplied mass-versus-charge data. Learners identify which quantities increase together. |
-| Explain — 12 min | Formalise: \(m\propto Q\), \(Q=It\), so \(m=ZIt\). For \(M^{n+}+ne^-\to M\), \(Z=M/(nF)\), hence \(m=MIt/(nF)\). Define \(M\) (g mol\(^{-1}\)), \(I\) (A = C s\(^{-1}\)), \(t\) (s), \(n\) (electrons per ion), \(F=96485\ \mathrm{C\,mol^{-1}}\); \(m\) in g. |
-| Elaborate — 10 min | For \(1.00\) g Ag from \(Ag^+ + e^- \to Ag\) at \(1.00\) A: \(t=mnF/(MI)=(1.00)(96485)/(107.87\times1.00)=894.4\ \mathrm{s}=14.9\ \mathrm{min}\). Check: \(n=1\); use seconds in the formula. Contrast with a divalent ion (\(n=2\)). |
+| Explain — 12 min | Formalise: $m\propto Q$, $Q=It$, so $m=ZIt$. For $M^{n+}+ne^-\to M$, $Z=M/(nF)$, hence $m=MIt/(nF)$. Define $M$ (g mol$^{-1}$), $I$ (A = C s$^{-1}$), $t$ (s), $n$ (electrons per ion), $F=96485\ \mathrm{C\,mol^{-1}}$; $m$ in g. |
+| Elaborate — 10 min | For $1.00$ g Ag from $Ag^+ + e^- \to Ag$ at $1.00$ A: $t=mnF/(MI)=(1.00)(96485)/(107.87\times1.00)=894.4\ \mathrm{s}=14.9\ \mathrm{min}$. Check: $n=1$; use seconds in the formula. Contrast with a divalent ion ($n=2$). |
 | Evaluate — 8 min | Learners state first law, label a half-reaction, and solve one mass/time variant with units; exit prompt: explain why equal charges do not deposit equal masses of different metals. |
 
 **Outcome → evidence → feedback / next action**
@@ -263,30 +263,5 @@
 
 - Return the learner's next step promptly; use the exit evidence to plan the next lesson's opening retrieval or short reteach.
 
-- **Second law:** for the same charge through different electrolytes, deposited masses are proportional to equivalent masses \(M/n\): \(\frac{m_1}{m_2}=\frac{M_1/n_1}{M_2/n_2}\).
-- Follow-up: re-teach mole/electron counting if \(n\) errors recur; extend by comparing plating cost from current and time.
-
-## 7. Syllabus and Chapter Check
-
-- [x] Annual/year → unit → daily planning hierarchy, distinct scope and evidence/review at each level; need/qualities of a lesson plan.
-- [x] Herbartian five steps and extension; Morrison's five phases; Bloom tri-polar/backward design; RCEM input–process–output.
-- [x] Constructivist 5E, 7E and ICON; electrochemistry-linked teaching sequence.
-- [x] ABCD objectives; Bloom cognitive, Krathwohl affective and Dave psychomotor domains; Gronlund format.
-- [x] Pedagogical analysis procedure and a worked Chemical Bonding analysis.
-- [x] Microteaching meaning, origin, scale, cycle, feedback, Allen skills; simulated/actual practice and team teaching.
-- [x] Unit-plan components/template and sequence; daily-plan checklist; worked Faraday 5E lesson with equations and numerical calculation; explicit outcome → evidence → feedback/next action.
-- [x] Activities, checks and follow-up are linked to objectives; every formula in the worked lesson has variable meanings and units.
-
-## Sources
-
-- [Lesson Planning outline and checklist](../../bed_outline/04_lesson_planning.md); [B.Ed. syllabus coverage map](../../bed_outline/SYLLABUS_COVERAGE.md); [syllabus text](../../raw_data/00_syllabus_and_pyqs/syllabus_text.txt).
-- [Local lesson-plan reference](../../raw_data/04_bed_pedagogy/specialized_topics/Lesson_plan.md); [microteaching reference](../../raw_data/04_bed_pedagogy/specialized_topics/Microteaching.md); [Bloom taxonomy reference](../../raw_data/04_bed_pedagogy/specialized_topics/Bloom's_taxonomy.md).
-- [Constructivism reference](../../raw_data/04_bed_pedagogy/specialized_topics/Constructivism_%28philosophy_of_education%29.md); [Science Education reference](../../raw_data/04_bed_pedagogy/specialized_topics/Science_education.md); [science, lesson and ICT synthesis](../../extracted_reference/04_bed_pedagogy/02_science_lesson_ict_guidance_lsrw.md).
-- [Black & McClintock, “An Interpretation Construction Approach to Constructivist Design” (1995), pp. 1–2](https://rmcc4.com/pdf/1995_icon_black_and_mcclintock.pdf); [WBBSE 2022 Teacher Diary, ICON adaptation, Annex](https://wbbse.wb.gov.in/ReadWriteData/Notification/132941547015996367.pdf).
-- [WBSNOU B.Ed. A4 course material](../../raw_data/04_bed_pedagogy/university_pdfs/A4_Part-1.pdf); [TNTEU Pedagogy of Physical Science](../../raw_data/04_bed_pedagogy/university_pdfs/TNTEU_Pedagogy_of_Physical_Science.pdf).
-
-## Cross-links
-
-- Objectives and assessment tools → [Assessment for Learning and Evaluation](02_assessment_for_learning_and_evaluation.md)
-- Teaching methods used within lessons → [Methods and Approaches](05_methods_and_approaches.md)
-- ICT integration within lesson plans → [ICT in Teaching-Learning Process](06_ict_in_teaching_learning_process.md)
+- **Second law:** for the same charge through different electrolytes, deposited masses are proportional to equivalent masses $M/n$: $\frac{m_1}{m_2}=\frac{M_1/n_1}{M_2/n_2}$.
+- Follow-up: re-teach mole/electron counting if $n$ errors recur; extend by comparing plating cost from current and time.

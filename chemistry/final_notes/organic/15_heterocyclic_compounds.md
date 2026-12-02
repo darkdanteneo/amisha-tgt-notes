@@ -2,7 +2,7 @@
 
 ## 1. Classification, numbering and aromaticity
 
-- **Heterocycle:** ring with ≥1 non-carbon atom, commonly N, O or S.
+- **Heterocycle:** a ring containing at least one atom other than carbon, commonly N, O or S.
 - Classify by ring size, heteroatom number/type, saturation, monocyclic/fused structure.
 - **Conventional numbering:**
   - Pyrrole / furan / thiophene: heteroatom = 1; adjacent carbons = 2/5 (α), then 3/4 (β).
@@ -21,7 +21,7 @@
   - Indole N = 1; C2/C3 are in the pyrrole ring.
   - Quinoline N = 1; isoquinoline N = 2.
   - `1-benzofuran` is a simple fusion-name example; complex polycyclic names need dedicated IUPAC rules and are outside these examples.
-- Aromaticity: cyclic, near-planar, continuously conjugated, `4n+2` π electrons. Count lone pair only in perpendicular p orbital.
+- For aromaticity, the ring must be cyclic, near-planar and continuously conjugated, with `4n+2` π electrons. Count a lone pair only when it occupies a p orbital perpendicular to the ring.
 
 ![Pyrrole, furan, thiophene and pyridine orbital/lone-pair comparison](images/15_heterocycle_orbitals.svg)
 
@@ -30,7 +30,7 @@
 | Pyrrole | 4 C electrons + 2 from N lone pair = 6 | N lone pair occupies the perpendicular p orbital | N lone pair weakly basic; ring π-rich, strongly EAS-activated. |
 | Furan | 4 C + 2 from one O lone pair = 6 | One O lone pair contributes; the other lies in-plane | Aromatic but less resonance-stabilized than benzene; EAS at C2. |
 | Thiophene | 4 C + 2 from one S lone pair = 6 | One S lone pair contributes; the other lies in-plane | Aromatic; EAS at C2; less reactive than pyrrole/furan. |
-| Pyridine | 5 C + 1 electron from N p orbital = 6 | N lone pair is in an in-plane `sp²` orbital, outside π sextet | Lone pair available for protonation; electron-poor ring resists EAS, permits NAS. |
+| Pyridine | 5 C + 1 electron from N p orbital = 6 | N lone pair is in an in-plane `sp²` orbital, outside π sextet | Lone pair available for protonation; electron-poor ring resists electrophilic aromatic substitution (EAS) and permits nucleophilic aromatic substitution (NAS). |
 
 ## 2. Pyrrole, furan and thiophene
 
@@ -69,7 +69,7 @@
 - **EAS:** slow; requires harsh conditions and favours C3.
   - C2/C4 attack → especially unstable σ-complex contributors with positive charge on electronegative N.
   - Friedel–Crafts often fails: pyridine N binds Lewis acid.
-- **NAS:** C2/C4 activated: addition → anionic σ-complex, negative charge delocalized onto N → leaving-group loss.
+- **NAS:** nucleophilic aromatic substitution is favoured at C2/C4: nucleophilic addition gives an anionic σ-complex whose negative charge can spread onto N; loss of a leaving group then restores aromaticity.
 - **Pyridine EAS:** activate electrophile (e.g. nitronium) → C3 attack → σ-complex → deprotonation restores aromaticity.
   - C2/C4 attack → positive N resonance contributor, less favourable.
 - **Pyridine `S_NAr`:**
@@ -141,12 +141,12 @@
 
 ![Curved-arrow attack and actual sigma-complex structures for indole C3 and benzenoid C5 attack on quinoline/isoquinoline](images/15_fused_eas_contributors.svg)
 
-*For the azaarenes, the displayed strong-acid pathway keeps N–H⁺ in every contributor; C5 is a numbered illustrative site. The local Morsch excerpt supports the qualitative quinoline/isoquinoline nitration products, while the charge-pathway drawing is cross-checked against [Clayden et al., *Essentials of Organic Chemistry*, §11.8.1](https://kewi.go.ke/sites/default/files/Academic%20Affairs/Library/Chemistry/Essentials%20of%20Organic%20Chemistry_%20For%20Students%20of%20Pharmacy%2C%20Medicinal%20Chemistry%20and%20Biological%20Chemistry%20%28%20PDFDrive%20%29.pdf).*
+*For the azaarenes, the displayed strong-acid pathway keeps N–H⁺ in every contributor; C5 is a numbered illustrative site. The local Morsch excerpt supports the qualitative quinoline/isoquinoline nitration products, while the charge-pathway drawing is cross-checked against .*
 
 ### Basicity ranking with reasons
 
 - **Aqueous basicity:** `piperidine ≫ pyridine ≫ pyrrole`.
-  - Approximate conjugate-acid pKa: piperidinium 11.2; pyridinium 5.2; pyrrolium very low (around 0; source / solvent varies).
+  - Approximate conjugate-acid pKa: piperidinium 11.2; pyridinium 5.2; pyrrolium very low (around 0); values depend on solvent.
   - Piperidine N: `sp³`, available lone pair.
   - Pyridine N: available `sp²` lone pair.
   - Pyrrole N lone pair supplies aromatic sextet; N protonation loses aromatic stabilization.
@@ -174,10 +174,3 @@
 | Where does nucleophilic addition/substitution prefer on pyridine? | C2/C4; anionic σ-complex can delocalize negative charge onto N. |
 | What is the pyridine/piperidine/pyrrole basicity order? | Piperidine > pyridine >> pyrrole, from lone-pair hybridization and aromatic participation. |
 | Which route makes indole/quinoline/isoquinoline? | Fischer / Skraup / Bischler–Napieralski, respectively. |
-
-## Syllabus coverage check
-
-- Classification/nomenclature, MO/aromaticity of pyrrole/furan/thiophene/pyridine, heterocycle synthesis, EAS mechanisms, pyridine NAS and basicity order: §§1–3.
-- Indole, quinoline and isoquinoline synthesis and preferred EAS positions/mechanisms: §4.
-
-**Sources:** [chapter outline and source map](../../organic_outline/15_heterocyclic_compounds.md); [IUPAC Blue Book P-22.2.2, Hantzsch–Widman names](https://iupac.qmul.ac.uk/BlueBook/P2.html); [IUPAC fused-ring heterocycle components and numbering, FR-2.2 and FR-5.4](https://iupac.qmul.ac.uk/fusedring/FR22.html) ([peripheral numbering rules](https://iupac.qmul.ac.uk/fusedring/FR53.html)); [Morsch §24.9 heterocycle excerpt](../../raw_data/02_organic_chemistry/lt_organic_morsch/25_24_Amines_and_Heterocycles.md); [e-PG Pathshala P01 M06, Aromaticity](../../raw_data/02_organic_chemistry/epgp/P01_Organic_I_Bonding_Stereo/06_M-06._Aromaticity_–Part-1.pdf); [e-PG Pathshala P05 M31, Vilsmeier and diazonium chemistry](../../raw_data/02_organic_chemistry/epgp/P05_Organic_II_Mech1/31_M-31._Diazonium_coupling,_Vilsmeir_reaction_and_Gattermann-Koch_reaction.pdf); [e-PG Pathshala P05 M32, Aromatic nucleophilic substitution](../../raw_data/02_organic_chemistry/epgp/P05_Organic_II_Mech1/32_M-32._Aromatic_nucleophilic_substitution.pdf); [Paal–Knorr pyrrole synthesis](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/paal-knorr-pyrrole-synthesis.md), [Fischer indole synthesis](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/fischer-indole-synthesis.md), [Skraup reaction](../../raw_data/02_organic_chemistry/specialized_topics/Skraup_reaction.md), [Bischler–Napieralski reaction](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/bischler-napieralski-reaction.md).

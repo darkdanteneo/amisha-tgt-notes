@@ -1,6 +1,6 @@
 # 2. General Knowledge: India and the World
 
-> Static GK is separated from officeholders, rankings and current statistics. Memorise a claim with its date and source when the fact can change. For legal precision, use the Constitution text and current statutes linked below.
+> **Static GK:** distinguish constitutional provisions from statutory rules; attach a year to changing statistics.
 
 ## 1. Constitution and democratic institutions
 
@@ -10,7 +10,6 @@
   - First meeting: **9 December 1946**; temporary chairman **Sachchidananda Sinha**.
   - Elected President: **Rajendra Prasad**.
   - Constitution adopted: **26 November 1949**; came into force: **26 January 1950**.
-  - [First meeting proceedings](https://eparlib.sansad.in/bitstream/123456789/762978/1/cad_09-12-1946.pdf) · [Parliament's overview](https://sansad.in/ls/about/constituent-assembly)
 - **Preamble keywords:** Sovereign, Socialist, Secular, Democratic, Republic; Justice (social, economic, political); Liberty, Equality and Fraternity; unity and integrity of the Nation.
   - “Socialist”, “Secular” and “integrity” were added by the 42nd Amendment (1976).
 - **Preamble in constitutional law:**
@@ -18,7 +17,6 @@
   - **Kesavananda Bharati (1973):** held that the Preamble is part of the Constitution; it guides interpretation. Parliament may amend it under **Art. 368**, but cannot destroy the Constitution's **basic structure**.
   - **Balram Singh v. Union of India (2024):** upheld the 42nd Amendment's insertion of “socialist” and “secular”; affirmed that Parliament can amend the Preamble, subject to basic-structure limits.
   - **Exam distinction:** the Preamble is an interpretive aid, not an independently enforceable right or a power to override clear constitutional text.
-  - Sources: [Berubari opinion](https://api.sci.gov.in/jonew/judis/401.pdf) · [Kesavananda Bharati case record](https://www.sci.gov.in/document/his-holiness-kesavananda-bharati-v-state-of-kerala-1973-supp-scr-1/) · [2024 Supreme Court summary](https://www.sci.gov.in/landmark-judgment-summaries/?judgment_year=2024) · [Constitution, Art. 368](https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content).
 - **Constitutional supremacy** means ordinary laws and executive actions must conform to the Constitution; an unconstitutional provision may be struck down by a competent court.
 
 ![Constitutional structure: people, institutions and levels of government](images/02_constitution_structure.svg)
@@ -45,10 +43,10 @@
   - Article 32: Supreme Court remedies; Article 226: High Courts have wider writ jurisdiction.
 - **Five writs:**
   - **Habeas corpus:** produce / release an unlawfully detained person.
-  - **Mandamus:** command a public duty.
-  - **Prohibition:** stop a lower court / tribunal from exceeding jurisdiction.
-  - **Certiorari:** quash an unlawful order.
-  - **Quo warranto:** challenge authority to hold public office.
+  - **Mandamus:** directs a public authority to perform a duty required by law.
+  - **Prohibition:** stops a lower court or tribunal from acting beyond its jurisdiction.
+  - **Certiorari:** sets aside an unlawful order of a lower court or tribunal.
+  - **Quo warranto:** asks by what legal authority a person holds a public office.
 - Rights can be limited by valid law; do not answer that any right is absolute.
 
 ### Parliament, President, Prime Minister and Council of Ministers
@@ -93,15 +91,14 @@
   - Functions overlap in constitutionally defined ways.
 - **Maximum terms:**
   - CAG: up to 6 years or age 65, whichever comes first.
-  - UPSC member: up to 6 years or age 65; State PSC member: up to 6 years or age 62.
-  - These are maximum terms, not guaranteed service. See Arts. 148 / 316 and the [CAG Act, 1971](https://www.indiacode.nic.in/bitstream/123456789/1569/3/A1971-56.pdf).
-- **ECI appointments:** under the [2023 Act](https://www.indiacode.gov.in/server/api/core/bitstreams/a0f62fb5-b648-4f03-8990-2e5e1ff566d7/content), the selection committee includes:
+  - UPSC member: up to 6 years or age 65; State PSC member: up to 6 years or age 62 (Art. 316).
+  - These are maximum terms, not guaranteed service.
+- **ECI appointments:** the selection committee includes:
   - Prime Minister.
   - Union Cabinet Minister nominated by the Prime Minister.
   - Lok Sabha Leader of Opposition, or leader of the largest opposition party.
-  - This is a statutory procedure under Art. 324; check current court status before the exam.
-- For article text and the Eleventh/Twelfth Schedules, use the [official Constitution](https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content); for election administration, see the [ECI powers and functions note](https://www.eci.gov.in/eci/public/api/document?id=17406).
-- Statutory bodies are created by legislation, not directly by the Constitution. Examples often classified as statutory include NHRC, CVC and Lokpal; check each body's enabling Act for powers.
+- Appointment is statutory under Art. 324.
+- Statutory bodies are created by legislation, not directly by the Constitution. Examples: National Human Rights Commission (NHRC), Central Vigilance Commission (CVC) and Lokpal.
 
 ### Federalism: Union, state and local government; distribution of powers
 
@@ -131,9 +128,9 @@
 - **Rural panchayats and PESA:**
   - Three tiers are the norm. A State with population not exceeding 20 lakh may omit the intermediate tier.
   - Parts IX/IXA have specified territorial exceptions.
-  - **PESA (1996)** extends Part IX to Fifth Schedule areas with modifications, including a stronger Gram Sabha role in customs and community resources. [Read the Act](https://www.indiacode.nic.in/bitstream/123456789/1973/1/A1996-40.pdf)
+  - The **Panchayats (Extension to Scheduled Areas) Act (PESA), 1996** extends Part IX to Fifth Schedule areas with modifications, including a stronger Gram Sabha role in customs and community resources. 
   - State laws govern actual devolution.
-- **HP link:** see [Himachal Panchayati Raj Act and local three-tier structure](01_himachal_pradesh_gk.md#62-district-administration-and-local-self-government). National reference: [Ministry of Panchayati Raj constitutional provisions](https://panchayat.gov.in/constitutional-provision/).
+- **HP link:** see . National reference: .
 - **Emergency provisions — article → trigger:**
 
 | Type | Article | Trigger / key distinction |
@@ -153,7 +150,7 @@
 - **Political-party roles:** aggregate interests; contest elections; form governments / opposition; shape policy; recruit leaders.
 - **Risks:** money and muscle power, dynastic concentration, weak internal democracy, defections and criminalisation.
 - **Reforms:** disclosure, expenditure monitoring and anti-defection rules.
-- Accountability: elections, Parliament / legislatures, courts, CAG audit, RTI, social audits, media and citizen participation. Accountability is broader than voting every five years.
+- Accountability: elections, Parliament / legislatures, courts, CAG audit, the Right to Information (RTI), social audits, media and citizen participation. Accountability is broader than voting every five years.
 
 ### Citizenship, diversity, equality and social justice
 
@@ -199,7 +196,7 @@
   - Village assembly: *ur* or *sabha*.
   - Several villages: *nadu*; town traders: *nagaram*.
   - A sabha is not the nadu, and a nadu is not a dynasty.
-- Source: [NCERT Class VII, *Our Pasts II*](https://ncert.nic.in/textbook.php), “New Kings and Kingdoms”; the chapter uses the Uttaramerur inscription as evidence.
+- Uttaramerur inscription: evidence for village administration under the Cholas.
 
 - **Buddhism:** Four Noble Truths; Eightfold Path; middle way; monastic Sangha. **Jainism:** ahimsa, anekantavada, aparigraha; Mahavira is the 24th Tirthankara in Jain tradition.
 - Bhakti and Sufi traditions used devotion, poetry, music and vernacular languages; both were internally diverse and should not be flattened into one movement.
@@ -217,7 +214,6 @@
 | Fatehpur Sikri | Uttar Pradesh, near Agra | Akbar-era Mughal city. |
 | Humayun's Tomb | Delhi | Mughal garden tomb. |
 
-- Verify current World Heritage status on [UNESCO's India list](https://whc.unesco.org/en/statesparties/IN); a heritage association does not itself establish a site's inscription status.
 
 ### Colonial rule: trade, administration, social reform and resistance
 
@@ -240,7 +236,6 @@
 | **Indigo revolt** | Bengal, from **1859** | Ryots refused coercive indigo contracts/advances and low prices imposed by European planters; a crop/contract struggle, not a tribal land-tenure revolt. |
 | **Munda Ulgulan** | Chota Nagpur, **1899–1900** | Birsa Munda-led revolt against land alienation and *diku* exploitation, including landlord/contractor/official power; distinct from the earlier Kol uprising. |
 
-- Sources: [Dhebar Commission report, 1960–61](https://tribal.nic.in/downloads/other-important-reports/Dhebhar-Commission-Report-01.pdf) (Kol and Birsa movement); [NCERT Class VIII, “Ruling the Countryside”](https://www.ncert.nic.in/textbook/pdf/hess203.pdf) (Indigo); [Ministry of Tribal Affairs note on Ulgulan](https://tribal.nic.in/writereaddata/News/202211160429556702573JJGD22.pdf). Sources use different period labels; use the date range shown here for the named event.
 
 ### Nationalism: Non-Cooperation, Civil Disobedience and different social groups
 
@@ -278,7 +273,7 @@
   - Mahatma Gandhi — mass satyagraha.
   - Jawaharlal Nehru — national leadership / first PM.
   - Sardar Patel — integration.
-  - Subhas Chandra Bose — INA.
+  - Subhas Chandra Bose — Indian National Army (INA).
   - B. R. Ambedkar — constitutional drafting / anti-caste thought.
   - Maulana Abul Kalam Azad — nationalist leadership / education.
   - Bhagat Singh — revolutionary movement.
@@ -291,7 +286,7 @@
   - The Ministry of Culture says Sangeet Natak Akademi (SNA) does **not** declare dance forms classical; it documents and supports performing arts.
 - **Chhau:** a traditional eastern Indian dance inscribed by UNESCO on its Representative List of Intangible Cultural Heritage in 2010.
   - Some study sources call it a ninth classical form; do not confuse this usage or UNESCO inscription with formal classical status.
-  - [Ministry of Culture answer in Rajya Sabha, 6 Feb 2025](https://sansad.in/getFile/annex/267/AU349_kEpgxU.pdf?source=pqars); [UNESCO: Chhau dance](https://ich.unesco.org/en/RL/chhau-dance-00337?lang=en).
+  - ; .
 - Music: Hindustani and Carnatic classical traditions; folk and devotional systems are numerous and region-specific. Instruments are not confined to one genre.
 - Literature: Sanskrit, Pali, Prakrit, Tamil and later Persian / Arabic plus regional languages; Bhakti, Sufi, courtly, modern and anti-caste writing.
 - Festival questions often test harvest / season, deity / story and place. Gregorian dates change for lunar calendars; cite the festival authority or annual schedule.
@@ -379,14 +374,13 @@
 - **Major ports:**
   - West coast: Deendayal/Kandla (Gujarat); Mumbai and Jawaharlal Nehru (Maharashtra); Mormugao (Goa); New Mangalore (Karnataka); Cochin (Kerala).
   - East coast: Syama Prasad Mookerjee (Kolkata–Haldia/Hooghly); Paradip (Odisha); Visakhapatnam (Andhra Pradesh); Kamarajar, Chennai and V.O. Chidambaranar (Tamil Nadu).
-- Map / belt sources: [NCERT Class X mineral and energy map, figs. 5.1–5.7](../../raw_data/05_general_awareness_hp/ncert_10_geography/jess105.pdf), [NCERT agriculture chapter](../../raw_data/05_general_awareness_hp/ncert_10_geography/jess104.pdf), [Indian Bureau of Mines — bauxite](https://ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf), [IBM — manganese](https://ibm.gov.in/writereaddata/files/04272022163406Manganese_2020.pdf), [Central Water Commission National Register of Large Dams (2019)](https://www.cwc.gov.in/sites/default/files/nrld-2019.pdf), [Ministry of Ports major ports](https://shipmin.gov.in/en/organization/listoforganization). The NCERT chapter provides map belts and geology; for production / reserve rankings use a dated [Indian Minerals Yearbook](https://ibm.gov.in/IBMPortal/pages/Mineral_Economics).
 
 ### Continents, oceans, major straits, countries and capitals
 
 - **Continents and oceans:**
   - 7 continents: Asia, Africa, North America, South America, Antarctica, Europe, Australia.
   - 5 oceans: Pacific, Atlantic, Indian, Southern, Arctic.
-  - Some older school resources count four oceans. IHO Resolution 02/2023 recognises the Southern Ocean around Antarctica, with a 60°S northern limit and possible national reservations. [IHO resolution](https://iho.int/uploads/user/pubs/misc/M3-E-2023%20-%20July.pdf)
+  - Some older school resources count four oceans. IHO Resolution 02/2023 recognises the Southern Ocean around Antarctica, with a 60°S northern limit and possible national reservations. 
 - **Key straits:**
   - Hormuz — Persian Gulf–Gulf of Oman.
   - Malacca — Andaman Sea–South China Sea.
@@ -394,7 +388,7 @@
   - Gibraltar — Atlantic–Mediterranean.
   - Bering — Arctic–Pacific.
   - Bosporus — Black Sea → Sea of Marmara; Dardanelles — Sea of Marmara → Aegean Sea → Mediterranean.
-  - **Canals (not straits):** Suez—Mediterranean ↔ Red Sea ([Suez Canal Authority](https://www.suezcanal.gov.eg/English/About/SuezCanal/Pages/AboutSuezCanal.aspx)); Panama—Atlantic (via the Caribbean) ↔ Pacific ([Panama Canal Authority](https://pancanal.com/en/connectivity/)). Follow sea → passage → sea on a map; the passage type is different.
+  - **Canals (not straits):** Suez—Mediterranean ↔ Red Sea (Suez Canal Authority); Panama—Atlantic (via the Caribbean) ↔ Pacific (Panama Canal Authority). Follow sea → passage → sea on a map; the passage type is different.
 - **South Asia and nearby countries — conventional capital pairs:**
 
 | Country | Capital / note |
@@ -429,7 +423,6 @@
 | United States | Washington, D.C. |
 
 - Capital names, official seats and country status can change or differ constitutionally; these are conventional GK associations.
-  - Verify a dated official source for current-affairs / relocation questions.
   - India–Afghanistan border claims are politically disputed; use the exam's prescribed map convention when classifying neighbours.
 - Map drill: identify ocean → adjacent coast → strait / canal → countries. Use an up-to-date political map; disputed boundaries require neutral map labelling.
 
@@ -447,8 +440,8 @@
 ### Development, income, health, education and distribution
 
 - Development is multidimensional: income, health, education, equality, dignity, freedom and environmental sustainability.
-- **Per capita income = national / state income ÷ population**; it is an average and hides inequality. Compare with HDI or disaggregated indicators where appropriate.
-- **GDP:**
+- **Per capita income = national / state income ÷ population**; it is an average and hides inequality. Compare with the Human Development Index (HDI) or separate indicators for different groups where appropriate.
+- **Gross domestic product (GDP):**
   - Value of final goods/services produced within a country's domestic territory in a stated period.
   - **GDP per capita = GDP ÷ population**; total output and average output per person answer different questions.
   - Real GDP adjusts for price change; nominal GDP uses current prices.
@@ -469,20 +462,20 @@
 
 - **Money:**
   - Functions: medium of exchange, unit of account, store of value.
-  - RBI issues banknotes other than the **₹1 note**.
+  - The Reserve Bank of India (RBI) issues banknotes other than the **₹1 note**.
   - Government of India issues the ₹1 note and coins; RBI puts coins into circulation.
 - Banks accept deposits and lend; loans create credit but carry repayment obligations. Formal credit includes banks / cooperatives; informal lenders may charge high rates and use coercive terms.
 - Self-help groups pool savings and can improve access to credit, especially for people excluded from formal banking.
 - **1991 reforms — crisis → response:**
   - External-payments / foreign-exchange crisis prompted short-term stabilisation and gradual structural reform.
   - **LPG:** liberalisation reduces licensing/trade controls; privatisation/disinvestment increases the private role; globalisation increases integration with world trade/investment.
-  - A phased policy programme, not one Act; judge effects by sector and group. [RBI account](https://www.rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=170)
+  - A phased policy programme, not one Act; judge effects by sector and group. 
 - **Currency and price formulas:**
   - Per-capita income = total income ÷ population. Example: ₹10,000 crore ÷ 1 crore people = **₹10,000 per person**; an average hides inequality.
-  - Inflation rate = \(\frac{\text{price index}_{t}-\text{price index}_{t-1}}{\text{price index}_{t-1}}\times100\%\). Example: CPI 250 → 260 = **4%** inflation.
-  - If US$1 moves from ₹80 to ₹75, the rupee **appreciated** (fewer rupees buy a dollar); ₹75 → ₹80 is **depreciation**. All else equal, appreciation makes imports cheaper in rupees and exports costlier abroad; depreciation tends to reverse that.
+  - Inflation rate = $\frac{\text{price index}_{t}-\text{price index}_{t-1}}{\text{price index}_{t-1}}\times100\%$. Example: consumer price index (CPI) 250 → 260 = **4%** inflation.
+  - If USD 1 moves from ₹80 to ₹75, the rupee **appreciated** (fewer rupees buy a dollar); ₹75 → ₹80 is **depreciation**. All else equal, appreciation makes imports cheaper in rupees and exports costlier abroad; depreciation tends to reverse that.
 - **Financial institutions:**
-  - RBI: central bank; monetary policy, bank regulation, currency issue except ₹1 note, banker to government/banks.
+  - Reserve Bank of India (RBI): central bank; monetary policy, bank regulation, currency issue except ₹1 note, banker to government/banks.
   - Commercial bank: takes deposits, processes payments and lends.
   - SEBI: securities markets; IRDAI: insurance; PFRDA: pensions.
   - RBI does not run every financial regulator.
@@ -501,55 +494,56 @@
   - Literacy rate is typically calculated for population age 7+ in the Indian census.
   - Infant mortality = deaths under age one per 1,000 live births.
 - Public health indicators depend on denominator, age group, reference period and reporting completeness. Never compare raw totals where populations differ.
-- India's Census 2027 arrangements are a current-affairs topic, not a static fact; see [Chapter 3](03_current_affairs.md) for the dated snapshot.
+- India's Census 2027 arrangements are a current-affairs topic, not a static fact; see Chapter 3 for the dated snapshot.
 
 ### International organisations, their aims, headquarters and membership
 
+Abbreviations: WHO = World Health Organization; UNICEF = United Nations Children's Fund; UNESCO = United Nations Educational, Scientific and Cultural Organization; ILO = International Labour Organization; FAO = Food and Agriculture Organization; IMF = International Monetary Fund; WTO = World Trade Organization; ICJ = International Court of Justice; ICC = International Criminal Court.
+
 | Organisation | Purpose | HQ | Fast distinction |
 |---|---|---|---|
-| [United Nations (UN)](https://www.un.org/en/visit/about-us) | Peace/security and international cooperation | New York | UN system includes specialised agencies; it is not one single aid agency. |
-| [WHO](https://www.who.int/about/structure/) / [UNICEF](https://www.unicef.org/careers/where-we-work) / [UNESCO](https://www.unesco.org/en/about-us/practical-info) | Health coordination / children / education, science and culture | Geneva / New York / Paris | Health policy ≠ child-focused programme ≠ heritage/education body. |
-| [ILO](https://www.ilo.org/contact-us) / [FAO](https://www.fao.org/contact-us/en) | Labour standards / food and agriculture | Geneva / Rome | ILO is tripartite (governments, employers, workers); FAO is agriculture/food. |
-| [IMF](https://www.imf.org/en/About/Factsheets/IMF-at-a-Glance) / [World Bank Group](https://www.worldbank.org/ext/en/what-we-do) | Monetary stability and balance-of-payments support / development finance | Washington, DC / Washington, DC | IMF is not the WTO; World Bank focuses on longer-term development finance. |
-| [WTO](https://www.wto.org/english/thewto_e/whatis_e/inbrief_e/inbr_e.htm) | Multilateral trade rules and dispute framework | Geneva | Sets trade framework; not a development bank. |
-| [ICJ](https://www.icj-cij.org/court) / [ICC](https://www.icc-cpi.int/about/the-court) | UN court for state disputes/advisory opinions / criminal court for individual responsibility under Rome Statute | The Hague / The Hague | **ICJ: states. ICC: individuals.** They are separate courts. |
+| United Nations (UN) | Peace/security and international cooperation | New York | UN system includes specialised agencies; it is not one single aid agency. |
+| WHO / UNICEF / UNESCO | Health coordination / children / education, science and culture | Geneva / New York / Paris | Health policy ≠ child-focused programme ≠ heritage/education body. |
+| ILO / FAO | Labour standards / food and agriculture | Geneva / Rome | ILO is tripartite (governments, employers, workers); FAO is agriculture/food. |
+| IMF / World Bank Group | Monetary stability and balance-of-payments support / development finance | Washington, DC / Washington, DC | IMF is not the WTO; World Bank focuses on longer-term development finance. |
+| WTO | Multilateral trade rules and dispute framework | Geneva | Sets trade framework; not a development bank. |
+| ICJ / ICC | UN court for state disputes/advisory opinions / criminal court for individual responsibility under Rome Statute | The Hague / The Hague | **ICJ: states. ICC: individuals.** They are separate courts. |
 | BRICS | Intergovernmental cooperation forum | No permanent secretariat/HQ | Forum, not a treaty-based global organisation like the UN. Membership is time-sensitive. |
 
-- Membership and names of organisations can change; verify current list from the organisation's own site before answering a current-membership question.
+
 - **ICJ vs ICC:** ICJ hears cases between states; ICC prosecutes individuals. They are separate institutions.
 
 ### Awards, books, sports, science institutions and important observances
 
-- For a current award / book / sports result question, record award year, category, recipient / work, awarding body and announcement date. “Latest winner” must be updated before the exam.
 
 | Static award cue | Match |
 |---|---|
-| Highest civilian honour | **Bharat Ratna**. Order within the separate Padma awards: **Vibhushan → Bhushan → Shri**. [Bharat Ratna](https://sansad.in/getFile/loksabhaquestions/annex/1710/AU1105.pdf?source=pqals) · [Padma awards](https://sansad.in/getFile/loksabhaquestions/annex/1714/AU2560.pdf?source=pqals) |
-| Indian cinema lifetime honour | **Dadasaheb Phalke Award**. [PIB National Film Awards](https://www.pib.gov.in/FactsheetDetails.aspx?ModuleId=16&NoteId=151027&id=151027&lang=1&reg=6) |
-| Literary works | **Sahitya Akademi Award**, given by the Akademi for works in recognised languages. [Sahitya Akademi](https://sahitya-akademi.gov.in/awards/akademi_awards.jsp) |
-| Sports performance / coaching | **Major Dhyan Chand Khel Ratna** and **Arjuna Award** recognise athletes' performance. **Dronacharya Award** recognises coaches. [Parliamentary sports awards overview](https://sansad.in/getFile/rsnew/Committee_site/Committee_File/ReportFile/16/167/351_2023_3_16.pdf?source=rajyasabha) |
+| Highest civilian honour | **Bharat Ratna**. Order within the separate Padma awards: **Vibhushan → Bhushan → Shri**.|
+| Indian cinema lifetime honour | **Dadasaheb Phalke Award**.  |
+| Literary works | **Sahitya Akademi Award**, given by the Akademi for works in recognised languages.  |
+| Sports performance / coaching | **Major Dhyan Chand Khel Ratna** and **Arjuna Award** recognise athletes' performance. **Dronacharya Award** recognises coaches.  |
 
 - **Indian institution → function:**
-  - ISRO: space; DRDO: defence technology.
-  - CSIR: scientific/industrial research; ICMR: biomedical research; ICAR: agricultural research.
-  - DAE / BARC: atomic energy/nuclear research.
+  - Indian Space Research Organisation (ISRO): space; Defence Research and Development Organisation (DRDO): defence technology.
+  - Council of Scientific and Industrial Research (CSIR): scientific/industrial research; Indian Council of Medical Research (ICMR): biomedical research; Indian Council of Agricultural Research (ICAR): agricultural research.
+  - Department of Atomic Energy (DAE) / Bhabha Atomic Research Centre (BARC): atomic energy/nuclear research.
   - Match the institution to its broad mandate. Specific missions and heads belong in dated Chapter 3.
 - **Important observances:** National Science Day—28 Feb (Raman effect); World Environment Day—5 June; International Yoga Day—21 June; Constitution Day—26 Nov; National Voters' Day—25 Jan.
   - Confirm annual themes separately; the date may be stable while the theme changes.
 - Sports rules, host cities and records are time-sensitive; cite the governing federation / event authority and date.
 
-## 5. Practice and source gaps
+## 5. Practice
 
 ### Fast GK recall
 
 - Cover the answer column. Retrieve in both directions, e.g. **Pabbar → Sawra Kuddu** and **Sawra Kuddu → Pabbar**. For a site pair add its category, and for a date add what actually changed.
 - In a matching MCQ, solve the pair you know best and cross out options that break it. For chronology, bracket with two hard dates, then place the rest. Underline the year or unit when the stem names a report or a measured quantity.
-- Mix one district fact, one article, one event and one map item. Check missed facts immediately and retest them in a later session. Recalling facts before checking helps long-term retention. [Roediger and Karpicke's retrieval practice experiment](https://pubmed.ncbi.nlm.nih.gov/16507066/)
+- Mix one district fact, one article, one event and one map item. Check missed facts immediately and retest them in a later session. Recalling facts before checking helps long-term retention. 
 
 ### Map identification and matching prompts
 
 1. On a blank India map, mark Himalaya, Northern Plains, Deccan Plateau, Western / Eastern Ghats, Thar, two island groups and four major river basins.
-2. Match Devprayag (Bhagirathi–Alaknanda), Prayagraj (Yamuna–Ganga), Sardar Sarovar (Narmada) and Hirakud (Mahanadi); verify dam site / river on an atlas.
+2. Match Devprayag (Bhagirathi–Alaknanda), Prayagraj (Yamuna–Ganga), Sardar Sarovar (Narmada) and Hirakud (Mahanadi).
 3. Draw a world route: Persian Gulf → Strait of Hormuz → Gulf of Oman; Andaman Sea → Strait of Malacca → South China Sea.
 
 ### Chronology and event–person association prompts
@@ -579,25 +573,8 @@
 - **Preamble question:** “Can a court strike down a law simply because it seems inconsistent with one Preamble word?” **No.** Apply enforceable provisions and constitutional interpretation; the Preamble alone is not an independent cause of action.
 - **Chola location question:** A question asks for a group of villages. Answer **nadu**; *ur/sabha* are village assemblies, *nagaram* is merchant-town association.
 - **Local-government match:** 29 subjects → Eleventh Schedule → Panchayats; 18 → Twelfth → Municipalities. Listed functions depend on state devolution.
-- **Map answer path:** locate the named place → identify its basin/region → match geology or climate → then identify resource/crop. A production “largest” claim additionally needs a year and official table.
+- **Map answer path:** locate the place → identify its basin/region → match geology or climate → identify resource/crop. Production rankings vary by year.
 - **Mineral map checks:**
   - Koderma–Gaya–Hazaribagh → mica; Panchpatmali / Koraput → bauxite.
   - Bailadila → high-grade iron ore; Khetri → copper.
-  - Use the NCERT map for spatial practice; the note retains no copied map with uncertain borders.
-
-### Dated data and changing officeholder checks
-
-- Before publication, date presidents, prime ministers, ministers, governors, MPs, rankings, census totals, GDP / inflation, awards, sports winners, scheme eligibility and organisation membership.
-- Static link set: [Constitution of India](https://legislative.gov.in/constitution-of-india/); [Election Commission of India](https://www.eci.gov.in/); [Census of India](https://censusindia.mha.gov.in/census.website/en); [RBI](https://www.rbi.org.in/); [UN Member States](https://www.un.org/en/about-us/member-states). International organisation purpose/HQ cues are linked in the table above; verify membership separately for a dated question.
-- Local syllabus references: [Class 10 Polity NCERT chapter: Power-sharing](../../raw_data/05_general_awareness_hp/ncert_10_polity/jess401.pdf), [Federalism](../../raw_data/05_general_awareness_hp/ncert_10_polity/jess402.pdf), [Gender, Religion and Caste](../../raw_data/05_general_awareness_hp/ncert_10_polity/jess403.pdf), [Political Parties](../../raw_data/05_general_awareness_hp/ncert_10_polity/jess404.pdf), [Outcomes of Democracy](../../raw_data/05_general_awareness_hp/ncert_10_polity/jess405.pdf), [Nationalism in India](../../raw_data/05_general_awareness_hp/ncert_10_history/jess302.pdf), [Development](../../raw_data/05_general_awareness_hp/ncert_10_economics/jess201.pdf), [Resources and Development](../../raw_data/05_general_awareness_hp/ncert_10_geography/jess101.pdf).
-- The local NCERT corpus is useful for class-10 foundations but does not cover all ancient / medieval history, world geography or international institutions. Those sections are compact revision coverage, not a specialist reference.
-
-### Coverage check
-
-- [x] Constitution-making, Preamble, rights, duties, directive principles, remedies, Parliament, executive, courts, constitutional bodies and federalism.
-- [x] Elections, representation, party roles / challenges, citizenship, equality, diversity and social justice.
-- [x] Ancient / medieval framework, colonial rule, reform, nationalism, freedom movement chronology, participation and culture / heritage.
-- [x] India physical geography, drainage, climate, resources, agriculture, industry, energy, hazards, maps, world oceans / straits and selected country–capital pairs.
-- [x] Development, sectors, employment, money, banking, credit, globalisation, consumer protection, census measures and health / education indicators.
-- [x] Major international organisations, selected stable institutions / observances and current-fact verification rules.
-- [x] Practice prompts and source-gap caveat included; current officeholders / awards / rankings are deferred to dated Chapter 3.
+  - Match each belt to its region before naming a mineral.

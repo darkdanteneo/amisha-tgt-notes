@@ -4,7 +4,7 @@
 - Listening and reading are receptive; speaking and writing are productive.
 - Teach the four skills together through meaningful subject work.
 - Q6 cue: alphabetic reading begins with letters; syllabic reading begins with syllables.
-- This is a practice-style cue, not a prediction.
+- This is a practice-style cue.
 
 ## 1. LSRW and Language Across the Curriculum
 
@@ -30,7 +30,7 @@
   - Critical: evaluate it.
   - Appreciative: enjoy it.
   - Empathic: understand the speaker's perspective.
-- Levels often described from surface to deeper engagement: **marginal → evaluative → projective → empathic**. Terminology can vary by text; use the course wording.
+- Some texts describe listening from surface to deeper engagement as **marginal → evaluative → projective → empathic**. At the deeper levels, the listener considers the speaker's meaning and perspective. Terminology varies by text; use the course wording.
 - Barriers: physical noise/acoustics; linguistic unfamiliar terms, accent or speed; psychological distraction, anxiety, bias or selective attention.
 
 ### 2.2 Teaching listening
@@ -47,7 +47,7 @@
 
 ### 3.1 Components and forms
 
-- Effective speech draws on pronunciation/intelligibility, fluency, vocabulary, grammar, discourse organisation, pragmatic appropriateness and turn-taking.
+- Effective speech needs clear pronunciation, fluency, vocabulary and grammar. It also needs organised ideas, language suitable for the situation, and turn-taking.
 - **Monologic:** explanation, instruction, report or presentation.
 - **Dialogic:** conversation, interview, discussion, debate, role-play or information-gap task.
 
@@ -58,7 +58,7 @@
 - Example prompt: “Which material best reduced heat loss? State a claim, cite the temperature data, and explain the pattern.”
 - **Barriers:** shyness, fear of error, limited vocabulary and unequal turn-taking.
 - **Support:** give planning time, sentence starters, small-group rehearsal and respectful wait-time.
-- Correct selectively by recasting or prompting rather than interrupting every utterance.
+- Correct selectively: repeat a learner's idea in a correct form (recasting) or prompt them to revise it, rather than interrupting every sentence.
 
 ## 4. Reading
 
@@ -75,7 +75,7 @@
 | Method | First unit / sequence | Strength | Limitation |
 |---|---|---|---|
 | **Alphabetic (ABC)** | Letter names/sounds → syllables → words → sentences | Explicit, systematic letter-to-word sequence | Letter names alone may not support decoding; teach useful sound links |
-| **Syllabic** | Syllable → combine syllables into words → sentences | Useful where syllable units fit the script and its teaching tradition | Less explicit about individual phoneme–grapheme relations |
+| **Syllabic** | Syllable → combine syllables into words → sentences | Useful where syllable units fit the script and its teaching tradition | Gives less explicit attention to links between individual speech sounds (phonemes) and written symbols (graphemes) |
 | **Phonic** | Letter–sound correspondences → blend/decode words | Makes decoding strategy explicit | Needs meaningful text and vocabulary alongside drills |
 | **Whole-word / look-and-say** | Recognise familiar whole words → build phrases/sentences | Quick access to common/irregular sight words | Memorising word shapes alone does not generalise well to unfamiliar words |
 | **Sentence/story / whole-language** | Meaningful sentence/story → phrases/words → letters | Context and purpose from the start | Can underteach systematic decoding if used alone |
@@ -95,7 +95,7 @@
 
 ### 4.3 Models of reading
 
-- **Bottom-up** (often associated with Gough): letters → words → sentences → meaning; data/text-driven decoding.
+- **Bottom-up** (often associated with Gough): the reader builds meaning from letters, words and sentences; it emphasises decoding the text.
 - **Top-down** (often associated with Goodman/Smith): prior knowledge and prediction guide interpretation; text confirms or revises it.
 - **Interactive** (Rumelhart/Stanovich): decoding and prior knowledge operate together; a useful account of skilled reading.
 
@@ -206,27 +206,3 @@ Use together: model a genre, plan a draft, give feedback, revise and edit.
 - **Visual disability:** accessible digital text, large print/Braille/audio, verbalise diagrams, tactile/raised-line models and safe lab access.
 - **Autistic learners:** predictable routines, clear literal instructions, visual schedules, processing time, structured turn-taking and individual communication preferences.
 - Check access privately with the learner and coordinate required supports; maintain the same meaningful learning goals while changing access routes where appropriate.
-
-## Syllabus coverage check
-
-- LSRW, receptive/productive skills, integrated learning and LAC: §1.
-- Listening nature/types/levels/barriers and pre/while/post strategies: §2; integrated data-task criterion in §5.5.
-- Speaking components/forms, activities, CER and support: §3; evidence-linked pair-talk criterion in §5.5.
-- Reading purposes, five methods (Q6) with the same word segmented alphabetically and syllabically, models, SQ3R/KWL and chemistry literacy: §4.
-- Writing forms, process/product/genre, lab/scientific writing, errors and WAC; integrated four-skill evidence task: §5.
-- CLT, CLIL (4Cs), TBLT and ELT method comparison: §§6–7.
-- Multilingual/MTB-MLE and disability-responsive supports: §8.
-
-## Cross-links
-
-- Learning and language development → [Learning and Teaching](01_learning_and_teaching.md)
-- Digital reading, writing and access tools → [ICT in Teaching–Learning](06_ict_in_teaching_learning_process.md)
-- Learner guidance and inclusive support → [Guidance and Counselling](07_guidance_and_counselling.md)
-
-## Local sources
-
-- [Detailed unit outline](../../bed_outline/08_teaching_of_lsrw_skills.md)
-- [Language education background](../../raw_data/04_bed_pedagogy/specialized_topics/Language_education.md)
-- [BDU Language Across Curriculum](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Language_Across_Curriculum.pdf)
-- [BDU Teaching of English: LSRW](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Teaching_of_English_LSRW.pdf)
-- [TNTEU Pedagogy of English: LSRW](../../raw_data/04_bed_pedagogy/university_pdfs/TNTEU_Pedagogy_of_English_LSRW.pdf)

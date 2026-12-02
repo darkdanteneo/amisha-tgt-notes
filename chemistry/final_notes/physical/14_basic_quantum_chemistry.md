@@ -7,12 +7,12 @@
 
 - Classical theory fails for blackbody radiation (Rayleigh–Jeans unphysical short-wavelength rise), photoelectric threshold and discrete atomic line spectra.
 - Planck: $E_n=nh\nu$; photon energy $E=h\nu$. Einstein photoelectric relation: $K_{max}=h\nu-\Phi$; emission requires $\nu\ge\Phi/h$.
-- Bohr/Rydberg line spectra → quantization.
+- The Bohr model and Rydberg line spectra show that atomic energy levels are quantized.
   - One-electron hydrogen-like species: $\tilde\nu=Z^2R_\infty(1/n_1^2-1/n_2^2)$ for $n_2>n_1$.
   - Neglect reduced-mass/fine-structure corrections; hydrogen: $R_H$, $Z=1$.
 - Matter wave (de Broglie): $\lambda=h/p$.
 - Electron diffraction (Davisson–Germer) confirms wave behavior.
-- Quantum mechanics: wavefunction → probabilities and allowed observables.
+- Quantum mechanics uses a wavefunction to obtain probabilities and allowed values of observables.
 
 ## 2. Operators, Algebra, Eigenfunctions, and Hermitian Observables
 
@@ -32,19 +32,19 @@
 
 ## 3. Postulates and Schrödinger Equations
 
-- **Wavefunction** $\Psi(\mathbf r,t)$: state; single-valued, continuous, finite, square-integrable.
+- **Wavefunction** $\Psi(\mathbf r,t)$ describes the state. It must be single-valued, continuous, finite and square-integrable.
   - **Born rule:** $|\Psi|^2d\tau$ = probability of particle in volume $d\tau$.
   - Normalize: $\int|\Psi|^2d\tau=1$.
 - Each observable: linear Hermitian operator.
   - Measurement → eigenvalue; ideal measurement leaves corresponding eigenstate.
   - Expansion $\Psi=\sum_nc_n\psi_n$: probability $|c_n|^2$ for eigenvalue $a_n$.
   - $\langle A\rangle=\int\Psi^*\hat A\Psi d\tau$.
-- Time evolution: TDSE
+- Time evolution follows the time-dependent Schrödinger equation (TDSE):
   $$i\hbar\frac{\partial\Psi}{\partial t}=\hat H\Psi=\left[-\frac{\hbar^2}{2m}\nabla^2+V(\mathbf r,t)\right]\Psi.$$
 - Time-independent $V$: $\Psi=\psi(\mathbf r)\phi(t)$.
-  - Separation constant $E$: TISE $\hat H\psi=E\psi$; $\phi=e^{-iEt/\hbar}$.
-  - Stationary state: time-independent $|\Psi|^2$.
-  - Unequal-$E$ superpositions: interference at angular frequency $\Delta E/\hbar$.
+  - Separation constant $E$ gives the time-independent Schrödinger equation (TISE), $\hat H\psi=E\psi$; $\phi=e^{-iEt/\hbar}$.
+  - In a stationary state, $|\Psi|^2$ does not change with time.
+  - Superposed states of unequal energies interfere at angular frequency $\Delta E/\hbar$.
 
 ## 4. Angular Momentum
 
@@ -61,7 +61,7 @@
 - General solution $A\sin kx+B\cos kx$; boundaries $\psi(0)=\psi(L)=0$ → $B=0$, $kL=n\pi$, $n=1,2,...$.
 - Normalize: $1=|A|^2\int_0^L\sin^2(n\pi x/L)dx=|A|^2L/2$, so
   $$\psi_n=\sqrt{2/L}\sin(n\pi x/L),\qquad E_n=\frac{n^2h^2}{8mL^2}.$$
-- No $n=0$; nonzero ground energy from boundaries + uncertainty. $\langle x\rangle=L/2$; internal nodes $n-1$.
+- $n=0$ is not allowed; boundary conditions and uncertainty give a nonzero ground-state energy. $\langle x\rangle=L/2$; internal nodes: $n-1$.
 - **Example:** electron in $L=1.00$ nm box: $E_1=0.376$ eV; $E_2=4E_1=1.50$ eV; $\Delta E_{1\to2}=1.128$ eV, $\lambda=hc/\Delta E\approx1.10\,\mu$m.
 - **Boundary/Hermiticity check:**
   - Hard-wall states: $\psi(0)=\psi(L)=0$.
@@ -92,7 +92,7 @@
   - Finite wavefunction at $|\xi|\to\infty$.
   - $\psi=e^{-\xi^2/2}H(\xi)$; polynomial termination → Hermite $H_v$:
   $$E_v=(v+\tfrac12)\hbar\omega,\quad v=0,1,...;\qquad \psi_v=\frac{(\mu\omega/\pi\hbar)^{1/4}}{\sqrt{2^v v!}}H_v(\xi)e^{-\xi^2/2}.$$
-- ZPE $E_0=\hbar\omega/2$; constant spacing $\hbar\omega$; $\psi_v$: $v$ nodes; dipole-allowed harmonic transition $\Delta v=\pm1$.
+- Zero-point energy (ZPE): $E_0=\hbar\omega/2$; constant level spacing: $\hbar\omega$. Wavefunction $\psi_v$ has $v$ nodes; dipole-allowed harmonic transition: $\Delta v=\pm1$.
 - **Example:** mode at 3,000 cm$^{-1}$: molar ZPE $=\tfrac12N_Ahc\tilde\nu=17.94$ kJ mol$^{-1}$ (using $N_Ahc=0.0119627$ kJ mol$^{-1}$ cm).
 
 ![Harmonic oscillator potential and levels](images/14_oscillator.svg)
@@ -156,7 +156,7 @@
   - Bound states: boundary term zero under stated boundary conditions.
 - **Applications:**
   - Alpha decay through Coulomb barrier (Geiger–Nuttall trend).
-  - STM current $I\propto e^{-2\kappa d}$ gives atomic-scale height contrast.
+  - Scanning tunnelling microscope (STM) current $I\propto e^{-2\kappa d}$ gives atomic-scale height contrast.
   - Proton/H transfer: possible low-temperature non-Arrhenius rates and large H/D kinetic isotope effects.
 
 ![Barrier tunnelling wave and evanescent amplitude](images/14_tunnelling.svg)
@@ -171,26 +171,3 @@
 | Rigid rotor | Fixed r, free angular motion | $J,m$ | $J(J+1)$; $(2J+1)$ degeneracy |
 | Hydrogenic atom | Coulomb $-Ze^2/(4\pi\epsilon_0r)$ | $n,l,m$ | $-13.606Z^2/n^2$ eV; radial/angular nodes |
 | Barrier | Finite rectangular $V_0>E$ | scattering waves | Exponential attenuation $e^{-2\kappa a}$ |
-
-## Syllabus coverage check
-
-- [x] Operators/operator algebra, commutators, Hermitian properties, eigenvalues/eigenfunctions, angular momentum and measurement postulates.
-- [x] TDSE/TISE, separation and stationary states; classical failure and wave–particle motivation.
-- [x] Analytical setup, boundary/separation steps, normalization, eigenfunctions and energy spectra for 1D/3D boxes, oscillator, rotor and hydrogen atom; hard-wall Hermiticity check included.
-- [x] Radial/orbital nodes and probability, rectangular-barrier boundary matching/flux, exact 1 Å electron $T$ and heavy-particle estimates, and tunnelling applications.
-
-## Sources
-
-- [Outline and source map](../../physical_outline/14_basic_quantum_chemistry.md)
-- [ePGP Quantum Chemistry modules P02 M-01–M-17](../../raw_data/03_physical_chemistry/epgp/P02_Physical_I_Quantum/)
-- [LibreTexts, Schrödinger Equation and Particle in a Box](../../raw_data/03_physical_chemistry/lt_physical_libretexts/04_3_The_Schrödinger_Equation_and_a_Particle_in_a_Box.md)
-- [LibreTexts, Postulates and Principles of Quantum Mechanics](../../raw_data/03_physical_chemistry/lt_physical_libretexts/05_4_Postulates_and_Principles_of_Quantum_Mechanics.md)
-- [LibreTexts, Harmonic Oscillator and Rigid Rotor](../../raw_data/03_physical_chemistry/lt_physical_libretexts/06_5_The_Harmonic_Oscillator_and_the_Rigid_Rotor.md)
-- [LibreTexts, Hydrogen Atom](../../raw_data/03_physical_chemistry/lt_physical_libretexts/07_6_The_Hydrogen_Atom.md)
-- [IntroQChem, one-electron atoms and postulates](../../raw_data/03_physical_chemistry/github_IntroQChem/ipynb/)
-- [Specialized note, Quantum Tunnelling](../../raw_data/03_physical_chemistry/specialized_topics/Quantum_tunnelling.md)
-
-> **Source caveat:**
-> - The local EPGP quantum collection does not have a dedicated rectangular-barrier tunnelling module.
-> - The barrier solution above uses standard stationary-state boundary matching and agrees with the local specialized tunnelling summary.
-> - Exact chemistry-specific tunnelling rates require a measured/validated barrier profile.

@@ -1,6 +1,5 @@
 # 02. S-block elements
 
-Concise notes for syllabus item 1(a)(ii). See the [source-linked outline](../../inorganic_outline/02_s_block_elements.md) and [syllabus](../../syllabus.pdf).
 
 ## 1. Position and electronic configuration
 
@@ -27,15 +26,14 @@ Concise notes for syllabus item 1(a)(ii). See the [source-linked outline](../../
 
 ## 2. Atomic and ionic size
 
-- Down group: atomic/ionic radius usually ↑; added shell outweighs added nuclear charge.
-- Across period: Group 2 atoms/common ions generally smaller than Group 1 counterparts; effective nuclear charge ↑.
-- Cation < parent atom; compare ionic radii at same charge / coordination convention.
-- Isoelectronic: nuclear charge ↑ → radius ↓: $\mathrm{O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}$.
+- Down a group, atomic and ionic radii increases. the added electron shell outweighs the increase in nuclear charge.
+- Across a period, Group 2 atoms and their common ions are generally smaller than their Group 1 counterparts because effective nuclear charge increases.
+- A cation is smaller than its parent atom; compare ionic radii using the same charge and coordination convention.
+- In an isoelectronic series (same electron count), radius decreases as nuclear charge increases: $\mathrm{O^{2-}>F^->Na^+>Mg^{2+}>Al^{3+}}$.
 - Small bare ions → strong hydration; bare/hydrated size orders can differ. Strongly hydrated $\mathrm{Li^+}$ can move through water more slowly than $\mathrm{Cs^+}$.
 
 ![NCERT atomic radius trends](images/ncert_atomic_radii.png)
 
-*Source: NCERT Classification of Elements, PDF page 14, Figure 3.4.*
 
 ## 3. Ionisation enthalpy
 
@@ -50,7 +48,6 @@ $$M(g)\rightarrow M^+(g)+e^- \qquad \Delta H=IE_1>0$$
 
 ![First-ionisation enthalpy across period and down group](images/ncert_ionisation.png)
 
-*Source: NCERT Classification of Elements, PDF page 15, Figure 3.6.*
 
 ## 4. Electron-gain enthalpy and electronegativity
 
@@ -103,11 +100,11 @@ $$\Delta E=h\nu=\frac{hc}{\lambda}$$
 | `Cs⁺` | blue-violet | Hue depends on observer and flame conditions; confirm instrumentally if identity matters. |
 
 - **Na⁺ interference:** yellow masks weaker colours; cobalt-blue glass filters light but does not confirm identity. Compare spectral lines / independent test.
-- Flame colour qualitative: sample amount, temperature, contamination, observer affect it; use separate aliquot for confirmation. Be/Mg usually show no clear routine flame colour. Local 26018 Q30 tests similar K/Rb colours.
+- Flame colour is qualitative: sample amount, temperature, contamination and observer affect it; use a separate aliquot for confirmation. Be/Mg usually show no clear routine flame colour; K/Rb colours are similar.
 
 ## 6. Reducing character
 
-- Reducing agent oxidises while reducing another substance; alkali/alkaline-earth metals strong reducers.
+- A reducing agent is oxidised while reducing another substance; alkali and alkaline-earth metals are strong reducing agents.
 - $M^{n+}(aq)+ne^-\rightarrow M(s)$: more negative $E^\circ$ generally → stronger thermodynamic reducing tendency under standard conditions, not necessarily faster reaction.
 - Aqueous comparison: full atomisation + ionisation + hydration cycle, not ionisation alone. Strong hydration of small $\mathrm{Li^+}$ helps explain lithium's very negative $E^\circ$.
 
@@ -115,7 +112,7 @@ $$M(s)\rightarrow M(g)\rightarrow M^+(g)+e^-\rightarrow M^+(aq)+e^-$$
 
 ## 7. Solvation and complexation
 
-- Solvation: ion stabilised by solvent; water = hydration. Smaller / more highly charged ions generally interact more strongly with polar solvents → solution enthalpy, solubility, mobility affected.
+- Solvation is the stabilisation of an ion by solvent molecules; solvation by water is called hydration. Smaller or more highly charged ions generally interact more strongly with polar solvents, affecting solution enthalpy, solubility and mobility.
 - Solubility: lattice dissociation + solvation + entropy/temperature; $\Delta G=\Delta H-T\Delta S$.
 - S-block cation + electron-donor ligand → complex; charge density, ligand cavity, solvent, counterion affect strength/selectivity.
 
@@ -124,7 +121,7 @@ $$M(s)\rightarrow M(g)\rightarrow M^+(g)+e^-\rightarrow M^+(aq)+e^-$$
 $$M\xrightarrow{\mathrm{liq.\ NH_3}}M^+(NH_3)_x+e^-(NH_3)_y$$
 
 - Dilute solutions: deep blue, electrically conducting.
-- Ammonia-solvated electrons help explain strong reducing action and paramagnetism; local sources disagree on colour-causing species.
+- In dilute alkali-metal/ammonia solutions, solvated electrons give a blue colour and paramagnetism; concentrated solutions appear bronze.
 - Higher concentration → bronze colour, metallic conductivity. Strong reducers; ammonia is solvent; schematic $x,y$ not fixed.
 
 ## 9. Crown ethers
@@ -135,9 +132,8 @@ $$M\xrightarrow{\mathrm{liq.\ NH_3}}M^+(NH_3)_x+e^-(NH_3)_y$$
 - `12-crown-4`: 12 ring atoms, 4 O; often binds $\mathrm{Li^+}$. Selectivity also depends on solvent, counterion, competing solvation and conditions.
 - Cation stabilisation can increase apparent ionic-salt solubility in a suitable organic medium; solvent/counterion matter.
 
-![Dibenzo-18-crown-6 structure from e-PG Pathshala](images/epgp_dibenzo_crown.png)
+![Dibenzo-18-crown-6 structure](images/epgp_dibenzo_crown.png)
 
-*Source: e-PG Pathshala, Crown Ethers, Complexes and Cryptands, PDF pp. 4–5, Figure 1A. This figure shows **dibenzo-18-crown-6**, a benzene-substituted crown, rather than unsubstituted 18-crown-6.*
 
 ## 10. Worked comparisons and common traps
 
@@ -157,7 +153,7 @@ $$M\xrightarrow{\mathrm{liq.\ NH_3}}M^+(NH_3)_x+e^-(NH_3)_y$$
 2. Which needs more energy to remove its next electron: $Na$ or $Na^+$? $Na^+$, since removal disturbs its closed shell.
 3. Compare $Mg^{2+}$ and $Na^+$: they are isoelectronic; $Mg^{2+}$ has a greater nuclear charge and is smaller under comparable conditions.
 4. What is the oxidation state of the metal after dissolving sodium in liquid ammonia? The dissolved cation is $Na^+$; a solvated electron carries the balancing negative charge.
-5. What does the 6 in 18-crown-6 count? Six oxygen donor atoms, not the metal charge or total ring atoms.
+5. What does the 6 in 18-crown-6 count? Six oxygen donor atoms.
 
 ## 11. Quick checks
 
@@ -165,18 +161,3 @@ $$M\xrightarrow{\mathrm{liq.\ NH_3}}M^+(NH_3)_x+e^-(NH_3)_y$$
 2. Why can lithium be a powerful aqueous reducing agent despite its high atomisation and ionisation costs? Strong hydration helps offset those costs.
 3. Why may a smaller bare cation have a larger hydrated radius? It can bind a more strongly held hydration shell.
 4. Why is an 18-crown-6–potassium complex favoured? Its oxygen donors and cavity can suit $\mathrm{K^+}$; solvent and counterion also matter.
-
-## 12. Syllabus coverage check
-
-- Electronic configuration, atomic and ionic size, ionisation enthalpy, electron-gain enthalpy and Pauling electronegativity: §§1–4.
-- Density, melting points, flame colour and reducing character: §§5–6 and 10.
-- Solvation, complex formation, metal solutions in ammonia and crown ethers: §§7–9.
-- Previous-paper connection: the local 2026 response sheet's subject question 30 tests potassium/rubidium flame-colour interference. The candidate's marked choice is not treated as an answer key.
-
-- **References:** [NCERT Classification of Elements](../../raw_data/01_inorganic_chemistry/ncert_11_part1/kech103.pdf);
-- [Saito, main-group metals](../../raw_data/01_inorganic_chemistry/lt_inorganic_saito/06_5_Chemistry_of_Main-Group_Metals.md);
-- [s-block outline](../../inorganic_outline/02_s_block_elements.md).
-- The diagram is cropped from the original PDF.
-
-- [e-PG Pathshala: Crown ethers, complexes and cryptands](../../raw_data/02_organic_chemistry/epgp/P01_Organic_I_Bonding_Stereo/11_M-11._Crown_Ethers,_Complexes_and_Cryptands.pdf), PDF pp. 3–5.
-- [Barron: Group 1 elements](../../raw_data/01_inorganic_chemistry/lt_main_group_barron/04_3_Group_1_-_The_Alkali_Metals.md), especially liquid ammonia and macrocyclic ligands.

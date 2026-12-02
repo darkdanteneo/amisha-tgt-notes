@@ -4,10 +4,10 @@
 
 ## 1. Probability, Phase Space, Microstates, and Ensembles
 
-- **Statistical thermodynamics:** molecular energy levels/degeneracies → measurable $U,S,A,G,P,C_V$.
-- Isolated system, fixed $N,V,E$: accessible microstates equally likely *a priori*.
-- **Microstate:** specific particle/state assignment.
-- **Macrostate:** occupancies $n_i$ of levels $\epsilon_i$, degeneracy $g_i$.
+- **Statistical thermodynamics** connects molecular energy levels and their degeneracies to measurable properties $U,S,A,G,P,C_V$.
+- For an isolated system with fixed $N,V,E$, accessible microstates are assumed equally likely *a priori*.
+- **Microstate:** a specific assignment of particles to states.
+- **Macrostate:** specified by occupancies $n_i$ of energy levels $\epsilon_i$, each with degeneracy $g_i$.
   - Constraints: $\sum_i n_i=N$ and $\sum_i n_i\epsilon_i=E$.
 - **Thermodynamic probability** $W$ or $\Omega$: number of microstates in macrostate.
   - Can exceed 1; unlike ordinary probability.
@@ -19,14 +19,14 @@
 - **Small multiplicity maximization:** four distinguishable particles occupy non-degenerate levels $0,\epsilon,2\epsilon$ with total energy $4\epsilon$.
   - Allowed occupancies and multiplicities: $(0,4,0)$, $W=4!/4!=1$; $(1,2,1)$, $W=4!/(1!2!1!)=12$; $(2,0,2)$, $W=4!/(2!0!2!)=6$.
   - $(1,2,1)$ most probable: $12/(1+12+6)=12/19$ for 19 equally likely microstates.
-- Indistinguishable particles + nondegenerate levels: each fixed occupancy pattern = one microstate; BE/FD multiplicities become nontrivial for $g_i>1$.
+- For indistinguishable particles and nondegenerate levels, each fixed occupancy pattern is one microstate. Bose–Einstein and Fermi–Dirac multiplicities become nontrivial when $g_i>1$.
 - **Phase spaces:**
   - $\mu$-space: one particle, six coordinates $(x,y,z,p_x,p_y,p_z)$.
   - $\Gamma$-space: one point for entire $N$-particle system in $6N$ dimensions.
   - Semiclassical state counting: cells $h^3$ per particle, $h^{3N}$ per system.
-- **Assembly:** $N$ weakly interacting particles/molecules whose distribution is counted.
-- **Ensemble:** model collection of identical system copies; calculates average properties.
-- **Ergodic hypothesis:** ergodic system: long-time average = ensemble average.
+- **Assembly:** $N$ weakly interacting particles or molecules whose distribution is counted.
+- **Ensemble:** a model collection of system copies used to calculate average properties.
+- **Ergodic hypothesis:** for an ergodic system, the long-time average equals the ensemble average.
 
 | Ensemble | Fixed variables / contact | Partition/counting function | Thermodynamic bridge |
 |---|---|---|---|
@@ -45,7 +45,7 @@
 
 - **Maxwell–Boltzmann (MB):** distinguishable classical particles, unrestricted occupancy. Choose particles in each level and occupied degenerate state:
   $$W_{MB}=N!\prod_i\frac{g_i^{n_i}}{n_i!};\qquad W_{MB,corr}=\prod_i\frac{g_i^{n_i}}{n_i!}$$
-  $1/N!$ correction: indistinguishable ideal-gas molecules (Gibbs paradox/extensivity).
+  The $1/N!$ correction accounts for indistinguishable ideal-gas molecules and gives extensive entropy (Gibbs paradox).
 - **Bose–Einstein (BE):** indistinguishable integer-spin bosons; symmetric wavefunction, unrestricted occupancy. Stars-and-bars:
   $$W_{BE}=\prod_i\frac{(n_i+g_i-1)!}{n_i!(g_i-1)!}.$$
 - **Fermi–Dirac (FD):** indistinguishable half-integer-spin fermions; antisymmetric wavefunction and Pauli exclusion, $n_i\le g_i$:
@@ -62,7 +62,7 @@
 | BE | $[e^{\alpha+\beta\epsilon_i}-1]^{-1}=[e^{\beta(\epsilon_i-\mu)}-1]^{-1}$ | bosons can macroscopically occupy lowest level; photons have $\mu=0$ |
 | FD | $[e^{\alpha+\beta\epsilon_i}+1]^{-1}=[e^{\beta(\epsilon_i-\mu)}+1]^{-1}$ | at 0 K, states below $\epsilon_F$ filled and above empty |
 
-- For $g_i\gg n_i$ (equivalently $n\Lambda^3\ll1$, $\Lambda=h/\sqrt{2\pi mk_BT}$), BE/FD denominators → $e^{\beta(\epsilon_i-\mu)}$; both → MB.
+- In the dilute classical limit $g_i\gg n_i$ (equivalently $n\Lambda^3\ll1$, $\Lambda=h/\sqrt{2\pi mk_BT}$), the BE and FD denominators approach $e^{\beta(\epsilon_i-\mu)}$; both distributions approach MB.
 - Classical ideal-gas speed distribution: $f(v)=4\pi(m/2\pi k_BT)^{3/2}v^2e^{-mv^2/(2k_BT)}$. $v_{mp}=\sqrt{2k_BT/m}$; $\bar v=\sqrt{8k_BT/(\pi m)}$; $v_{rms}=\sqrt{3k_BT/m}$.
 
 ## 4. Molecular/System Partition Functions and Thermodynamic Functions
@@ -71,7 +71,7 @@
   - Ground energy zero: $T\to0\Rightarrow q\to g_0$.
   - Constant shift $\epsilon_i\mapsto\epsilon_i+C$: $q\to qe^{-\beta C}$; populations unchanged.
 - Independent distinguishable particles: $Q=q^N$; indistinguishable ideal gas: $Q=q^N/N!$.
-- **Boltzmann entropy:** independent systems: $W_{AB}=W_AW_B$, entropies add → $S=k_B\ln W$.
+- **Boltzmann entropy:** for independent systems, multiplicities multiply ($W_{AB}=W_AW_B$) while entropies add. This leads to $S=k_B\ln W$.
   - Macrostate multiplicity: $W=\exp(S/k_B)$. Example: $S=k_B\ln 6$ gives six compatible microstates.
   - Unique perfect ground state: $S(0)=0$.
   - Residual disorder: $S_0=k_B\ln W_0$ (e.g. orientational disorder in CO).
@@ -88,7 +88,7 @@
   $$q=q_{trans}q_{rot}q_{vib}q_{elec}q_{nuc}.$$
 - Independent contributions multiply in $q$; add in $U,C_V,S$.
   - $N$ atoms: $3N-6$ vibrations (nonlinear), $3N-5$ (linear).
-  - Electronic excitation often frozen at ordinary $T$; ground degeneracy matters.
+  - At ordinary temperature, electronic excitation is often negligible, but ground-state degeneracy still matters.
   - Nuclear-spin factor: $q_{nuc}=\sum_I g_Ie^{-E_I/k_BT}$; often spin degeneracy for unresolved nuclear levels.
 
 ### 5.1 Translation
@@ -124,7 +124,7 @@
   - $C_V/Nk_B=(\theta_v/T)^2e^{\theta_v/T}/(e^{\theta_v/T}-1)^2$.
 - **Polyatomic vibration:** $q_{vib}=\prod_s[1-e^{-\theta_s/T}]^{-1}$ (or include each ZPE factor); degeneracies count repeated frequencies.
   - High-$T$ equipartition: $k_BT$ energy per vibrational mode (½ kinetic + ½ potential), $C_V=k_B$ per mode.
-  - Low $T$: vibration freezes out.
+  - At low $T$, vibrational excitation becomes negligible: vibration is frozen out.
 - $q_{elec}=\sum_j g_j e^{-E_j/k_BT}$; only ground electronic level populated: $q_{elec}\simeq g_0$.
   - $q_{nuc}$ similarly sums nuclear spin states.
   - Apply ortho/para restrictions when exchange symmetry couples nuclear spin and rotation.
@@ -146,22 +146,3 @@
 3. **Occupancy comparison:** at $x=(\epsilon-\mu)/kT=3$, MB $=e^{-3}=0.0498$, BE $=1/(e^3-1)=0.0524$, FD $=1/(e^3+1)=0.0474$: dilute tail: classical.
 
 ![Occupancy curves and partition-function factorization](images/13_statistics_partition.svg)
-
-## Syllabus coverage check
-
-- [x] Probability, phase space, micro/macrostate, degeneracy, assembly, ensembles, ergodic hypothesis and a multiplicity-maximization exercise.
-- [x] MB/BE/FD $W$ counts and distributions; Stirling/Lagrange derivation; classical limit and speed distribution.
-- [x] $q,Q$, entropy and thermodynamic derivatives; factorization and $q_{trans},q_{rot},q_{vib},q_{elec},q_{nuc}$.
-- [x] Translational Sackur–Tetrode, rotor symmetry and ortho/para hydrogen, oscillator ZPE convention, mono/di/polyatomic degrees of freedom and worked checks.
-
-## Sources
-
-- [Outline and source map](../../physical_outline/13_statistical_thermodynamics.md)
-- [ePGP Physical II, Statistical Thermodynamics M-01–M-15](../../raw_data/03_physical_chemistry/epgp/P06_Physical_II_StatThermo_Dynamics_Electro_Polymers/)
-- [LibreTexts, Boltzmann Factor and Partition Functions](../../raw_data/03_physical_chemistry/lt_physical_libretexts/18_17_Boltzmann_Factor_and_Partition_Functions.md)
-- [LibreTexts, Partition Functions and Ideal Gases](../../raw_data/03_physical_chemistry/lt_physical_libretexts/19_18_Partition_Functions_and_Ideal_Gases.md)
-- [Specialized notes on MB / BE / FD statistics](../../raw_data/03_physical_chemistry/specialized_topics/)
-
-> **Source caveat:**
-> - Local sources emphasize counting and partition-function calculations but provide less formal treatment of $\mu$-space/$\Gamma$-space and the ergodic hypothesis.
-> - Those definitions are included as concise theory connections; a full dynamical proof is outside this syllabus note.

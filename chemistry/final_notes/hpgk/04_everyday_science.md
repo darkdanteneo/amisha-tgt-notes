@@ -146,9 +146,9 @@
   - Faster change or more turns generally increases induced voltage.
   - A generator converts mechanical energy to electrical energy.
   - Fleming right-hand rule gives induced-current direction.
-- A transformer works with changing current (AC): `V_s/V_p = N_s/N_p` for an ideal transformer.
+- A transformer works with changing current, such as alternating current (AC): `V_s/V_p = N_s/N_p` for an ideal transformer. Here `V` is voltage, `N` is the number of turns, and subscripts `p` and `s` mean primary and secondary coils.
   - Step-up: more secondary turns / voltage; step-down: fewer.
-  - It does not work continuously with steady DC after switching transients.
+  - It does not work continuously with steady direct current (DC) after switching transients.
 
 ![Field around a current-carrying wire and the right-hand thumb rule](images/04_magnetic_field.svg)
 
@@ -304,7 +304,7 @@
   - Softening / filtration methods depend on water composition.
 - Potable water should be free of harmful pathogens / contaminants at safe levels; clear appearance does not prove safety. Use municipal / public-health advice for boiling, chlorination or filtration.
 - Food preservation slows microbial growth / oxidation: refrigeration, drying, salt / sugar, fermentation, pasteurisation, canning, approved preservatives and airtight packaging. Follow expiry and storage instructions.
-- **Read a hazard label / SDS:** signal word, hazard pictograms, danger statements, handling / storage and first aid.
+- **Read a hazard label or safety data sheet (SDS):** check the signal word, hazard pictograms, danger statements, handling / storage and first aid.
 - Never mix bleach with acids or ammonia-containing cleaners; toxic gas may form.
 - Keep chemicals in original labelled containers away from children and food.
 
@@ -330,7 +330,7 @@
   - Gas exchange: diffusion of O₂ / CO₂.
   - Cellular respiration: controlled release of energy from nutrients.
   - Human alveoli provide a large surface, thin barrier and rich blood supply.
-- Aerobic glucose equation (summary): `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP)`; anaerobic routes yield less ATP and products differ.
+- Aerobic glucose equation (summary): `C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energy (ATP)`. Adenosine triphosphate (ATP) transfers usable energy in cells; anaerobic routes yield less ATP and have different products.
 
 ### Heart, circulation, blood components, transport and excretion
 
@@ -363,7 +363,7 @@
 ### Nervous system, reflex, hormones and plant responses
 
 - Neuron transmits electrical signals along its membrane; synapses transfer signals to another neuron / effector, often chemically.
-- Reflex arc: receptor → sensory neuron → spinal / CNS relay → motor neuron → muscle / gland. It is rapid and automatic; brain may receive information too.
+- Reflex arc: receptor → sensory neuron → spinal / central nervous system (CNS) relay → motor neuron → muscle / gland. It is rapid and automatic; the brain may receive information too.
 - Sensory neuron carries signals **to** the CNS; motor neuron carries commands **from** it. A relay produces a rapid response; the brain can also receive information.
 
 ![Reflex arc from stimulus through central relay to effector](images/04_reflex_arc.svg)
@@ -459,7 +459,7 @@
 - Biodiversity includes genetic, species and ecosystem diversity; it supports food, medicine, pollination, soil / water regulation and cultural values.
 - Threats: habitat loss / fragmentation, invasive species, overharvesting, pollution, climate change and wildlife trade.
 - In-situ conservation: protected natural habitat (national parks, sanctuaries, biosphere reserves); ex-situ: conservation outside habitat (seed banks, botanical gardens, captive breeding).
-- Local Himachal examples and park distinctions are in [Chapter 1](01_himachal_pradesh_gk.md). Protected-area boundaries / categories require current Forest Department verification.
+- Local Himachal examples and park distinctions are in . Protected-area boundaries / categories require current Forest Department verification.
 
 ### Ozone layer, air and water pollution, waste and recycling
 
@@ -483,7 +483,7 @@
 - **Energy resources:**
   - Renewable: solar, wind, hydro, sustainably managed biomass; replenish on human timescales but can still have ecological / social costs.
   - Nonrenewable: coal, oil, gas, uranium; finite on human timescales.
-- Efficiency reduces energy used per service. LED lighting, insulation, efficient motors and public transport can lower demand.
+- Efficiency reduces energy used per service. Light-emitting diode (LED) lighting, insulation, efficient motors and public transport can lower demand.
 - Greenhouse gases absorb outgoing infrared radiation; human emissions increase warming. Weather is short-term atmospheric condition; climate is long-term statistical pattern.
 - Adaptation reduces harm from climate impacts; mitigation reduces greenhouse-gas sources or increases sinks.
 
@@ -498,7 +498,7 @@
 - **Monitoring examples:** rain gauge (rainfall); thermometer (temperature); anemometer (wind speed); barometer (air pressure); seismograph (ground motion); air-quality monitor (pollutant concentration).
   - Instrument choice must match the quantity.
 
-## 5. Practice and verification
+## 5. Practice
 
 ### Identify phenomenon from a daily-life observation
 
@@ -522,7 +522,7 @@
 - **Diagram-solving sequence:** identify symbols / labels first; trace current in a closed loop; identify live / neutral / earth correctly.
 - Follow light rays from object to image; food-web arrows from food to eater; blood route through heart chambers / lungs.
 - A diagram shows a model; check scale, simplifications and direction arrows before inferring a value.
-- Home-circuit figure: branches are parallel (same supply voltage); fuse / MCB is on live; earth is a fault path, not the normal return.
+- Home-circuit figure: branches are parallel (same supply voltage); the fuse or miniature circuit breaker (MCB) is on live; earth is a fault path, not the normal return.
 - Magnetic-field figure: reverse current → reverse circular field; denser lines indicate a stronger field near the wire.
 - Eye cue: focus before retina → myopia / concave correction; focus behind retina → hypermetropia / convex correction.
 
@@ -551,20 +551,19 @@
 
 | Paper cue | Best answer / inference | Reason / distractor check |
 |---|---|---|
-| **26018 GA Q5:** which listed metal releases H₂ with dilute HCl? | Magnesium; `Mg + 2HCl → MgCl₂ + H₂↑` | Cu / Ag / Au are below H in the series; they cannot displace it in this reaction. Rate and safety still depend on conditions. |
-| **26018 GA Q23:** primary role of proteins? | **Option C:** build and repair tissues | The paper lists heat insulation, immediate energy, tissue repair and genetic storage; proteins also act as enzymes, antibodies and transport molecules. |
-| **26018 GA Q27:** why does metal feel colder than wood at equal room temperature? | **Option A:** metal transfers heat from the hand faster | Touch-feel compares heat transfer, not the two starting temperatures. |
-| **26018 GA Q31:** why separate the heart's left and right sides? | **Option B:** prevents oxygen-rich and oxygen-poor blood from mixing | Both sides still work in one double circuit; “more chambers” alone is not the benefit. |
-| **26032 GA Q12:** common elements in biomolecules? | Carbon, hydrogen, oxygen and nitrogen (CHON) | Minerals such as Zn / Fe / Ca are essential in smaller amounts, but are not the common backbone set in this item. |
-| **26032 GA Q17:** visually similar solid element vs compound? | Test whether the pure substance can be chemically decomposed into simpler substances | Melting point, appearance or solubility alone is not a general element / compound test; mixtures are separated physically. |
-| **26032 GA Q19:** structure that prevents backflow in the heart? | Valves | Atria receive and ventricles pump; these chambers do not close one-way passages. |
-| **26032 GA Q23:** why coat wires with plastic? | Electrical insulation around the conducting core | It prevents unintended current paths / shock risk; it does not primarily improve signal transmission or guarantee heat resistance. |
+| Which listed metal releases H₂ with dilute HCl? | Magnesium; `Mg + 2HCl → MgCl₂ + H₂↑` | Cu / Ag / Au are below H in the series; they do not displace it. |
+| What is a primary role of proteins? | Build and repair tissues | Proteins also act as enzymes, antibodies and transport molecules. |
+| Why does metal feel colder than wood at the same room temperature? | Metal transfers heat from the hand faster | Touch-feel compares heat transfer, not starting temperatures. |
+| Why are the heart's left and right sides separated? | Prevent oxygen-rich and oxygen-poor blood from mixing | Both sides work in one double circuit. |
+| Which elements form the common biomolecule backbone set? | Carbon, hydrogen, oxygen and nitrogen (CHON) | Zn / Fe / Ca are essential minerals, not the common backbone set. |
+| How distinguish an element from a compound? | Test whether the pure substance can be chemically decomposed | Appearance, melting point or solubility alone is not a general test; mixtures separate physically. |
+| Which heart structure prevents backflow? | Valves | Atria receive and ventricles pump; valves close one-way passages. |
+| Why coat wires with plastic? | Electrical insulation around the conducting core | It prevents unintended current paths and shock risk. |
 
-- **Evidence note:** 26018 Q5/Q23/Q27/Q31 stem and option text is recoverable from the PDF text layer on pp. 36, 44, 45 and 47; some option areas look damaged in the page render. 26032 Q12/Q17/Q19/Q23 choices are readable in its text extraction. Reasoning is independent; response markings / candidate selections are not treated as an official final key.
 
 ### Fresh one-line application checks
 
-- Food chain: algae → insect larva → small fish → large fish. A persistent pollutant may biomagnify, so the large fish can have the highest concentration; energy flows the other way in amount and decreases at each trophic transfer.
+- Food chain: algae → insect larva → small fish → large fish. A persistent pollutant may biomagnify, so the large fish can have the highest concentration. Energy flows in the direction of the arrows, but the amount available decreases at each transfer.
 - **Plant transport:**
   - Xylem mainly moves water / minerals upward; phloem transports sugars from source to sink.
   - Removing a ring of bark with phloem can interrupt sugar transport while xylem initially remains.
@@ -591,19 +590,3 @@
 
 - **Efficiency:** `η = (useful output energy ÷ input energy) × 100%`. Example: 60 J useful output from 100 J input gives `η = 60%`; the remainder is transferred in less useful forms.
 - Choose an instrument by what it measures: rain gauge—rainfall; barometer—pressure; anemometer—wind speed; thermometer—temperature.
-
-### Review source scope and verify practical or health-related claims
-
-- Core local sources: [NCERT Science—chemical reactions](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc101.pdf), [acids / bases](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc102.pdf), [metals](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc103.pdf), [carbon](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc104.pdf), [life processes](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc105.pdf), [control / coordination](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc106.pdf), [reproduction](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc107.pdf), [heredity](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc108.pdf), [light](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc109.pdf), [human eye](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc110.pdf), [electricity](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc111.pdf), [magnetism](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc112.pdf), [environment](../../raw_data/05_general_awareness_hp/ncert_10_science/jesc113.pdf).
-- More biology / environment detail: [local extracted reference](../../extracted_reference/05_general_awareness_hp/07_biology_and_environment_class10.md).
-- Local NCERT covers the class-10 base; class-9 NCERT supplements sound. The health points stay at a foundational level, avoid dosage / treatment instructions, and link to official public-health references for changing guidance.
-- Supplemental sources: [NCERT Class IX Science, Chapter 11 — Sound](https://ncert.nic.in/textbook/pdf/iesc111.pdf); [MoHFW Annual Report 2025–26, National Immunization Schedule](https://notto.mohfw.gov.in/WriteReadData/Portal/News/951_1_Annual_Report_of_the_MoH_FW__2025_-_2026.pdf); [WHO — antibiotic resistance basics](https://www.who.int/docs/librariesprovider2/default-document-library/what-you-need-to-know-about-antibiotic-resistance-eng-%281%29.pdf); [WHO — effective hand hygiene guidance](https://cdn.who.int/media/docs/default-source/wash-documents/251015-uniceff_who_guidelines_on_hand_hygiene_15-oct_launch-version.pdf?download=true&sfvrsn=e9eaa4a2_1).
-- Paper checks: [Chemistry Teacher 26018 response sheet](../../raw_data/00_syllabus_and_pyqs/HPRCA_CBSE_Chemistry_Teacher_2026_PostCode_26018.pdf), GA pp. 36, 44–47; [Computer Teacher 26032 searchable paper](../../../computer/raw_data/00_syllabus_and_pyqs/hprca_computer_teacher_paper_26032_2026.txt), GA Q12/Q17/Q19/Q23.
-
-### Coverage check
-
-- [x] Physics: units / instruments / errors; motion, force, work, energy; heat transfer; mirrors / refraction / lenses; eye / defects / atmospheric effects; current, voltage, resistance, power, circuits, safety / earthing / fuse / kWh; magnetism / motor / induction / transformer; sound and applications.
-- [x] Chemistry: physical / chemical changes; balancing, reaction types, redox; acids / bases / indicators / pH / salts; metals / reactivity / alloys; corrosion; carbon / functional groups / fuels / soap / detergent; water, food preservation and labels.
-- [x] Biology: nutrition / digestion / respiration / gas exchange; heart / blood / excretion; plant photosynthesis / stomata / transport / transpiration; nervous / reflex / hormones / plant response; reproduction / pollination / fertilisation / heredity / variation; vitamins / deficiency; microbes / disease / vaccine / hygiene.
-- [x] Environment: ecosystems / chains / webs / trophic levels; cycles / decomposition / bioaccumulation; biodiversity / conservation; ozone / pollution / waste; energy / climate; disaster awareness and monitoring.
-- [x] Worked unit and equation examples, interpretation / comparison prompts, 9 original diagrams and local source links included.

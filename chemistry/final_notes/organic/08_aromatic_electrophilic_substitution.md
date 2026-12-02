@@ -10,9 +10,8 @@
 
 ![Electrophilic aromatic substitution and directing effects](images/08_eas_map.svg)
 
-![Original e-PG Pathshala figure: two-step arenium-ion formation and deprotonation](images/source_p05_m28_eas_steps.png)
+![Two-step arenium-ion formation and deprotonation](images/source_p05_m28_eas_steps.png)
 
-*Source figure crop: e-PG Pathshala P05 M28, p. 9; paired with the concise directing-effects redraw above.*
 
 ## Orientation, reactivity and ortho/para ratio
 
@@ -20,7 +19,7 @@
 |---|---|---|---|
 | `–OH, –OR, –NH₂, –NHR, –NR₂`, alkyl | ortho/para | activating | Lone-pair donation/hyperconjugation stabilizes o/p σ-complexes |
 | Halogens `–F, –Cl, –Br, –I` | ortho/para | deactivating | Strong `−I` slows attack; lone-pair resonance directs o/p |
-| `–NO₂, –SO₃H, –CN, –CHO, –COR, –CO₂H, –CO₂R, –NR₃⁺` | meta | deactivating | EWGs destabilize o/p σ-complexes with positive charge at/near substituted C |
+| `–NO₂, –SO₃H, –CN, –CHO, –COR, –CO₂H, –CO₂R, –NR₃⁺` | meta | deactivating | Electron-withdrawing groups (EWGs) destabilize o/p σ-complexes with positive charge at/near substituted C |
 
 - **Ortho/para ratio:**
   - Two ortho sites vs one para → statistical ortho preference.
@@ -39,8 +38,8 @@
 ## Quantitative reactivity and electrophile strength
 
 - Matched-series rates measure substituent effects.
-  - Hammett: $\log(k_X/k_H)=\rho\sigma$.
-  - `ρ < 0`: commonly positive-charge buildup in rate-limiting TS.
+  - Hammett equation: $\log(k_X/k_H)=\rho\sigma$, where σ describes the substituent and ρ describes the reaction's sensitivity to substitution.
+  - `ρ < 0` commonly indicates positive-charge buildup in the rate-limiting transition state (TS).
   - Strong resonance donation: `σ⁺` (Brown–Okamoto) may replace ordinary `σ`.
 - Separate Hammett lines for different mechanisms or very different conditions.
   - Compare rates at same solvent, temperature and electrophile-generation method.
@@ -70,7 +69,7 @@
 - **Five-membered heteroarenes:**
   - Pyrrole, furan, thiophene: generally C2 (α) attack; greater σ-complex resonance stabilization.
   - Pyrrole: most activated, acid-sensitive; thiophene: more robust.
-- **Pyridine:** EAS-deactivated; forced substitution tends to C3, avoiding σ-complex with positive N.
+- **Pyridine:** deactivated towards electrophilic aromatic substitution (EAS). Under forcing conditions substitution tends to occur at C3, avoiding a σ-complex with positive charge on N.
   - Protonation further lowers reactivity.
 
 ## Named reactions in the syllabus
@@ -79,7 +78,7 @@
   - **Reagents / transformation:** `ArN₂⁺ + activated Ar′H → Ar–N=N–Ar′ + H⁺` (mildly acidic for aniline; alkaline for phenoxide)
   - **Key point:** EAS on activated ring; para often major unless blocked. Azo dyes: conjugated.
 - Vilsmeier–Haack
-  - **Reagents / transformation:** `ArH + DMF/POCl₃`, then hydrolysis → `Ar–CHO`
+  - **Reagents / transformation:** `ArH + DMF/POCl₃`, then hydrolysis → `Ar–CHO` (DMF = dimethylformamide)
   - **Key point:** DMF/POCl₃ → iminium electrophile `[(CH₃)₂N=CHCl]⁺` → ring substitution → hydrolysis → aldehyde. Formylates activated arenes/heteroarenes.
 - Scholl coupling
   - **Reagents / transformation:** Biaryl/PAH precursor + oxidant/Lewis acid (e.g. DDQ, FeCl₃) → new intramolecular C–C bond
@@ -107,12 +106,5 @@
 
 ![Vilsmeier electrophile formation, sigma-complex sequence and hydrolysis](images/08_vilsmeier_mechanism.svg)
 
-## Syllabus coverage check
 
-- Arenium mechanism; orientation/reactivity; o:p ratio; ipso attack; other ring systems; quantitative substrate/electrophile reactivity: sections above.
-- Diazonium coupling, Vilsmeier–Haack, Scholl, amination, Fries, Hofmann–Martius and reverse Friedel–Crafts: named-reaction table.
-
-**Sources:** [chapter outline](../../organic_outline/08_aromatic_electrophilic_substitution.md); e-PG Pathshala P05 module 28 (arenium-ion mechanism) and module 31 (diazonium coupling/Vilsmeier); [Morsch, electrophilic aromatic substitution](../../raw_data/02_organic_chemistry/lt_organic_morsch/17_16_Chemistry_of_Benzene_-_Electrophilic_Aromatic_Substitution.md); [Vilsmeier–Haack](../../raw_data/02_organic_chemistry/specialized_topics/Vilsmeier–Haack_reaction.md), [Fries](../../raw_data/02_organic_chemistry/specialized_topics/Fries_rearrangement.md), [Scholl](../../raw_data/02_organic_chemistry/specialized_topics/Scholl_reaction.md), [Hofmann–Martius](../../raw_data/02_organic_chemistry/specialized_topics/Hofmann–Martius_rearrangement.md).
-
-- **PYQ-style cues:** indexed 26018 Q72 asks for an EAS step / intermediate; Q69 asks for the active Vilsmeier electrophile.
-- The 26018 index is a different post and an unverified response-sheet extraction; use only as practice prompts, not an answer key.
+- **PYQ-style cues:** Q72 asks for an EAS step / intermediate; Q69 asks for the active Vilsmeier electrophile.

@@ -28,7 +28,7 @@
 
 ## 01 · Himachal Pradesh GK
 
-Edit [Chapter 1](01_himachal_pradesh_gk.md) and update its [outline](../../hpgk_outline/01_himachal_pradesh_gk.md) if the source map changes.
+Edit [Chapter 1](../../final_notes/hpgk/01_himachal_pradesh_gk.md) and update its [outline](../../hpgk_outline/01_himachal_pradesh_gk.md) if the source map changes.
 
 ### P0 · Paper-proven facts and accuracy
 
@@ -98,7 +98,7 @@ Edit [Chapter 1](01_himachal_pradesh_gk.md) and update its [outline](../../hpgk_
 
 ## 02 · India and world GK
 
-Edit [Chapter 2](02_general_knowledge_india.md). Reuse its entries from Social Science where possible.
+Edit [Chapter 2](../../final_notes/hpgk/02_general_knowledge_india.md). Reuse its entries from Social Science where possible.
 
 ### P0 · Named facts under existing headings
 
@@ -119,7 +119,7 @@ Edit [Chapter 2](02_general_knowledge_india.md). Reuse its entries from Social S
 
 ## 04 · Everyday Science
 
-Edit [Chapter 4](04_everyday_science.md).
+Edit [Chapter 4](../../final_notes/hpgk/04_everyday_science.md).
 
 - [x] **P0 · Keep existing strengths and improve application.** Heat conduction, the metal reactivity series, protein functions and general circulation already appear. Add short MCQs on a metal vs wood at equal temperature, a reactivity-series choice, protein roles, blood flow, valves and insulation vs conduction. Explain why each tempting alternative fails. Use an equation and the conditions for any classroom chemistry example. Chemistry Q5/Q23/Q27/Q31 and Computer Q12/Q19/Q23.
 - [x] **P0 · Add a classification decision tree.** Distinguish element, compound and mixture using composition, chemical decomposition and separation evidence. Include an everyday example where appearance fails and one where an apparent reaction is only a physical change. Computer Q17.
@@ -132,7 +132,7 @@ Edit [Chapter 4](04_everyday_science.md).
 
 ## 05 · Logical Reasoning
 
-Edit [Chapter 5](05_logical_reasoning.md).
+Edit [Chapter 5](../../final_notes/hpgk/05_logical_reasoning.md).
 
 - [x] **P0 · Turn the seven-box format into a worked drill.** Draw numbered slots, anchor the known box, show which clues remove branches, place adjacent pairs, and confirm all constraints. Add one linear seating and one harder boxes variant. Provide an answer even when the clues fix only the requested position. Chemistry Q30.
 - [x] **P0 · Add short full traces for common formats.** Demonstrate left-to-right windows for consonant counting, common-word intersection for phrase codes, alphabet shifts and sorting, pair analogy, letter-cluster odd-one-out, and rank from both ends. Add a multi-operator relationship example with a gender/relationship check and distinguish inference from assumptions. Chemistry Q8/Q19/Q22 and Computer Q8/Q21/Q31/Q35.
@@ -144,7 +144,7 @@ Edit [Chapter 5](05_logical_reasoning.md).
 
 ## 06 · Class 10 Social Science
 
-Edit [Chapter 6](06_social_science_10th.md).
+Edit [Chapter 6](../../final_notes/hpgk/06_social_science_10th.md).
 
 - [x] **P0 · Match actual chapters and edition.** Create a one-row-per-unit checklist for HPBOSE Matric and the corresponding NCERT text. Mark full, partial and map-only content as the board specifies. Check the current prescribed scope for Industrialisation, Consumer Rights and Lifelines of National Economy before expanding them. Use class-10 content as the depth boundary.
 - [x] **P0 · Add a keyed bridge for the observed questions.** Preserve formal/organised employment definitions and add a worked distractor comparing a registered job with benefits, casual work and public/private ownership. Add or link a 1991 reform cue, southwest monsoon origin and branch map, and the 73rd Amendment/HP Panchayat distinction. Chemistry Q25 and Computer Q11/Q22/Q29.
@@ -156,7 +156,7 @@ Edit [Chapter 6](06_social_science_10th.md).
 
 ## 07 · General English, Class 10 level
 
-Edit [Chapter 7](07_general_english_10th.md).
+Edit [Chapter 7](../../final_notes/hpgk/07_general_english_10th.md).
 
 - [x] **P0 · Increase vocabulary depth.** The chapter teaches the categories but its one-word and idiom tables are very small. Add sourced, contextual cards for sycophant, bibliophile, overzealous, reluctant and closely related distractors. Add proverb-to-situation choices including “Strike while the iron is hot.” Include word class, meaning and an original sentence when it distinguishes near synonyms. Chemistry Q1/Q7/Q33 and Computer Q4/Q18/Q32.
 - [x] **P0 · Worked grammar and sentence order.** Add two solved ordering items, including a fixed opening, with modifier placement and clause order explained. Add irregular verb contrasts (fly/flew/flown), past perfect in context, appropriate noun choice and adverb position or manner. Chemistry Q2/Q26/Q35 and Computer Q2/Q30/Q34.
@@ -167,7 +167,7 @@ Edit [Chapter 7](07_general_english_10th.md).
 
 ## 08 · सामान्य हिन्दी, दसवीं स्तर
 
-Edit [Chapter 8](08_general_hindi_10th.md). Keep definitions, practice and answers in Hindi. Review final Devanagari visually.
+Edit [Chapter 8](../../final_notes/hpgk/08_general_hindi_10th.md). Keep definitions, practice and answers in Hindi. Review final Devanagari visually.
 
 - [x] **P0 · शब्दार्थ और प्रयोग।** Add PYQ-shaped cards for वाक्यांश के लिए एक शब्द, विलोम, पर्यायवाची और मुहावरे. Verify the original choices for भू के भीतर का हाल जानने वाला, बिना पलक या निमिष गिराए, सुमार्ग, गूलर का फूल, टाट उलटना and अतिथि. Give अर्थ and original वाक्य. Flag rare or region-dependent usages and give the standard form. Chemistry Q4/Q10/Q18 and Computer Q16/Q25/Q27.
 - [x] **P0 · वचन और क्रियाविशेषण।** Add contextual single/plural detection with agreement and oblique forms. Add रीतिवाचक, स्थानवाचक, कालवाचक and परिमाणवाचक choices, with an example that distinguishes location from manner. Include two mixed error-correction items. Chemistry Q13/Q14 and Computer Q5/Q13.

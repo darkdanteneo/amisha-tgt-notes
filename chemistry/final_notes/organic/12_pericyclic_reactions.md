@@ -1,17 +1,17 @@
 # 12. Pericyclic reactions
 
-- Pericyclic reaction: concerted bond formation/breaking through cyclic orbital overlap.
-- Orbital symmetry → **allowedness**; then determine connectivity/stereochemistry.
+- A pericyclic reaction forms and breaks bonds in one concerted step through a cyclic arrangement of overlapping orbitals.
+- Orbital symmetry indicates whether the concerted pathway is allowed; use it to predict the bonding pattern and stereochemistry.
 
 ![Frontier orbitals and phase patterns for ethylene, conjugated polyenes and allyl](images/12_frontier_orbitals.svg)
 
 ## 1. Orbitals, phase and the selection-rule shortcut
 
-- **Phase:** orbital-wave sign (`+`/`−`), not charge. Node: boundary between opposite phases.
+- **Phase:** the sign (`+`/`−`) of an orbital wave, not an electric charge. A node is a region where the wavefunction is zero; opposite phases lie on either side.
 - Conjugated chain: `N` p orbitals → `N` π molecular orbitals (MOs); energy generally rises with node count; fill lowest MO first, 2 e⁻/MO.
 - Ethylene: `ψ₁(+ +)` bonding; `ψ₂(+ −)` antibonding. Two π electrons occupy `ψ₁`.
-- 1,3-butadiene: 4π electrons occupy `ψ₁(++++)`, `ψ₂(++−−)`; LUMO `ψ₃(+−−+)`.
-- 1,3,5-hexatriene: 6π electrons occupy lowest three MOs; HOMO `ψ₃(++−−++)`, LUMO `ψ₄(+−−++−)`.
+- 1,3-butadiene: 4π electrons occupy `ψ₁(++++)` and `ψ₂(++−−)`; its lowest unoccupied molecular orbital (LUMO) is `ψ₃(+−−+)`.
+- 1,3,5-hexatriene: 6π electrons occupy the lowest three MOs; the highest occupied molecular orbital (HOMO) is `ψ₃(++−−++)` and the LUMO is `ψ₄(+−−++−)`.
 - Allyl system:
   - Orbitals: `ψ₁(+++)` bonding, `ψ₂(+0−)` nonbonding, `ψ₃(+−+)` antibonding.
   - Cation (2π): `ψ₁²`.
@@ -33,8 +33,8 @@
 
 ## 2. Electrocyclic reactions
 
-- One σ bond forms/opens at conjugated π-system termini.
-- Terminal p-lobe rotation; stereochemical memory retained.
+- A σ bond forms or breaks between the ends of a conjugated π system.
+- The terminal p orbitals rotate during the reaction, so the starting geometry affects the product stereochemistry.
 
 | Conjugated electrons | Thermal mode | Photochemical mode | Example |
 |---:|---|---|---|
@@ -51,7 +51,7 @@
   - Starting `E/Z` plus terminal rotation → product cis/trans.
   - Draw the terminal rotations.
 - **Allyl electrocyclization:** idealized closed-shell: allyl cation (2π, `4n+2`) disrotatory; allyl anion (4π) conrotatory.
-- Open-shell allyl radical: state SOMO occupation; closed-shell rule alone insufficient.
+- Open-shell allyl radical: state the occupation of its singly occupied molecular orbital (SOMO); a closed-shell rule alone is insufficient.
 
 ## 3. Cycloaddition and cheletropic reactions
 
@@ -81,8 +81,8 @@
 
 ## 4. Sigmatropic rearrangements and ene reaction
 
-- σ bond migrates across π system as π bonds shift.
-- `[i,j]`: two ends of reorganized framework.
+- A σ bond moves across a π system while the π bonds shift at the same time.
+- In `[i,j]`, count atoms along each of the two paths from the original σ-bond ends to the new bond ends; the numbers identify the rearrangement.
 - Cyclic electron count controls thermal topology.
 
 | Shift | Cyclic electrons | Thermal allowed topology | Photochemical topology | Exam example |
@@ -133,12 +133,3 @@
 - Thermal ethylene + ethylene `[2+2]`: **forbidden suprafacial/suprafacial**; UV irradiation permits the s,s pathway.
 - Thermal 4π + 2π `[4+2]`: **allowed s,s**; hence the Diels–Alder reaction.
 - Thermal `[1,5]`-H shift: **suprafacial**, six-electron process.
-
-## Syllabus coverage check
-
-- MO symmetry, ethylene/butadiene/hexatriene/allyl frontier orbitals, reaction classes, correlation/FMO/PMO logic: §1 and figure.
-- Electrocyclic conrotation/disrotation, `4n`/`4n+2`, thermal/photo rules and allyl cases: §2.
-- Suprafacial/antarafacial cycloadditions, `4n`/`4n+2`, ketene `[2+2]`, 1,3-dipolar and cheletropic reactions: §3.
-- H shifts, carbon shifts, Claisen, Cope, aza-Cope and ene reaction: §4.
-
-**Sources:** [chapter outline and source map](../../organic_outline/12_pericyclic_reactions.md); [LibreTexts Morsch, Orbitals and Pericyclic Reactions](../../raw_data/02_organic_chemistry/lt_organic_morsch/30_29_Orbitals_and_Organic_Chemistry_-_Pericyclic_Reactions.md); [e-PG Pathshala P09 M26, Molecular orbital symmetry and frontier orbitals](../../raw_data/02_organic_chemistry/epgp/P09_Organic_III_Mech2/26_M-26._Molecular_orbital_symmetry_and_Frontier_molecular_orbitals.pdf); [Woodward–Hoffmann rules](../../raw_data/02_organic_chemistry/specialized_topics/Woodward–Hoffmann_rules.md); [Sigmatropic reactions](../../raw_data/02_organic_chemistry/specialized_topics/Sigmatropic_reaction.md).

@@ -1,7 +1,6 @@
 # Learning and Teaching
 
-> **Section:** B.Ed. (01 Year) — HPRCA CBT Teacher Exam (Chemistry)  
-> **PYQ practice cues:** Teacher's role in group discussion (Q8); teaching aids for diverse learners (Q9). The indexed 26018 paper is a different post code; these are practice cues, not predictions.
+> **PYQ practice cues:** Teacher's role in group discussion (Q8); teaching aids for diverse learners (Q9).
 
 ## 1. Nature, Meaning and Concept of Learning
 
@@ -30,7 +29,7 @@
 | Evaluate | justify, critique, defend | Evaluation |
 | Create | design, formulate, investigate | Synthesis |
 
-- Revised knowledge types: factual → conceptual → procedural → metacognitive.
+- Revised knowledge types: factual knowledge (facts), conceptual knowledge (relationships), procedural knowledge (how to do something) and metacognitive knowledge (awareness of one's own thinking).
 - **Affective (Krathwohl):** receiving → responding → valuing → organisation → characterisation by a value system.
 - **Psychomotor (Dave):** imitation → manipulation → precision → articulation → naturalisation. (Taxonomies use different labels; follow the named framework in a question.)
 - Chemistry match: recall symbols → explain bonding → calculate a mole problem → analyse data → defend a conclusion → design an investigation.
@@ -50,15 +49,15 @@
 
 | Theorist | Learning mechanism / key cue | Chemistry-class application |
 |---|---|---|
-| Thorndike | Trial and error; readiness, practice and satisfying effect strengthen useful S–R links | Short, scaffolded balancing practice with specific correction; practise only after prerequisites are ready |
-| Pavlov | Repeated CS–UCS pairing produces a conditioned response; extinction/discrimination modify it | Replace practical-work anxiety with predictable, safe demonstrations and successful participation |
+| Thorndike | Trial and error builds stimulus–response (S–R) links; readiness, practice and satisfying effects strengthen useful links | Short, scaffolded balancing practice with specific correction; practise only after prerequisites are ready |
+| Pavlov | Repeated pairing of a conditioned stimulus (CS) with an unconditioned stimulus (UCS) produces a conditioned response; extinction and discrimination can modify it | Replace practical-work anxiety with predictable, safe demonstrations and successful participation |
 | Skinner | Consequences shape operant behaviour; reinforcement strengthens; punishment suppresses | Reinforce safe apparatus handling immediately; use stepwise programmed feedback |
 | Köhler / Gestalt | Insight follows restructuring of the whole problem; figure–ground and grouping guide perception | Köhler's Sultan: joined sticks/stacked boxes → banana; insight follows restructuring. In chemistry, ask learners to spot a common reaction-data pattern before naming its rule. |
 | Piaget | Schemas change through assimilation/accommodation; reasoning develops through stages | Begin particle models concretely, then ask older learners to justify an abstract equilibrium model |
 | Bruner | Enactive → iconic → symbolic representation; guided discovery and spiral revisiting | Handle a cell → read its diagram → write half-equations; revisit redox with more complex cells |
 | Ausubel | Meaningful reception links new material to prior concepts using an advance organiser | **Three phases:** present the organiser → present the learning task/material → strengthen cognitive organisation. Preview a concept map linking ions, electron transfer and electrodes before electrolysis details. |
 | Gagné | Prerequisite learning hierarchy; instruction uses nine events from attention through transfer | In a titration lesson: pose a colour-change problem, recall indicators, model endpoint, practise, give feedback, then transfer to a new acid/base pair |
-| Vygotsky | ZPD: assisted performance; temporary scaffolding is faded | Give a partly completed ionic equation, prompt a peer explanation, then remove prompts |
+| Vygotsky | Zone of proximal development (ZPD): tasks a learner can do with guidance but cannot yet do independently; scaffolding is gradually removed | Give a partly completed ionic equation, prompt a peer explanation, then remove prompts |
 | Bandura | Observation depends on attention, retention, reproduction and motivation (ARRM) | Teacher models goggles, dilution and waste disposal; learners rehearse the safe sequence |
 | Tolman | Sign learning, cognitive maps and latent learning | A learner can navigate a new lab layout using a mental map formed during earlier visits |
 | Lewin | Field theory: behaviour depends on the person and their perceived environment, often written B = f(P,E) | Participation can change when the same learner moves from an intimidating group to a supportive one |
@@ -81,6 +80,8 @@
 |---|---|---|
 | Food (UCS) → salivation (UCR); bell is neutral | Bell + food repeatedly | Bell (CS) → salivation (CR) |
 
+- UCS = unconditioned stimulus; UCR = unconditioned response. CS = conditioned stimulus; CR = conditioned response.
+- Food naturally causes salivation; after repeated pairing, the bell alone can trigger it.
 - **Acquisition:** builds the association.
 - **Extinction:** weakens the CR when the CS occurs without the UCS.
 - **Spontaneous recovery:** the response may return after rest.
@@ -91,7 +92,7 @@
 #### 2.1.3 Skinner — Operant Conditioning
 
 - Operant behaviour is shaped by its consequence; **reinforcement increases** a behaviour, **punishment decreases** it.
-- Positive = add a consequence; negative = remove an aversive condition. Negative reinforcement is not punishment.
+- Positive reinforcement adds a rewarding consequence; negative reinforcement removes an unpleasant condition. Both increase the behaviour; negative reinforcement is not punishment.
 - Type I punishment adds an aversive consequence; Type II removes a valued one. Prefer teaching/reinforcing the desired behaviour over punitive control.
 - **Shaping:** reinforces successive approximations to the desired behaviour.
 - **Chaining:** links steps in a sequence.
@@ -152,7 +153,7 @@
 
 #### 2.3.1 Vygotsky — Social Constructivism
 
-- **ZPD:** what a learner can do with appropriate help minus what they can do alone. **MKO:** a more knowledgeable teacher/peer/resource.
+- **Zone of proximal development (ZPD):** the range of tasks a learner cannot yet do alone but can do with appropriate help. A **more knowledgeable other (MKO)** may be a teacher, peer or other source of guidance.
 - **Scaffolding:** temporary, task-matched support; reduce it as competence grows. Language, interaction and culture shape thinking.
 
 ```mermaid
@@ -220,7 +221,7 @@ flowchart LR
 
 ### 5.1 Memory Systems
 
-- Sensory register → short-term/working memory → long-term memory. Working memory is limited; organise information and avoid unnecessary cognitive load.
+- Information is first briefly held in sensory memory; attention can bring it into working memory, and learning can store it in long-term memory. Working memory is limited, so organise information and avoid unnecessary cognitive load.
 - Long-term forms: episodic (events), semantic (facts/concepts), procedural (skills); declarative includes episodic + semantic.
 - Improve encoding/retrieval with chunking, elaboration, examples, mnemonics, spaced practice and low-stakes recall.
 
@@ -296,7 +297,6 @@ flowchart LR
   - **Teach/practise:** model electron/oxidation-number reasoning, then use group practice.
   - **Reassess:** give each learner a parallel exit item; regroup/reteach only those still missing the target.
   - Select support from evidence, not a fixed “low achiever” label.
-- Cross-link: discussion roles and equitable turns are expanded in [Methods and Approaches](05_methods_and_approaches.md#35-cooperative-learning); accessible representation choices for the same concept are in [Teaching of Physical Science](03_teaching_of_physical_science.md#52-classification-of-teaching-aids).
 
 ### 7.2 Individual Differences
 
@@ -311,11 +311,11 @@ flowchart LR
   - Identify learning barriers.
   - Provide reasonable accommodations, such as accessible text, assistive technology or extra time.
   - Do not lower the intended learning outcome unnecessarily.
-- **UDL:** multiple means of **representation**, **action/expression**, **engagement**—plan access options before a learner is excluded.
+- **Universal Design for Learning (UDL):** plan different ways for learners to access information (representation), show learning (action/expression) and take part (engagement), before barriers exclude them.
 - **Teaching aids (Q9):** physical/tactile models, raised diagrams, labelled visuals, audio, large print, bilingual glossary and demonstrations.
   - Choose an aid to match the content, accessibility and learner needs.
   - Check comprehension; do not assume exposure equals learning.
-- Inclusion framework cues: Salamanca Statement (1994); RTE Act (2009), Section 3 (free and compulsory education for ages 6–14); RPwD Act (2016). Verify current legal wording from official texts before using a provision in a legal answer.
+- Inclusion framework cues: Salamanca Statement (1994); RTE Act (2009), Section 3 (free and compulsory education for ages 6–14); RPwD Act (2016).
 
 | Barrier | Example adjustment in chemistry |
 |---|---|
@@ -354,25 +354,3 @@ flowchart LR
 - Critical thinking: question claims, inspect evidence/assumptions, compare explanations, infer carefully and justify conclusions.
 - Chemistry examples: design a fair test with controlled variables; generate alternative ways to separate a mixture; evaluate whether data support a proposed reaction.
 - Assess process as well as answer: originality, evidence, safety, revision and explanation.
-
-## Syllabus coverage check
-
-- [x] Learning meaning/characteristics; domains and factors; behaviourist, cognitive and social/constructivist theories.
-- [x] Transfer, motivation, memory, forgetting, attention; teaching nature, phases, levels and maxims.
-- [x] Teacher roles, individual differences/inclusion, intelligence, learning styles, creativity and critical thinking.
-- [x] Classroom examples, two process diagrams and comparison tables; Q8/Q9 cues represented with explicit limitations.
-
-## Sources and outline
-
-- [Detailed B.Ed. outline and source map](../../bed_outline/01_learning_and_teaching.md)
-- [B.Ed. syllabus coverage checklist](../../bed_outline/SYLLABUS_COVERAGE.md)
-- [WBSNOU A3, Units 1–5](../../raw_data/04_bed_pedagogy/university_pdfs/A3_Unit_1-5.pdf)
-- [TNTEU, Learning and Teaching](../../raw_data/04_bed_pedagogy/university_pdfs/TNTEU_Learning_and_Teaching.pdf) — insight-learning/Gestalt and Gagné's eight learning types (printed pp. 42–45 / PDF pp. 43–46; printed pp. 66–68 / PDF pp. 67–69).
-- [BDU, Knowledge and Curriculum](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Knowledge_and_Curriculum.pdf) — Ausubel and advance-organizer model (printed pp. 192–195 / PDF pp. 194–197).
-- [Bloom taxonomy reference](../../raw_data/04_bed_pedagogy/specialized_topics/Bloom's_taxonomy.md)
-- [Constructivism overview](<../../raw_data/04_bed_pedagogy/specialized_topics/Constructivism_(philosophy_of_education).md>)
-- [BDU, Teaching of Science and Inclusive School](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Teaching_of_Science.pdf)
-- **Source limit:** the local modules cover Gestalt, Ausubel and Gagné's eight learning types.
-  - They do not give a dedicated treatment of Gagné's nine instructional events.
-  - The nine-event sequence is retained as a concise standard teaching model.
-  - Classroom chemistry examples are applications, not claims that the sources use those exact lessons.

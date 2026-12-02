@@ -8,12 +8,12 @@
 
 ## 1. Chemical affinity
 
-- **Reaction extent:** stoichiometry: $\sum_i\nu_iB_i=0$.
+- **Reaction extent:** for stoichiometry $\sum_i\nu_iB_i=0$, $\xi$ measures how far the reaction has proceeded.
   - Reactants: $\nu_i<0$; products: $\nu_i>0$.
   - Extent $\xi$: $n_i=n_{i,0}+\nu_i\xi$, $dn_i=\nu_i d\xi$.
 - At fixed $T,P$, $dG=\sum_i\mu_i dn_i=(\sum_i\nu_i\mu_i)d\xi=\Delta_rG\,d\xi$.
 - **De Donder affinity:** $A=-\Delta_rG=-\sum_i\nu_i\mu_i$ (J mol$^{-1}$ per reaction extent).
-  - $A>0$: forward extent; $A<0$: reverse extent; $A=0$: equilibrium.
+  - $A>0$ favours the forward reaction; $A<0$ favours the reverse reaction; $A=0$ at equilibrium.
 - Entropy-production rate: $\sigma=A\dot\xi/T\ge0$. Coupled reactions may have a negative individual contribution only if total $\sum_\rho A_\rho\dot\xi_\rho/T\ge0$.
 - Dimensionless activity quotient $Q$, equilibrium constant $K$: $\Delta_rG=RT\ln(Q/K)$; $A=RT\ln(K/Q)$; $A^\circ=RT\ln K$.
 - **Determining affinity:**
@@ -26,7 +26,7 @@
 
 - Extensive property $X(T,P,n_1,\dots,n_c)$: partial molar value
   $$\bar X_i=\left(\frac{\partial X}{\partial n_i}\right)_{T,P,n_{j\ne i}}.$$
-  - Incremental property per added $i$ at fixed $T,P$ and other component amounts.
+  - This is the change in $X$ per mole of $i$ added at fixed $T,P$ and amounts of the other components.
   - Composition-dependent; need not equal pure-component molar value $X_i^*$.
 - **Extensive properties:** Euler relation $X=\sum_i n_i\bar X_i$.
 - **Example:** ethanol–water mixing reduces volume; partial molar volume may differ from both pure-liquid molar volumes.
@@ -45,8 +45,8 @@
   $$\sum_i n_i\,d\mu_i=-S\,dT+V\,dP,$$
   fixed $T,P$: $\sum_i n_i\,d\mu_i=0$ or $\sum_i x_i\,d\mu_i=0$.
 - **Binary Gibbs–Duhem relation:** $x_1d\mu_1+x_2d\mu_2=0$.
-  - Chemical potentials composition-linked; not independent.
-  - One component potential/activity → other component; check mixture-data consistency.
+  - Chemical potentials change together with composition; they are not independent.
+  - A known component potential or activity can be used to obtain the other and check mixture-data consistency.
 - **Tangent readout (binary):** at $x_1=0.40$, let measured $M=30.0\ {\rm cm^3\,mol^{-1}}$ and tangent slope $dM/dx_1=10.0\ {\rm cm^3\,mol^{-1}}$.
   - $\bar M_1=M+x_2(dM/dx_1)=30+0.60(10)=36.0\ {\rm cm^3\,mol^{-1}}$.
   - $\bar M_2=M-x_1(dM/dx_1)=30-0.40(10)=26.0\ {\rm cm^3\,mol^{-1}}$.
@@ -88,7 +88,7 @@
 
 ## 5. Fugacity and fugacity coefficient
 
-- Real gas: $pV_m\ne RT$ generally. Fugacity $f$ preserves ideal-gas chemical-potential form:
+- For a real gas, $pV_m\ne RT$ generally. Fugacity $f$ is an effective pressure that retains the ideal-gas form of chemical potential:
   $$\mu(T,P)=\mu^\circ(T)+RT\ln(f/P^\circ),\qquad
   f=\phi P.$$
   - Fugacity coefficient $\phi=f/P$: dimensionless.
@@ -115,24 +115,3 @@
 ![Tangent-intercept interpretation of partial molar properties](images/09_partial_molar.svg)
 
 ![Fugacity coefficient trend with pressure](images/09_fugacity.svg)
-
-## Syllabus coverage check
-
-- [x] Chemical affinity definition, direction/equilibrium, entropy production, and EMF/equilibrium/calorimetric determination.
-- [x] Partial molar property meaning/additivity; chemical potential as partial molar Gibbs energy.
-- [x] Gibbs–Duhem derivation and binary implication.
-- [x] $T/P$ dependence; pure condensed phase, pure ideal gas and ideal mixture chemical potentials.
-- [x] Mixing $\Delta G,\Delta S$ and ideal-gas example.
-- [x] Fugacity, attraction/repulsion trends, PVT/virial $\to\phi\to f$ example, held-fixed $T/P$ derivatives, and partial-molar tangent intercepts.
-
-## Local sources
-
-- [Chapter outline/source map](../../physical_outline/09_chemical_thermodynamics_ii.md)
-- [e-PG Pathshala: free-energy functions and partial molar properties (PDF)](../../raw_data/03_physical_chemistry/epgp/P10_Physical_III_Thermo_Surface_FastKinetics/10_M-10._Free_energy_functions_and_Partial_molar_properties.pdf)
-- [e-PG Pathshala: thermodynamic potential (PDF)](../../raw_data/03_physical_chemistry/epgp/P10_Physical_III_Thermo_Surface_FastKinetics/13_M-13._Thermodynamic_potential.pdf)
-- [Chemical affinity](../../raw_data/03_physical_chemistry/specialized_topics/Chemical_affinity.md)
-- [Partial molar properties](../../raw_data/03_physical_chemistry/specialized_topics/Partial_molar_property.md)
-- [Gibbs–Duhem equation](../../raw_data/03_physical_chemistry/specialized_topics/Gibbs–Duhem_equation.md)
-- [Fugacity](../../raw_data/03_physical_chemistry/specialized_topics/Fugacity.md)
-- [DeVoe: mixtures](../../raw_data/03_physical_chemistry/lt_devoe_thermo/10_9_Mixtures.md)
-- [DeVoe: pure phases](../../raw_data/03_physical_chemistry/lt_devoe_thermo/08_7_Pure_Substances_in_Single_Phases.md)

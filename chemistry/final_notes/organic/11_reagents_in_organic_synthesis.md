@@ -10,7 +10,7 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
   - **Form / preparation:** BF₃ Lewis acid coordinated to ether; industrial BF₃ from borates/fluoride and H₂SO₄
   - **Use:** Activates carbonyls, acetals and epoxides; promotes rearrangements and Prins cyclization
   - **Cue / limit:** Accepts O/N lone pair; water deactivates.
-- **NBS**
+- **NBS (N-bromosuccinimide)**
   - **Form / preparation:** `succinimide + Br₂ + NaOH → NBS + NaBr + H₂O`
   - **Use:** Allylic/benzylic radical bromination; aqueous NBS can form bromohydrins
   - **Cue / limit:** Low steady [Br₂] favours allylic C–H substitution over alkene addition.
@@ -18,7 +18,7 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
   - **Form / preparation:** Dilute ethereal solution; precursor: **Diazald** (`N`-methyl-`N`-nitroso-`p`-toluenesulfonamide) + base
   - **Use:** Carboxylic acids → methyl esters; homologation via diazoketone/Wolff rearrangement
   - **Cue / limit:** Highly toxic/explosive; specialist controls required. N₂ loss drives reactions.
-- **Pb(OAc)₄** (LTA)
+- **Pb(OAc)₄** (lead tetraacetate, LTA)
   - **Form / preparation:** Pb(IV) acetate: Pb₃O₄ + acetic acid/acetic anhydride
   - **Use:** Vicinal diol cleavage → carbonyls; oxidative decarboxylation; α-acetoxylation
   - **Cue / limit:** Compare periodic acid; cyclic Pb(IV) diester formation controls cleavage.
@@ -30,8 +30,8 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
   - **Form / preparation:** I₂ + AgOAc, dry vs wet conditions
   - **Use:** Anti vs syn hydroxylation of alkenes, respectively
   - **Cue / limit:** **Dry Prevost → anti diol; wet Woodward → syn diol** after hydrolysis.
-- **LiAlH₄ (LAH)**
-  - **Form / preparation:** LiH + AlCl₃, dry; ether/THF
+- **LiAlH₄ (lithium aluminium hydride, LAH)**
+  - **Form / preparation:** LiH + AlCl₃, dry; ether or tetrahydrofuran (THF)
   - **Use:** Strong hydride reduction: aldehydes/ketones → alcohols; acids/esters/acyl derivatives → alcohols; nitriles/amides → amines
   - **Cue / limit:** Violent reaction with water; controlled aqueous work-up after reaction.
 - **NaBH₄**
@@ -56,7 +56,7 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
   - **Cue / limit:** Syn H addition; phosphine loss opens reactive Rh site.
 - **1,3-Dithiane**
   - **Form / preparation:** Carbonyl + 1,3-propanedithiol under acid → thioacetal
-  - **Use:** Corey–Seebach **umpolung**: carbonyl C → acyl-anion equivalent → alkylation → sulfur removal → C=O
+  - **Use:** Corey–Seebach **umpolung** reverses the usual polarity of carbonyl carbon: the protected carbon acts as an acyl-anion equivalent for alkylation, then sulfur removal restores C=O.
   - **Cue / limit:** Protects the carbonyl while its carbon becomes a nucleophile after losing H⁺.
 - **Grubbs catalyst**
   - **Form / preparation:** Ru alkylidene complex; used in small catalytic amounts
@@ -64,15 +64,15 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
   - **Cue / limit:** C=C exchange via four-membered metallacyclobutane; ethylene removal may drive RCM.
 - **DCC** `Cy–N=C=N–Cy`
   - **Form / preparation:** Dicyclohexylcarbodiimide
-  - **Use:** Acids + amines/alcohols → amides/esters; DCC/DMSO can oxidize alcohols
+  - **Use:** Acids + amines/alcohols → amides/esters; DCC with dimethyl sulfoxide (DMSO) can oxidize alcohols.
   - **Cue / limit:** Acid → O-acylisourea intermediate; dicyclohexylurea (DCU) by-product.
-- **LDA** `LiN(i-Pr)₂`
+- **LDA (lithium diisopropylamide)** `LiN(i-Pr)₂`
   - **Form / preparation:** Diisopropylamine + n-BuLi, dry THF, low temperature
   - **Use:** Strong bulky, usually non-nucleophilic base → kinetic (faster-forming) enolate
   - **Cue / limit:** Low-temperature enolate formation, then electrophile addition → less self-aldol.
-- **DDQ**
+- **DDQ (2,3-dichloro-5,6-dicyano-1,4-benzoquinone)**
   - **Form / preparation:** Electron-poor chlorocyanobenzoquinone
-  - **Use:** Dehydrogenation/aromatization; oxidative removal of PMB protecting groups
+  - **Use:** Dehydrogenation/aromatization; oxidative removal of para-methoxybenzyl (PMB) protecting groups
   - **Cue / limit:** Hydride/electron acceptor; DDQH₂ often precipitates.
 
 ## Selectivity comparisons that solve common questions
@@ -133,7 +133,7 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
 - **DCC coupling:**
   1. `RCO₂H + DCC → O-acylisourea`.
   2. `R'NH₂` attacks its acyl carbonyl → `RCONHR' + DCU`.
-  - Activated chiral amino acids may racemize; HOBt additives reduce racemization in peptide coupling.
+  - Activated chiral amino acids may racemize; hydroxybenzotriazole (HOBt) additives reduce racemization in peptide coupling.
 - **LDA enolate:**
   - Low T: LDA rapidly/irreversibly removes less crowded α-H → kinetic enolate.
   - `R–X` → α-alkylation.
@@ -149,10 +149,3 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
 3. **A Grignard reagent is made in ether, then exposed to water.** It is quenched to `RH`; exclude protic groups until the final work-up.
 4. **How to make a ketone carbon act as a nucleophile?** Convert it to a 1,3-dithiane, deprotonate/alkylate, then regenerate the carbonyl.
 5. **Which reagent is a non-nucleophilic base for a kinetic enolate?** LDA at low temperature.
-
-## Syllabus coverage check
-
-- Every named reagent in the syllabus is included in the comparison table and at least one application/mechanism cue.
-- `BF₃`, NBS, diazomethane, LTA, `OsO₄`, Prevost/Woodward, LAH, `NaBH₄`, Grignard, organozinc, organolithium, Wilkinson, 1,3-dithiane, Grubbs, DCC, LDA and DDQ are covered.
-
-**Sources:** [Chapter outline and reagent source map](../../organic_outline/11_reagents_in_organic_synthesis.md); Master Organic Chemistry, [NBS](../../raw_data/02_organic_chemistry/master_organic_chemistry/reagent-friday-nbs-n-bromo-succinimide.md), [diazomethane](../../raw_data/02_organic_chemistry/master_organic_chemistry/reagent-friday-diazomethane-ch2n2.md), [LiAlH₄](../../raw_data/02_organic_chemistry/master_organic_chemistry/lialh4-lithium-aluminum-hydride.md), and [NaBH₄](../../raw_data/02_organic_chemistry/master_organic_chemistry/reagent-friday-sodium-borohydride-nabh4.md); Organic Chemistry Portal, [Wohl–Ziegler reaction](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/wohl-ziegler-reaction.md), [Arndt–Eistert synthesis](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/arndt-eistert-synthesis.md), [Corey–Seebach reaction](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/corey-seebach-reaction.md), and [olefin metathesis](../../raw_data/02_organic_chemistry/organic_chemistry_portal_named_reactions/olefin-metathesis.md). For substrate-specific conditions and stereochemical edge cases, follow the cited reaction entry in the outline.

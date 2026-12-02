@@ -2,17 +2,17 @@
 
 ## 1. Carbohydrate classification
 
-- Carbohydrates: multiple `–OH` groups + aldehyde/ketone, or compounds yielding these on hydrolysis.
-  - `(CH₂O)ₙ` exceptions: deoxyribose, amino sugars.
+- Carbohydrates contain several `–OH` groups and an aldehyde or ketone group, or yield such compounds on hydrolysis.
+  - The formula `(CH₂O)ₙ` has exceptions, including deoxyribose and amino sugars.
 - **By hydrolysis:**
   - Monosaccharides: one unit.
   - Oligosaccharides: a few units; disaccharides have two.
   - Polysaccharides: many units.
 - **By carbonyl:** aldose = aldehyde; ketose = ketone.
 - **By carbon count:** triose, tetrose, pentose, hexose, etc.
-- **Reducing sugar:** free anomeric hemiacetal/hemiketal → ring opens to carbonyl.
+- **Reducing sugar:** a free anomeric hemiacetal or hemiketal allows the ring to open to a carbonyl form.
   - It reduces Tollens’, Fehling’s or Benedict’s reagent.
-  - Ketoses (e.g. fructose): positive alkaline tests after enediol tautomerization → aldoses; not direct ketone oxidation.
+  - Ketoses such as fructose give positive alkaline tests because they tautomerize through an enediol to aldoses; the ketone is not directly oxidized in this explanation.
   - Reducing: most monosaccharides, maltose, lactose.
   - Sucrose non-reducing: both anomeric centres in glycosidic bond.
 - Sugars: generally sweet, crystalline mono-/disaccharides; many polysaccharides: non-sweet, amorphous/insoluble.
@@ -50,9 +50,7 @@
   - Haworth: C5 `CH₂OH` up; Fischer right → down, left → up.
   - α: anomeric OH down; β: up.
   - Usual `⁴C₁` chair: β-D-glucopyranose substituents all equatorial; α has axial C1–OH.
-- **Mutarotation:**
-  - α ⇌ open-chain carbonyl ⇌ β in solution.
-  - Optical rotation changes until equilibrium.
+- **Mutarotation:** α and β anomers interconvert through the open-chain carbonyl form in solution; optical rotation changes until equilibrium.
   - Glycoside without free anomeric OH: no mutarotation.
 - D-glucose’s open-chain fraction is small, but its reactions/rotations are consistent with cyclic hemiacetal equilibrium.
   - Predominantly cyclic form does not exclude carbonyl chemistry.
@@ -93,7 +91,7 @@
 
 ![Haworth linkage sketches for sucrose, maltose and lactose, marking anomeric carbons and reducing ends](images/14_disaccharide_linkages.svg)
 
-- Glycoside formation: anomeric C → **acetal** (aldose) or **ketal** (ketose).
+- Glycoside formation converts the anomeric centre into an **acetal** (aldose) or **ketal** (ketose).
 - Linkage specificity: α-amylase acts on starch; cellulase on cellulose.
 
 ### Reducing-end/linkage decision
@@ -114,7 +112,7 @@
 - **α-Amino acid:** `H₂N–CH(R)–CO₂H`; most proteinogenic amino acids: chiral, predominantly L; glycine achiral.
   - Physiological pH: typical zwitterion: `⁺H₃N–CH(R)–CO₂⁻`.
 - **Peptide bond:** condensation `–CO₂H + H₂N– → –C(O)–NH– + H₂O`.
-  - Resonance → partial C–N double bond, planar peptide unit, restricted rotation.
+  - Resonance gives the C–N bond partial double-bond character, making the peptide unit planar and restricting rotation.
   - Sequence: N-terminus → C-terminus.
 - **Protein structure levels:**
   - Primary: amino-acid sequence (e.g. insulin A/B chains).
@@ -161,7 +159,7 @@
 ### DNA and RNA
 
 - **Nucleotide =** nitrogenous base + pentose sugar + phosphate; nucleoside = base + sugar only.
-  - 3′–5′ phosphodiester links → 5′→3′ chain direction.
+  - A 3′–5′ phosphodiester bond joins the 3′ position of one sugar to the 5′ position of the next, giving the chain a 5′→3′ direction.
 - Purines: adenine, guanine. Pyrimidines: cytosine, thymine, uracil.
 - **DNA:** 2-deoxyribose; A, G, C, T; usually two antiparallel chains.
   - Pairing: A–T (2 H-bonds), G–C (3); sugar-phosphate outside, stacked bases inside.
@@ -175,12 +173,3 @@
 3. **Glucose vs galactose?** C4 epimers. Glucose vs mannose? C2 epimers.
 4. **DNA strand direction?** The 5′ and 3′ ends are chemically distinct; complementary DNA strands are antiparallel.
 5. **Does denaturation usually break peptide bonds?** No; it primarily disrupts higher-order structure.
-
-## Syllabus coverage check
-
-- Carbohydrate classification, open/cyclic glucose and fructose, D/L and absolute configuration, mutarotation, chain ascent/descent, named disaccharides and starch/cellulose: §§1–3.
-- Amino acids, peptide bond, polypeptides, four protein-structure levels, denaturation, enzymes, elementary hormones, vitamin classes/functions, DNA and RNA: §§4–5.
-
-Ruff reagent sequence cross-check: [IIT/IISc NPTEL, Module 11 §11.13.6, PDF p. 28](https://archive.nptel.ac.in/content/storage2/courses/104103071/pdf/mod11.pdf).
-
-**Sources:** [chapter outline and source map](../../organic_outline/14_biomolecules.md); [NCERT Class XII Biomolecules](../../raw_data/02_organic_chemistry/ncert_12_part2/lech205.pdf); LibreTexts Morsch, [Carbohydrates](../../raw_data/02_organic_chemistry/lt_organic_morsch/26_25_Biomolecules-_Carbohydrates.md), [Amino Acids, Peptides and Proteins](../../raw_data/02_organic_chemistry/lt_organic_morsch/27_26_Biomolecules-_Amino_Acids,_Peptides,_and_Proteins.md), and [Nucleic Acids](../../raw_data/02_organic_chemistry/lt_organic_morsch/29_28_Biomolecules_-_Nucleic_Acids.md); e-PG Pathshala P16, [Sugars](../../raw_data/02_organic_chemistry/epgp/P16_Bioorganic_Biophysical/03_M-03._Sugars_and_Polysaccharides.pdf), [amino acids](../../raw_data/02_organic_chemistry/epgp/P16_Bioorganic_Biophysical/04_M-04._Amino_acids_and_related_molecules.pdf), [DNA](../../raw_data/02_organic_chemistry/epgp/P16_Bioorganic_Biophysical/06_M-06._Structure_of_DNA.pdf), [protein structure](../../raw_data/02_organic_chemistry/epgp/P16_Bioorganic_Biophysical/07_M-07._Protein_structure.pdf), and [enzymes](../../raw_data/02_organic_chemistry/epgp/P16_Bioorganic_Biophysical/08_M-08._Introduction_to_Enzymes,_their_classification_and_nomenclature.pdf).

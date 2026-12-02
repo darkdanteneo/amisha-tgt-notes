@@ -11,14 +11,14 @@
 | Linear boxes or seating | Number slots; place absolute positions; keep immediate-neighbour clues as blocks.<br>Test candidate slots against the tightest clue. | Two people between means three steps. Stop once the requested result is fixed across all surviving arrangements. |
 | Circular seating | Anchor one person at slot 0; number clockwise.<br>Facing inward: left adds, right subtracts. Facing outward reverses the signs. | Wrap modulo the number of seats.<br>For mixed facing, use the facing of the person named as the reference. |
 | Digits changed one by one | Write each output below its original digit. Tally output digits only if the question asks about repetition. | Count distinct repeated digits or repeated positions as requested. Follow any special rule for 0, 9 or out-of-range outputs in the stem. |
-| Must / could / cannot | Must: try one counterexample. Could: build one valid case. Cannot: show every allowed case fails or derive a contradiction. | Test the option against every stated clue. |
+| Must / could / cannot | Must: try to find an allowed counterexample; one disproves “must”, but failure to find one is not proof. Could: build one valid case. Cannot: show every allowed case fails or derive a contradiction. | Test the option against every stated clue. |
 | Argument or graph | Find the conclusion and its supporting evidence. For a chart, check units and denominator before arithmetic. | A true statement can be irrelevant. Compare approximate values only when the gap clearly separates the options. |
 
 - **During practice:**
   - Record accuracy and time by question type.
   - If a first pass gives no usable rule or placement, flag the item and return after quick questions when the test interface permits.
   - Set your time budget from the paper's instructions and your own timed attempts.
-- See [LSAC's suggested reasoning approach](https://www.lsac.org/lsat/taking-lsat/test-format/logical-reasoning/suggested-approach-logical-reasoning) for judging options against the actual question. The placement, coding and digit examples below use local HPRCA formats.
+- See LSAC's suggested reasoning approach for judging options against the actual question. The placement, coding and digit examples below use local HPRCA formats.
 
 ## Number, letter and symbol series
 
@@ -162,7 +162,9 @@
   - Converse: `Q → P` (not equivalent).
   - Inverse: `¬P → ¬Q` (not equivalent).
   - Contrapositive: `¬Q → ¬P` (logically equivalent).
-- Valid rules: modus ponens (`P→Q`, P ⇒ Q); modus tollens (`P→Q`, ¬Q ⇒ ¬P).
+- Valid rules:
+  - **Modus ponens:** if P implies Q and P is true, Q follows.
+  - **Modus tollens:** if P implies Q and Q is false, P must be false.
 - Invalid affirming consequent: `P→Q`, Q ⇒ P. Invalid denying antecedent: `P→Q`, ¬P ⇒ ¬Q.
 - Example: If it rains, the road is wet. Road wet does not prove rain; a sprinkler may have made it wet.
 
@@ -248,14 +250,14 @@ Seven boxes A, C, E, F, G, H and I are stacked top to bottom:
 
 ### Letter windows, code intersections and alphabet sorting
 
-**Consonant window (Chemistry Teacher 26018, GA Q8):** count a consonant only when its immediate left and right neighbours also satisfy the rule.
+**Consonant-window example:** count a consonant only when its immediate left and right neighbours also satisfy the rule.
 
 `W Q K M Z B N J A N X S Y N U X N O I`
 
 - Scan triples, not isolated letters: `N-J-A` qualifies; `Y-N-U` qualifies; `X-N-O` qualifies.
 - Exactly **3**. Vowels are A, E, I, O, U; Y counts as a consonant here.
 
-**Common-word code (Computer Teacher 26032, GA Q8):**
+**Common-word code example:**
 
 - `conflict of interest` → `tg pu bv`; `interest in investment` → `kb tg cn`.
 - The only shared word is `interest`; the only shared code is **tg** → `interest = tg`.
@@ -291,7 +293,7 @@ For `M + K × L ÷ P − R`, where `+ = sister`, `× = wife`, `÷ = father`, `�
 ### Rank from both ends
 
 - Formula: `class size = rank from top + rank from bottom − 1` because the student is counted at both ends.
-- Computer 26032 GA Q35: Shahid is 67th from top and 29th from bottom → `67 + 29 − 1 = 95` students.
+- **Ranking example:** Shahid is 67th from top and 29th from bottom → `67 + 29 − 1 = 95` students.
 
 ### Bar chart and cumulative table
 
@@ -335,42 +337,3 @@ Practice counts: library loans by month are Jan 20, Feb 30, Mar 50, Apr 40.
 
 **Key:** 1. **7** (only digit unique to TINS). 2. **2** (output `8462042`; 4 and 2 recur). 3. **2** (A0, B2, C5, with slots 3 and 4 between).
 
-Sources: [25002 file 1](../../raw_data/00_syllabus_and_pyqs/HPRCA_TGT_NonMed_25002_2025_1.pdf), [25002 file 6](../../raw_data/00_syllabus_and_pyqs/HPRCA_TGT_NonMed_25002_2025_6.pdf), [25003 file 1](../../raw_data/00_syllabus_and_pyqs/HPRCA_TGT_Med_25003_2025_1.pdf).
-
-## Previous-paper mapping
-
-### Question stems, diagram inspection and source-page locations
-
-- **Work from the original page:**
-  - Record post code, paper date, question number, full stem, options and any diagram / table.
-  - Check the question: “must be true,” “could be true,” “closest” or “data sufficient.”
-- Diagram questions: inspect labels, arrowheads, scale, orientation and whether figure is mirrored / rotated; extracted text often omits this evidence.
-
-### Distinguish candidate selections from marked or verified keys
-
-- The local [Teacher Chemistry 26018 response sheet](../../raw_data/00_syllabus_and_pyqs/HPRCA_CBSE_Chemistry_Teacher_2026_PostCode_26018.pdf) is a different post code and must be treated as practice-style material only, not a forecast.
-- The [Computer Teacher 26032 searchable paper](../../../computer/raw_data/00_syllabus_and_pyqs/hprca_computer_teacher_paper_26032_2026.txt) is also a different post code; use the PDF for page / layout confirmation.
-- Candidate response, keyed option and official final answer are distinct. Verify any answer against a reliable reasoning chain; flag ambiguous series / syllogism conventions.
-- Local source leads: [reasoning outline](../../hpgk_outline/05_logical_reasoning.md), [IndiaBIX reasoning index](../../raw_data/05_general_awareness_hp/extra_notes/Logical_Reasoning_IndiaBIX.md), [deduction notes](../../raw_data/05_general_awareness_hp/extra_notes/Logical_Deduction_IndiaBIX.md), [local reasoning overview](../../raw_data/05_general_awareness_hp/specialized_topics/Logical_reasoning.md), [extracted worked-reference](../../extracted_reference/05_general_awareness_hp/02_reasoning_english_hindi.md). These are supporting practice sources, not authenticated exam keys.
-
-### Static question trace
-
-| Paper / General Awareness item | Note coverage | Answer / limitation |
-|---|---|---|
-| Chemistry Teacher 26018 Q8, PDF p. 38 | Letter windows | 3 qualifying consonants; Y counts as a consonant. |
-| Chemistry Teacher 26018 Q19, PDF p. 42 | Coded relations | Maternal aunt under the usual family-puzzle convention; strict wording does not prove K is R's mother. |
-| Chemistry Teacher 26018 Q22, PDF p. 43 | Alphabet cluster | FRI is the outlier; the other three advance each letter by +12 with wraparound. |
-| Chemistry Teacher 26018 Q30, PDF p. 46 | Seven-box arrangement | F is second; clue elimination gives a unique order. |
-| Computer Teacher 26032 Q8, PDF p. 34 | Common-word coding | `interest = tg` by intersection. |
-| Computer Teacher 26032 Q21, PDF p. 38 | Letter analogy | +4 per letter; BGL → FKP. |
-| Computer Teacher 26032 Q31, PDF p. 42 | Shift then sort | Fifth letter is Q. |
-| Computer Teacher 26032 Q35, PDF p. 43 | Rank from both ends | `67+29−1 = 95` students. |
-
-### Coverage check
-
-- [x] Number / letter / symbol series: arithmetic, geometric, difference, alternating, interleaved, mixed letters, missing / wrong terms and ambiguity.
-- [x] Word / number / letter analogies, classification, coding / decoding and worked examples.
-- [x] Family relations, directions, rank, age / ordering / seating, clocks, calendars, mirrors / rotations / folds, maps and data sufficiency.
-- [x] Validity, syllogisms / Venn, existence caveat, conditionals / converse / contrapositive, assumptions, inference, cause / effect and action selection.
-- [x] Counting, permutations / combinations, probability, ratios, percentages, tables, bar / line / pie interpretation and worked problems.
-- [x] Previous-paper traces and 8 diagrams covering series, directions, sets, family tree, box grid, bar chart, paper fold and circular seating.

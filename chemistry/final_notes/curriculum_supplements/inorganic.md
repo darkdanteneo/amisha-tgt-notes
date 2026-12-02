@@ -11,7 +11,7 @@
 
 ## 1. Atomic structure, electron arrangement and periodicity
 
-**School foundation / B.Sc. core:** supports, but does not replace, advanced terms/spectra in [Inorganic Ch. 11](../inorganic/11_atomic_electronic_spectroscopy.md).
+**School foundation / B.Sc. core:** supports, but does not replace, advanced terms/spectra in .
 
 ### 1.1 Atomic models: what each explained and what failed
 
@@ -65,7 +65,7 @@ $$E_n=-13.6\frac{Z^2}{n^2}\;\mathrm{eV},\qquad r_n=a_0\frac{n^2}{Z},\qquad \Delt
 
 - Non-relativistic de Broglie: $\lambda=h/p=h/(mv)$.
 - Uncertainty: $\Delta x\,\Delta p\ge\hbar/2$; exact classical orbit with both position and momentum known is impossible.
-- **Orbital:** one-electron wavefunction / probability distribution; $|\psi|^2$ = probability density; node = zero-density region.
+- **Orbital:** a one-electron wavefunction. Its squared magnitude $|\psi|^2$ gives probability density; a node is a region where this density is zero.
 - Time-independent Schrödinger: $-\frac{\hbar^2}{2m_e}\nabla^2\psi+V\psi=E\psi$; eigenfunctions give allowed orbitals/energies for chosen potential.
 - Hydrogenic s orbital: $P_{n0}(r)=r^2|R_{n0}(r)|^2$; most probable radius maximises $P(r)$, not 3D density at a single point.
 - **Node counts:**
@@ -120,7 +120,6 @@ $$E_n=-13.6\frac{Z^2}{n^2}\;\mathrm{eV},\qquad r_n=a_0\frac{n^2}{Z},\qquad \Delt
 
 ![NCERT atomic-radius trend figure reused from the inorganic core notes](../inorganic/images/ncert_atomic_radii.png)
 
-*Source crop: NCERT Classification of Elements, PDF p. 14, Fig. 3.4; reused from [Inorganic Ch. 2](../inorganic/02_s_block_elements.md).*
 
 | Property | Across a period, left → right | Down a group | Main reason / caution |
 |---|---|---|---|
@@ -198,7 +197,7 @@ flowchart LR
 
 ## 2. Lattice energy: Born–Haber and Born–Landé
 
-- **B.Sc. core:** HPRCA targets lattice energy / Born–Haber; Born–Landé is deeper model, not explicit target requirement. Full cycles/signs: [bonding notes](../inorganic/01_chemical_bonding_and_molecular_structure.md).
+- **B.Sc. core:** HPRCA targets lattice energy / Born–Haber; Born–Landé is deeper model, not explicit target requirement. Full cycles/signs: .
 
 ### 2.1 Born–Landé model
 
@@ -318,7 +317,7 @@ $$\mathrm{CO+H_2O(g)\rightleftharpoons CO_2+H_2}\quad(\text{shift})$$
 
 ### 5.1 Group theory for molecular symmetry
 
-- **Group:** symmetry operations satisfying closure, associativity, identity $E$, inverse for every operation. **Point group:** operations leave ≥1 point fixed.
+- **Group:** a set of symmetry operations satisfying closure and associativity, with an identity $E$ and an inverse for every operation. A **point group** consists of operations that leave at least one point fixed.
 - $C_n$: rotation; $\sigma$: reflection; $i$: inversion; $S_n$: improper rotation. Product $AB$: B then A; order matters for noncommuting operations. In $C_{2v}$, $C_2\sigma_v(xz)=\sigma_v(yz)$.
 
 **$C_{2v}$ character table** (water is $C_{2v}$; $C_2$ axis taken as z):
@@ -338,10 +337,10 @@ $$\mathrm{CO+H_2O(g)\rightleftharpoons CO_2+H_2}\quad(\text{shift})$$
 | A₂ | 1 | 1 | −1 | $R_z$ |
 | E | 2 | −1 | 0 | $(x,y)$, $(R_x,R_y)$; paired degenerate basis |
 
-- **Character:** representation-matrix trace. Reduction:
+- **Character:** the trace (sum of diagonal entries) of the matrix representing a symmetry operation. An irreducible representation (irrep) cannot be split further into smaller representations. Reduction finds how many times each irrep occurs:
   $$a_i=\frac1h\sum_R n_R\chi^{(\Gamma)}(R)\chi^{(i)}(R)^*$$
   - $h$: group order; $n_R$: operations in class R; $a_i$: multiplicity of irrep i.
-- NH₃ H(1s): $A_1+E$ SALCs mix with matching-symmetry N orbitals; different-symmetry overlap zero in ideal model.
+- A symmetry-adapted linear combination (SALC) is a combination of orbitals that transforms as a particular irrep. In NH₃, the H(1s) SALCs $A_1+E$ mix with matching-symmetry N orbitals; different-symmetry overlap is zero in the ideal model.
 - H₂O H(1s): symmetric/antisymmetric SALCs $A_1+B_1$ (plane xz, $C_2$ along z); $A_1$ matches O $2s/2p_z$, $B_1$ matches O $2p_x$.
 - Electric-dipole symmetry allowance: $\Gamma_i\times\Gamma_\mu\times\Gamma_f$ contains totally symmetric irrep.
 
@@ -365,7 +364,7 @@ flowchart LR
 
 ![Symmetry-matched orbitals in BF3, ethylene and diborane](images/inorg_named_mo_examples.svg)
 
-**Diborane SALCs using the coordinate convention of the cited projection-operator source**
+**Diborane SALCs in the stated coordinate convention**
 
 - Terminal-H $1s$ set: $A_g+B_{2g}+B_{1u}+B_{3u}$.
 - Bridging-H $1s$ set: $A_g+B_{2u}$.
@@ -401,7 +400,7 @@ $$\mathrm{Cu+2H_2SO_4(conc)\to CuSO_4+SO_2+2H_2O}$$
 **Liquid bromine trifluoride, BrF₃**
 
 - **BrF₃:** a T-shaped, polar, highly reactive fluorinating/oxidizing liquid near room temperature.
-  - NIST lists $T_{boil}=398.95\,\mathrm{K}$ (about 126 °C; [NIST Chemistry WebBook](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7787715&Mask=4)).
+  - NIST lists $T_{boil}=398.95\,\mathrm{K}$ (about 126 °C; ).
   - Its compiled fusion datum is inconsistent, so no melting point is given here.
 - Self-ionization:
 
@@ -412,11 +411,11 @@ $$2\mathrm{BrF_3}\rightleftharpoons\mathrm{BrF_2^++BrF_4^-}$$
 
 $$\mathrm{KF+BrF_3\to KBrF_4}$$
 
-- **Fluoride-acceptor example:** $\mathrm{SbF_5}$ accepts $F^-$, giving the solvent acid salt $\mathrm{[BrF_2][SbF_6]}$:
+- **Fluoride-acceptor example:** $\mathrm{SbF_5}$ accepts $F^-$, giving the solvent acid salt $\mathrm{BrF_2}$:
 
-$$\mathrm{SbF_5+BrF_3\to[BrF_2][SbF_6]}$$
+$$\mathrm{SbF_5+BrF_3\toBrF_2}$$
 
-- Neutralization of those ions regenerates solvent: $\mathrm{KBrF_4+[BrF_2][SbF_6]\to2BrF_3+KSbF_6}$.
+- Neutralization of those ions regenerates solvent: $\mathrm{KBrF_4+BrF_2\to2BrF_3+KSbF_6}$.
 - Such solvolysis dissolves many metal fluorides and can form coordination/fluorometallate species; the exact product depends on cation, fluoride activity and solvent conditions.
 - BrF₃ is a highly reactive fluorinating/oxidizing liquid; reactions are discussed conceptually only. Never imply it is a routine teaching-lab solvent.
 
@@ -462,7 +461,7 @@ $$\mu_{eff}=2.828\sqrt{(1.00\times10^{-2})(300)}=4.90\;\mathrm{BM}$$
 - Ligand non-innocence can obscure formal oxidation state. Examples: Ni(CO)₄ Ni(0), [Co(CO)₄]⁻ Co(−I), MnO₄⁻ Mn(VII), OsO₄ Os(VIII); ligand stabilisation and covalency matter alongside metal electron count.
 - Compare similar IR spectra: greater ligand $\pi^*$ back-donation usually weakens internal bond and lowers stretching frequency.
 - Useful examples: low-spin $[Fe(CN)_6]^{4-}$ and $[Fe(CN)_6]^{3-}$; nitroprusside $[Fe(CN)_5NO]^{2-}$; and metal carbonyls such as Ni(CO)₄.
-- Ni(CO)₄ is also diagrammed in [Coordination Ch. 7](../inorganic/07_coordination_chemistry.md).
+- Ni(CO)₄ is also diagrammed in .
 
 **Broader carbonyl examples (degree extension)**
 
@@ -478,19 +477,19 @@ $$\mu_{eff}=2.828\sqrt{(1.00\times10^{-2})(300)}=4.90\;\mathrm{BM}$$
 - **Spherical cations:** crown O donors; cryptand encloses ion in 3D. 18-crown-6 often binds K⁺; solvent/competition affect selectivity.
 - **Directional guests:** tetrahedral ammonium may fit inward-donor/acceptor receptors, including macrobicyclic/macrotricyclic hosts. Anion receptors often use inward H-bond donors + electrostatics.
 - **Neutral inclusion:** cyclodextrin cavity hosts suitably sized hydrophobic guest → solubility changes/separation.
-- **Mechanical bonds:** catenane = interlocked rings; rotaxane = ring on stoppered axle. Binding-site change can move ring. [HPU M.Sc. syllabus](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf)
+- **Mechanical bonds:** catenane = interlocked rings; rotaxane = ring on stoppered axle. Binding-site change can move ring. 
 
 ## 6. Photoelectron and nuclear chemistry
 
 ### 6.1 PES / ESCA / Auger spectroscopy
 
-- PES: photon ejects electron; kinetic energy gives binding energy:
+- In photoelectron spectroscopy (PES), a photon ejects an electron. The measured kinetic energy helps determine its binding energy:
 
 $$E_B=h\nu-E_K-\Phi$$
 
 - **PES energy terms:** $h\nu$ is photon energy; $E_K$ is photoelectron kinetic energy; $\Phi$ corrects for the work function of the instrument/sample.
-- **UPS:** usually uses UV photons to probe valence orbitals / ionization energies.
-- **XPS / ESCA:** X-rays eject core electrons; binding-energy shifts report elemental identity and chemical environment/oxidation state.
+- **Ultraviolet photoelectron spectroscopy (UPS):** usually uses UV photons to probe valence orbitals and ionization energies.
+- **X-ray photoelectron spectroscopy (XPS), also called electron spectroscopy for chemical analysis (ESCA):** X-rays eject core electrons; binding-energy shifts indicate elemental identity and chemical environment or oxidation state.
 - Peaks: occupied orbitals/core levels; spin–orbit splitting and molecular geometry affect splitting/shape.
 - **Koopmans:** closed-shell Hartree–Fock vertical ionisation $I_i\approx-\epsilon_i$; relaxation, correlation, satellite peaks cause deviations.
 - **Auger:** higher electron fills core hole → released energy ejects another electron. Auger $E_K$ reflects element/local environment, depends far less on photon energy than XPS photoelectron $E_K$.
@@ -498,7 +497,7 @@ $$E_B=h\nu-E_K-\Phi$$
 
 **Named spectral examples**
 
-- **N₂:** outer-valence UV PES bands from $\sigma_g(2p)$, $\pi_u(2p)$, $\sigma_u(2s)$; HOMO $\sigma_g(2p)$ first ionised. Degenerate $\pi_u$ pair → one electronic band system, possibly with vibrational structure.
+- **N₂:** outer-valence UV PES bands come from $\sigma_g(2p)$, $\pi_u(2p)$ and $\sigma_u(2s)$. The highest occupied molecular orbital (HOMO), $\sigma_g(2p)$, is ionised first. The degenerate $\pi_u$ pair gives one electronic band system, possibly with vibrational structure.
 - **O₂:** HOMO $\pi_g^*(2p)$; first ionisation removes antibonding electron, changing open-shell configuration.
 - **10-electron series:** Ne, HF, H₂O, NH₃, CH₄; different nuclear-charge distributions, bonding/lone pairs, symmetry → different PES patterns. Use calibrated spectra + MO symmetry; equal electron count ≠ equal energies.
 
@@ -555,7 +554,7 @@ $$Q=(\sum m_{initial}-\sum m_{final})c^2$$
   - **Cumulative yield:** includes fragments formed later by radioactive decay.
   - Low-energy actinide fission often gives a mass-yield curve with two broad peaks. Yield is not the total $Q$-value.
 - Tracer: follows labelled atom/isotope. Neutron activation: identify element from characteristic decay radiation after capture.
-- **Detectors:** ionisation chamber collects ion pairs; proportional counter amplifies proportional to ion-pair number; GM counter gives large pulses with little energy information.
+- **Detectors:** an ionisation chamber collects ion pairs; a proportional counter amplifies the signal in proportion to the number of ion pairs. A Geiger–Müller (GM) counter gives large pulses with little energy information.
 
 ## 7. Optional degree extensions
 
@@ -569,7 +568,7 @@ $$Q=(\sum m_{initial}-\sum m_{final})c^2$$
 | Solvent-system | Increases characteristic solvent cation. | Increases characteristic solvent anion. | For BrF₃, $BrF_2^+$ acid / $BrF_4^-$ base; solvent-dependent. |
 | Lux–Flood | Oxide-ion acceptor. | Oxide-ion donor. | $SiO_2+O^{2-}\to SiO_3^{2-}$; useful for molten oxides. |
 
-- HSAB: qualitative Lewis acid/base matching; hard–hard and soft–soft often favoured.
+- The hard and soft acids and bases (HSAB) principle is a qualitative matching rule: hard acids often favour hard bases, while soft acids often favour soft bases.
 - Typical hard acids: H⁺, Mg²⁺, Al³⁺. Typical hard bases: F⁻ and O-donor ligands.
 - Typical soft acids: Ag⁺, Hg²⁺, Pt²⁺. Typical soft bases: I⁻, S-donor ligands and many phosphine ligands.
 - Borderline examples include Fe²⁺, Co²⁺, Ni²⁺, Br⁻ and pyridine; their behavior depends on context.
@@ -592,15 +591,15 @@ $$Q=(\sum m_{initial}-\sum m_{final})c^2$$
 
 ### 7.3 NQR and advanced instrument cues
 
-- **NQR:** nuclei with $I\ge1$ and nonzero quadrupole moment interact with local electric-field gradient; no external magnetic field required.
+- **Nuclear quadrupole resonance (NQR):** nuclei with $I\ge1$ and a nonzero quadrupole moment interact with the local electric-field gradient. No external magnetic field is required.
 - For $I=3/2$, asymmetry parameter $\eta\in[0,1]$:
 
 $$\nu_Q=\frac{eQ V_{zz}}{2h}\sqrt{1+\eta^2/3}$$
 
 - Sensitive to local bonding/crystal symmetry; absent for spin-½ nuclei e.g. $^{1}H$, $^{19}F$.
 - Instrumental methods to recognize:
-  - **AAS:** measures element-specific absorption by ground-state atoms.
-  - **ICP-OES:** measures light emitted by excited atoms/ions in a plasma.
+  - **Atomic absorption spectroscopy (AAS):** measures element-specific absorption by ground-state atoms.
+  - **Inductively coupled plasma optical emission spectroscopy (ICP-OES):** measures light emitted by excited atoms and ions in a plasma.
   - **UV–visible colorimetry:** measures absorption by a colored species.
   - **Flame photometry:** measures light emitted by easily excited metals in a flame.
 - Instrument results require standards, blanks, calibration range and matrix-interference checks; instrument name alone does not establish quantitation.
@@ -609,7 +608,7 @@ $$\nu_Q=\frac{eQ V_{zz}}{2h}\sqrt{1+\eta^2/3}$$
 
 - HPU’s official 2018–19 syllabus gives the CHEM302 unit outline on pp. 34–35.
   - This panel shows three inorganic processes.
-  - The [Physical Chemistry supplement](physical.md) covers the course’s named topics in industrial gases and chemicals, metallurgy, pollution, water, energy, biocatalysis and practical work.
+  - The Physical Chemistry supplement covers the course’s named topics in industrial gases and chemicals, metallurgy, pollution, water, energy, biocatalysis and practical work.
   - Together, these sections are a short revision map. They are not a full industrial-chemistry text or lab manual.
 
 | Process | Representative chemistry / use | Process and environmental cue |
@@ -772,47 +771,3 @@ $$\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$$
 - **Safety:** specified low-risk solvent/developer only; avoid skin contact/inhalation, label waste, follow instructor; no improvised reagents/mobile phases.
 
 - **Beer–Lambert example:** $A=0.400$, $b=1.00$ cm, $\epsilon=2.00\times10^3\;L\,mol^{-1}\,cm^{-1}$ → $c=A/(\epsilon b)=2.00\times10^{-4}\;mol\,L^{-1}$. Real samples: calibration curve rather than one point.
-
-## 9. PYQ alignment and self-check
-
-- The local [26018 Teacher Chemistry question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md) belongs to a **different post code** and contains extracted stems / colored options that require checking against original question pages.
-  - Use only as practice-style cues; check original page images before trusting a stem.
-  - It does not establish topic frequency for this HPRCA syllabus.
-- Practice cues in the local question index:
-  - Q6, Q35, Q46: lattice energy and Born–Haber cycles.
-  - Q7: ferrocyanide formula and Fe oxidation state; Q15: factors that affect ionic bonding.
-  - Q17: LS coupling; Q26: saline hydride; Q29: MO normalization.
-  - Q30: flame-test interference; Q37: ligand-field energy; Q38: coordination number 4 geometry.
-  - Q41: variable oxidation states; Q53: spin crossover; Q67: evidence for metal hydrides; Q68: ligand-field splitting.
-- HPRCA-priority practice stays in [Inorganic Ch. 1–11](../inorganic/README.md): sign conventions, configurations, named compounds/reactions, coordination naming/isomerism, magnetic state, UV–visible transitions and analytical error calculations.
-
-**Coverage check**
-
-- [x] School particle-discovery evidence, atomic models, combination laws, isotopes, quantum numbers, filling, periodic trends and redox balance bridge.
-- [x] Hydrogen bonding and HPU B.Sc. hydrogen / Born–Landé additions.
-- [x] Transition-metal occurrence/interstitials/alloys, actinoid comparison and Werner / coordination applications.
-- [x] HPU M.Sc. group theory, non-aqueous solvents, susceptibility, metal–π ligands, PES/Auger and nuclear chemistry.
-- [x] Degree extensions: HSAB, bioinorganic, NQR/instrument cues.
-- [x] Three representative inorganic industrial-process examples; full named CHEM302 theory/practical blocks are mapped in the [Physical Chemistry supplement](physical.md). CHEM 401 advanced catalysis is an optional specialist extension.
-- [x] Inorganic practical flow, safety, preparation, sampling, cations-only paper chromatography, water/soil/food/cosmetic assay principles and analytical instruments.
-- [ ] Not a replacement for every elective laboratory protocol or the full current HPU NEP B.Sc. curriculum; source availability limits the latter.
-
-## Sources and limits
-
-- Supplied [HPRCA Teacher Chemistry syllabus](../../syllabus.pdf) and [curriculum crosswalk](../CURRICULUM_CROSSWALK.md).
-  - [Class XII Chemistry 2025–26](https://www.hpbose.org/Admin/Upload/Sylla.Chem.12.04.08.2025.pdf), Unit IV (d- and f-Block Elements) and Practical D(ii) (cation-only paper chromatography).
-- [HPU B.Sc. Chemistry CBCS 2018–19](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf), pp. 17–25, 27–31, and 32–42. This includes optional historical CHEM304 DSE (pp. 37–38) and CHEM302 theory/practical (pp. 34–35).
-- HPU's 2024/2025 NEP approval records do not give the full detailed syllabus for every current B.Sc. year.
-- [HPU M.Sc. Chemistry CBCS, effective 2022–23 onward](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf), especially CHEM 101/201/301 and analytical chemistry modules.
-- [HPU M.Sc. CHEM 401 Advanced Organometallics](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf), optional DSE; units cover π-ligands/hapticity, electron counting, fluxionality, homogeneous catalysis, clusters and metal–carbon multiple bonds.
-- NIST [Chemistry WebBook: bromine trifluoride](https://webbook.nist.gov/cgi/cbook.cgi?ID=C7787715&Mask=4): compiled boiling point is 398.95 K; its listed fusion datum is inconsistent with ordinary liquid-state behavior, so this supplement does not give a melting point.
-- [Teacher Chemistry 26018 question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md): different post code; practice cue only, not a validated answer key or weighting guide.
-- Supporting local material:
-  - [Atomic structure and Slater rules](../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/02_1_Atomic_Structure.md); [Born–Haber topic](../../raw_data/01_inorganic_chemistry/specialized_topics/Born–Haber_cycle.md).
-  - [Qualitative analysis](../../raw_data/01_inorganic_chemistry/specialized_topics/Qualitative_inorganic_analysis.md); [flame test](../../raw_data/01_inorganic_chemistry/specialized_topics/Flame_test.md).
-  - [Symmetry and group theory](../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/03_2_Symmetry_and_Group_Theory.md); [diborane projection-operator SALCs](../../raw_data/01_inorganic_chemistry/lt_inorganic_libretexts/09_8_Chemistry_of_the_Main_Group_Elements.md).
-  - [Organometallic catalysis](../../raw_data/01_inorganic_chemistry/lt_inorganic_libretexts/15_14_Organometallic_Reactions_and_Catalysis.md).
-  - [Carbene/carbynes](../../raw_data/01_inorganic_chemistry/lt_organometallic_ghosh/14_13_Multiply-Bonded_Ligands.md).
-  - [Alkene metathesis](../../raw_data/01_inorganic_chemistry/lt_organometallic_ghosh/15_14_Metathesis.md).
-  - [Hydrogen](../../raw_data/01_inorganic_chemistry/lt_main_group_barron/03_2_Hydrogen.md); [HSAB](../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/05_4_Lewis_Acid-Bases_and_The_Hard_and_Soft_Acid-Base_Concept.md).
-- School practical group sequences vary across prescribed texts; use the class/exam authority’s exact reagent concentrations and local safety procedure.

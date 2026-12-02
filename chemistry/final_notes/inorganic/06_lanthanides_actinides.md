@@ -4,7 +4,7 @@
 
 ## Lanthanoids and actinoids
 
-- **Lanthanoids:** 4f filling; aqueous +3 most common; exceptions Ce(IV), Eu(II), Yb(II). Colour: usually weak 4f–4f absorption; magnetic moment: use total `L`, `S`, `J`.
+- **Lanthanoids:** 4f orbitals fill across the series. The most common aqueous oxidation state is +3; exceptions include Ce(IV), Eu(II) and Yb(II). Weak 4f–4f absorption often gives colour. Magnetic moments depend on total orbital (`L`), spin (`S`) and total (`J`) angular momentum.
 - **Actinoids:** 5f filling; all radioactive; early members have several oxidation states. 5f less shielded than 4f → greater bonding participation.
 
 ## Configuration and comparison tables
@@ -72,7 +72,7 @@
 
 ## Lanthanide contraction and consequences
 
-- `Ln³⁺ radius: La³⁺ → Lu³⁺ ↓`: nuclear charge ↑; 4f shielding poor. Compare radii at same coordination number.
+- **Lanthanide contraction:** Ln³⁺ radius decreases from La³⁺ to Lu³⁺ as nuclear charge increases and 4f electrons shield it poorly. Compare radii at the same coordination number.
 
 - Matching 4d/5d sizes similar; Zr/Hf chemistry similar → difficult separation.
 - Across series: Ln(OH)₃ basicity ↓ as smaller, more charge-dense Ln³⁺ polarises OH⁻ more.
@@ -98,25 +98,5 @@
 
 - **System:** Cu²⁺-preloaded sulfonated-polystyrene strong-acid cation resin; buffered EDTA, controlled pH → Ln–EDTA competes with resin binding.
 - Spedding separation: EDTA stability generally ↑ with lanthanide atomic number; heavier ions preferentially complex / elute first: `Lu³⁺ → … → La³⁺`.
-- Elution also depends on pH, EDTA concentration, counterion and competing equilibria; do not transfer order to citrate/lactate or another resin without data. Local source gives no numeric operating pH.
+- Elution also depends on pH, EDTA concentration, counterion and competing equilibria; do not transfer order to citrate/lactate or another resin without matching conditions.
 - Counterion, resin and direction follow collected description of Spedding's method.
-  - Consult the primary report for exact apparatus and operating conditions: [Spedding & Powell, OSTI report, *Basic Principles Involved in the Macro-Separation of Adjacent Rare Earths from Each Other by Means of Ion Exchange*](https://doi.org/10.2172/4289324).
-
-### Syllabus coverage check
-
-- Configurations, oxidation states, colour and magnetism in both series: core section and tables above.
-- Lanthanide contraction and consequences: dedicated section above.
-- Lanthanide and actinide separation by ion exchange: dedicated method sketch above.
-
-### Previous-paper practice
-
-- The indexed 26018 paper has no directly identified lanthanide/actinide item.
-  - The notes therefore follow the complete local syllabus clause and the source outline.
-  - Do not infer that f-block material is low priority from one practice paper.
-  - See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).
-
-- **Sources:** [Saito, f-block elements](<../../raw_data/01_inorganic_chemistry/lt_inorganic_saito/08_7_Lanthanoids_and_Actinoids.md>);
-- e-PG Pathshala P03/P07 Inorganic modules;
-- [Spedding–Powell ion-exchange report](https://doi.org/10.2172/4289324);
-- [supplied syllabus](../../syllabus.pdf).
-- Configuration exceptions and magnetic data should be checked against the individual element/ion and the coordination state being discussed.

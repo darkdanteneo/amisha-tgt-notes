@@ -4,20 +4,20 @@ Concise, syllabus-aligned notes for all 14 physical chemistry units. Use the der
 
 | Ch. | Syllabus unit | Notes |
 |---:|---|---|
-| 1 | Solutions | [01 Solutions](01_solutions.md) |
-| 2 | Solids | [02 Solids](02_solids.md) |
-| 3 | Ionic equilibria | [03 Ionic equilibria](03_ionic_equilibria.md) |
-| 4 | Electrochemistry I | [04 Electrochemistry I](04_electrochemistry_i.md) |
-| 5 | Electrochemistry II | [05 Electrochemistry II](05_electrochemistry_ii.md) |
-| 6 | Resonance spectroscopy | [06 Resonance spectroscopy](06_resonance_spectroscopy.md) |
-| 7 | Kinetics of complex reactions | [07 Kinetics of complex reactions](07_kinetics_of_complex_reactions.md) |
-| 8 | Chemical thermodynamics I | [08 Chemical thermodynamics I](08_chemical_thermodynamics_i.md) |
-| 9 | Chemical thermodynamics II | [09 Chemical thermodynamics II](09_chemical_thermodynamics_ii.md) |
-| 10 | UV-visible spectroscopy | [10 UV-visible spectroscopy](10_uv_visible_spectroscopy.md) |
-| 11 | Infrared and Raman spectroscopy | [11 Infrared and Raman spectroscopy](11_infrared_raman_spectroscopy.md) |
-| 12 | Mass spectrometry | [12 Mass spectrometry](12_mass_spectrometry.md) |
-| 13 | Statistical thermodynamics | [13 Statistical thermodynamics](13_statistical_thermodynamics.md) |
-| 14 | Basic quantum chemistry | [14 Basic quantum chemistry](14_basic_quantum_chemistry.md) |
+| 1 | Solutions | [01 Solutions](../../final_notes/physical/01_solutions.md) |
+| 2 | Solids | [02 Solids](../../final_notes/physical/02_solids.md) |
+| 3 | Ionic equilibria | [03 Ionic equilibria](../../final_notes/physical/03_ionic_equilibria.md) |
+| 4 | Electrochemistry I | [04 Electrochemistry I](../../final_notes/physical/04_electrochemistry_i.md) |
+| 5 | Electrochemistry II | [05 Electrochemistry II](../../final_notes/physical/05_electrochemistry_ii.md) |
+| 6 | Resonance spectroscopy | [06 Resonance spectroscopy](../../final_notes/physical/06_resonance_spectroscopy.md) |
+| 7 | Kinetics of complex reactions | [07 Kinetics of complex reactions](../../final_notes/physical/07_kinetics_of_complex_reactions.md) |
+| 8 | Chemical thermodynamics I | [08 Chemical thermodynamics I](../../final_notes/physical/08_chemical_thermodynamics_i.md) |
+| 9 | Chemical thermodynamics II | [09 Chemical thermodynamics II](../../final_notes/physical/09_chemical_thermodynamics_ii.md) |
+| 10 | UV-visible spectroscopy | [10 UV-visible spectroscopy](../../final_notes/physical/10_uv_visible_spectroscopy.md) |
+| 11 | Infrared and Raman spectroscopy | [11 Infrared and Raman spectroscopy](../../final_notes/physical/11_infrared_raman_spectroscopy.md) |
+| 12 | Mass spectrometry | [12 Mass spectrometry](../../final_notes/physical/12_mass_spectrometry.md) |
+| 13 | Statistical thermodynamics | [13 Statistical thermodynamics](../../final_notes/physical/13_statistical_thermodynamics.md) |
+| 14 | Basic quantum chemistry | [14 Basic quantum chemistry](../../final_notes/physical/14_basic_quantum_chemistry.md) |
 
 See the [physical syllabus coverage and readiness audit](AUDIT.md) for the chapter crosswalk, diagram/example inventory and PYQ limitations.
 

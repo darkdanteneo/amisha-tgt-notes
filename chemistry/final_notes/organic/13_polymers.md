@@ -6,7 +6,7 @@
   - **Monomer:** small molecule forming polymer chain.
   - **Repeat unit:** smallest repeated chain pattern.
   - **Degree of polymerization (DP):** repeat units per chain; often an average.
-- **Chain growth (addition):** unsaturated monomers add at active chain end; no small-molecule loss (e.g. ethene → polyethylene).
+- **Chain growth (addition):** unsaturated monomers add one by one at an active chain end, usually without loss of small molecules (e.g. ethene → polyethylene).
 - **Step growth:**
   - Reactive groups on small molecules/short chains join.
   - High molar mass requires near-complete reaction and balanced group types.
@@ -32,7 +32,7 @@
 ### Polystyrene tacticity
 
 - `[-CH₂–CH(Ph)-]ₙ`: compare phenyl positions along chain.
-- **Tacticity:** side-group positional order; affects packing/crystallinity, not repeat-unit composition.
+- **Tacticity:** the stereochemical arrangement of side groups along a polymer chain. It affects packing and crystallinity, not repeat-unit composition.
 
 ![Isotactic, syndiotactic and atactic polystyrene repeat-unit stereochemistry](images/13_polystyrene_tacticity.svg)
 
@@ -51,7 +51,7 @@
   - **Preparation / structure:** Styrene radical/anionic addition; atactic PS amorphous.
     - Copolymers: SAN (styrene–acrylonitrile); ABS (styrene/acrylonitrile with rubbery polybutadiene phase).
   - **Properties / uses:** PS: rigid packaging, foam. SAN: clarity/chemical resistance. ABS: tougher impact-resistant housings.
-- **PVC, `[-CH₂–CHCl-]ₙ`**
+- **Poly(vinyl chloride) (PVC), `[-CH₂–CHCl-]ₙ`**
   - **Preparation / structure:** Vinyl chloride radical addition. Plasticized PVC flexible; unplasticized rigid. Related: PVDC `[-CH₂–CCl₂-]ₙ`.
   - **Properties / uses:** Pipe, cable insulation, flooring; PVDC: strong gas/moisture barrier. PVC ≠ PVAc/PVA.
 - **Poly(vinyl acetate) (PVAc), `[-CH₂–CH(OCOCH₃)-]ₙ`**
@@ -61,11 +61,11 @@
   - **Properties / uses:** PVAc: adhesives, paints. PVA: water-soluble films, textile sizing, paper coating.
     - Partly acetalized PVA → poly(vinyl butyral): safety-glass interlayers.
 - **Acrylic polymers**
-  - **Preparation / structure:** PMMA from methyl methacrylate: `[-CH₂–C(CH₃)(CO₂CH₃)-]ₙ`; PAN from acrylonitrile: `[-CH₂–CH(CN)-]ₙ`; polyacrylamide from acrylamide.
+  - **Preparation / structure:** Poly(methyl methacrylate) (PMMA) from methyl methacrylate: `[-CH₂–C(CH₃)(CO₂CH₃)-]ₙ`; polyacrylonitrile (PAN) from acrylonitrile: `[-CH₂–CH(CN)-]ₙ`; polyacrylamide from acrylamide.
   - **Properties / uses:** PMMA (“acrylic glass”): transparent, weather-resistant glazing. PAN: textile precursor and carbon-fibre precursor.
     - Polyacrylamide: water treatment/gels.
 - **Fluoropolymers**
-  - **Preparation / structure:** PTFE from tetrafluoroethene: `[-CF₂–CF₂-]ₙ`; PVDF from vinylidene fluoride: `[-CH₂–CF₂-]ₙ`.
+  - **Preparation / structure:** Polytetrafluoroethylene (PTFE) from tetrafluoroethene: `[-CF₂–CF₂-]ₙ`; poly(vinylidene fluoride) (PVDF) from vinylidene fluoride: `[-CH₂–CF₂-]ₙ`.
   - **Properties / uses:** Chemical/heat resistance, low friction, electrical insulation; PTFE coatings, seals and laboratory tubing; PVDF membranes and piezoelectric devices.
 - **Polyamides**
   - **Preparation / structure:** Nylon-6,6: `n H₂N(CH₂)₆NH₂ + n HOOC(CH₂)₄COOH → [-NH(CH₂)₆NHCO(CH₂)₄CO-]ₙ + (2n−1)H₂O` (linear chain, idealized ends).
@@ -100,8 +100,8 @@
 | **Polypyrrole (PPy)** | Oxidative/electrochemical polymerization of pyrrole; conjugated heteroaromatic backbone. | Conductive coatings, sensors, actuators and energy-storage electrodes. |
 | **Polythiophene (PT)** | Oxidative/catalytic polymerization of thiophene or substituted thiophenes. | Doped conjugated materials; organic electronics, LEDs and photovoltaic devices. |
 
-- Conjugation: π-electron delocalization; **doping** adds/removes electrons → mobile charge carriers.
-- Conjugation alone does not ensure metallic conduction; mobile carriers along ordered chain required.
+- Conjugation delocalizes π electrons along the chain. **Doping** adds or removes electrons, producing mobile charge carriers that increase conductivity.
+- Conjugation alone does not ensure metallic conduction; charge carriers must also be able to move along and between chains.
 
 ### Structure → property → use: conducting-polymer examples
 
@@ -120,7 +120,7 @@
 
 - **Classify:** Nylon-6,6: step-growth condensation; Nylon-6: ring-opening chain growth. Both: amide links.
 - **Which is more crystalline?** Linear regular isotactic PP generally packs better than highly branched/atactic material; crystallinity is a tendency, not a guarantee of one property.
-- **Why is Bakelite not remelted like PE?** Bakelite: 3D covalent network; heating → degradation rather than flow.
+- **Why does Bakelite not remelt like polyethylene (PE)?** Its three-dimensional covalent network degrades on strong heating instead of flowing.
 - **Why does PVA dissolve in water while PVAc is less hydrophilic?** PVA: many `–OH` groups H-bond to water; PVAc: ester substituents.
 - **Why does vulcanization help rubber?** Sparse S cross-links limit irreversible chain sliding while allowing elastic segment motion.
 
@@ -135,13 +135,3 @@
 
 - Water/enzymes can cleave hydrolysable ester/amide links.
 - C–C polyolefin backbones lack this simple cleavage; environment/additives still affect degradation.
-
-## Syllabus coverage check
-
-- Preparation, repeat-unit structures, properties and uses are tabulated for:
-  - Polyolefins; PS / styrene copolymers; PVC and related polymers; PVAc / PVA and related polymers.
-  - Acrylics; fluoropolymers; polyamides; phenol–formaldehyde (novolac / Bakelite).
-  - PU; silicones; polydienes; polycarbonates.
-- Polyacetylene, polyaniline, poly(*p*-phenylene sulphide), polypyrrole and polythiophene are all covered in §3.
-
-**Sources:** [chapter outline and syllabus map](../../organic_outline/13_polymers.md); [e-PG Pathshala P06 M31, Polymers and their classification](../../raw_data/03_physical_chemistry/epgp/P06_Physical_II_StatThermo_Dynamics_Electro_Polymers/31_M-31._Polymers_and_their_classification.pdf); [LibreTexts Morsch, Synthetic Polymers](../../raw_data/02_organic_chemistry/lt_organic_morsch/31_30_Synthetic_Polymers.md); polymer-specific reference links are identified in the outline where the local NCERT text is silent.

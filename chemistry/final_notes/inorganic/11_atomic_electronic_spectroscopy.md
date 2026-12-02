@@ -6,7 +6,7 @@
 
 - **Single-electron angular momenta:**
   - $l=0,1,2,3\leftrightarrow s,p,d,f$; $m_l=-l,\ldots,+l$; $m_s=\pm\tfrac12$.
-- **LS coupling:** combine orbital momenta → $L$, spins → $S$; $J=|L-S|,|L-S|+1,\ldots,L+S$.
+- **LS coupling:** individual orbital angular momenta combine to give total $L$, and individual spins combine to give total $S$. The possible total angular momenta are $J=|L-S|,|L-S|+1,\ldots,L+S$.
 - **Term:** $^{2S+1}L_J$; orbital $L=0,1,2,3,4,5,6\leftrightarrow S,P,D,F,G,H,I$. Multiplicity $2S+1$ uses total spin $S$, distinct from orbital letter S.
 - **Spin–orbit coupling:** splits term into different $J$ levels; each level has $2J+1$ magnetic substates.
 
@@ -14,7 +14,7 @@
 - **Microstate counts:**
   - d subshell: $5\times2=10$ spin orbitals; dⁿ microstates $=\binom{10}{n}=\frac{10!}{n!(10-n)!}$. d²: 45; d³: 120; d⁸: 45.
   - p subshell: 6 spin orbitals; p²: $\binom62=15$.
-- **Hole analogy:** n holes and n electrons have same allowed $L,S$ terms; energy / spin–orbit $J$ ordering can differ.
+- **Hole analogy:** configurations with $n$ holes and $n$ electrons have the same allowed $L,S$ terms, but their energy and spin–orbit $J$ orderings can differ.
 
 ### Worked term counting
 
@@ -52,14 +52,14 @@
 
 ## From free ions to ligand fields
 
-- Cubic field: free-ion orbital terms → cubic symmetry components (S–I table below); add appropriate octahedral d-electron `g` parity, not for `T_d`.
+- A cubic ligand field splits free-ion orbital terms into components of cubic symmetry (see S–I table below). Add the appropriate `g` parity for octahedral d-electron terms, but not for tetrahedral $T_d$.
 
 - Simple octahedral d¹: ground `t2g¹ ²T2g` → excited `eg¹ ²Eg`, spin-allowed gap ≈ Δo. Tetrahedral d¹: reversed order, e below t2.
 - Hole analogy connects some dⁿ / d¹⁰⁻ⁿ cases; check geometry and signs. d²–d⁸ electron repulsion gives multiple terms; one-electron CFSE cannot predict all band energies.
 
 - **Selection rules:**
-  - Spin: $\Delta S=0$ favoured. Laporte: g→g electric-dipole transition forbidden in ideal centrosymmetric complex.
-  - Vibrations/distortion relax Laporte → octahedral d–d bands often weak, not necessarily absent. Tetrahedral lacks inversion → d–d often stronger. Charge-transfer bands often much stronger; different interpretation.
+  - **Spin rule:** transitions with $\Delta S=0$ are favoured. **Laporte rule:** an electric-dipole transition between two gerade (g) states is forbidden in an ideal centrosymmetric complex.
+  - Vibrations or distortion can relax the Laporte rule, so octahedral d–d bands are often weak rather than absent. Tetrahedral complexes lack an inversion centre and often have stronger d–d bands. Charge-transfer bands are often much stronger and have a different origin.
 - $\Delta E=h\nu=hc/\lambda$; $\tilde\nu(\mathrm{cm^{-1}})=10^7/\lambda(\mathrm{nm})$.
 
 ## Orgel and Tanabe–Sugano diagrams
@@ -67,9 +67,9 @@
 ![Simplified Orgel-type correlation for a free-ion D term](images/p11_orgel_d_term.svg)
 
 - Correlation diagrams: free-ion → same-symmetry crystal-field terms as field changes; avoid crossing same-symmetry states where interaction allowed. Use stated geometry/d count.
-- Orgel: qualitative, mainly weak-field/high-spin, spin-allowed transitions; does not reliably show spin-forbidden states or full HS/LS crossover.
+- Orgel diagrams are qualitative and mainly show spin-allowed transitions for weak-field, high-spin complexes. They do not reliably show spin-forbidden states or the full high-spin/low-spin crossover.
 
-- Tanabe–Sugano (TS): $E/B$ vs $\Delta/B$; chart specific to d count and geometry; can show competing spin states. Worked d²: band ratio → $\Delta/B$ → $B$ → $\Delta_o$.
+- A Tanabe–Sugano (TS) diagram plots $E/B$ against $\Delta/B$ for a specific d-electron count and geometry; it can show competing spin states. For d², a band ratio can give $\Delta/B$, then $B$ and $\Delta_o$.
 - Racah B/C: interelectronic repulsion; nephelauxetic ratio $\beta=B_{\rm complex}/B_{\rm free\ ion}$ often <1; empirical comparison, not direct covalency percentage.
 
 - Similar HS/LS energies → possible crossover. Octahedral 3d d⁴–d⁷: Δo competes with pairing energy P; temperature, pressure, light, magnetic field, ligand substitution, crystal packing can shift populations.
@@ -77,7 +77,6 @@
 
 ![Gradual, abrupt-with-hysteresis and two-step spin-transition curves](images/p11_spin_transition_curves.png)
 
-*Source: e-PG Pathshala P07 module 32, PDF p. 6. The vertical axis is high-spin fraction `γHS`; the horizontal axis is temperature. The three curves are schematic.*
 
 - $\gamma_{HS}=[\mathrm{Fe}]_{HS}/([\mathrm{Fe}]_{HS}+[\mathrm{Fe}]_{LS})$; 3 HS centres of 10 → $\gamma_{HS}=0.30$.
 - **Spin-transition curves:**
@@ -88,14 +87,7 @@
   - Weak-field `[FeF₆]⁴⁻`: `t2g⁴eg²`, `⁵T2g`, `S=2` (4 unpaired).
   - Strong-field `[Fe(CN)₆]⁴⁻`: `t2g⁶`, `¹A1g`, `S=0` (0 unpaired).
   - Near crossover, both populations can coexist; magnetic susceptibility changes with temperature.
-- `[Fe(phen)₂(NCS)₂]`: source reports sharp moment drop near 175 K as HS fraction falls. HS→LS contraction shortens metal–ligand bonds; magnetism and visible absorption change.
-
-## Local sources
-
-- Landskron, [electronic spectra and microstates](<../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/09_8_Coordination_Chemistry_IV_-_Electronic_Spectra.md>), beginning with sections 8.1 and following.
-- e-PG Pathshala, [Electronic spectra of coordination complexes I](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/09_M-09._Electronic_spectra_of_coordination_complexes-I.pdf>) and related modules II–X in the same folder.
-- Configuration-specific source charts: P14 Orgel comparison (PDF p. 10), P15 octahedral d¹–d³ examples and worked d² read (pp. 5–9), P16 octahedral d⁴–d⁹ charts (pp. 4–10), P18 tetrahedral correlation guidance (pp. 8–9), and P32 spin crossover (pp. 3–6); all are in the linked e-PG folder above.
-- The source modules include configuration-specific correlation and Tanabe–Sugano charts. Read energy values from the correct d-count and geometry chart; different diagrams use defined ratios/axes and are not interchangeable.
+- `[Fe(phen)₂(NCS)₂]`: sharp magnetic-moment drop near 175 K as the high-spin fraction falls. High-spin → low-spin contraction shortens metal–ligand bonds and changes magnetism / visible absorption.
 
 ## Octahedral configurations and useful ground terms
 
@@ -114,7 +106,6 @@
 | d⁹ | t2g⁶eg³; 1 | ²Eg | t2g⁶eg³; 1 / ²Eg |
 
 - `[Mn(H₂O)₆]²⁺`: HS d⁵, `⁶A1g` ground; no excited sextet within d⁵ → d–d spin- and Laporte-forbidden in ideal Oₕ → weak bands, pale colour, not necessarily zero absorption.
-- The e-PG treatment gives this example on [module 16, PDF pp. 5–6](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/16_M-16._Electronic_spectra_of_coordination_complexes_-_VIII.pdf>).
 
 - `[Cr(H₂O)₆]³⁺`: Cr(III) d³; first spin-allowed `⁴A2g(F) → ⁴T2g(F)` ≈ Δo.
 - `[Ni(H₂O)₆]²⁺`: d⁸; ideal Oₕ `³A2g(F)` ground → normally three spin-allowed excitations: `³T2g(F)`, `³T1g(F)`, `³T1g(P)`.
@@ -122,37 +113,37 @@
 
 - Tetrahedral: reversed orbital order, no inversion; electron–hole analogy useful but omit octahedral g subscripts. d–d bands often stronger (no centrosymmetric Laporte restriction); spin rule remains.
 
-![Source Tanabe–Sugano and absorption-spectrum example for octahedral d¹](images/p07_spectra15-05.png)
+![Tanabe–Sugano diagram and absorption spectrum for octahedral d¹](images/p07_spectra15-05.png)
 
-*e-PG Pathshala P07 module 15, PDF p. 5. For d¹, the simple Oh assignment is `²T2g → ²Eg`; the ideal one-electron gap estimates Δo. Real band envelopes can broaden or split under distortion, so count assignments from the term diagram rather than raw maxima alone.*
+- d¹: `²T₂g → ²Eᵍ`; the ideal one-electron gap estimates Δo. Distortion can broaden or split the band; assign transitions from the term diagram, not peak count alone.
 
 ### Octahedral excited-state charts: d³ and d⁸
 
-![Source octahedral d³ Tanabe–Sugano chart and Cr³⁺ absorption example](images/p11_tanabe_sugano_d3.png)
+![Octahedral d³ Tanabe–Sugano chart and Cr³⁺ absorption example](images/p11_tanabe_sugano_d3.png)
 
-*e-PG Pathshala P07 module 15, PDF p. 9. The chart axes are `E/B` versus `Δo/B`; its free-ion ground is `⁴F`, and the octahedral ground state is `⁴A2g(F)`. The first quartet excitation, `⁴T2g(F)`, is separated by about Δo. The source chart omits `g` on its plotted state labels; restore it for ideal Oh states.*
+- d³: axes `E/B` vs `Δo/B`; free-ion ground `⁴F`; Oₕ ground `⁴A₂g(F)`; first quartet excitation `⁴T₂g(F)` lies about Δo above it. Include `g` on Oₕ state labels.
 
-![Source octahedral d⁸ Tanabe–Sugano chart and Ni²⁺ absorption example](images/p11_tanabe_sugano_d8.png)
+![Octahedral d⁸ Tanabe–Sugano chart and Ni²⁺ absorption example](images/p11_tanabe_sugano_d8.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 9. The axes are `E/B` versus `Δo/B`; the ground state is `³A2g(F)`, followed by triplet states `³T2g(F)`, `³T1g(F)` and `³T1g(P)`. The source image also shows the `A2g`–`T2g` gap as Δo; real bands can overlap or distort.*
+- d⁸: ground `³A₂g(F)`; spin-allowed states `³T₂g(F)`, `³T₁g(F)`, `³T₁g(P)`. Real bands can overlap or distort.
 
-### More octahedral charts from the source set
+### Additional octahedral charts
 
-![Source Tanabe–Sugano chart and absorption example for octahedral d⁴](images/p11_tanabe_sugano_d4.png)
+![Tanabe–Sugano chart and absorption example for octahedral d⁴](images/p11_tanabe_sugano_d4.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 4. The `E/B` versus `Δo/B` plot marks the weak-/strong-field boundary; high-spin d⁴ has `⁵Eg` ground state and its first spin-allowed band is approximately `⁵Eg → ⁵T2g`. The chart becomes low spin at stronger field. The source's separate prose gives a wavelength and wavenumber that do not agree numerically; use the plotted trend, not that mismatched pair as a calibration.*
+- High-spin d⁴ ground: `⁵Eᵍ`; first spin-allowed band: about `⁵Eᵍ → ⁵T₂g`. Stronger fields favour low spin.
 
-![Source Tanabe–Sugano chart and spin-state comparison for octahedral d⁶](images/p11_tanabe_sugano_d6.png)
+![Tanabe–Sugano chart and spin-state comparison for octahedral d⁶](images/p11_tanabe_sugano_d6.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 7. The source compares high-spin `⁵T2g` and low-spin `¹A1g` limits and plots an Fe²⁺ absorption example. Read only the weak-field side for a high-spin aqua ion; strong-field d⁶ assignments belong on the other side. The plotted state labels omit `g`, restored here for ideal Oₕ symmetry.*
+- d⁶ limits: high spin `⁵T₂g`, low spin `¹A₁g`; `[Fe(H₂O)₆]²⁺` is high spin. Include `g` in Oₕ state labels.
 
-![Source Tanabe–Sugano chart and Co²⁺ spectrum for octahedral d⁷](images/p11_tanabe_sugano_d7.png)
+![Tanabe–Sugano chart and Co²⁺ spectrum for octahedral d⁷](images/p11_tanabe_sugano_d7.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 8. In weak-field Oₕ d⁷, the ground state is `⁴T1g(F)` and spin-allowed bands lead to `⁴T2g(F)`, `⁴A2g(F)` and `⁴T1g(P)`. The adjacent source prose mistakenly calls `⁴T2g(F)` the ground state; follow the plotted ground branch and corrected assignment above. The chart axes are `E/B` and `Δo/B`.*
+- Weak-field Oₕ d⁷ ground: `⁴T₁g(F)`; spin-allowed states: `⁴T₂g(F)`, `⁴A₂g(F)`, `⁴T₁g(P)`. Axes: `E/B` vs `Δo/B`.
 
-![Source one-transition chart and Cu²⁺ spectrum for octahedral d⁹](images/p11_tanabe_sugano_d9.png)
+![One-transition chart and Cu²⁺ spectrum for octahedral d⁹](images/p11_tanabe_sugano_d9.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 10. The one-hole d⁹ parent transition is `²Eg → ²T2g`; its gap estimates `Δo` in the ideal octahedral model, with no independent Racah-parameter fit from this one transition. Cu²⁺ Jahn–Teller distortion can split or broaden the observed band.*
+- d⁹ parent transition: `²Eᵍ → ²T₂g`; its gap estimates Δo in the ideal Oₕ model. This one transition cannot determine Racah parameters. Jahn–Teller distortion can split / broaden the band.
 
 - These are octahedral charts. Use their labels, axes and geometry only for Oₕ; they do not supply calibrated Tᵈ `Δt/B` curves.
 
@@ -173,52 +164,43 @@
 | d⁸ | e⁴t₂⁴; 2 | ³T₁(F) | d²: ³T₁g(F) |
 | d⁹ | e⁴t₂⁵; 1 | ²T₂ | d¹: ²T₂g |
 
-- Tᵈ dⁿ ↔ Oₕ d¹⁰⁻ⁿ correlation: qualitative state map (e.g. Tᵈ d³ ↔ Oₕ d⁷); translate geometry labels, omit `g/u`. Oₕ `Δo/B` axis is not Tᵈ `Δt/B`; local sources lack complete quantitative Tᵈ d¹–d⁹ TS charts.
-- [eGyanKosh, Unit 14, Table 14.6](https://egyankosh.ac.in/bitstream/123456789/104604/1/Unit-14.pdf).
+- Tᵈ dⁿ ↔ Oₕ d¹⁰⁻ⁿ is a qualitative state map (e.g. Tᵈ d³ ↔ Oₕ d⁷); translate geometry labels and omit `g/u`. An Oₕ `Δo/B` axis is not a Tᵈ `Δt/B` axis.
 
 ### Tetrahedral correlation example and chart limit
 
-![Source Orgel chart comparing d³/d⁸ octahedral and tetrahedral cases](images/p11_orgel_d3_d8_oh_td.png)
+![Orgel chart comparing d³/d⁸ octahedral and tetrahedral cases](images/p11_orgel_d3_d8_oh_td.png)
 
-*e-PG Pathshala P07 module 14, PDF p. 10. This qualitative Orgel plot labels energy versus `Dq`; the right-hand field-strength side includes d³/d⁸ Tᵈ cases, while the left includes d³/d⁸ Oₕ cases. It omits full spin/parity notation and is not a quantitative Tanabe–Sugano chart.*
+- Qualitative Orgel plot: energy vs `Dq`; d³/d⁸ Tᵈ cases on one field-strength side and Oₕ cases on the other. It is not a quantitative Tanabe–Sugano chart.
 
 - **Tᵈ d³ example:** ground term `⁴T1(F)`; use the Oₕ d⁷ correlation as a qualitative transition-pattern guide, as module 18 p. 9 directs. The Tᵈ ground-state mapping is also in the table above.
-- Use an Oₕ chart quantitatively only for an Oₕ complex. The supplied local pages have representative Tᵈ Orgel/correlation guidance, but no stand-alone, calibrated Tᵈ TS chart; do not invent one or fit Tᵈ bands on an unconverted Oₕ axis.
+- Use an Oₕ chart quantitatively only for an Oₕ complex; do not fit Tᵈ bands on an unconverted Oₕ axis.
 
 ## A practical Tanabe–Sugano reading
 
-![Source d² Tanabe–Sugano diagram and band spectrum](images/p07_spectra15-06.png)
+![d² Tanabe–Sugano diagram and band spectrum](images/p07_spectra15-06.png)
 
-*e-PG Pathshala P07 module 15, PDF p. 6. Read it with the corrected d² state labels in these notes; some neighboring source-page prose contains term-label errors.*
 
-![Source d⁵ Tanabe–Sugano diagram and spin-state comparison](images/p07_spectra16-06.png)
+![d⁵ Tanabe–Sugano diagram and spin-state comparison](images/p07_spectra16-06.png)
 
-*e-PG Pathshala P07 module 16, PDF p. 6. The chart shows high-/low-spin d⁵ states and transitions; use it as the configuration-specific example.*
+- For d⁵, compare high-spin and low-spin terms and their spin-allowed transitions.
 
 - For `[V(H₂O)₆]³⁺`, V³⁺ is d²; observed spin-allowed bands are `ν̃₁ = 17,800` and `ν̃₂ = 25,700 cm⁻¹`, while a third near `38,000 cm⁻¹` is outside the plot and usually obscured by charge transfer.
 - Read the **d² octahedral** ratio plot and TS chart:
 
 1. `ν̃₂/ν̃₁ = 25,700/17,800 = 1.444`.
 2. From the ratio plot, `Δo/B ≈ 31` (approximate graphical interpolation).
-3. At that x-value, the TS chart gives `E₁/B ≈ 29`; hence `B ≈ 17,800/29 = 614 cm⁻¹` (source rounds to about `610 cm⁻¹`).
+3. At that x-value, the TS chart gives `E₁/B ≈ 29`; hence `B ≈ 17,800/29 = 614 cm⁻¹` (about `610 cm⁻¹`).
 4. `Δo ≈ 31 × 614 = 19,000 cm⁻¹` (about `2.36 eV`).
 
 - The chart read is approximate; report only about two significant figures.
-- **Source check — P15:** p. 6 prose mislabels the d² ground as `³T2g(F)` (correct: `³T1g(F)`); p. 5 also mislabels the `³P` component and lists d⁴ Cr²⁺/d⁹ Cu²⁺ as d¹ examples.
-- P16 p. 8 calls `⁴T2g(F)` the d⁷ ground, but the plotted ground branch and term correlation give `⁴T1g(F)`.
-- P16 p. 5 also pairs 14,100 cm⁻¹ with 680 nm; those values are inconsistent (`680 nm ≈ 14,700 cm⁻¹`).
-- Use the corrected state labels and explicit equation `ν̃(cm⁻¹)=10⁷/λ(nm)` when converting.
-- Cross-check the worked bands against:
-  - [e-PG module 15, PDF pp. 5–9](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/15_M-15._Electronic_spectra_of_coordination_complexes_-_VII.pdf>).
-  - [e-PG module 16, PDF pp. 4–10](<../../raw_data/01_inorganic_chemistry/epgp/P07_Inorganic_II/16_M-16._Electronic_spectra_of_coordination_complexes_-_VIII.pdf>).
-  - [Landskron's electronic-spectra chapter](<../../raw_data/01_inorganic_chemistry/lt_coordination_landskron/09_8_Coordination_Chemistry_IV_-_Electronic_Spectra.md>).
+- State-label check: d² ground `³T₁g(F)`; d⁷ ground `⁴T₁g(F)`. Convert wavelength with `ν̃(cm⁻¹)=10⁷/λ(nm)`.
 
 - Illustrative $B_{free}=1000$, $B_{complex}=800\ \mathrm{cm^{-1}}$ → $\beta=0.80$; not measured values for a specific ion.
 - Racah B/C: electron–electron repulsion; two bands do not always determine Δ, B, C uniquely. Use additional transitions or a stated C/B assumption.
 
-![Source d2 band-ratio plot for estimating Δo/B](images/p07_spectra15-08.png)
+![d² band-ratio plot for estimating Δo/B](images/p07_spectra15-08.png)
 
-*e-PG Pathshala, P07 module 15, PDF p. 8. Use the plot only with the worked d² example and the stated transition assignments; retain the source's approximate graphical precision.*
+- Read graphical ratios as estimates; report about two significant figures.
 
 
 ## Cubic-field splitting of free-ion orbital terms
@@ -281,25 +263,7 @@
 - **How C enters a d² free-ion term fit:** in the simple Racah model, `E(³F)=A−8B`, `E(³P)=A+7B`, and `E(¹D)=A−3B+2C`.
   - $B=[E(^3P)-E(^3F)]/15$; $C=[E(^1D)-E(^3F)-5B]/2$.
   - Illustrative free-ion separations 12,000 and 10,400 cm⁻¹ → B=800, C=3,200 cm⁻¹; C/B=4. For complex spectra, model/remove field splitting and term mixing first.
-  - See [MIT's Wulfsberg Racah-parameter notes](https://web.mit.edu/5.03/www/readings/tanabe_sugano/racah_notes.pdf).
 - Orgel charts are qualitative weak-field/high-spin correlation guides, usually showing spin-allowed transitions. They do not replace TS charts for strong-field/low-spin states or quantitative B/C extraction.
 
-### Coverage check
 
-- Atomic energy levels; L/S/J coupling, p2 spin–orbit, Hund rules, hole formulation, closed shell, d2 term and microstate count: opening sections and worked derivation.
-- S–I term splitting, d¹–d⁹ weak/strong fields and Oₕ/Tᵈ ground terms: tables above.
-  - Source Tanabe–Sugano/absorption examples now cover all Oₕ counts d¹–d⁹.
-  - Tᵈ has a qualitative d³/d⁸ Orgel comparison and d³ correlation mapping, but no quantitative Tᵈ TS chart set in the checked local sources.
-  - Spin crossover and selection rules are included.
-- Orgel/TS diagram reading, d² B and Δo calculation, and Racah B/C/β: worked examples above.
-
-- **References:** e-PG Pathshala P07 Inorganic II, modules 14–18 and 32 (electronic spectra and spin crossover);
-- e-PG Pathshala Analyt P06 (atomic spectroscopy);
-- Landskron, coordination chemistry IV (electronic spectra);
-- [outline](../../inorganic_outline/11_atomic_electronic_spectroscopy.md).
-- Source TS examples and axes are identified by d count and geometry; summary tables give electron filling and symmetry decomposition, not fitted spectral energies.
-- Complete calibrated Tᵈ TS charts are not present in the checked local source pages.
-
-- **Previous-paper practice:** the indexed 26018 paper includes light-atom L–S coupling (Q17), Mössbauer isomer shift (Q10), zero-field splitting (Q51), visible absorption/crystal-field shift (Q37), and spin crossover (Q53).
-- The extracted index flags Q10 for isotope/reference/sign-convention review; check its stem in the original PDF before using it as an answer-key item.
-- See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).
+- **Previous-paper practice:** light-atom L–S coupling (Q17), Mössbauer isomer shift (Q10), zero-field splitting (Q51), visible absorption/crystal-field shift (Q37), and spin crossover (Q53).

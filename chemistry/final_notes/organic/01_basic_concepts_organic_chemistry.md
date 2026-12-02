@@ -4,7 +4,7 @@
 
 ## 1. Carbon bonding and structural notation
 
-- Carbon: tetravalent.
+- Carbon is tetravalent: it normally forms four covalent bonds.
   - Single bond: one σ bond.
   - Double bond: one σ + one π bond.
   - Triple bond: one σ + two π bonds.
@@ -77,7 +77,7 @@
   - $\mathrm{DBE}=\frac{2C+2+N-H-X}{2}$; O and divalent S: no effect.
   - 1 ring or double bond: DBE 1; triple bond: DBE 2.
   - Example `C₆H₆`: DBE `=(12+2−6)/2=4` (benzene: 1 ring + 3 π bonds).
-- Alkene geometry: *cis/trans* for unambiguous comparisons; CIP `(E)/(Z)` generally. `(R)/(S)`: configuration, not rotation sign.
+- Alkene geometry: use *cis/trans* when comparison is unambiguous; the Cahn–Ingold–Prelog (CIP) rules give `(E)/(Z)` labels more generally. `(R)/(S)` describes configuration, not the sign of optical rotation.
 
 ![IUPAC parent and locant decision path](images/01_nomenclature_flow.svg)
 
@@ -169,7 +169,7 @@
   - Modern: three-coordinate `R₃C⁺` = carbenium; higher-coordinate nonclassical cation = carbonium.
   - Some course texts use carbonium broadly for carbocations.
 - Transition state: reaction-coordinate maximum; intermediate: local minimum, sometimes detectable/trappable.
-- Hammond postulate: transition state (TS) resembles nearer-in-energy species.
+- Hammond postulate: the transition state (TS) resembles the reactant or product closest to it in energy.
   - Endothermic step: more product-like TS.
   - Exothermic step: more reactant-like TS.
 
@@ -189,12 +189,3 @@
   - Identify intermediates using reaction cues, electron counts and shapes.
 
 ![Marked-up priority and amide-resonance structures](images/01_priority_amide.svg)
-
-## Syllabus coverage check
-
-- IUPAC naming: chain, cyclic, bicyclic, spiro, unsaturation, functional-group priority, aromatic names and stereodescriptors: §2.
-- Inductive, electromeric, resonance and hyperconjugative effects, with acidity/basicity applications: §3.
-- Aromaticity/anti-aromaticity, ions, annulenes, fused/heteroaromatic and homoaromatic examples: §4.
-- Carbocations, carbanions, radicals, carbenes, benzynes and nitrenes: §5.
-
-**Sources:** [NCERT Class XI, Organic Chemistry—Some Basic Principles](../../raw_data/02_organic_chemistry/ncert_11_part2/kech202.pdf); [NCERT Class XI, Hydrocarbons](../../raw_data/02_organic_chemistry/ncert_11_part2/kech203.pdf); e-PG Pathshala P01 modules 1–9 (electronic effects/aromaticity); e-PG Pathshala P05 modules 4, 6–9 (intermediates); [IUPAC Blue Book P-33](https://iupac.qmul.ac.uk/BlueBook/P3.html); [outline and source map](../../organic_outline/01_basic_concepts_organic_chemistry.md). Advanced Frost-circle/Craig-rule material is summarized qualitatively because the local outline flagged gaps in its source figures.

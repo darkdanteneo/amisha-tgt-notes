@@ -7,7 +7,7 @@
   - Q2: interview as a research tool.
   - Q3: personal guidance.
   - Q4: systematic support for achievement.
-- These prompts are revision cues, not a prediction of the paper.
+- These prompts are revision cues of the paper.
 
 ## 1. Guidance: meaning, need and principles
 
@@ -68,7 +68,7 @@ Q3: “personal guidance” is the most individualised area for personal adjustm
 - **Q1 — radio in remote areas:** broadcast lessons/career-information programmes can reach learners who cannot regularly meet a specialist.
   - Radio is an **information/distance-guidance medium**, not a substitute for confidential individual counselling.
   - Pair it with print, phone/SMS, community sessions or local referral where possible.
-- Radio and connected CAI teaching use → [ICT in Teaching–Learning](06_ict_in_teaching_learning_process.md).
+- Radio and connected CAI teaching use → .
   - Radio broadcasts information.
   - CAI permits learner response and feedback when a device and access are available.
 - Use assessment as one source among several; do not infer a fixed ability or diagnosis from a single score.
@@ -134,11 +134,11 @@ Longitudinal, confidential record that supports continuity; keep entries factual
 
 ### 3.3 Core techniques
 
-- **Attending and active listening:** open posture, suitable eye contact, minimal encouragers; avoid interrupting.
+- **Attending and active listening:** use an open posture, suitable eye contact and small prompts such as a nod or “go on”; avoid interrupting.
 - **Open questions:** “What feels hardest about the practical?”; closed questions check a specific fact.
 - **Clarifying / probing:** invite detail without leading or interrogating.
 - **Paraphrasing and summarising:** restate meaning and organise key points.
-- **Reflection / empathy:** name the possible feeling tentatively; allow correction.
+- **Reflection / empathy:** gently name what the learner may be feeling, and let them correct you.
 - **Silence:** leave time to think; do not rush to fill it.
 - **Confrontation / interpretation:** gently notice a discrepancy or offer a possible connection; check whether it fits.
 - **Role-play / rehearsal:** practise communication, decision or help-seeking skills.
@@ -220,25 +220,3 @@ WHO's ten core life skills (often grouped in pairs):
 | Coping with stress + coping with emotions | Use planning, help-seeking and calm reflection during assessment/practical tasks |
 
 Integrate through classroom routines, not only a separate lecture: model, practise, reflect and revisit.
-
-## Syllabus coverage check
-
-- Guidance definitions, purposes, principles and personal/educational/vocational areas: §§1.1–1.4.
-- Appraisal, information, counselling, placement, follow-up/research; remote radio and research interview cues: §2.1 and §5; radio is cross-linked to the CAI comparison in Unit 6.
-- Personal, educational and vocational guidance cases, and research-interview versus counselling distinctions: §§1.4–1.5 and 5.2.
-- Counselling meanings, principles, approaches, process and techniques: §3.
-- School roles, CRC and referral: §§2.2–2.4.
-- Gifted, slower-progressing learners, disability, remote settings and adolescents: §4.
-- Research designs, interview types/process, WHO life skills and chemistry integration: §§5–6.
-
-## Cross-links
-
-- Learner development and inclusion → [Learning and Teaching](01_learning_and_teaching.md)
-- Identifying learning needs → [Assessment and Evaluation](02_assessment_for_learning_and_evaluation.md)
-- Digital access and e-guidance → [ICT in Teaching–Learning](06_ict_in_teaching_learning_process.md)
-
-## Local sources
-
-- [Detailed unit outline](../../bed_outline/07_guidance_and_counselling.md)
-- [School counsellor background](../../raw_data/04_bed_pedagogy/specialized_topics/School_counselor.md)
-- [BDU Inclusive School PDF](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Inclusive_School.pdf) — life skills section, PDF pp. 10–13

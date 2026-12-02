@@ -7,10 +7,10 @@
 - Similar 4s and 3d energies → several transition-metal oxidation states.
 - Cation formation: remove 4s electrons first. For Fe: `3d⁶4s² → Fe²⁺ 3d⁶ → Fe³⁺ 3d⁵`.
 - Common states: Cr(II/III/VI), Fe(II/III), Co(II/III), Ni(II), Cu(I/II); stability depends on ligand, solvent and pH.
-- Colour: d–d or charge-transfer transitions.
+- Colour can arise from electron transitions between d orbitals or from charge-transfer transitions between metal and ligand.
 - Many ions paramagnetic; d⁰ / d¹⁰ ions can be coloured by charge transfer.
-- Spin-only magnetic moment: $\mu\approx\sqrt{n(n+2)}\ \mathrm{BM}$; $n$ = unpaired electrons. Orbital / spin–orbit contributions may matter.
-- Catalysis: variable oxidation states and adsorption at metal surfaces.
+- Spin-only magnetic moment: $\mu\approx\sqrt{n(n+2)}\ \mathrm{BM}$; $n$ = unpaired electrons and BM = Bohr magneton. Orbital and spin–orbit contributions may matter.
+- Transition metals can catalyse reactions through variable oxidation states and adsorption at metal surfaces.
 - Complex formation is common.
 
 ### Configurations and trend snapshot
@@ -34,7 +34,7 @@
 
 ## Potassium dichromate from chromite
 
-- NCERT route: oxidative roasting of FeCr₂O₄ with Na₂CO₃ in air → soluble yellow Na₂CrO₄ → acidification → potassium salt crystallisation ([Class XII d/f block, pp. 17–18](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf)):
+- NCERT route: oxidative roasting of FeCr₂O₄ with Na₂CO₃ in air → soluble yellow Na₂CrO₄ → acidification → potassium salt crystallisation ():
 
 1. `4 FeCr2O4 + 8 Na2CO3 + 7 O2 → 8 Na2CrO4 + 2 Fe2O3 + 8 CO2`.
 2. `2 CrO4²− + 2 H+ ⇌ Cr2O7²− + H2O`; acid favours orange dichromate.
@@ -51,7 +51,7 @@
 
 ## Potassium permanganate from pyrolusite
 
-NCERT [Class XII d/f block, pp. 18–20](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf): MnO₂ + alkali under oxidising conditions → green manganate:
+NCERT : MnO₂ + alkali under oxidising conditions → green manganate:
 
 `2 MnO2 + 4 KOH + O2 → 2 K2MnO4 + 2 H2O`.
 
@@ -122,7 +122,6 @@ Compare reduction products by medium:
 - Oxidation states differ in CFSE, bond energy, redox stability; redox stability also depends on medium.
 
 - Balanced preparation summaries; source methods specify reagent order / isolation conditions.
-- See [NCERT, d- and f-block elements](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf), the [local compound-preparation reference](../../extracted_reference/01_inorganic_chemistry/08_compound_preparations_and_redox.md), and [eGyanKosh, coordination compounds](https://egyankosh.ac.in/bitstream/123456789/83052/3/Block-1.pdf).
 
 ### Redox and stability links
 
@@ -162,21 +161,7 @@ Compare reduction products by medium:
   - Cu⁺ complexation / precipitation changes conditional potential and can stabilise Cu⁺.
 - Labels: standard reduction potentials; only `nE°` (equivalently ΔG°) is additive. Diagrams predict thermodynamic tendencies, not rates.
 
-### Coverage check
-
-- 3d configurations, oxidation states of Cr/Fe/Co/Ni/Cu, colour, magnetism, catalysis and complex formation: “First transition series” and “Configurations and trend snapshot.”
-- Named chromium/manganese compounds, transition-metal complexes and their preparation/property cues: “Potassium dichromate from chromite,” “Potassium permanganate from pyrolusite” and the balanced preparation/property tables.
-- Mn, Fe and Cu oxidation-state stability and Latimer interpretation: “Redox and stability links” and “Representative Latimer diagrams.”
-
 ### Previous-paper practice
 
-- The indexed 26018 response sheet asks about `KMnO₄` reaction conditions (Q22) and why chromium displays multiple oxidation states (Q41).
-  - Use them to review medium-dependent permanganate products and 3d/4s energy proximity; the paper is a different post code, and its green-marked choices are not independently validated.
-  - See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).
-
-- **Sources:** [NCERT Class XII, d- and f-block elements](../../raw_data/03_physical_chemistry/ncert_12_part1/lech104.pdf);
-- [Saito, transition metals](<../../raw_data/01_inorganic_chemistry/lt_inorganic_saito/07_6_Chemistry_of_Transition_Metals.md>);
-- [Latimer-diagram reference](../../raw_data/01_inorganic_chemistry/specialized_topics/Latimer_diagram.md);
-- [eGyanKosh inorganic chemistry, Mn and Fe diagrams](https://egyankosh.ac.in/bitstream/123456789/101556/1/Unit-1.pdf);
-- [LibreTexts Latimer diagrams](https://chem.libretexts.org/Courses/CSU_San_Bernardino/CHEM_4300%3A_Inorganic_Chemistry_%28Mink%29/16%3A_Redox_Stability_and_Redox_Reactions/16.04%3A_Latimer_and_Frost_Diagrams).
-- Exact synthesis details should follow the referenced procedure because reagent order and isolation conditions affect product purity.
+-  `KMnO₄` reaction conditions (Q22) and why chromium displays multiple oxidation states (Q41).
+  

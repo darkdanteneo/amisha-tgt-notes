@@ -5,7 +5,7 @@
 ## 1. Principle of IR Spectroscopy, Molecular Vibrations, and Oscillator Models
 
 ### 1.1 Infrared region and energy relations
-- IR absorption: photon energy matches vibrational gap → excitation: $\Delta E=h\nu=hc\tilde\nu$.
+- Infrared (IR) absorption excites a vibration when photon energy matches the vibrational energy gap: $\Delta E=h\nu=hc\tilde\nu$.
 - Wavenumber $\tilde\nu=1/\lambda$; $\lambda$ in cm → $\tilde\nu$ in cm$^{-1}$.
 - Regions: near-IR 12,800–4,000 cm$^{-1}$ (overtones/combinations); mid-IR 4,000–400 cm$^{-1}$ (fundamentals); far-IR 400–10 cm$^{-1}$ (heavy-atom/lattice and rotational modes).
 - $\%T=100I/I_0$; absorbance $A=-\log_{10}(I/I_0)$. Absorbance bands: upward; transmittance bands: downward dips, conventionally 4,000 cm$^{-1}$ at left.
@@ -19,7 +19,7 @@
   - CO$_2$: 4 modes. $\nu_1$ symmetric stretch: Raman active/IR inactive; two degenerate $\nu_2$ bends and $\nu_3$ asymmetric stretch: IR active.
 
 ### 1.2 IR selection rule and harmonic oscillator
-- IR active: vibration changes dipole moment: $\left(\partial\mu/\partial Q\right)_0\ne0$; transition intensity $\propto|\langle\psi_f|\hat\mu|\psi_i\rangle|^2$.
+- A vibration is IR-active if it changes the dipole moment: $\left(\partial\mu/\partial Q\right)_0\ne0$; transition intensity $\propto|\langle\psi_f|\hat\mu|\psi_i\rangle|^2$.
 - Harmonic approximation: $F=-kx$, $V=\tfrac12kx^2$; reduced mass $\mu=m_1m_2/(m_1+m_2)$.
 - Frequency: $\nu=(2\pi)^{-1}\sqrt{k/\mu}$; $\tilde\nu=(2\pi c)^{-1}\sqrt{k/\mu}=1303\sqrt{k\,[\mathrm{mdyn\,\AA^{-1}}]/\mu\,[\mathrm{amu}]}$ cm$^{-1}$.
 - Quantum oscillator: $\hat H=-\hbar^2(2\mu)^{-1}d^2/dx^2+\tfrac12kx^2$; eigenfunctions are Hermite-Gaussian functions and $E_v=(v+\tfrac12)h\nu$, $v=0,1,2,...$.
@@ -53,11 +53,11 @@
 ### 2.1 Dispersive instruments and FTIR
 - **Dispersive IR instrument:**
   - Grating/prism selects scanned frequencies.
-  - Sources: Globar (SiC), Nernst glower.
+- **IR radiation sources:** Globar (SiC), Nernst glower.
   - Thermal detectors: thermocouple, bolometer, Golay cell.
-- **FTIR Michelson path:** source → beamsplitter → fixed/moving mirrors → recombined beam → sample → detector.
+- **Fourier-transform infrared (FTIR) Michelson path:** source → beamsplitter → fixed/moving mirrors → recombined beam → sample → detector.
   - Mirror travel $\Delta x$ → optical path change $\delta=2\Delta x$.
-  - Fourier-transform interferogram $I(\delta)$ → spectrum.
+  - Fourier transformation converts the interferogram $I(\delta)$ into a spectrum.
 - Beamsplitter commonly KBr (mid-IR) or material selected for spectral range. He–Ne reference laser (632.8 nm) tracks mirror position and calibrates wavenumber; DTGS and cooled MCT are common detectors.
 - **FTIR advantages:**
   - **Fellgett:** simultaneous frequencies → faster scans; add scans to improve signal.
@@ -75,7 +75,7 @@
 | Liquid | Neat thin film or fixed-path cell (~0.01–0.1 mm) | Too thick saturates strong bands |
 | Solution | CCl$_4$, CS$_2$ or another transparent solvent | Solvent bands and solvent–solute interactions |
 | Gas | Long-path cell / multipass White cell | Low pressure and long path compensate low concentration |
-| Any accessible surface | ATR: sample contacts high-index crystal (diamond, ZnSe, Ge); evanescent wave probes ~0.5–2 μm | Good minimal-prep option; penetration varies with wavelength/angle |
+| Any accessible surface | Attenuated total reflection (ATR): sample contacts high-index crystal (diamond, ZnSe, Ge); evanescent wave probes ~0.5–2 μm | Good minimal-prep option; penetration varies with wavelength/angle |
 
 - Salt plates: NaCl (~4,000–650), KBr (~4,000–400), CsI (~4,000–200 cm$^{-1}$); avoid water with soluble halide plates. ATR critical angle $\theta_c=\sin^{-1}(n_2/n_1)$ for $n_1>n_2$.
 
@@ -114,7 +114,7 @@
 
 ## 4. Frequency Shifts and Interpretation
 
-- **Compare free ligand with its complex.** A free ligand has an S–H band near 2,545 cm$^{-1}$. It disappears in the Zn complex, and a band appears near 400 cm$^{-1}$. Together these changes support S–H deprotonation and Zn–S bonding. Assign any second donor using its own band changes. [Example of S–H loss upon zinc thiolate formation](https://pmc.ncbi.nlm.nih.gov/articles/PMC3844445/)
+- **Compare free ligand with its complex.** A free ligand has an S–H band near 2,545 cm$^{-1}$. It disappears in the Zn complex, and a band appears near 400 cm$^{-1}$. Together these changes support S–H deprotonation and Zn–S bonding. Assign any second donor using its own band changes. 
 
 - Hooke's law: $\tilde\nu\propto\sqrt{k/\mu}$. Higher bond order / s-character / electron withdrawal generally raises frequency; resonance donation, conjugation and H-bonding lower effective bond order/frequency.
 - **Approximate carbonyl trend:** acid chloride / anhydride > ester > aldehyde > ketone > acid (dimer) > amide.
@@ -139,7 +139,7 @@
 
 ## 5. Raman Spectroscopy and Applications
 
-- Raman: inelastic scattering via laser-driven virtual state.
+- Raman spectroscopy measures inelastic scattering of light through a laser-driven virtual state.
   - Rayleigh: no energy change.
   - Stokes: molecule gains $h\nu_v$ ($\nu_s=\nu_0-\nu_v$).
   - Anti-Stokes: initially excited molecule loses energy ($\nu_{as}=\nu_0+\nu_v$).
@@ -176,22 +176,3 @@
 ![Schematic harmonic and anharmonic vibrational levels](images/11_vibrational_levels.svg)
 ![How to distinguish overtone, combination and Fermi-resonance bands](images/11_band_diagnostics.svg)
 ![CO2 and H2O normal-mode activity](images/11_normal_modes_selection_rules.svg)
-
-## Syllabus coverage check
-
-- [x] IR principle, molecular modes, dipole selection rule, Hooke/harmonic and anharmonic oscillators, hot bands.
-- [x] Overtones, combinations/differences, Fermi resonance; FTIR/dispersive instruments and advantages; sample handling.
-- [x] Characteristic functional-group frequencies, solvent and H-bond effects; Raman scattering, selection rule, applications and IR/Raman complementarity.
-- [x] Reduced-mass/frequency calculation and diagnostic IR reading included; frequency values are stated as approximate ranges.
-
-## Sources
-
-- [Outline and source map](../../physical_outline/11_infrared_raman_spectroscopy.md)
-- [LibreTexts Organic Spectroscopy, Infrared Spectroscopy](../../raw_data/02_organic_chemistry/lt_organic_spectroscopy/05_4_Infrared_Spectroscopy.md)
-- [LibreTexts Physical Chemistry, Molecular Spectroscopy](../../raw_data/03_physical_chemistry/lt_physical_libretexts/14_13_Molecular_Spectroscopy.md)
-- [ePGP physical spectroscopy modules P08 M-18–M-26](../../raw_data/03_physical_chemistry/epgp/P08_Physical_Spectroscopy/)
-- [ePGP organic spectroscopy modules P12 M-06–M-10](../../raw_data/02_organic_chemistry/epgp/P12_Organic_Spectroscopy/)
-
-> **Source caveat:**
-> - Local FTIR materials explain multiplex/throughput/laser-accuracy advantages without consistently using the Fellgett, Jacquinot and Connes names.
-> - The coordination geometry/metal-carbonyl examples above are standard symmetry applications; local notes have less worked coverage for these than for organic IR correlations.

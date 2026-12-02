@@ -8,7 +8,7 @@
   - Equal, opposite optical rotations.
   - May react differently with chiral reagents/enzymes.
 - **Diastereomers:** stereoisomers not mirror images (including E/Z); usually different m.p., b.p., solubility, spectra and reactivity.
-- **Stereogenic centre:** interchange of two groups → different configuration.
+- **Stereogenic centre:** an atom where interchange of two attached groups gives a different stereoisomer.
   - Example: C with four different groups; stereogenicity also occurs beyond tetrahedral carbon.
   - Chirality without stereogenic centre: e.g. allene/atropisomer.
 - **Meso:**
@@ -18,7 +18,7 @@
 
 ## 2. Configuration systems
 
-### R/S: CIP rules
+### R/S: Cahn–Ingold–Prelog (CIP) rules
 
 1. Rank four ligands by atomic number of directly attached atom; tie → compare next sphere atom-by-atom at first difference.
 2. Isotopes: higher mass number → higher priority. Multiple bonds: duplicate-atom expansion (`C=O` carbon compares as attached to O,O, other atoms).
@@ -55,7 +55,7 @@
 - Specific rotation: $c$ in g mL⁻¹, $l$ in dm; specify temperature, wavelength and solvent:  
   $[\alpha]_{\lambda}^{T}=\frac{\alpha_{\mathrm{obs}}}{lc}$.
 - Racemate: 1:1 enantiomers; net zero rotation in achiral measurement, despite two optically active components.
-- $ee(\%)=|\%R-\%S|=100\,|\alpha_{\rm obs}/\alpha_{\rm pure}|$; linear rotation, matching measurement conditions.
+- **Enantiomeric excess (ee):** excess of one enantiomer over the other: $ee(\%)=|\%R-\%S|$. With linear rotation and matching measurement conditions, $ee=100\,|\alpha_{\rm obs}/\alpha_{\rm pure}|$.
   - Binary enantiomer mixture: $\%\text{major}=(100+ee)/2$; $\%\text{minor}=(100-ee)/2$.
 - **Example:** pure `[α]=+40°`, mixture `+10°` under same conditions → ee 25%; 62.5% (+), 37.5% (−).
 - **Racemization:** loss of enantiomeric excess through:
@@ -88,9 +88,9 @@
 | Epoxidation with peracid | Concerted, stereospecific retention of alkene substituent relationship |
 
 - **Example:** Cyclohexane E2: leaving group and β-H trans-diaxial; ring flip may be needed.
-- **Curtin–Hammett cue:** rapidly interconverting conformers + irreversible reactions: compare product-forming transition-state energies.
+- **Curtin–Hammett principle:** when conformers interconvert rapidly and react irreversibly, product proportions depend on the relative energies of their product-forming transition states.
   - Lowest-energy conformer alone does not determine product.
-- PYQ-style cue: Oxime `C=N`: E/Z possible from restricted rotation and distinguishable substituents (26018 Q5; different post code).
+- PYQ-style cue: Oxime `C=N`: E/Z possible from restricted rotation and distinguishable substituents.
 
 ### Worked oxime E/Z assignment
 
@@ -161,12 +161,3 @@
 3. Does D-glucose mean `(+)-glucose` by definition? **No:** D/L is relative configuration; sign is measured.
 4. Is a racemate a meso compound? **No:** racemate is a mixture of two enantiomers; meso is one achiral molecule with stereogenic centres.
 5. Does a ring flip change cis to trans? **No:** it exchanges axial/equatorial while preserving up/down.
-
-## Syllabus check
-
-- Isomer classes/properties, threo/erythro, chirality, optical/geometrical isomerism and D/L/R/S: §§1–2.
-- Racemates, racemization, resolution, optical measurement and optical purity: §3.
-- Stereoselective vs stereospecific reaction examples: §4.
-- Epimerization, epimers, anomers, mutarotation; axial chirality in allenes/biphenyls: §§5–6.
-
-**Sources:** [LibreTexts Morsch, Stereochemistry at Tetrahedral Centers](../../raw_data/02_organic_chemistry/lt_organic_morsch/06_5_Stereochemistry_at_Tetrahedral_Centers.md); [NCERT Class XII, Haloalkanes and Haloarenes](../../raw_data/02_organic_chemistry/ncert_12_part2/lech201.pdf) and [Biomolecules](../../raw_data/02_organic_chemistry/ncert_12_part2/lech205.pdf); e-PG Pathshala P01 modules 19–24 and 28–32; [Axial chirality](../../raw_data/02_organic_chemistry/specialized_topics/Axial_chirality.md), [Epimer](../../raw_data/02_organic_chemistry/specialized_topics/Epimer.md), [Anomer](../../raw_data/02_organic_chemistry/specialized_topics/Anomer.md), [Mutarotation](../../raw_data/02_organic_chemistry/specialized_topics/Mutarotation.md); [chapter outline](../../organic_outline/05_stereochemistry.md).

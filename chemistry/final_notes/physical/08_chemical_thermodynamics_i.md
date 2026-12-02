@@ -10,12 +10,12 @@
 ## 1. Laws of thermodynamics
 
 - **Zeroth law:**
-  - A and B each in thermal equilibrium with C → A and B in thermal equilibrium.
-  - Defines temperature; basis of thermometry.
+  - If A and B are each in thermal equilibrium with C, they are in thermal equilibrium with each other.
+  - This defines temperature and forms the basis of thermometry.
 - **First law:** energy conservation.
   - IUPAC convention: $\Delta U=q+w$; work *on* system positive.
   - $PV$ work: $\delta w=-P_{ext}dV$; reversible expansion: $\delta w_{rev}=-P dV$.
-  - $U$: state function; heat/work: path-dependent.
+  - $U$ is a state function; heat and work depend on the path.
 - **Enthalpy:** $H=U+PV$.
   - Only $PV$ work: constant $P$, $q_P=\Delta H$; constant $V$, $q_V=\Delta U$.
   - Ideal-gas reaction at one $T$: $\Delta H=\Delta U+\Delta n_gRT$.
@@ -27,7 +27,7 @@
   - Perfect crystal: $S(0\,K)=0$.
   - Absolute entropy: $S(T)=\int_0^T(C_P/T)dT+\sum(\Delta H_{tr}/T_{tr})$.
   - Residual disorder may give $S(0)>0$.
-- Thermodynamic equilibrium: stable extremum of potential under imposed constraints; no spontaneous change.
+- At thermodynamic equilibrium, the appropriate potential has a stable extremum under the imposed constraints, and no spontaneous change occurs.
 
 ## 2. Gibbs and Helmholtz free energies
 
@@ -53,7 +53,7 @@
 - Reaction free energy at fixed $T,P$: $\Delta_rG=\Delta_rH-T\Delta_rS$.
   - $\Delta H<0,\Delta S>0$: favorable at all $T$.
   - $\Delta H>0,\Delta S<0$: unfavorable at all $T$.
-  - Like signs: crossover $T^*=\Delta H/\Delta S$ when positive.
+  - When $\Delta H$ and $\Delta S$ have the same sign, the crossover temperature is $T^*=\Delta H/\Delta S$ when positive.
 
 ## 3. Gibbs–Helmholtz and thermodynamic equilibrium
 
@@ -78,7 +78,7 @@
 - Coexistence: $\mu_\alpha=\mu_\beta$; along boundary, equal $d\mu=-S_m dT+V_m dP$ for each phase:
   $$\boxed{\frac{dP}{dT}=\frac{\Delta_{tr}S_m}{\Delta_{tr}V_m}
   =\frac{\Delta_{tr}H_m}{T\Delta_{tr}V_m}}\quad\text{(Clapeyron)}.$$
-  Any first-order transition. Ice fusion: $\Delta V<0$ → pressure lowers melting point.
+  This applies to any first-order transition. Ice has $\Delta V<0$ on melting, so increasing pressure lowers its melting point.
 - **Clausius–Clapeyron:** liquid–vapour or solid–vapour equilibrium; assumptions:
   - Ideal vapour; negligible condensed-phase volume.
   - $\Delta H_{vap}$ nearly constant.
@@ -122,21 +122,3 @@
 
 ![Boiling, freezing and osmotic effects in dilute solutions](images/08_colligative.svg)
 ![Chemical-potential diagram for freezing-point depression](images/08_freezing.svg)
-
-## Syllabus coverage check
-
-- [x] Zeroth, First, Second and Third laws; $U,H,S$ and sign convention.
-- [x] $G$ and $A$, physical significance, fixed-condition spontaneity and equilibrium.
-- [x] Gibbs–Helmholtz derivation and applications to $K$, van ’t Hoff and reaction isotherm.
-- [x] Clapeyron/Clausius–Clapeyron, assumptions and numerical example.
-- [x] Thermodynamic derivations of $\Delta T_b$, $\Delta T_f$, $\pi$, and both dilute-limit $\pi$–$\Delta T$ relations, with boiling/freezing/osmotic diagrams.
-
-## Local sources
-
-- [Chapter outline/source map](../../physical_outline/08_chemical_thermodynamics_i.md)
-- [e-PG Pathshala: Zeroth and First Laws (PDF)](../../raw_data/03_physical_chemistry/epgp/P10_Physical_III_Thermo_Surface_FastKinetics/02_M-02._Zeroth_and_first_law_of_thermodynamics.pdf)
-- [e-PG Pathshala: free energies and partial molar properties (PDF)](../../raw_data/03_physical_chemistry/epgp/P10_Physical_III_Thermo_Surface_FastKinetics/10_M-10._Free_energy_functions_and_Partial_molar_properties.pdf)
-- [Gibbs–Helmholtz reference](../../raw_data/03_physical_chemistry/specialized_topics/Gibbs–Helmholtz_equation.md)
-- [Clausius–Clapeyron reference](../../raw_data/03_physical_chemistry/specialized_topics/Clausius–Clapeyron_relation.md)
-- [DeVoe: multicomponent equilibrium and colligative properties](../../raw_data/03_physical_chemistry/lt_devoe_thermo/13_12_Equilibrium_Conditions_in_Multicomponent_Systems.md)
-- [LibreTexts: nonvolatile-solute solutions](../../raw_data/03_physical_chemistry/lt_physical_libretexts/26_25_Solutions_II_-_Nonvolatile_Solutes.md)

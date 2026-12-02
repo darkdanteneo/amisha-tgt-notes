@@ -2,7 +2,7 @@
 
 ## Core idea and mechanism choice
 
-- Substitution: `R–X + Nu → R–Nu + X`; `X` takes bonding pair.
+- Substitution: a nucleophile (`Nu`) replaces leaving group `X` in `R–X`; `X` takes the bonding electron pair: `R–X + Nu → R–Nu + X` (charges depend on the species).
 - Pathway depends on substrate, nucleophile/base, leaving group, solvent, temperature and available β-H.
   - Bulky groups near the reaction centre can slow a nucleophile's approach.
 - Strong bulky base + heat often favour elimination; focus here: substitution.
@@ -11,7 +11,7 @@
 
 | Feature | `S_N2` | `S_N1` |
 |---|---|---|
-| Rate law | $v=k[\mathrm{RX}][\mathrm{Nu}]$ | $v=k[\mathrm{RX}]$ (solvolysis: solvent reacts, in excess) |
+| Rate law | $v=k\mathrm{RX}$ | $v=k[\mathrm{RX}]$ (solvolysis: solvent reacts, in excess) |
 | Elementary steps | One-step backside attack; C–Nu forms as C–X breaks | C–X breaks → nucleophile attacks |
 | Favoured substrate | methyl > 1° > 2°; allylic/benzylic also fast | 3° > 2°; allylic/benzylic if resonance-stabilized |
 | Nucleophile | Strong, often anionic; concentration affects rate | Weak/neutral possible; concentration usually does not affect rate |
@@ -19,11 +19,12 @@
 | Stereochemistry | Backside attack → inversion at reacting stereocentre | Planar carbocation → racemization, often partial inversion from ion-pair shielding |
 | Rearrangement | No carbocation or 1,2-shifts | Possible hydride/alkyl shift before capture |
 
-- `S_N2` steric order is not universal: allylic/benzylic activation; neopentyl unusually slow from β-branching.
+- Solvent abbreviations: DMSO = dimethyl sulfoxide; DMF = dimethylformamide.
+- `S_N2` steric order is not universal: allylic/benzylic activation increases reactivity, while β-branching makes neopentyl substrates unusually slow.
 - Leaving-group ability: generally `OTf ≈ OTs ≈ OMs > I⁻ > Br⁻ > Cl⁻ >> F⁻`. Strong bases (e.g. `HO⁻`): poor leaving groups; protonate or convert to sulfonate.
 - **Nucleophilicity and basicity:**
-  - Nucleophilicity: attack rate; solvent-dependent.
-  - Basicity: equilibrium.
+  - Nucleophilicity describes how readily a species attacks an electrophile; it concerns rate and depends on solvent.
+  - Basicity concerns the equilibrium for accepting a proton.
   - In polar protic solvents, larger halides are often better nucleophiles: `I⁻ > Br⁻ > Cl⁻ > F⁻`.
 - **Stereochemistry:** `S_N2`: tetrahedral inversion; R/S may remain or change with CIP priorities.
 
@@ -33,11 +34,11 @@
   - Report the conditions and evidence; “mixed” does not mean a single elementary mechanism halfway between the two.
 - During ionization, the ions may stay close together as an **ion pair** before they separate: covalent `RX ⇌ [R⁺···X⁻] ⇌ [R⁺ || X⁻] ⇌ R⁺ + X⁻`.
 - Returning leaving anion may slow solvolysis (**common-ion effect**); added salts change ion-pair separation (**special salt effect**).
-- Pathway evidence: racemization, rearrangement, nucleophile rate dependence, solvent effect.
+- To distinguish pathways, examine racemization, rearrangement, the effect of nucleophile concentration on rate, and solvent effects.
 
 ## Single-electron transfer and radical substitution
 
-- SET: electron transfer → radical anion → C–X fragmentation → `R• + X⁻`; radical capture/chain → product.
+- **Single-electron transfer (SET):** electron transfer forms a radical anion; C–X fragmentation can then give `R• + X⁻`, followed by radical capture or a chain reaction.
 - **`S_RN1`:** radical–nucleophilic chain, especially electron-poor aryl halides.
   - Initiation: electron transfer, then `ArX•⁻ → Ar• + X⁻`.
   - Radical capture: `Ar• + Nu⁻ → [ArNu]•⁻`.
@@ -70,7 +71,7 @@
 - **Cyclopropylcarbinyl example:**
   - Direct displacement of primary cyclopropylmethyl tosylate retains three-membered ring.
   - Prior ionization → charge delocalization; ring may open to allylic cation before capture.
-  - For the 2,2-difluoro substrate in the 2024 HPPSC paper, look for both unchanged-ring acetate and ring-opened allylic acetate. [Acetolysis study](https://pubs.acs.org/orlef7/article/1/2/193/81935/Reactivity-and-Regiochemical-Behavior-of-the-2-2)
+  - For the 2,2-difluoro substrate in the 2024 HPPSC paper, look for both unchanged-ring acetate and ring-opened allylic acetate. 
 
 ## Carbocation rearrangements
 
@@ -103,14 +104,10 @@
 
 ![Conditions, representative products and stereochemical checks for carbocation rearrangements](images/06_carbocation_rearrangements.svg)
 
-**Source limit:** local teaching sources do not develop Demjanov / Tiffeneau–Demjanov in depth.
-
-- Treat these as syllabus-level product cues.
-- Check a standard named-reaction text before extending conditions, regioselectivity or stereochemical predictions.
 
 ## Special carbon centres
 
-- **Allylic carbon:** resonance stabilizes TS/carbocation.
+- **Allylic carbon:** resonance stabilizes the transition state (TS) or carbocation.
   - `RCH=CHCH₂X + Nu⁻` can undergo direct `S_N2` or remote-end `S_N2′` with double-bond shift.
   - Possible regioisomers: inspect both termini.
 - **Aliphatic trigonal (acyl) carbon:** nucleophilic acyl substitution is addition–elimination at `C=O`, not backside `S_N2`.
@@ -127,13 +124,3 @@
 2. `2-bromobutane + H₂O/EtOH`: ionization is plausible; expect solvolysis with partial racemization and check for rearrangement/elimination.
 3. `1-bromo-2-methylpropane` vs neopentyl bromide with `CN⁻`: ordinary primary is faster; β-branching slows neopentyl `S_N2`.
 4. Chiral alcohol + `SOCl₂`: state solvent/base. Ether/no pyridine can retain by internal return; pyridine commonly switches to inversion by external `S_N2`.
-
-## Syllabus coverage check
-
-- Substrate, leaving-group and nucleophile effects: comparison table and mechanism-choice section.
-- `S_N2`, `S_N1`, mixed pathways, SET and `S_Ni`: dedicated sections above.
-- π/σ NGP, anchimeric assistance, phenonium and norbornyl ions: NGP section.
-- Wagner–Meerwein, Pinacol–Pinacolone, Demjanov expansion/contraction: rearrangements section.
-- Allylic, aliphatic trigonal/acyl and vinylic substitution: special-centres section.
-
-**Sources:** [chapter outline](../../organic_outline/06_aliphatic_nucleophilic_substitution.md); e-PG Pathshala P05 modules 11–17 and 20; [Morsch, alkyl-halide substitutions/eliminations](../../raw_data/02_organic_chemistry/lt_organic_morsch/12_11_Reactions_of_Alkyl_Halides-_Nucleophilic_Substitutions_and_Eliminations.md); [NGP reference](../../raw_data/02_organic_chemistry/specialized_topics/Neighboring_group_participation.md); [SNi note](../../raw_data/02_organic_chemistry/specialized_topics/SNi.md); [Pinacol rearrangement](../../raw_data/02_organic_chemistry/specialized_topics/Pinacol_rearrangement.md); [Demjanov rearrangement](../../raw_data/02_organic_chemistry/specialized_topics/Demjanov_rearrangement.md).

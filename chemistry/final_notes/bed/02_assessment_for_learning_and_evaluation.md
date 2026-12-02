@@ -1,11 +1,6 @@
 # Assessment for Learning and Evaluation
 
-> **Exam focus:**
-> - Distinguish measurement, assessment and evaluation.
-> - Choose formative vs summative use.
-> - Read basic item/statistical indices.
-> - Match evidence to instructional decisions.
-> - PYQ cues Q4/Q5 below are from Teacher Chemistry 26018 (different post code): practice only, not a prediction or authenticated key.
+> **Practice cues:** formative vs summative assessment, item analysis and assessment evidence.
 
 ## 1. Measurement, Assessment and Evaluation — Foundations
 
@@ -85,7 +80,7 @@
 - Learner monitors evidence against criteria, identifies a gap and plans next action; builds metacognition and autonomy.
 - Tools: learning log, self-checklist, peer review, reflective journal, portfolio conference.
 - Keep peer/self judgement safe and evidence-based: teach criteria, model feedback, allow revision; teacher remains responsible for final grading where required.
-- Link with Vygotsky: a scaffolded peer/teacher comment can support a learner within the ZPD; gradually transfer monitoring to the student.
+- Link with Vygotsky: in the zone of proximal development (ZPD), a learner can complete a task with suitable help but not yet alone. Peer or teacher feedback can provide that support; gradually transfer monitoring to the student.
 
 ## 3. Continuous and Comprehensive Evaluation (CCE)
 
@@ -151,23 +146,23 @@
 
 ### 4.4 Item Analysis
 
-- Difficulty index \(p=R/N\), where \(R\)=number correct and \(N\)=number tested. Higher \(p\) means easier item; common screening range \(0.25\)–\(0.75\) is a guide, not a universal rule.
+- Difficulty index $p=R/N$, where $R$=number correct and $N$=number tested. Higher $p$ means easier item; common screening range $0.25$–$0.75$ is a guide, not a universal rule.
 - Upper/lower group discrimination:
-  \[
+  $$
   D=\frac{U-L}{N_g},
-  \]
-  - \(U,L\): number correct in the upper and lower groups.
-  - \(N_g\): number in either equal-sized group.
-  - Equivalent formula: \((U-L)/(N/2)\) when using the top and bottom halves of the full group.
-  - Range: \(-1\) to \(+1\); positive discrimination is desirable.
-  - Many courses use \(D\ge0.30\) as a useful guide.
+  $$
+  - $U,L$: number correct in the upper and lower groups.
+  - $N_g$: number in either equal-sized group.
+  - Equivalent formula: $(U-L)/(N/2)$ when using the top and bottom halves of the full group.
+  - Range: $-1$ to $+1$; positive discrimination is desirable.
+  - Many courses use $D\ge0.30$ as a useful guide.
 - **Distractor analysis:**
   - A distractor should attract some lower-performing students and seldom attract top performers.
   - A non-functioning distractor may be too obviously wrong.
 - **Worked example:** 40 students take an item.
-  - \(R=26\Rightarrow p=26/40=0.65\).
-  - Top and bottom groups have 10 each; \(U=9,L=5\).
-  - \(D=(9-5)/10=0.40\).
+  - $R=26\Rightarrow p=26/40=0.65$.
+  - Top and bottom groups have 10 each; $U=9,L=5$.
+  - $D=(9-5)/10=0.40$.
   - Keep/review the item; inspect distractors and content alignment before the final decision.
 - Revise, replace or discard items with negative discrimination, ambiguous key, misalignment or defective distractors; do not decide from one index alone.
 
@@ -185,12 +180,12 @@
 
 ### 5.2 Reliability
 
-- Reliability = consistency/precision under comparable conditions; affected by item sampling, scoring, administration and learner state.
-- Methods: test–retest (stability), parallel forms (equivalence), split-half/internal consistency (e.g. KR-20 for dichotomous items; Cronbach \(\alpha\) for scaled items).
-- Spearman–Brown correction for split-half estimate \(r_h\):
-  \[
+- Reliability is the consistency of scores under comparable conditions. It can be affected by the items selected, scoring, administration and the learner's condition.
+- Methods: test–retest (stability), parallel forms (equivalence), split-half/internal consistency (e.g. KR-20 for dichotomous items; Cronbach $\alpha$ for scaled items).
+- Spearman–Brown correction for split-half estimate $r_h$:
+  $$
   r_{\rm full}=\frac{2r_h}{1+r_h}.
-  \]
+  $$
 - Reliability is necessary but not sufficient for validity: a consistently misaligned test can be reliable yet invalid for the intended purpose.
 
 ### 5.3 Objectivity, Usability, Norms
@@ -207,20 +202,20 @@
 
 | Quantity | Formula / reading cue |
 |---|---|
-| Mean; grouped mean | \(\bar{x}=\sum x/N\); \(\bar{x}=\sum fx/\sum f\) |
-| Range; quartile deviation | \(X_{max}-X_{min}\); \(QD=(Q_3-Q_1)/2\) |
-| Mean absolute deviation; SD | \(AD=\sum|x-\bar{x}|/N\); \(\sigma=\sqrt{\sum(x-\bar{x})^2/N}\) (population); sample denominator \(N-1\) |
-| Standard score | \(z=(X-\bar{x})/SD\); \(T=50+10z\) |
-| Pearson correlation | \(r=\sum xy/\sqrt{(\sum x^2)(\sum y^2)}\), \(x=X-\bar X,\ y=Y-\bar Y\) |
-| Spearman rank correlation | \(r_s=1-6\sum D^2/[N(N^2-1)]\) only without tied ranks; handle ties explicitly |
-| Item difficulty; discrimination | \(p=R/N\); \(D=(U-L)/n_g\); define the upper/lower grouping convention |
+| Mean; grouped mean | $\bar{x}=\sum x/N$; $\bar{x}=\sum fx/\sum f$ |
+| Range; quartile deviation | $X_{max}-X_{min}$; $QD=(Q_3-Q_1)/2$ |
+| Mean absolute deviation; SD | $AD=\sum|x-\bar{x}|/N$; $\sigma=\sqrt{\sum(x-\bar{x})^2/N}$ (population); sample denominator $N-1$ |
+| Standard score | $z=(X-\bar{x})/SD$; $T=50+10z$ |
+| Pearson correlation | $r=\sum xy/\sqrt{(\sum x^2)(\sum y^2)}$, $x=X-\bar X,\ y=Y-\bar Y$ |
+| Spearman rank correlation | $r_s=1-6\sum D^2/[N(N^2-1)]$ only without tied ranks; handle ties explicitly |
+| Item difficulty; discrimination | $p=R/N$; $D=(U-L)/n_g$; define the upper/lower grouping convention |
 
 - Formula use: identify whether data are grouped, whether SD is population/sample, and whether ranks tie before substitution.
 - These formulas support the worked examples below and the detailed (p,D) interpretation in §4.4; a numerical index never replaces checking item content and assumptions.
 
 ### 6.1 Frequency Distribution and Graphs
 
-- Sort raw scores into class intervals; record tally and frequency; verify \(\sum f=N\).
+- Sort raw scores into class intervals; record tally and frequency; verify $\sum f=N$.
 - **Histogram:** adjacent bars represent continuous intervals; bar area represents frequency.
 - **Frequency polygon:** joins the frequencies at class midpoints.
 - **Ogive:** plots cumulative frequency and helps read the median or percentile.
@@ -228,46 +223,46 @@
 
 ### 6.2 Measures of Central Tendency
 
-- Mean \(\bar x=\sum x/N\); uses every score but shifts with outliers.
+- Mean $\bar x=\sum x/N$; uses every score but shifts with outliers.
 - Median = middle ordered score (or mean of two middle scores); robust to extremes, suitable for ordinal data.
 - Mode = most frequent score/category; works for nominal data and may be multiple/absent.
 - **Distribution shapes:**
-  - Symmetric unimodal: mean \(\approx\) median \(\approx\) mode.
+  - Symmetric unimodal: mean $\approx$ median $\approx$ mode.
   - Positive/right skew: mode < median < mean.
   - Negative/left skew: mean < median < mode.
-- Grouped-data approximations: mean \(\bar x=\sum fx/\sum f\); median and mode estimated from the cumulative-frequency/modal class when needed.
+- Grouped-data approximations: mean $\bar x=\sum fx/\sum f$; median and mode estimated from the cumulative-frequency/modal class when needed.
 
 ### 6.3 Measures of Dispersion
 
-- Range \(=\max-\min\) (simple, sensitive to extremes).
-- Quartile deviation / semi-interquartile range \(QD=(Q_3-Q_1)/2\) (robust).
-- Mean absolute deviation \(AD=\sum|x-\bar x|/N\).
-- Population SD \(\sigma=\sqrt{\sum(x-\bar x)^2/N}\); sample estimate \(s=\sqrt{\sum(x-\bar x)^2/(N-1)}\). State convention.
+- Range $=\max-\min$ (simple, sensitive to extremes).
+- Quartile deviation / semi-interquartile range $QD=(Q_3-Q_1)/2$ (robust).
+- Mean absolute deviation $AD=\sum|x-\bar x|/N$.
+- Population SD $\sigma=\sqrt{\sum(x-\bar x)^2/N}$; sample estimate $s=\sqrt{\sum(x-\bar x)^2/(N-1)}$. State convention.
 - **Example:** scores 2, 4, 4, 6.
-  - Mean \(\bar x=4\).
-  - Population variance \(=[4+0+0+4]/4=2\); standard deviation \(\sigma=\sqrt2=1.41\).
+  - Mean $\bar x=4$.
+  - Population variance $=[4+0+0+4]/4=2$; standard deviation $\sigma=\sqrt2=1.41$.
   - Two classes can have the same mean but different SD. Larger SD means less consistency, not necessarily a lower average.
 
 ### 6.4 Normal Probability Curve (NPC)
 
 - Bell-shaped, symmetric, unimodal; mean = median = mode; total area = 1; tails approach but do not meet axis.
-- Approximate area: \(\pm1\sigma=68.27\%\), \(\pm2\sigma=95.45\%\), \(\pm3\sigma=99.73\%\).
+- Approximate area: $\pm1\sigma=68.27\%$, $\pm2\sigma=95.45\%$, $\pm3\sigma=99.73\%$.
 - Uses: interpret standardized scores, estimate proportions, set provisional bands; a real class score distribution need not be normal.
 - Skew: long right tail = positive; long left tail = negative. Kurtosis labels: leptokurtic (sharper), mesokurtic (normal reference), platykurtic (flatter).
 
 ### 6.5 Standard Scores
 
-- \(z=(X-\bar X)/SD\): mean 0, SD 1; sign shows position relative to mean.
-- \(T=50+10z\): mean 50, SD 10. Example \(X=78,\bar X=68,SD=5\): \(z=2,\ T=70\).
+- A z-score $z=(X-\bar X)/SD$ shows how many standard deviations a score is above or below the mean. For the standardised distribution, the mean is 0 and SD is 1.
+- $T=50+10z$: mean 50, SD 10. Example $X=78,\bar X=68,SD=5$: $z=2,\ T=70$.
 - Stanine: nine-band scale, mean about 5 and SD about 2; broad categories lose detail.
 - Percentile rank = percentage of reference scores at or below a score (with convention for ties); PR50 is around median, not 50% marks.
 
 ### 6.6 Correlation
 
-- Pearson product-moment \(r=\sum xy/\sqrt{\sum x^2\sum y^2}\), where \(x=X-\bar X,\ y=Y-\bar Y\); interval/ratio variables and linear relation.
-- Spearman rank \(r_s=1-\frac{6\sum D^2}{N(N^2-1)}\) when ranks have no ties; with ties, use tie correction or Pearson correlation of ranks.
+- Pearson product-moment $r=\sum xy/\sqrt{\sum x^2\sum y^2}$, where $x=X-\bar X,\ y=Y-\bar Y$; interval/ratio variables and linear relation.
+- Spearman rank $r_s=1-\frac{6\sum D^2}{N(N^2-1)}$ when ranks have no ties; with ties, use tie correction or Pearson correlation of ranks.
 - Range −1 to +1; sign = direction, magnitude = strength of association. Scatterplot reveals shape/outliers.
-- Example: \(\sum xy=30,\sum x^2=50,\sum y^2=50\Rightarrow r=30/\sqrt{2500}=0.60\) (moderate positive linear association).
+- Example: $\sum xy=30,\sum x^2=50,\sum y^2=50\Rightarrow r=30/\sqrt{2500}=0.60$ (moderate positive linear association).
 - Correlation does not establish causation; a third variable or selection effect may explain it.
 
 ![Normal curve, skew, and correlation patterns](images/02_statistics.svg)
@@ -332,29 +327,10 @@
 ### 8.3 Online/Computer-Based Testing (CBT)
 
 - CBT delivers test items digitally; benefits: fast scoring, item banks, multimedia items, access/logging and rapid reporting.
-- Adaptive testing is a distinct design: an algorithm (often IRT-based) selects items based on prior responses; ordinary fixed-form CBT is not automatically adaptive.
+- Adaptive testing is a distinct design: an algorithm, often based on item response theory (IRT), selects questions using previous answers. Ordinary fixed-form CBT is not automatically adaptive.
 - Risks to manage: device/network access, accessibility, privacy/security, screen familiarity, randomization validity, technical failure and accommodations.
 
 ### PYQ practice and limits
 
 - Q5-style contrast: identify **formative = during/process/feedback to improve**; **summative = after/product/judgement**.
 - Q4-style systematic-achievement cue: assess evidence against a goal, diagnose the gap, intervene and reassess.
-- Local 26018 response sheet is another post code and auto-extracted; use question concepts for practice only, not as a verified answer key/prediction.
-
-### Syllabus check
-
-- **Covered:**
-  - Measurement/assessment/evaluation and purposes; for/of/as paradigms.
-  - Historical CCE structure and grading; achievement tests, blueprints, item types and item analysis.
-  - Validity/reliability/objectivity/usability/norms; distributions/central tendency/dispersion/NPC/standard scores/correlation.
-  - Portfolio/rubric/records; NCF-2005, NEP/PARAKH and CBT.
-- **Worked use:** sample blueprint; \(p,D\) item analysis; reliability split-half correction; mean/SD; z/T conversion; Pearson correlation.
-  - The neutralisation scenario links evidence to feedback/action; the tool-choice table illustrates classroom interpretation.
-- **Diagrams:** [assessment frameworks](images/02_assessment_frameworks.svg) and [statistics plots](images/02_statistics.svg); blueprint and rubric tables are in the notes.
-
-### Local and official sources
-
-- [B.Ed. syllabus coverage](../../bed_outline/SYLLABUS_COVERAGE.md#syllabus-clauses-vs-file-coverage); [detailed outline](../../bed_outline/02_assessment_for_learning_and_evaluation.md)
-- [WBSNOU A3 Units 1–5](../../raw_data/04_bed_pedagogy/university_pdfs/A3_Unit_1-5.pdf) (assessment, testing/statistics, portfolios)
-- [Formative assessment](../../raw_data/04_bed_pedagogy/specialized_topics/Formative_assessment.md); [summative assessment](../../raw_data/04_bed_pedagogy/specialized_topics/Summative_assessment.md); [CCE](../../raw_data/04_bed_pedagogy/specialized_topics/Continuous_and_Comprehensive_Evaluation.md)
-- [PARAKH official overview](https://parakh.ncert.gov.in/about-parakh/); [PARAKH Holistic Progress Card](https://www.dashboard.parakh.ncert.gov.in/index.php/hpc); [NEP implementation note on PARAKH](https://dsel.education.gov.in/sites/default/files/infocus/Nep_2020.pdf)

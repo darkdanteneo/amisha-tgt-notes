@@ -10,8 +10,8 @@
 
 *Gold labels mark representative donor atoms. Thiosemicarbazone/dithizone binding depends on protonation, tautomer and metal; the plate identifies possible donors, not a fixed complex geometry.*
 
-- Chelation: multidentate ligand forms metal-containing rings.
-- Chelate effect: multidentate complex often favoured over similar monodentate complexes; release of multiple particles often increases entropy.
+- Chelation occurs when a multidentate ligand binds a metal through multiple donor atoms, forming metal-containing rings.
+- The chelate effect is the frequent preference for a multidentate complex over a comparable complex with monodentate ligands. Release of multiple particles often increases entropy.
 
 ## Ligand structures and stability essentials
 
@@ -24,8 +24,8 @@
 | Thiosemicarbazones | Variable N/S donor combinations; neutral or deprotonated forms | Metal binding and stoichiometry depend on parent aldehyde/ketone, substituent and pH. |
 | Dithizone (H2Dz) | N/S donor ligand; tautomerism/deprotonation varies with medium | Coloured, often extractable metal dithizonates; selectivity is pH- and solvent-dependent. |
 
-- $M+L\rightleftharpoons ML$: $K_f=\frac{[ML]}{[M][L]}$; stepwise constants $K_1,K_2,\ldots$ → $\beta_n=\prod_{i=1}^n K_i$.
-- Ligand protonation: conditional $K_f'$ accounts for binding-available ligand fraction.
+- $M+L\rightleftharpoons ML$: $K_f=\frac{[ML]}{M}$; stepwise constants $K_1,K_2,\ldots$ → $\beta_n=\prod_{i=1}^n K_i$.
+- Ligand protonation reduces the fraction available to bind; the conditional formation constant $K_f'$ accounts for that fraction under stated conditions.
 - High thermodynamic $K_f$ does not imply fast formation; kinetic inertness is separate.
 
 ### Stability factors
@@ -59,7 +59,6 @@
 
 - Chelation therapy: selected ligand binds toxic/excess metal → removal or redistribution; choice depends on metal and needs clinical supervision. Analytical chelator ≠ automatically a medicine.
 - **EDTA:** calcium disodium edetate approved for specific lead-poisoning cases. Disodium edetate is a different, non-interchangeable salt and can dangerously bind calcium; other metals need other chelators. Educational distinction, not treatment guidance.
-  - See the [current DailyMed/FDA label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=710a2c8c-3620-4f6f-b8fc-fb19ab9e9f22).
 - **8-Hydroxyquinoline:** oxine/some derivatives have antiseptic or biological uses; some metal-binding derivatives studied as medicines. Complex formation alone does not establish approved cancer treatment.
 - **1,10-Phenanthroline:** analytical/laboratory chelator; derivatives studied biologically/medicinally, parent not standard chemotherapy.
 - **Thiosemicarbazones:** selected derivatives/metal complexes studied for antimicrobial/anticancer activity; findings are compound-specific, not class-wide approval.
@@ -74,18 +73,3 @@
 4. Complexometric titration: EDTA usually binds one metal ion per EDTA molecule, regardless of the metal charge. Balance the complex charge separately.
 5. Chelate stability is thermodynamic; rate of ligand exchange is kinetic.
 6. Analytical reagent, experimental anticancer candidate and approved chelation drug are three different claims.
-
-### Coverage check
-
-- Chelation and effects of ring size, oxidation state and coordination number: opening section and stability factors.
-- DMG, EDTA, oxine, phenanthroline, thiosemicarbazones and dithizone in analysis: analytical-use section/table.
-- Syllabus chemotherapy context for EDTA, oxine, phenanthroline, thiosemicarbazones and dithizone: dedicated section, with evidence level identified.
-
-- **Sources:** e-PG Pathshala, factors affecting complex stability (P03), complexometric titrations (Analyt P01) and bioinorganic chemistry (P15);
-- local reagent topic files in [organic_reagents](../../raw_data/01_inorganic_chemistry/organic_reagents/);
-- [chapter outline](../../inorganic_outline/10_organic_reagents.md).
-- The locally collected reagent pages are scraped references, not sufficient authority for current clinical indications.
-
-- **Previous-paper practice:** no direct organic-reagent item was identified in the indexed 26018 question list.
-- The notes retain all syllabus-named reagents and distinguish analytical use from therapy/research; absence from one different-post-code paper is not evidence of exclusion.
-- See the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md).

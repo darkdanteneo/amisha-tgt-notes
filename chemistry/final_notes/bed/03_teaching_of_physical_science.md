@@ -1,10 +1,6 @@
 # Teaching of Physical Science
 
-> **Exam focus:**
-> - Science is knowledge **and** a way of building/testing knowledge.
-> - Plan science learning across observations, models and symbols.
-> - Include safety and student reasoning in the lesson.
-> - Practice cues Q9 (diverse learners) and Q10 (concrete models/demonstrations) come from a different post-code paper, not predictions.
+> **Practice cues:** teaching aids for diverse learners; concrete models and demonstrations.
 
 ## 1. Nature and Structure of Science
 
@@ -27,7 +23,7 @@
 ### 1.2 Scientific Method
 
 - Useful cycle: identify question → review existing knowledge → propose a testable hypothesis/model → plan fair investigation → collect observations/data → analyse → interpret uncertainty/limitations → conclude and communicate.
-- A hypothesis is a testable proposed explanation, not a prediction only. A model can guide a test even where a simple hypothesis is inadequate.
+- A hypothesis is a testable proposed explanation only. A model can guide a test even where a simple hypothesis is inadequate.
 - **Induction:** infer a tentative generalisation from repeated cases; observations do not prove a universal rule.
 - **Deduction:** derive an expected result from a principle/model and test it in a particular case. Science often combines both.
 - **Popper:** falsifiability—strong scientific claims expose themselves to possible testing/refutation.
@@ -63,7 +59,7 @@
 
 - Broad aim: long-term direction (e.g. scientific literacy). Objective: observable learner performance by lesson end.
 - Bloom revised cognitive levels: remember → understand → apply → analyse → evaluate → create. Align objective, task and evidence.
-- RCEM approach organizes learning objectives through **Knowledge, Understanding, Application**; express these with observable sub-objectives (recall/identify/describe; explain/classify/compare; use/predict/solve).
+- The Regional College of Education, Mysore (RCEM) approach organises objectives under **Knowledge, Understanding and Application**. Express each through observable actions such as recall, explain or solve.
 - **Mager ABCD:** Audience + Behaviour + Condition + Degree.
 - Example: “Given an unbalanced equation and a periodic table (condition), the learner (audience) will balance it (behaviour) with all atoms conserved in 4/5 items (degree).”
 - Avoid non-observable verbs alone (“know”, “appreciate”); pair them with an observable demonstration/evidence.
@@ -134,7 +130,7 @@
   5. Firefighting
   6. Accidental release
   7. Handling/storage
-  8. Exposure controls/PPE
+  8. Exposure controls and personal protective equipment (PPE)
   9. Physical/chemical properties
   10. Stability/reactivity
   11. Toxicology
@@ -232,16 +228,16 @@
 
 | Learner idea | Diagnostic question | Corrective move |
 |---|---|---|
-| A mole is a mass unit | “Can 1 mol of H\(_2\)O and 1 mol of CO\(_2\) have different masses?” | Link amount \(n\), particles \(N_A\), and molar mass. |
+| A mole is a mass unit | “Can 1 mol of H$_2$O and 1 mol of CO$_2$ have different masses?” | Link amount $n$, particles $N_A$, and molar mass. |
 | Equilibrium means reaction stops | “Are forward/reverse rates zero or equal?” | Use dynamic particle/forward-reverse rate model. |
 | Electrons orbit like planets | “Does an orbital show an exact path?” | Compare orbit with probability-density model; state model limits. |
 | Ionic compound is a discrete molecule | “What repeats in solid NaCl?” | Build lattice/unit-cell model; distinguish formula unit. |
 | Reduction only means adding hydrogen | “What happens to oxidation state/electrons?” | Apply electron/oxidation-number definition across examples. |
-| Benzene has localized alternating double bonds | “Are all C–C bonds equal in benzene?” | Use delocalized \(\pi\)-model/resonance contributors. |
+| Benzene has localized alternating double bonds | “Are all C–C bonds equal in benzene?” | Use delocalized $\pi$-model/resonance contributors. |
 | Strong acid means concentrated acid | “Can dilute HCl still be strong?” | Separate degree of ionization from amount per volume. |
 | Balanced equation is a picture of particles | “Does the symbol equation show collision path?” | Contrast macroscopic evidence, particle model and symbol. |
-| Catalyst changes equilibrium position | “Does it change \(K\) or just rate to equilibrium?” | Compare forward/reverse activation pathways; \(K\) unchanged at fixed \(T\). |
-| Temperature and heat are identical | “Can two objects at same \(T\) transfer heat?” | Use transfer vs state-variable distinction; compare mass/specific heat. |
+| Catalyst changes equilibrium position | “Does it change $K$ or just rate to equilibrium?” | Compare forward/reverse activation pathways; $K$ unchanged at fixed $T$. |
+| Temperature and heat are identical | “Can two objects at same $T$ transfer heat?” | Use transfer vs state-variable distinction; compare mass/specific heat. |
 
 - Remediation cycle: elicit learner explanation → identify underlying idea → use contrasting evidence/model/analogy → ask learner to explain again in a new example.
 
@@ -300,22 +296,3 @@
 - **Q9-style teaching aids for diverse learners:** combine accessible visual, auditory and tactile resources with clear language and stepwise worked examples; select for a specific concept and learner access need.
 - **Q10-style concrete model/demonstration:** use a visible molecular/crystal model or safe teacher demonstration to make an abstract process observable.
   - Elicit a prediction; observe; explain limitations; provide hands-on practice where appropriate.
-- Cues come from another post-code paper; use for practice, not frequency prediction.
-
-### Syllabus check
-
-- **Covered:**
-  - Nature/product/process/scientific method/attitude; values/aims and objectives (Bloom, RCEM, ABCD).
-  - Curriculum principles/organization/textbook critique; lab layout/storage/SDS/safety/improvised equipment.
-  - Teaching aids/Dale's cone/resources/field trips; PCK/misconceptions/analogies.
-  - Practical evaluation, concept maps/Vee and diagnostic testing.
-  - New model–observation–misconception sequence, accessible aid comparison, and observation/criterion/remediation example: §§5.2 and 7.1.
-- **Diagrams:** [science product/process and curriculum spiral](images/03_science_framework.svg), [lab plan](images/03_lab_design.svg), [Dale's cone/PCK representations](images/03_experience_pck.svg), [model–observation check](images/03_model_observation_misconception.svg).
-- **Examples:** observable objectives, misconception checks, safety routines, inclusive Q9 resource selection and Q10 model/demonstration pattern.
-
-### Local and official sources
-
-- [B.Ed. syllabus coverage](../../bed_outline/SYLLABUS_COVERAGE.md#syllabus-clauses-vs-file-coverage); [detailed outline](../../bed_outline/03_teaching_of_physical_science.md)
-- [WBSNOU A4 Part I](../../raw_data/04_bed_pedagogy/university_pdfs/A4_Part-1.pdf) (nature/values/science and lab); [TNTEU Pedagogy of Physical Science](../../raw_data/04_bed_pedagogy/university_pdfs/TNTEU_Pedagogy_of_Physical_Science.pdf); [Science Education source](../../raw_data/04_bed_pedagogy/specialized_topics/Science_education.md)
-- [Local science pedagogy synthesis](../../extracted_reference/04_bed_pedagogy/02_science_lesson_ict_guidance_lsrw.md)
-- [ACS school chemistry safety and RAMP](https://www.acs.org/education/policies/middle-and-high-school-chemistry/safety.html); [ACS lab safety equipment](https://www.acs.org/education/policies/middle-and-high-school-chemistry/classroom-and-lab-facilities/safety-equipment.html); [ACS classroom design](https://www.acs.org/education/policies/middle-and-high-school-chemistry/classroom-and-lab-facilities/classroom-design.html); [CDC/NIOSH first-aid procedures](https://www.cdc.gov/Niosh/npg/firstaid.html)

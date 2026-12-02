@@ -10,8 +10,8 @@
 - Naming: alkanamine (`propan-1-amine`) or `N`-substituted derivative (`N-methylethanamine`); common: alkyl groups + amine. `C₆H₅NH₂` = benzenamine/aniline.
 - Amine nitrogen:
   - Usually `sp³`, trigonal pyramidal; one lone pair.
-  - Rapid pyramidal inversion → ordinary N-enantiomers usually not separable.
-  - Amide N: planar; lone pair delocalized into carbonyl.
+  - Rapid pyramidal inversion interconverts ordinary N-enantiomers, so they are usually not separable.
+  - Amide N is planar because its lone pair delocalizes into the carbonyl group.
 - **Physical properties:**
   - Lower 1°/2° amines: H-bond donors/acceptors; 3°: acceptors only.
   - b.p.: generally between comparable alkanes and alcohols.
@@ -29,7 +29,7 @@
   - Water: hydration affects methyl/ethyl amine order; common textbook trend `2° > 1° > 3° > NH₃`.
   - Gas phase: proton affinity rises with alkyl substitution; state medium.
 - **Aromatic amines:**
-  - Aniline < alkylamine basicity: N lone pair delocalizes into ring.
+  - Aniline is less basic than an alkylamine because its N lone pair delocalizes into the aromatic ring.
   - Ring electron withdrawal ↓ basicity; donation usually ↑ basicity.
   - Pyrrole’s N lone pair supplies the aromatic sextet, so pyrrole is very weakly basic.
 
@@ -105,10 +105,3 @@
   - Para blocked (e.g. p-cresol) → mainly less hindered ortho coupling.
   - Example major product: `PhN₂⁺ + 4-methylphenoxide → 2-(phenyldiazenyl)-4-methylphenol`.
   - Check directing group/blocked positions; mixtures possible.
-
-## Syllabus check
-
-- Amine nomenclature, classification, structure, preparation, physical/chemical properties, uses and 1°/2°/3° identification: §§1–3.
-- Diazonium preparation, transformations/coupling and synthetic importance: §4.
-
-**Sources:** [NCERT Class XII, Amines](../../raw_data/02_organic_chemistry/ncert_12_part2/lech204.pdf); [LibreTexts Morsch, Amines and Heterocycles](../../raw_data/02_organic_chemistry/lt_organic_morsch/25_24_Amines_and_Heterocycles.md); e-PG Pathshala P05/P09 amine and diazonium material; [chapter outline](../../organic_outline/04_amines_and_diazonium_salts.md).

@@ -3,7 +3,7 @@
 ## Radical structure, stability and reaction classes
 
 - Carbon radical: one unpaired electron; paramagnetic.
-  - Usually near-trigonal planar (`sp²`-like); one electron in SOMO, usually p-like. Constrained radicals may be pyramidal.
+  - Usually near-trigonal planar (`sp²`-like); one electron occupies a singly occupied molecular orbital (SOMO), usually p-like. Constrained radicals may be pyramidal.
   - Rapid inversion in many carbon radicals → frequent loss of configuration.
 - **Stability:** resonance (allylic/benzylic), hyperconjugation and suitable electron-donating/withdrawing substituents stabilize radicals.
   - Qualitative order: `benzylic/allylic > 3° > 2° > 1° > methyl`.
@@ -38,14 +38,14 @@
   - One tertiary C2 H: weight `5`; total weight `21.6`.
   - Approximate product shares: 1-chloro-2-methylbutane 28%; 1-chloro-3-methylbutane 14%; 2-chloro-3-methylbutane 35%; 2-chloro-2-methylbutane 23%.
   - Statistical estimates; actual composition depends on conditions/secondary reactions.
-- **Hammond postulate:** transition state resembles nearest-in-energy species.
+- **Hammond postulate:** a transition state resembles the reactant or product closest to it in energy.
   - Exothermic chlorination: early reactant-like TS → less selective.
   - Endothermic bromination: later radical-like TS → more selective.
 
 ## Aromatic homolytic substitution and neighbouring assistance
 
 - `Ar•`/`R•` + aromatic ring → cyclohexadienyl (σ) radical → H-atom loss/oxidation → aromaticity.
-  - This is homolytic aromatic substitution (`S_HAr`), unlike EAS, which loses `H⁺`.
+  - This is homolytic aromatic substitution (`S_HAr`), unlike electrophilic aromatic substitution (EAS), which loses `H⁺`.
 - Regioselectivity: σ-radical stability; substituted arenes may give mixtures.
   - Rate-limiting addition → large primary H/D kinetic isotope effect not expected.
 - **Radical neighbouring-group participation (NGP):** adjacent bond/group stabilizes developing radical or forms bridged radical.
@@ -59,7 +59,7 @@
   - Bridgehead carbocation strongly disfavoured if cage prevents planarization.
   - Radicals better tolerate pyramidal geometry → bridgehead radical formation/reaction possible.
   - Rates also depend on cage strain, bond strength and radical stability.
-- **Radical polarity:** substituents/SOMO energy → relatively nucleophilic or electrophilic radicals.
+- **Radical polarity:** substituents and the energy of the singly occupied molecular orbital (SOMO) affect whether a radical behaves as relatively nucleophilic or electrophilic.
   - Nucleophilic carbon radicals: usually add to electron-poor π systems.
   - Electrophilic radicals (e.g. halogen/peroxyl): often react with electron-rich π systems or abstract H from suitable donors.
   - Trends, not universal rules.
@@ -73,7 +73,7 @@
 
 ## Named syllabus reactions
 
-- Allylic halogenation (NBS; Wohl–Ziegler)
+- Allylic halogenation (N-bromosuccinimide, NBS; Wohl–Ziegler)
   - **Reagents / net change:** Alkene + NBS, `hν`/peroxide/AIBN → allylic bromide
   - **Key mechanism or exam cue:** NBS maintains low steady-state `Br₂`; allylic H abstraction → resonance-stabilized radical → Br transfer.
     - Low `Br₂` suppresses ionic addition across `C=C`.
@@ -110,12 +110,3 @@
 3. HLF: N-haloamine, strong acid, intramolecular 1,5-H transfer, final five-membered-ring closure.
 4. Aromatic radical attack → σ-radical → rearomatization by H•/electron–proton equivalent loss; EAS loses H⁺.
 5. **NBS product check:** cyclohexene + NBS, light → 3-bromocyclohex-1-ene by allylic H replacement; C=C remains. Direct bromine addition instead makes a vicinal dibromide and consumes C=C.
-
-## Syllabus coverage check
-
-- Radical geometry, stability, radical-reaction types and chain substitution: opening sections.
-- Aromatic homolytic substitution and radical neighbouring-group assistance: dedicated section.
-- Bridgehead substrate reactivity, attacking-radical polarity and solvent effects: dedicated section.
-- NBS allylic halogenation, aldehyde oxidation, autoxidation, alkyne coupling, Gomberg–Bachmann, HLF and Hunsdiecker: reaction table.
-
-**Sources:** [chapter outline](../../organic_outline/07_free_radical_reactions.md); e-PG Pathshala P05 M08 and P09 M05; [Gomberg–Bachmann](../../raw_data/02_organic_chemistry/specialized_topics/Gomberg–Bachmann_reaction.md), [Hofmann–Löffler](../../raw_data/02_organic_chemistry/specialized_topics/Hofmann–Löffler_reaction.md), [Hunsdiecker](../../raw_data/02_organic_chemistry/specialized_topics/Hunsdiecker_reaction.md); [Morsch, overview of reactions](../../raw_data/02_organic_chemistry/lt_organic_morsch/07_6_An_Overview_of_Organic_Reactions.md).

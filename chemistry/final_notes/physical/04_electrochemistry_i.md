@@ -1,108 +1,108 @@
-# Electrochemistry-I (Syllabus 1.c.iv)
+# Electrochemistry-I
 
-> - Conductivity \(\kappa\): conductance normalized by cell geometry; molar conductivity \(\Lambda_m=\kappa/c\).
+> - Conductivity $\kappa$: conductance normalized by cell geometry; molar conductivity $\Lambda_m=\kappa/c$.
 > - Use consistent units; distinguish formula-unit and equivalent concentrations.
 
 ## 1. Electrical Conductance in Electrolytic Solutions
 
 ### 1.1 Metallic (Electronic) vs. Electrolytic (Ionic) Conduction
 
-- Metallic conduction: electron motion. Electrolytic conduction: cation/anion migration; matter transfer + electrode reactions.
+- Metallic conduction occurs through electron motion. Electrolytic conduction occurs through cation and anion migration, with matter transfer and electrode reactions.
 - Electrolytic conductivity: depends on ion concentration, charge and mobility; solvent viscosity, temperature and ion interactions.
 
-### 1.2 Resistance (\(R\)), Conductance (\(G\)), Resistivity (\(\rho\)), and Specific Conductance (\(\kappa\))
+### 1.2 Resistance ($R$), Conductance ($G$), Resistivity ($\rho$), and Specific Conductance ($\kappa$)
 
-- \(R=V/I\) in \(\Omega\); \(G=1/R\) in S; \(\rho=RA/l\) in \(\Omega\,{\rm m}\) or \(\Omega\,{\rm cm}\).
-- Conductivity \(\kappa=1/\rho=Gl/A\): S m\(^{-1}\) or S cm\(^{-1}\). Higher \(\kappa\) → better conduction.
+- $R=V/I$ in $\Omega$; $G=1/R$ in S; $\rho=RA/l$ in $\Omega\,{\rm m}$ or $\Omega\,{\rm cm}$.
+- Conductivity $\kappa=1/\rho=Gl/A$: S m$^{-1}$ or S cm$^{-1}$. Higher $\kappa$ → better conduction.
 
-### 1.3 Cell Constant (\(G^* = l/A\)) and Experimental Measurement of Conductance
+### 1.3 Cell Constant ($G^* = l/A$) and Experimental Measurement of Conductance
 
-- Parallel electrodes: \(K_{\rm cell}=l/A\) (cm\(^{-1}\) or m\(^{-1}\)); calibrate with standard electrolyte for real cell geometry.
-- \(\kappa=K_{\rm cell}G=K_{\rm cell}/R\). AC bridge: reduces electrode polarization/electrolysis.
+- Parallel electrodes: $K_{\rm cell}=l/A$ (cm$^{-1}$ or m$^{-1}$); calibrate with standard electrolyte for real cell geometry.
+- $\kappa=K_{\rm cell}G=K_{\rm cell}/R$. AC bridge: reduces electrode polarization/electrolysis.
 - Resistance → conductivity → molar-conductivity calculation: §1.5.
 
-### 1.4 Equivalent Conductivity (\(\Lambda_{\rm eq}\)) and Molar Conductivity (\(\Lambda_m\))
+### 1.4 Equivalent Conductivity ($\Lambda_{\rm eq}$) and Molar Conductivity ($\Lambda_m$)
 
-- \(\Lambda_m=\kappa/c\) in SI when \(c\) is mol m\(^{-3}\), giving S m\(^2\) mol\(^{-1}\).
+- $\Lambda_m=\kappa/c$ in SI when $c$ is mol m$^{-3}$, giving S m$^2$ mol$^{-1}$.
 - Common laboratory units:
-  \[
+  $$
   \Lambda_m({\rm S\,cm^2\,mol^{-1}})=\frac{1000\,\kappa({\rm S\,cm^{-1}})}{c({\rm mol\,L^{-1}})}.
-  \]
-- Equivalent conductivity \(\Lambda_{\rm eq}=1000\kappa/N\) (S cm\(^2\) eq\(^{-1}\)); \(N\): eq L\(^{-1}\). CaCl\(_2\): \(c_{\rm eq}=2c\), \(\Lambda_{\rm eq}=\Lambda_m/2\).
-- Common units: \(\Lambda_m=1000\kappa/c\) with \(\kappa\) in S cm\(^{-1}\) and \(c\) in mol L\(^{-1}\).
+  $$
+- Equivalent conductivity $\Lambda_{\rm eq}=1000\kappa/N$ (S cm$^2$ eq$^{-1}$); $N$: eq L$^{-1}$. CaCl$_2$: $c_{\rm eq}=2c$, $\Lambda_{\rm eq}=\Lambda_m/2$.
+- Common units: $\Lambda_m=1000\kappa/c$ with $\kappa$ in S cm$^{-1}$ and $c$ in mol L$^{-1}$.
 
 | Quantity | SI route | Common laboratory route | Unit check |
 |---|---|---|---|
-| Conductivity | \(\kappa=K_{cell}G\) | same; \(K_{cell}\) in cm\(^{-1}\) gives S cm\(^{-1}\) | Geometry belongs in \(K_{cell}\) |
-| Molar conductivity | \(\Lambda_m=\kappa/c\), \(c\) in mol m\(^{-3}\) | \(\Lambda_m=1000\kappa/c\), \(c\) in mol L\(^{-1}\) | S m\(^2\) mol\(^{-1}\) or S cm\(^2\) mol\(^{-1}\) |
-| Equivalent conductivity | \(\Lambda_{eq}=\kappa/c_{eq}\) | \(1000\kappa/N\), \(N\) in eq L\(^{-1}\) | S cm\(^2\) eq\(^{-1}\) |
+| Conductivity | $\kappa=K_{cell}G$ | same; $K_{cell}$ in cm$^{-1}$ gives S cm$^{-1}$ | Geometry belongs in $K_{cell}$ |
+| Molar conductivity | $\Lambda_m=\kappa/c$, $c$ in mol m$^{-3}$ | $\Lambda_m=1000\kappa/c$, $c$ in mol L$^{-1}$ | S m$^2$ mol$^{-1}$ or S cm$^2$ mol$^{-1}$ |
+| Equivalent conductivity | $\Lambda_{eq}=\kappa/c_{eq}$ | $1000\kappa/N$, $N$ in eq L$^{-1}$ | S cm$^2$ eq$^{-1}$ |
 
-- Do not divide \(\kappa\) in S m\(^{-1}\) by \(c\) in mol L\(^{-1}\) without conversion.
+- Do not divide $\kappa$ in S m$^{-1}$ by $c$ in mol L$^{-1}$ without conversion.
 
 ![Conductivity cell, Hittorf compartments and moving-boundary setup](images/04_conductance_methods.svg)
 
 ### 1.5 Worked Example: Cell Constant and Molar Conductivity
 
-- Given \(R=250\ \Omega\), \(K_{\rm cell}=1.20\ {\rm cm^{-1}}\), \(c=0.0200\ {\rm mol\,L^{-1}}\):
-  \[
+- Given $R=250\ \Omega$, $K_{\rm cell}=1.20\ {\rm cm^{-1}}$, $c=0.0200\ {\rm mol\,L^{-1}}$:
+  $$
   G=1/R=1/(250\ \Omega)=0.00400\ {\rm S};
-  \]
-  \[
+  $$
+  $$
   \kappa=K_{\rm cell}G=(1.20\ {\rm cm^{-1}})(0.00400\ {\rm S})
   =0.00480\ {\rm S\,cm^{-1}};
-  \]
-  \[
+  $$
+  $$
   \Lambda_m=\frac{1000\kappa}{c}
   =\frac{1000(0.00480\ {\rm S\,cm^{-1}})}{0.0200\ {\rm mol\,L^{-1}}}
   =240\ {\rm S\,cm^2\,mol^{-1}}.
-  \]
-- Check: \(G\) = conductance; \(\kappa\) includes geometry; factor 1000 converts L to cm\(^3\). Calibrate cell constant; no equilibrium approximation.
+  $$
+- Check: $G$ = conductance; $\kappa$ includes geometry; factor 1000 converts L to cm$^3$. Calibrate cell constant; no equilibrium approximation.
 
-## 2. Variation of \(\kappa\), \(\Lambda_{\text{eq}}\), and \(\Lambda_m\) with Dilution & Debye–Hückel–Onsager Theory
+## 2. Variation of $\kappa$, $\Lambda_{\text{eq}}$, and $\Lambda_m$ with Dilution & Debye–Hückel–Onsager Theory
 
-### 2.1 Concentration Dependence of Specific Conductivity (\(\kappa\)) vs. Molar/Equivalent Conductivity (\(\Lambda_m, \Lambda_{\text{eq}}\))
+### 2.1 Concentration Dependence of Specific Conductivity ($\kappa$) vs. Molar/Equivalent Conductivity ($\Lambda_m, \Lambda_{\text{eq}}$)
 
 - **On dilution:**
-  - Fewer ions per volume → \(\kappa\) generally decreases.
-  - Weaker ion interactions + greater weak-electrolyte dissociation → \(\Lambda_m,\Lambda_{\rm eq}\) increase toward limits.
-- Infinite dilution: interionic interactions vanish; \(\Lambda_m\to\Lambda_m^\circ\).
+  - Fewer ions per volume → $\kappa$ generally decreases.
+  - Weaker ion interactions + greater weak-electrolyte dissociation → $\Lambda_m,\Lambda_{\rm eq}$ increase toward limits.
+- At infinite dilution, interionic interactions vanish and molar conductivity approaches $\Lambda_m^\circ$.
 
-### 2.2 \(\Lambda_m\) vs. \(\sqrt{c}\) Plots for Strong and Weak Electrolytes
+### 2.2 $\Lambda_m$ vs. $\sqrt{c}$ Plots for Strong and Weak Electrolytes
 
-- Strong electrolyte, low \(c\): near-linear \(\Lambda_m=\Lambda_m^\circ-K\sqrt c\); extrapolate to \(c=0\) for \(\Lambda_m^\circ\).
-- Weak electrolyte: pronounced upward curvature on dilution as \(\alpha\) rises; do not extrapolate using strong-electrolyte line.
-- For weak 1:1 electrolyte: \(\alpha\approx\Lambda_m/\Lambda_m^\circ\) and \(K_a=C\alpha^2/(1-\alpha)\).
+- Strong electrolyte, low $c$: near-linear $\Lambda_m=\Lambda_m^\circ-K\sqrt c$; extrapolate to $c=0$ for $\Lambda_m^\circ$.
+- For a weak electrolyte, ionization fraction $\alpha$ rises on dilution, causing pronounced upward curvature. Do not extrapolate using the strong-electrolyte line.
+- For weak 1:1 electrolyte: $\alpha\approx\Lambda_m/\Lambda_m^\circ$ and $K_a=C\alpha^2/(1-\alpha)$.
 
 ### 2.3 Debye–Hückel Ionic Atmosphere & Limiting Law Foundation
 
 - **Ionic atmosphere:**
-  - Central ion: statistical excess of opposite-charge ions around it.
-  - Applied field distorts atmosphere.
-  - Relaxation + electrophoretic effects retard ion motion.
+  - Around a central ion there is, on average, an excess of oppositely charged ions.
+  - An electric field distorts this atmosphere. Its delayed rearrangement pulls back on the ion: the **relaxation effect**.
+  - The moving atmosphere also drags solvent in the opposite direction, slowing the ion: the **electrophoretic effect**.
 - Dilution weakens atmosphere → smaller mobility correction.
-  - \(H^+,OH^-\): exceptionally high aqueous mobility via proton-transfer (Grotthuss) hopping.
-  - Li\(^+\): strongly hydrated → slower than small bare radius suggests.
+  - $H^+,OH^-$: exceptionally high aqueous mobility via proton-transfer (Grotthuss) hopping.
+  - Li$^+$: strongly hydrated → slower than small bare radius suggests.
 
 ### 2.4 Debye–Hückel–Onsager Conductance Equation
 
 - For dilute strong 1:1 electrolyte:
-  \[
+  $$
   \Lambda_m=\Lambda_m^\circ-(A+B\Lambda_m^\circ)\sqrt c.
-  \]
-- \(A,B\) depend on solvent, temperature, charge type and units; use supplied constants. Limiting law invalid for concentrated solutions.
+  $$
+- $A,B$ depend on solvent, temperature, charge type and units; use supplied constants. Limiting law invalid for concentrated solutions.
 
 ### 2.5 Worked Example: Debye–Hückel–Onsager Equation
 
 - **Example (KCl in water, 25 °C; dilute strong 1:1 electrolyte):**
   - Use supplied unit convention.
-  - \(\Lambda_m^\circ=149.86\ {\rm S\,cm^2\,mol^{-1}}\), \(c=1.00\times10^{-3}\ {\rm mol\,L^{-1}}\).
-  - \(A=60.2\ {\rm S\,cm^2\,mol^{-1}}({\rm mol\,L^{-1}})^{-1/2}\), \(B=0.229({\rm mol\,L^{-1}})^{-1/2}\).
-    \[
+  - $\Lambda_m^\circ=149.86\ {\rm S\,cm^2\,mol^{-1}}$, $c=1.00\times10^{-3}\ {\rm mol\,L^{-1}}$.
+  - $A=60.2\ {\rm S\,cm^2\,mol^{-1}}({\rm mol\,L^{-1}})^{-1/2}$, $B=0.229({\rm mol\,L^{-1}})^{-1/2}$.
+    $$
     \Lambda_m=149.86-[60.2+(0.229)(149.86)]\sqrt{1.00\times10^{-3}}
     =149.86-(94.52)(0.03162)
     =146.87\ {\rm S\,cm^2\,mol^{-1}}.
-    \]
-  - Check: decrement \(=2.99\ {\rm S\,cm^2\,mol^{-1}}\), \(2.0\%\) of \(\Lambda_m^\circ\).
+    $$
+  - Check: decrement $=2.99\ {\rm S\,cm^2\,mol^{-1}}$, $2.0\%$ of $\Lambda_m^\circ$.
   - Dilute limiting law: match solvent, temperature and concentration units; no extrapolation to concentrated solutions.
 
 ## 3. Kohlrausch's Law of Independent Migration of Ions
@@ -110,68 +110,68 @@
 ### 3.1 Statement, Mathematical Form, and Experimental Basis
 
 - Infinite dilution: independent ion contributions:
-  \[
+  $$
   \Lambda_m^\circ=\sum_i \nu_i\lambda_i^\circ,
-  \]
-  \(\nu_i\): ions per formula unit; \(\lambda_i^\circ\): limiting ionic molar conductivity.
+  $$
+  $\nu_i$: ions per formula unit; $\lambda_i^\circ$: limiting ionic molar conductivity.
 - Combine strong-electrolyte measurements with shared ions to obtain limits.
 
-### 3.2 Calculation of \(\Lambda_m^\circ\) for Weak Electrolytes
+### 3.2 Calculation of $\Lambda_m^\circ$ for Weak Electrolytes
 
 - Weak-acid limit from strong electrolytes:
-  \[
+  $$
   \Lambda^\circ({\rm CH_3COOH})=
   \Lambda^\circ({\rm HCl})+\Lambda^\circ({\rm CH_3COONa})-\Lambda^\circ({\rm NaCl}).
-  \]
+  $$
 - Worked combination and weak-acid application: §3.4.
 
-### 3.3 Limiting Molar Ionic Conductivities (\(\lambda_i^\circ\)) and Hydration Trends
+### 3.3 Limiting Molar Ionic Conductivities ($\lambda_i^\circ$) and Hydration Trends
 
-| Ion at 25 °C | \(\lambda_i^\circ\) (S cm\(^2\) mol\(^{-1}\)) | Interpretation |
+| Ion at 25 °C | $\lambda_i^\circ$ (S cm$^2$ mol$^{-1}$) | Interpretation |
 |---|---:|---|
-| H\(^+\) | 349.8 | proton hopping |
-| OH\(^-\) | 198.6 | proton-transfer network |
-| Li\(^+\) | 38.6 | strong hydration |
-| Na\(^+\) | 50.1 | hydrated |
-| K\(^+\) | 73.5 | less hydrated |
-| Cl\(^-\) | 76.4 | weak-to-moderate hydration |
-- \(\lambda_i^\circ=|z_i|Fu_i^\circ\) when \(u_i\) is electrical mobility in m\(^2\) V\(^{-1}\) s\(^{-1}\) and \(\lambda\) is in S m\(^2\) mol\(^{-1}\).
+| H$^+$ | 349.8 | proton hopping |
+| OH$^-$ | 198.6 | proton-transfer network |
+| Li$^+$ | 38.6 | strong hydration |
+| Na$^+$ | 50.1 | hydrated |
+| K$^+$ | 73.5 | less hydrated |
+| Cl$^-$ | 76.4 | weak-to-moderate hydration |
+- $\lambda_i^\circ=|z_i|Fu_i^\circ$ when $u_i$ is electrical mobility in m$^2$ V$^{-1}$ s$^{-1}$ and $\lambda$ is in S m$^2$ mol$^{-1}$.
 
-### 3.4 Worked Example: Kohlrausch Combination and \(K_a\)
+### 3.4 Worked Example: Kohlrausch Combination and $K_a$
 
-- At 25 °C, \(\Lambda^\circ(\mathrm{HCl})=426.0\), \(\Lambda^\circ(\mathrm{CH_3COONa})=91.0\), and \(\Lambda^\circ(\mathrm{NaCl})=126.4\ {\rm S\,cm^2\,mol^{-1}}\). Cancel \(Na^+\), \(Cl^-\):
-  \[
+- At 25 °C, $\Lambda^\circ(\mathrm{HCl})=426.0$, $\Lambda^\circ(\mathrm{CH_3COONa})=91.0$, and $\Lambda^\circ(\mathrm{NaCl})=126.4\ {\rm S\,cm^2\,mol^{-1}}$. Cancel $Na^+$, $Cl^-$:
+  $$
   \Lambda^\circ(\mathrm{CH_3COOH})=
   426.0+91.0-126.4=390.6\ {\rm S\,cm^2\,mol^{-1}}.
-  \]
-- For \(0.0100\ {\rm mol\,L^{-1}}\) acetic acid at 25 °C, a self-consistent dilute-limit value is \(\Lambda_m\approx16.2\ {\rm S\,cm^2\,mol^{-1}}\) (using \(K_a=1.80\times10^{-5}\) and \(\Lambda_m^\circ=390.6\)):
-  \[
+  $$
+- For $0.0100\ {\rm mol\,L^{-1}}$ acetic acid at 25 °C, a self-consistent dilute-limit value is $\Lambda_m\approx16.2\ {\rm S\,cm^2\,mol^{-1}}$ (using $K_a=1.80\times10^{-5}$ and $\Lambda_m^\circ=390.6$):
+  $$
   \alpha\approx\Lambda_m/\Lambda_m^\circ=16.2/390.6=0.0415;
   \quad K_a=\frac{C\alpha^2}{1-\alpha}
   =\frac{(0.0100)(0.0415)^2}{1-0.0415}
   \approx1.80\times10^{-5}\ {\rm mol\,L^{-1}}.
-  \]
-- Check: \(\alpha\approx4.15\%\); use the concentration-constant convention and treat the conductivity-derived value as approximate because finite-concentration mobility/activity effects are neglected.
+  $$
+- Check: $\alpha\approx4.15\%$; use the concentration-constant convention and treat the conductivity-derived value as approximate because finite-concentration mobility/activity effects are neglected.
 
-## 4. Transference (Transport) Number (\(t_+, t_-\))
+## 4. Transference (Transport) Number ($t_+, t_-$)
 
-### 4.1 Definition, Sum Rule, and Relation to \(\lambda_i^\circ\)
+### 4.1 Definition, Sum Rule, and Relation to $\lambda_i^\circ$
 
-- \(t_i=I_i/I_{\rm total}\): fraction of current carried by ion \(i\); for binary electrolyte \(t_++t_-=1\), \(0\le t_i\le1\).
-- At infinite dilution: \(t_+^\circ=\nu_+\lambda_+^\circ/\Lambda_m^\circ\), \(t_-^\circ=\nu_-\lambda_-^\circ/\Lambda_m^\circ\).
+- $t_i=I_i/I_{\rm total}$: fraction of current carried by ion $i$; for binary electrolyte $t_++t_-=1$, $0\le t_i\le1$.
+- At infinite dilution: $t_+^\circ=\nu_+\lambda_+^\circ/\Lambda_m^\circ$, $t_-^\circ=\nu_-\lambda_-^\circ/\Lambda_m^\circ$.
 - Transport number ≠ mole fraction; fewer ions can carry more current if mobility is high.
 
 ### 4.2 Experimental Determination: Hittorf's Method
 
 - **Hittorf method:**
   - Three compartments: anode, middle, cathode.
-  - Known charge \(Q=It\); assay concentration changes near electrodes.
+  - Known charge $Q=It$; assay concentration changes near electrodes.
   - Account separately for electrode reaction and migration.
-- **CuSO\(_4\) with Cu electrodes:** \(N=Q/(2F)\) mol Cu reacts.
-  - Cathode: \(N\) mol Cu\(^{2+}\) deposited; \(t_+N\) mol migrates in.
-  - Observed salt decrease: \((1-t_+)N=t_-N\).
-  - Anode: Cu dissolves; salt gain \(t_-N\).
-- **Example:** \(Q=193.0\ {\rm C}\), \(F=96485\ {\rm C\,mol^{-1}}\); \(N=193/(2F)=1.000\times10^{-3}\) mol. If cathode-region CuSO\(_4\) loss is \(6.00\times10^{-4}\) mol, \(t_-=0.600,\ t_+=0.400\).
+- **CuSO$_4$ with Cu electrodes:** $N=Q/(2F)$ mol Cu reacts.
+  - Cathode: $N$ mol Cu$^{2+}$ deposited; $t_+N$ mol migrates in.
+  - Observed salt decrease: $(1-t_+)N=t_-N$.
+  - Anode: Cu dissolves; salt gain $t_-N$.
+- **Example:** $Q=193.0\ {\rm C}$, $F=96485\ {\rm C\,mol^{-1}}$; $N=193/(2F)=1.000\times10^{-3}$ mol. If cathode-region CuSO$_4$ loss is $6.00\times10^{-4}$ mol, $t_-=0.600,\ t_+=0.400$.
 - Middle compartment: mixing check. Diffusion, convection, solvent transfer or side reactions invalidate simple bookkeeping.
 
 ### 4.3 Experimental Determination: Moving Boundary Method
@@ -179,120 +179,120 @@
 - **Moving-boundary method:**
   - Leading electrolyte: ion of interest.
   - Indicator: shared counterion, slower same-sign ion; boundary must remain sharp.
-  - Example for \(t_{H^+}\): HCl leading electrolyte and CdCl\(_2\) indicator.
-- Boundary charge sweeps \(cAL\) mol ion:
-  \[
+  - Example for $t_{H^+}$: HCl leading electrolyte and CdCl$_2$ indicator.
+- Boundary charge sweeps $cAL$ mol ion:
+  $$
   t_i=\frac{|z_i|FcAL}{Q}=\frac{|z_i|FcAL}{I\Delta t}.
-  \]
-- Units: \(c\) mol m\(^{-3}\), \(A\) m\(^2\), \(L\) m, \(Q\) C. Maintain density ordering; suppress diffusion/convection and electrode side reactions.
-- **Moving-boundary example:** 0.0100 M monovalent ion; \(A=0.100\ {\rm cm^2}\), \(L=8.50\ {\rm cm}\), \(Q=1.00\) C.
-  - Swept volume: \(0.850\ {\rm cm^3}=8.50\times10^{-4}\) L.
-  - Moles: \(8.50\times10^{-6}\).
-  - Transport number: \(t=F n/Q=0.820\).
+  $$
+- Units: $c$ mol m$^{-3}$, $A$ m$^2$, $L$ m, $Q$ C. Maintain density ordering; suppress diffusion/convection and electrode side reactions.
+- **Moving-boundary example:** 0.0100 M monovalent ion; $A=0.100\ {\rm cm^2}$, $L=8.50\ {\rm cm}$, $Q=1.00$ C.
+  - Swept volume: $0.850\ {\rm cm^3}=8.50\times10^{-4}$ L.
+  - Moles: $8.50\times10^{-6}$.
+  - Transport number: $t=F n/Q=0.820$.
 
 ### 4.4 Abnormal Transference Numbers
 
-- Ideal binary electrolyte: \(0\le t_i\le1\), \(t_++t_-=1\).
+- Ideal binary electrolyte: $0\le t_i\le1$, $t_++t_-=1$.
   - An apparent Hittorf value outside this range flags an invalid simple account: possible causes include electrode products, solvent transport, diffusion, concentration-dependent complexation or analysis error.
   - It does not indicate a negative physical current fraction.
 
 ### 4.5 Worked Examples: Hittorf and Moving Boundary
 
-- **Hittorf (CuSO\(_4\), Cu electrodes):** with \(Q=193.0\ {\rm C}\), \(F=96485\ {\rm C\,mol^{-1}}\), copper reaction \(Cu^{2+}+2e^-\rightleftharpoons Cu\):
-  \[
+- **Hittorf (CuSO$_4$, Cu electrodes):** with $Q=193.0\ {\rm C}$, $F=96485\ {\rm C\,mol^{-1}}$, copper reaction $Cu^{2+}+2e^-\rightleftharpoons Cu$:
+  $$
   n_{\rm Cu}=Q/(2F)=193.0/[2(96485)]=1.000\times10^{-3}\ {\rm mol}.
-  \]
-  - Cathode-compartment CuSO\(_4\) loss: \(6.00\times10^{-4}\ {\rm mol}\).
-  - \(t_-=6.00\times10^{-4}/1.000\times10^{-3}=0.600\); \(t_+=1-t_-=0.400\).
-  - Ratios: mol/mol (dimensionless); verify both in \([0,1]\).
-- **Moving boundary:** for \(c=0.0100\ {\rm mol\,L^{-1}}\), \(A=0.100\ {\rm cm^2}\), \(L=8.50\ {\rm cm}\), \(z=1\), \(Q=1.00\ {\rm C}\):
-  \[
+  $$
+  - Cathode-compartment CuSO$_4$ loss: $6.00\times10^{-4}\ {\rm mol}$.
+  - $t_-=6.00\times10^{-4}/1.000\times10^{-3}=0.600$; $t_+=1-t_-=0.400$.
+  - Ratios: mol/mol (dimensionless); verify both in $[0,1]$.
+- **Moving boundary:** for $c=0.0100\ {\rm mol\,L^{-1}}$, $A=0.100\ {\rm cm^2}$, $L=8.50\ {\rm cm}$, $z=1$, $Q=1.00\ {\rm C}$:
+  $$
   V=AL=0.850\ {\rm cm^3}=8.50\times10^{-4}\ {\rm L};
   \quad n=cV=(0.0100)(8.50\times10^{-4})=8.50\times10^{-6}\ {\rm mol};
-  \]
-  \[
+  $$
+  $$
   t_+=\frac{zFn}{Q}
   =\frac{(1)(96485\ {\rm C\,mol^{-1}})(8.50\times10^{-6}\ {\rm mol})}{1.00\ {\rm C}}
   =0.820.
-  \]
-  Check: dimensionless \(0\le t_+\le1\); match concentration and swept-volume units.
+  $$
+  Check: dimensionless $0\le t_+\le1$; match concentration and swept-volume units.
 
-## 5. Ionic Mobility (\(u_i\)) and Walden's Rule
+## 5. Ionic Mobility ($u_i$) and Walden's Rule
 
-### 5.1 Ionic Mobility (\(u_i\)) and Relation to \(\lambda_i^\circ\)
+### 5.1 Ionic Mobility ($u_i$) and Relation to $\lambda_i^\circ$
 
-- Mobility \(u_i=v_i/E\): drift velocity / field; m\(^2\) V\(^{-1}\) s\(^{-1}\).
-- \(\lambda_i=|z_i|Fu_i\) in consistent SI units. Greater charge/mobility → greater ionic conductivity.
-- **Example:** \(\lambda^\circ_{H^+}=349.8\ {\rm S\,cm^2\,mol^{-1}}=0.03498\ {\rm S\,m^2\,mol^{-1}}\); \(u=0.03498/F=3.63\times10^{-7}\ {\rm m^2\,V^{-1}s^{-1}}\).
+- Mobility $u_i=v_i/E$: drift velocity / field; m$^2$ V$^{-1}$ s$^{-1}$.
+- $\lambda_i=|z_i|Fu_i$ in consistent SI units. Greater charge/mobility → greater ionic conductivity.
+- **Example:** $\lambda^\circ_{H^+}=349.8\ {\rm S\,cm^2\,mol^{-1}}=0.03498\ {\rm S\,m^2\,mol^{-1}}$; $u=0.03498/F=3.63\times10^{-7}\ {\rm m^2\,V^{-1}s^{-1}}$.
 
-### 5.2 Stokes' Law, Solvated Radius (\(r_s\)), and Walden's Rule
+### 5.2 Stokes' Law, Solvated Radius ($r_s$), and Walden's Rule
 
-- Spherical solvated ion, continuum estimate: \(u\approx |z|e/(6\pi\eta r_s)\); \(r_s\) is effective hydrodynamic/solvated radius, not crystal radius.
-- Walden rule: \(\lambda_i^\circ\eta\approx\) constant for same ion in comparable dilute solutions; viscosity and solvation changes affect mobility.
+- Spherical solvated ion, continuum estimate: $u\approx |z|e/(6\pi\eta r_s)$; $r_s$ is effective hydrodynamic/solvated radius, not crystal radius.
+- Walden rule: $\lambda_i^\circ\eta\approx$ constant for same ion in comparable dilute solutions; viscosity and solvation changes affect mobility.
 
 ### 5.3 Worked Examples: Mobility and Walden Estimate
 
-- **Mobility from limiting conductivity:** for \(H^+\), \(\lambda^\circ=349.8\ {\rm S\,cm^2\,mol^{-1}}=349.8\times10^{-4}=0.03498\ {\rm S\,m^2\,mol^{-1}}\):
-  \[
+- **Mobility from limiting conductivity:** for $H^+$, $\lambda^\circ=349.8\ {\rm S\,cm^2\,mol^{-1}}=349.8\times10^{-4}=0.03498\ {\rm S\,m^2\,mol^{-1}}$:
+  $$
   u^\circ=\frac{\lambda^\circ}{|z|F}
   =\frac{0.03498\ {\rm S\,m^2\,mol^{-1}}}{(1)(96485\ {\rm C\,mol^{-1}})}
   =3.63\times10^{-7}\ {\rm m^2\,V^{-1}\,s^{-1}}.
-  \]
-- **Walden estimate:** if \(Na^+\) has \(\lambda^\circ_1=50.1\ {\rm S\,cm^2\,mol^{-1}}\) in water (\(\eta_1=0.890\ {\rm mPa\,s}\)), then for a solvent with \(\eta_2=1.78\ {\rm mPa\,s}\):
-  \[
+  $$
+- **Walden estimate:** if $Na^+$ has $\lambda^\circ_1=50.1\ {\rm S\,cm^2\,mol^{-1}}$ in water ($\eta_1=0.890\ {\rm mPa\,s}$), then for a solvent with $\eta_2=1.78\ {\rm mPa\,s}$:
+  $$
   \lambda^\circ_2\approx\lambda^\circ_1\eta_1/\eta_2
   =(50.1)(0.890)/(1.78)=25.1\ {\rm S\,cm^2\,mol^{-1}}.
-  \]
-- Check: \(\lambda\eta\) units match on both sides. Walden scaling: estimate only when ion solvation/association remain comparable.
+  $$
+- Check: $\lambda\eta$ units match on both sides. Walden scaling: estimate only when ion solvation/association remain comparable.
 
 ## 6. Applications of Conductance Measurements
 
-### 6.1 Degree of Ionization (\(\alpha\)) and Dissociation Constant (\(K_a, K_b\)) of Weak Electrolytes
+### 6.1 Degree of Ionization ($\alpha$) and Dissociation Constant ($K_a, K_b$) of Weak Electrolytes
 
-- Weak electrolyte, concentration \(C\): \(\alpha\approx\Lambda_m/\Lambda_m^\circ\). 1:1 acid: \(K_a=C\alpha^2/(1-\alpha)\); analogous \(K_b\) for weak base.
-- Use \(\Lambda_m^\circ\) from Kohlrausch's law; do not directly extrapolate weak electrolyte.
+- Weak electrolyte, concentration $C$: $\alpha\approx\Lambda_m/\Lambda_m^\circ$. 1:1 acid: $K_a=C\alpha^2/(1-\alpha)$; analogous $K_b$ for weak base.
+- Use $\Lambda_m^\circ$ from Kohlrausch's law; do not directly extrapolate weak electrolyte.
 
-### 6.2 Solubility (\(S\)) and Solubility Product (\(K_{sp}\)) of Sparingly Soluble Salts
+### 6.2 Solubility ($S$) and Solubility Product ($K_{sp}$) of Sparingly Soluble Salts
 
-- Measure saturated solution \(\kappa\), subtract pure-water/background conductivity; \(S\approx1000\kappa/\Lambda_m^\circ\) if \(\kappa\) in S cm\(^{-1}\), \(\Lambda^\circ\) in S cm\(^2\) mol\(^{-1}\), \(S\) in mol L\(^{-1}\).
-- For 1:1 AgCl, \(K_{sp}\approx S^2\). **Example:** corrected \(\kappa=2.00\times10^{-6}\ {\rm S\,cm^{-1}}\), \(\Lambda^\circ=138.3\ {\rm S\,cm^2\,mol^{-1}}\): \(S=1.45\times10^{-5}\) M; \(K_{sp}=2.10\times10^{-10}\).
+- Measure saturated solution $\kappa$, subtract pure-water/background conductivity; $S\approx1000\kappa/\Lambda_m^\circ$ if $\kappa$ in S cm$^{-1}$, $\Lambda^\circ$ in S cm$^2$ mol$^{-1}$, $S$ in mol L$^{-1}$.
+- For 1:1 AgCl, $K_{sp}\approx S^2$. **Example:** corrected $\kappa=2.00\times10^{-6}\ {\rm S\,cm^{-1}}$, $\Lambda^\circ=138.3\ {\rm S\,cm^2\,mol^{-1}}$: $S=1.45\times10^{-5}$ M; $K_{sp}=2.10\times10^{-10}$.
 - Assumptions: very dilute saturated solution; no complexing agent/common ion; negligible activity effects.
 
-### 6.3 Ionic Product of Water (\(K_w\))
+### 6.3 Ionic Product of Water ($K_w$)
 
-- \(\Lambda^\circ(H_2O)=\lambda^\circ_{H^+}+\lambda^\circ_{OH^-}=548.4\ {\rm S\,cm^2\,mol^{-1}}\).
-- Correct pure-water \(\kappa\) for CO\(_2\)/impurities; \(c\approx1000\kappa/\Lambda^\circ\), \(K_w\approx c^2\).
-- **Example:** \(\kappa=5.5\times10^{-8}\ {\rm S\,cm^{-1}}\): \(c\approx1.00\times10^{-7}\) M and \(K_w\approx1.0\times10^{-14}\).
+- $\Lambda^\circ(H_2O)=\lambda^\circ_{H^+}+\lambda^\circ_{OH^-}=548.4\ {\rm S\,cm^2\,mol^{-1}}$.
+- Correct pure-water $\kappa$ for CO$_2$/impurities; $c\approx1000\kappa/\Lambda^\circ$, $K_w\approx c^2$.
+- **Example:** $\kappa=5.5\times10^{-8}\ {\rm S\,cm^{-1}}$: $c\approx1.00\times10^{-7}$ M and $K_w\approx1.0\times10^{-14}$.
 
-### 6.4 Hydrolysis Constant (\(K_h\)) and Degree of Hydrolysis (\(h\)) of a Salt
+### 6.4 Hydrolysis Constant ($K_h$) and Degree of Hydrolysis ($h$) of a Salt
 
-- For \(A^-+H_2O\rightleftharpoons HA+OH^-\), \(K_h=K_w/K_a=C h^2/(1-h)\). Conductance distinguishes replacement of weakly conducting \(A^-\) by faster \(OH^-\):
-  \[
+- For $A^-+H_2O\rightleftharpoons HA+OH^-$, $K_h=K_w/K_a=C h^2/(1-h)$. Conductance distinguishes replacement of weakly conducting $A^-$ by faster $OH^-$:
+  $$
   h=\frac{\Lambda_{\rm obs}-\Lambda^\circ_{\rm salt}}{\lambda^\circ_{OH^-}-\lambda^\circ_{A^-}}.
-  \]
-- Calculate \(K_h=C h^2/(1-h)\).
+  $$
+- Calculate $K_h=C h^2/(1-h)$.
   - Assumes limiting ionic mobilities (extreme dilution); neglects activity corrections.
-  - Weak-base cation salt: use \(H^+\) in corresponding expression instead of \(BH^+\).
+  - Weak-base cation salt: use $H^+$ in corresponding expression instead of $BH^+$.
 
 ### 6.5 Worked Example: Conductance-Derived Hydrolysis
 
 - **Conductance-derived acetate hydrolysis:**
-  - \(C=1.00\times10^{-3}\ {\rm mol\,L^{-1}}\) sodium acetate.
-  - Limiting ionic values: \(\Lambda^\circ_{\rm NaOAc}=91.0\), \(\lambda^\circ_{\rm Na^+}=50.1\), and \(\lambda^\circ_{\rm OH^-}=198.6\ {\rm S\,cm^2\,mol^{-1}}\).
-  - Therefore, \(\lambda^\circ_{\rm Ac^-}=91.0-50.1=40.9\ {\rm S\,cm^2\,mol^{-1}}\).
-  - Given limiting-mobility-corrected \(\Lambda_{\rm obs}=91.118\ {\rm S\,cm^2\,mol^{-1}}\):
-    \[
+  - $C=1.00\times10^{-3}\ {\rm mol\,L^{-1}}$ sodium acetate.
+  - Limiting ionic values: $\Lambda^\circ_{\rm NaOAc}=91.0$, $\lambda^\circ_{\rm Na^+}=50.1$, and $\lambda^\circ_{\rm OH^-}=198.6\ {\rm S\,cm^2\,mol^{-1}}$.
+  - Therefore, $\lambda^\circ_{\rm Ac^-}=91.0-50.1=40.9\ {\rm S\,cm^2\,mol^{-1}}$.
+  - Given limiting-mobility-corrected $\Lambda_{\rm obs}=91.118\ {\rm S\,cm^2\,mol^{-1}}$:
+    $$
     h=\frac{\Lambda_{\rm obs}-\Lambda^\circ_{\rm NaOAc}}
     {\lambda^\circ_{\rm OH^-}-\lambda^\circ_{\rm Ac^-}}
     =\frac{91.118-91.0}{198.6-40.9}
     =7.48\times10^{-4}.
-    \]
-- \(K_h=C h^2/(1-h)=(1.00\times10^{-3})(7.48\times10^{-4})^2/(1-7.48\times10^{-4})=5.60\times10^{-10}\ {\rm mol\,L^{-1}}\).
-  - Compare \(K_w/K_a=1.00\times10^{-14}/(1.80\times10^{-5})=5.56\times10^{-10}\ {\rm mol\,L^{-1}}\); the \(0.7\%\) difference is rounding.
+    $$
+- $K_h=C h^2/(1-h)=(1.00\times10^{-3})(7.48\times10^{-4})^2/(1-7.48\times10^{-4})=5.60\times10^{-10}\ {\rm mol\,L^{-1}}$.
+  - Compare $K_w/K_a=1.00\times10^{-14}/(1.80\times10^{-5})=5.56\times10^{-10}\ {\rm mol\,L^{-1}}$; the $0.7\%$ difference is rounding.
 - **Checks and assumptions:**
-  - \(h\ll1\), and \(Ch\approx7.5\times10^{-7}\ {\rm mol\,L^{-1}}\) exceeds \(10^{-7}\ {\rm mol\,L^{-1}}\) water ionization.
+  - $h\ll1$, and $Ch\approx7.5\times10^{-7}\ {\rm mol\,L^{-1}}$ exceeds $10^{-7}\ {\rm mol\,L^{-1}}$ water ionization.
   - Illustration assumes dilute solution and correction/extrapolation for finite-concentration mobility effects.
-  - For \(K_{sp}\), \(K_w\), solubility: subtract solvent/background conductivity first.
+  - For $K_{sp}$, $K_w$, solubility: subtract solvent/background conductivity first.
 
 ## 7. Conductometric Titrations (Acid–Base)
 
@@ -301,36 +301,36 @@
 - **Conductometric titration:**
   - Measure conductance after each titrant addition; neutralization changes ionic identities/mobilities.
   - Endpoint: intersection of pre-/post-equivalence trends; no indicator.
-- Dilution correction (if comparing concentration at original volume): \(G_{\rm corr}=G_{\rm meas}(V_0+V)/V_0\), if cell constant unchanged and added titrant volume is \(V\). Alternatively use direct trends when dilution small.
+- Dilution correction (if comparing concentration at original volume): $G_{\rm corr}=G_{\rm meas}(V_0+V)/V_0$, if cell constant unchanged and added titrant volume is $V$. Alternatively use direct trends when dilution small.
 
 ![Conductometric acid–base titration shapes](images/04_conductometric_titrations.svg)
 
-### 7.2 Strong Acid vs. Strong Base (SA–SB, e.g., \(\text{HCl}\) vs. \(\text{NaOH}\))
+### 7.2 Strong Acid vs. Strong Base (SA–SB, e.g., $\text{HCl}$ vs. $\text{NaOH}$)
 
 - **Strong acid–strong base curve:**
-  - Fast \(H^+\) → high initial conductance.
-  - Base replaces \(H^+\) with slower \(Na^+\); conductance falls to near-equivalence minimum.
-  - Excess \(OH^-\) → steep conductance rise.
+  - Fast $H^+$ → high initial conductance.
+  - Base replaces $H^+$ with slower $Na^+$; conductance falls to near-equivalence minimum.
+  - Excess $OH^-$ → steep conductance rise.
 
-### 7.3 Weak Acid vs. Strong Base (WA–SB, e.g., \(\text{CH}_3\text{COOH}\) vs. \(\text{NaOH}\))
+### 7.3 Weak Acid vs. Strong Base (WA–SB, e.g., $\text{CH}_3\text{COOH}$ vs. $\text{NaOH}$)
 
 - **Weak acid–strong base curve:**
   - Low initial conductance; neutralization forms dissociated sodium acetate → gradual rise.
-  - After equivalence: excess mobile \(OH^-\) → steeper rise.
+  - After equivalence: excess mobile $OH^-$ → steeper rise.
 
-### 7.4 Strong Acid vs. Weak Base (SA–WB, e.g., \(\text{HCl}\) vs. \(\text{NH}_4\text{OH}\))
+### 7.4 Strong Acid vs. Weak Base (SA–WB, e.g., $\text{HCl}$ vs. $\text{NH}_4\text{OH}$)
 
-- \(H^+\) is replaced by \(NH_4^+\), causing a decrease to equivalence; beyond equivalence, weakly ionized NH\(_4\)OH adds little conductance, giving a flatter/slight rise.
+- $H^+$ is replaced by $NH_4^+$, causing a decrease to equivalence; beyond equivalence, weakly ionized NH$_4$OH adds little conductance, giving a flatter/slight rise.
 
-### 7.5 Weak Acid vs. Weak Base (WA–WB, e.g., \(\text{CH}_3\text{COOH}\) vs. \(\text{NH}_4\text{OH}\))
+### 7.5 Weak Acid vs. Weak Base (WA–WB, e.g., $\text{CH}_3\text{COOH}$ vs. $\text{NH}_4\text{OH}$)
 
 - Conductance generally increases as ammonium acetate forms, but weakly ionized titrant causes small post-equivalence change; endpoint is poorly defined conductometrically.
 
-### 7.6 Mixture of Strong Acid + Weak Acid vs. Strong Base (SA + WA vs. SB, e.g., \(\text{HCl} + \text{CH}_3\text{COOH}\) vs. \(\text{NaOH}\))
+### 7.6 Mixture of Strong Acid + Weak Acid vs. Strong Base (SA + WA vs. SB, e.g., $\text{HCl} + \text{CH}_3\text{COOH}$ vs. $\text{NaOH}$)
 
-- First break: HCl neutralized; \(H^+\) replaced by \(Na^+\) → conductance decreases.
+- First break: HCl neutralized; $H^+$ replaced by $Na^+$ → conductance decreases.
 - Between breaks: acetic acid → acetate salt; gradual conductance rise.
-- Second break: both acids consumed; excess \(OH^-\) produces a sharp rise. Two intersection volumes give amounts of strong and weak acid by stoichiometry.
+- Second break: both acids consumed; excess $OH^-$ produces a sharp rise. Two intersection volumes give amounts of strong and weak acid by stoichiometry.
 
 ### 7.7 Summary Table and Worked Endpoint Example
 
@@ -342,34 +342,14 @@
 | WA–WB | gradual rise | little change | weak/uncertain |
 | SA+WA–SB | fall, then gradual rise | sharp rise | two breaks |
 
-- Plot corrected \(G\) (or \(\kappa\)) vs titrant volume; endpoint = intersection of line segments, not noisy extreme.
+- Plot corrected $G$ (or $\kappa$) vs titrant volume; endpoint = intersection of line segments, not noisy extreme.
 - **Strong acid–strong base endpoint from line intersections:**
-  - Corrected readings after adding \(0.100\ {\rm mol\,L^{-1}}\) NaOH:
-    - \(G=12.0\ {\rm mS}\) at \(0.0\ {\rm mL}\); \(5.60\ {\rm mS}\) at \(20.0\ {\rm mL}\).
-    - \(4.64\ {\rm mS}\) at \(30.0\ {\rm mL}\); \(7.20\ {\rm mS}\) at \(50.0\ {\rm mL}\).
-  - Pre-equivalence line through the first two points: \(G=12.0-0.320V\).
-  - Post-equivalence line through the last two points: \(G=0.800+0.128V\), with \(V\) in mL and \(G\) in mS.
-- Set the lines equal: \(12.0-0.320V=0.800+0.128V\), so \(V_{\rm eq}=11.2/0.448=25.0\ {\rm mL}\).
-  - For \(25.0\ {\rm mL}\) monoprotic HCl, \(n_{\rm acid}=C_bV_{\rm eq}=(0.100\ {\rm mol\,L^{-1}})(0.0250\ {\rm L})=2.50\times10^{-3}\ {\rm mol}\).
-  - Therefore, \(C_{\rm acid}=2.50\ {\rm mmol}/25.0\ {\rm mL}=0.100\ {\rm mol\,L^{-1}}\).
+  - Corrected readings after adding $0.100\ {\rm mol\,L^{-1}}$ NaOH:
+    - $G=12.0\ {\rm mS}$ at $0.0\ {\rm mL}$; $5.60\ {\rm mS}$ at $20.0\ {\rm mL}$.
+    - $4.64\ {\rm mS}$ at $30.0\ {\rm mL}$; $7.20\ {\rm mS}$ at $50.0\ {\rm mL}$.
+  - Pre-equivalence line through the first two points: $G=12.0-0.320V$.
+  - Post-equivalence line through the last two points: $G=0.800+0.128V$, with $V$ in mL and $G$ in mS.
+- Set the lines equal: $12.0-0.320V=0.800+0.128V$, so $V_{\rm eq}=11.2/0.448=25.0\ {\rm mL}$.
+  - For $25.0\ {\rm mL}$ monoprotic HCl, $n_{\rm acid}=C_bV_{\rm eq}=(0.100\ {\rm mol\,L^{-1}})(0.0250\ {\rm L})=2.50\times10^{-3}\ {\rm mol}$.
+  - Therefore, $C_{\rm acid}=2.50\ {\rm mmol}/25.0\ {\rm mL}=0.100\ {\rm mol\,L^{-1}}$.
   - Equivalence = intersection; not necessarily lowest noisy reading.
-
-### Syllabus check
-
-- **Covered:**
-  - \(R,G,\rho,\kappa\), cell constant/measurement and molar/equivalent conductivity units.
-  - Dilution trends, Debye–Hückel–Onsager, Kohlrausch law and weak-electrolyte limit.
-  - Transference definitions, Hittorf/moving boundary, abnormal values and mobility/Walden relation.
-  - \(\alpha,K_a,K_{sp},K_w,K_h,h\) applications; all acid–base conductometric titrations.
-- **Diagrams:** [conductance cell and transport methods](images/04_conductance_methods.svg); [conductometric titration curves](images/04_conductometric_titrations.svg).
-- **Application patterns:**
-  - Cell-constant conversion; Onsager and Kohlrausch calculations.
-  - Hittorf and moving-boundary calculations; mobility/Walden estimate.
-  - Conductivity-derived \(K_{sp},K_w,K_h\); endpoint reading and titration calculation.
-
-### Local sources and outline
-
-- [Syllabus checklist](../../physical_outline/SYLLABUS_COVERAGE.md#iv-electrochemistry-i)
-- [Detailed topic outline and source map](../../physical_outline/04_electrochemistry_i.md)
-- [Local ionic-equilibrium/conductance summary](../../extracted_reference/03_physical_chemistry/02_Ionic_Equilibrium_and_Electrochemistry.md); [transport number worked reference](../../extracted_reference/03_physical_chemistry/10_Transport_Numbers_and_Concentration_Cells.md)
-- [NCERT Electrochemistry](../../raw_data/03_physical_chemistry/ncert_12_part1/lech102.pdf); [Kohlrausch's law](../../raw_data/03_physical_chemistry/specialized_topics/Kohlrausch's_Law.md); [ion transport number](../../raw_data/03_physical_chemistry/specialized_topics/Ion_transport_number.md)

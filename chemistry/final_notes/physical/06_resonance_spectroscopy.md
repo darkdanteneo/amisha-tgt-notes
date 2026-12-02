@@ -1,29 +1,29 @@
 # 06. Resonance Spectroscopy: NMR, ESR/EPR and Mössbauer
 
 **Exam map:**
-- **NMR:** nuclear spin, resonance, chemical shift, coupling/splitting, relaxation/exchange, and first-/second-order spectra.
-- **ESR/EPR:** electron-spin resonance and hyperfine pattern.
+- **NMR (nuclear magnetic resonance):** nuclear spin, resonance, chemical shift, coupling/splitting, relaxation/exchange, and first-/second-order spectra.
+- **ESR/EPR (electron spin resonance/electron paramagnetic resonance):** electron-spin resonance and hyperfine pattern.
 - **Mössbauer:** recoil-free nuclear γ-resonance and its three hyperfine observables.
 
 ## 1. Nuclear magnetic resonance (NMR)
 
 ### Principle and resonance
 
-- Spin $I\ne0$: angular momentum $\mathbf I$, magnetic moment $\boldsymbol\mu=\gamma\hbar\mathbf I$; static field $B_0$ → $2I+1$ Zeeman orientations.
+- A nucleus with spin $I\ne0$ has angular momentum $\mathbf I$ and magnetic moment $\boldsymbol\mu=\gamma\hbar\mathbf I$. In a static field $B_0$, it has $2I+1$ Zeeman orientations.
 - Spin-$\tfrac12$ (e.g. $^1\mathrm H$): $m_I=\pm\tfrac12$, $E_m=-m_I\gamma\hbar B_0$; resonance: $\Delta E=|\gamma|\hbar B_0=h\nu_0$.
 - **Larmor frequency:** $\omega_0=|\gamma|B_0$ and $\nu_0=|\gamma|B_0/(2\pi)$.
-  - RF absorption: $\Delta m_I=\pm1$.
+  - Radiofrequency (RF) absorption: $\Delta m_I=\pm1$.
   - Lower-level Boltzmann excess: $N_l/N_u=e^{\Delta E/k_BT}$; small population difference → low NMR sensitivity.
 - **NMR acquisition:**
-  - FT-NMR: short RF pulse tips magnetization → decaying free-induction signal → Fourier transform.
-  - CW-NMR: sweep frequency or field.
+  - Fourier-transform NMR (FT-NMR): a short RF pulse tips magnetization. The resulting decaying free-induction signal is Fourier transformed to obtain the spectrum.
+  - Continuous-wave NMR (CW-NMR): sweep frequency or field.
 
 ![NMR chemical shift, Zeeman levels and first-order splitting](images/06_nmr_spectra.svg)
 
 ### Chemical shift and $^1\mathrm H$ assignment
 
-- Electron shielding: $B_{eff}=B_0(1-\sigma)$. More shielding → upfield/lower $\delta$; deshielding → downfield/higher $\delta$.
-- TMS reference: $\delta=0$ ppm;
+- Electron shielding lowers the field at the nucleus: $B_{eff}=B_0(1-\sigma)$. More shielding shifts a signal upfield (lower $\delta$); deshielding shifts it downfield (higher $\delta$).
+- Tetramethylsilane (TMS) is the reference: $\delta=0$ parts per million (ppm);
   $$\delta=\frac{\nu_{sample}-\nu_{TMS}}{\nu_0}\times10^6.$$
   $\Delta\nu$ in Hz depends on field; ppm does not. 300 MHz: 1 ppm = 300 Hz; 600 MHz: 1 ppm = 600 Hz.
 - Approximate proton regions; solvent, concentration, H-bonding and substituents shift values:
@@ -40,7 +40,7 @@
 
 - **O–H/N–H:** exchangeable, variable, possibly broad; D$_2$O exchange removes signals. H-bonding usually shifts O–H downfield.
 - **Alkynyl H:** relatively shielded by C≡C anisotropy.
-- Assignment: shift → environment; integration → relative proton number; multiplicity/$J$ → neighboring spins.
+- For assignment, chemical shift indicates environment; integration gives relative proton count; multiplicity and $J$ give information about neighbouring spins.
 
 ### Spin–spin coupling and factors
 
@@ -89,7 +89,7 @@
 
 ## 2. Electron spin resonance (ESR/EPR)
 
-- EPR: unpaired electrons. $S=\tfrac12$: $\Delta E=g\mu_BB_0=h\nu$, $g=h\nu/(\mu_BB_{res})$. Free electron $g_e\approx2.0023$; molecular shifts reflect spin–orbit coupling and environment.
+- EPR detects unpaired electrons. For $S=\tfrac12$, $\Delta E=g\mu_BB_0=h\nu$ and $g=h\nu/(\mu_BB_{res})$. Free electron $g_e\approx2.0023$; molecular shifts reflect spin–orbit coupling and environment.
 - EPR: usually sweep $B_0$ at fixed microwave frequency.
   - First-derivative trace: resonance at zero crossing.
   - Direction-dependent $g_x,g_y,g_z$ → anisotropic spectra and powder patterns.
@@ -106,7 +106,7 @@
 
 ## 3. Mössbauer spectroscopy
 
-- Solid lattice: recoil-free nuclear $\gamma$ emission and resonant absorption → very narrow transitions.
+- In a solid lattice, recoil-free nuclear $\gamma$ emission and resonant absorption give very narrow transitions.
   - Doppler tuning: $\Delta E_\gamma/E_\gamma\simeq v/c$.
   - $^{57}$Fe common (often $^{57}$Co source); velocity shifts usually mm s$^{-1}$.
 - **Isomer shift $\delta$:**
@@ -125,19 +125,3 @@
 - Spectrum: centroid → isomer shift; doublet separation → quadrupole splitting; sextet → magnetic hyperfine field. Multiple sites can superimpose; line count ≠ species count.
 
 ![Mössbauer hyperfine patterns](images/06_mossbauer.svg)
-
-## Syllabus coverage check
-
-- [x] NMR principle/theory, chemical shift, coupling and factors affecting $^1$H NMR.
-- [x] $T_1/T_2$, linewidth, exchange/rate processes, first- vs second-order spectra.
-- [x] ESR principle, hyperfine structure, zero-field splitting and McConnell relation.
-- [x] Mössbauer recoil-free principle, isomer shift, quadrupole and magnetic interactions.
-
-## Local sources
-
-- [Chapter outline/source map](../../physical_outline/06_resonance_spectroscopy.md)
-- [e-PG Pathshala: nuclear spin, field interaction and Larmor frequency (PDF)](../../raw_data/03_physical_chemistry/epgp/P08_Physical_Spectroscopy/35_M-35._Nuclear_spins._Interaction_with_a_magnetic_field._Larmor_frequency.pdf)
-- [e-PG Pathshala: relaxation mechanisms (PDF)](../../raw_data/03_physical_chemistry/epgp/P08_Physical_Spectroscopy/36_M-36._Mechanisms_of_relaxation__spin-lattice_and_spin-spin.pdf)
-- [LibreTexts NMR](../../raw_data/03_physical_chemistry/lt_physical_libretexts/15_14_Nuclear_Magnetic_Resonance_Spectroscopy.md)
-- [LibreTexts EPR: spin](../../raw_data/03_physical_chemistry/lt_epr_jenschke/03_2_Electron_spin.md), [hyperfine](../../raw_data/03_physical_chemistry/lt_epr_jenschke/05_4_Hyperfine_Interaction.md), [zero-field splitting](../../raw_data/03_physical_chemistry/specialized_topics/Zero-field_splitting.md)
-- [Mössbauer spectroscopy reference](../../raw_data/03_physical_chemistry/specialized_topics/Mössbauer_spectroscopy.md)

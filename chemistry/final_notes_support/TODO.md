@@ -14,7 +14,7 @@
 
 ## Curriculum-gap supplement status (2026-11-29)
 
-- Completed [Inorganic supplement](curriculum_supplements/inorganic.md), [Organic supplement](curriculum_supplements/organic.md) and [Physical supplement](curriculum_supplements/physical.md); see their [index and source limits](curriculum_supplements/README.md).
+- Completed [Inorganic supplement](../final_notes/curriculum_supplements/inorganic.md), [Organic supplement](../final_notes/curriculum_supplements/organic.md) and [Physical supplement](../final_notes/curriculum_supplements/physical.md); see their [index and source limits](curriculum_supplements/README.md).
 - The supplements add concise explanations, reactions, calculations, practical cues and diagrams for the specific HPBOSE XI/XII and HPU 2018–19 B.Sc. / 2022–23 M.Sc. items mapped in the crosswalk.
 - Optional B.Sc. CHEM204, CHEM302, CHEM307, CHEM308 and M.Sc. DSE topics now have labeled coverage; these summaries are not full elective courses, plant-design references, or laboratory manuals.
 - The phase rule now has a derivation and binary-system example. It is a supporting topic from the local Physical outline and HPU M.Sc. core; the supplied HPRCA PDF does not name it as a separate heading.

@@ -1,6 +1,6 @@
 # Physical Chemistry: Syllabus-Bridge Supplement
 
-> **Use with:** [14-chapter Physical Chemistry notes](../physical/README.md).
+> **Use with:** .
 > - This supplement covers specific overlaps and gaps found in the curriculum crosswalk.
 > - It does not replace the HPRCA exam chapters.
 >
@@ -15,19 +15,19 @@
 
 ### 1.1 System, state variables and sign convention — School / B.Sc. core
 
-- **System:** part studied; **surroundings:** outside system. Boundary: real or imaginary.
+- **System:** the part being studied. **Surroundings:** everything outside it. The boundary may be real or imaginary.
 - **Types of system:**
   - Open: exchanges matter + energy.
   - Closed: exchanges energy, not matter.
   - Isolated: exchanges neither matter nor energy.
 - **Intensive properties:** independent of material amount ($T,P,\rho$).
 - **Extensive properties:** depend on material amount ($V,U,H,S$).
-- **State function:** depends only on current state ($U,H,S,G$), not path.
-- Heat $q$ and work $w$: path-dependent.
+- **State function:** depends only on the current state, not the path taken; examples: $U,H,S,G$.
+- Heat $q$ and work $w$ depend on the path taken.
 - Chemistry sign convention:
-  \[
+  $$
   \Delta U=q+w,\qquad w=-P_{\rm ext}\Delta V\;\text{(reversible: }-\int P\,dV\text{)}.
-  \]
+  $$
   - Expansion: system does work, $w<0$; compression: $w>0$.
   - Constant volume: $q_V=\Delta U$. Constant pressure with only $PV$ work: $q_P=\Delta H$.
 - Enthalpy: $H=U+PV$; for ideal gases, $\Delta H=\Delta U+\Delta n_gRT$.
@@ -36,11 +36,11 @@
   - Specific heat: $c=C/m$.
   - Molar heat capacity: $C_{m}=C/n$.
 - Calorimeter balance:
-  \[
+  $$
   q_{\rm rxn}+q_{\rm solution}+q_{\rm cal}=0,
   \quad q_{\rm solution}=mc\Delta T,
   \quad q_{\rm cal}=C_{\rm cal}\Delta T.
-  \]
+  $$
 - **Sign check:** solution warms → $q_{\rm solution}>0$; reaction releases heat → $q_{\rm rxn}<0$.
 
 **Quick calorimetry example:** 50.0 g water warms by 2.00 K; ignore cup heat capacity.
@@ -72,14 +72,14 @@
 | Neutralization | Enthalpy change for an acid–base reaction, often reported per mole of water formed. |
 | Phase transition / ionization | Phase transition: a substance changes phase. Ionization: an electron is removed from a gaseous atom or ion. State the phase and charge. |
 
-- **Hess's law:** $\Delta H$ path-independent.
+- **Hess's law:** the enthalpy change $\Delta H$ depends on the initial and final states, not on the path between them.
   - Reverse reaction → reverse $\Delta H$ sign.
   - Multiply equation → multiply $\Delta H$ by same factor.
   - Add equations → add enthalpy changes.
 - Bond-enthalpy estimate:
-  \[
+  $$
   \Delta H_{\rm rxn}\approx\sum_{\text{bonds broken}}D-\sum_{\text{bonds formed}}D.
-  \]
+  $$
 - Example $\mathrm{H_2+Cl_2\to2HCl(g)}$: using $D_{H-H}=436$, $D_{Cl-Cl}=243$, $D_{H-Cl}=431\;\mathrm{kJ\,mol^{-1}}$,
   $\Delta H\approx436+243-2(431)=-183\;\mathrm{kJ\,mol^{-1}}$.
 - Estimate only: tabulated mean bond enthalpies are averages, not exact for each chemical environment.
@@ -97,10 +97,10 @@
   - Differential enthalpy: heat per infinitesimal mole added at specified concentration.
   - Diluting $n_s$ moles from $c_i$ to $c_f$: $\Delta H_{\rm dil}=n_s[\Delta_{\rm sol}H_{\rm int}(c_f)-\Delta_{\rm sol}H_{\rm int}(c_i)]$, using the same reference state and temperature.
 - Kirchhoff equation for temperature correction:
-  \[
+  $$
   \Delta_rH(T_2)=\Delta_rH(T_1)+\int_{T_1}^{T_2}\Delta_rC_p\,dT;
   \quad \Delta C_p=\sum\nu C_{p,\,products}-\sum\nu C_{p,\,reactants}.
-  \]
+  $$
   - Nearly constant $\Delta C_p$: $\Delta H(T_2)\approx\Delta H(T_1)+\Delta C_p(T_2-T_1)$.
   - Temperature differences: kelvin; match $\Delta C_p$ and $\Delta H$ units.
 
@@ -112,23 +112,23 @@
 - At fixed $T,P$, $\Delta G=\Delta H-T\Delta S$.
 - Forward spontaneous: $\Delta G<0$; equilibrium: $\Delta G=0$.
 - Fixed $T,V$: $\Delta A<0$ for Helmholtz energy $A=U-TS$.
-- Use the [main thermodynamics chapters](../physical/08_chemical_thermodynamics_i.md) for Gibbs–Helmholtz and Clausius–Clapeyron derivations.
-- Related practice cues in the different-post 26018 index:
-  - Q14: affinity.
-  - Q19: Gibbs–Helmholtz.
-  - Q52: Clausius–Clapeyron.
-  - These are not verified target-post keys.
-- Different-post 26018 Q12 is an ionization-energy practice cue; it is not target-post weighting or a validated answer key.
+
+
+
+
+
+
+
 
 ## 2. General Chemical Equilibrium and Redox Toolkit
 
 ### 2.1 $K_c$, $K_p$, reaction quotient and shifts — School / B.Sc. core
 
 - For $aA+bB\rightleftharpoons cC+dD$, write the equilibrium constants as:
-  \[
+  $$
   K_c=\frac{[C]^c[D]^d}{[A]^a[B]^b};\qquad
   K_p=\frac{p_C^cp_D^d}{p_A^ap_B^b}.
-  \]
+  $$
   - Omit pure solids/liquids.
   - Use equilibrium activities/concentrations, not initial values.
   - For an ideal-gas mixture, $K_x=\dfrac{x_C^cx_D^d}{x_A^ax_B^b}$ and $K_p=K_xP^{\Delta n_g}=K_c(RT)^{\Delta n_g}$.
@@ -139,7 +139,7 @@
   - $Q<K$: net forward.
   - $Q>K$: net reverse.
   - $Q=K$: equilibrium.
-- **Example.** For $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$, $K_c=[NH_3]^2/([N_2][H_2]^3)$. If $[N_2]=0.10$ M, $[H_2]=0.50$ M and $[NH_3]=0.20$ M, then $Q=0.20^2/(0.10\times0.50^3)=3.2$. If $K_c=0.80$, $Q>K$: mixture shifts left.
+- **Example.** For $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$, $K_c=[NH_3]^2/(N_2^3)$. If $[N_2]=0.10$ M, $[H_2]=0.50$ M and $[NH_3]=0.20$ M, then $Q=0.20^2/(0.10\times0.50^3)=3.2$. If $K_c=0.80$, $Q>K$: mixture shifts left.
 - **Le Chatelier's principle:** a system shifts to reduce an imposed change.
   - Add reactant/remove product → forward; add product/remove reactant → reverse.
   - Compression (lower volume) favours the side with fewer gas moles. If both sides have the same number of gas moles, ideal-gas pressure change does not shift equilibrium.
@@ -166,13 +166,13 @@
   4. Equalize electrons → add → cancel terms.
 - **In base:** first balance as if the solution were acidic. Add the same amount of OH⁻ to both sides to remove each H⁺. Then cancel extra water molecules.
 - Example, acidic permanganate oxidation of Fe²⁺:
-  \[
+  $$
   \mathrm{MnO_4^-+8H^++5e^-\to Mn^{2+}+4H_2O}
-  \]
-  \[
+  $$
+  $$
   \mathrm{5Fe^{2+}\to5Fe^{3+}+5e^-};\quad
   \mathrm{MnO_4^-+8H^++5Fe^{2+}\to Mn^{2+}+4H_2O+5Fe^{3+}}.
-  \]
+  $$
 - **Check:** equal atom counts and net charge on both sides.
 
 ## 3. Mole, Stoichiometry and Solutions
@@ -233,15 +233,15 @@
   - **Substitutional:** solute atoms replace atoms in the host lattice. This is favoured by similar atom size and crystal structure, and compatible valence. Cu–Ni alloys are a familiar example.
   - **Interstitial:** small atoms in lattice gaps, e.g. C in Fe, H in Pd.
   - A solid solution is one solid phase over a range of compositions. An ordered compound may instead have nearly fixed stoichiometry.
-- Reuse the existing [solution VLE figure](../physical/images/01_solution_vle.svg) and [miscibility/CST diagrams](../physical/images/01_miscibility_cst.svg). The main note gives the full nonideal/azeotrope treatment.
+- Use the solution VLE diagram to read phase behaviour; the main chapter also covers nonideal solutions and azeotropes.
 
 ### 3.4 Colligative properties, $i$, and molar mass — School / Exam bridge
 
 - For dilute solutions with nonvolatile solute:
-  \[
+  $$
   \frac{p^\circ-p}{p^\circ}=x_{solute}\;\text{(dilute)};\quad
   \Delta T_b=iK_bm;\quad \Delta T_f=iK_fm;\quad \Pi=iCRT.
-  \]
+  $$
 - $K_b$ and $K_f$ are constants for the solvent. In $\Pi=CRT$, $C$ is the solute molarity; this equation assumes an ideal dilute solution.
 - For an ideal binary solution with a nonvolatile solute, relative lowering equals the solute mole fraction. At low concentration, this gives the particle-count relation used in colligative-property problems.
 - **Van't Hoff factor:** $i$ is the observed colligative effect divided by the ideal prediction for an undissociated solute.
@@ -255,8 +255,8 @@
 - **Example:** dissolve 1.00 g of a nonelectrolyte in 100.0 g of water. Let $\Delta T_f=0.186$ K and $K_f=1.86$ K kg mol⁻¹.
   - Then $m=0.100$, $n=0.0100$ mol and $M_r=100$ g mol⁻¹.
   - If fully dissociated with $i=2$, $m=0.0500$ and $n=0.00500$ mol; apparent $M_r=200$ unless $i$ is included.
-- Related practice cues (different post, not target weighting): 26018 Q21 (ideal vapour pressure), Q31 (weak-acid $K_a$ and degree of dissociation $\alpha$); use the original paper image because the index can omit notation.
-- Reuse [colligative-properties diagram](../physical/images/08_colligative.svg); detailed thermodynamic derivations are in Physical Ch. 8.
+
+- Reuse ; detailed thermodynamic derivations are in Physical Ch. 8.
 
 ## 4. Electrolysis, Batteries, Fuel Cells and Corrosion
 
@@ -267,9 +267,9 @@
 - **Faraday first law:** deposited/consumed mass $m\propto Q$.
 - **Faraday second law:** same charge → deposited masses proportional to equivalent weights.
 - Combined equation:
-  \[
+  $$
   Q=It,\qquad n_{e^-}=Q/F,\qquad m=\frac{ItM}{zF},
-  \]
+  $$
   where $F=96485\;\mathrm{C\,mol^{-1}}$, $M$ is molar mass, and $z$ is the number of electrons per formula unit deposited.
 - **Example.** Cu²⁺ + 2e⁻ → Cu, $I=1.93$ A for 1000 s:
   $m=1.93(1000)(63.55)/(2\times96485)=0.636$ g Cu (ideal current efficiency).
@@ -284,12 +284,12 @@
 | Lead–acid accumulator, discharge | Anode: $\mathrm{Pb+SO_4^{2-}\to PbSO_4+2e^-}$. Cathode: $\mathrm{PbO_2+4H^++SO_4^{2-}+2e^-\to PbSO_4+2H_2O}$. Net: $\mathrm{Pb+PbO_2+2H_2SO_4\to2PbSO_4+2H_2O}$. | Secondary; ~2.0 V per cell; recharge reverses the net reaction; acid concentration falls on discharge. |
 | H₂–O₂ fuel cell (alkaline example) | Anode: $\mathrm{H_2+2OH^-\to2H_2O+2e^-}$. Cathode: $\mathrm{\tfrac12O_2+H_2O+2e^-\to2OH^-}$. Net: $\mathrm{H_2+\tfrac12O_2\to H_2O}$. | Reactants continuously fed; catalyst/electrolyte matter; efficiency is not limited by Carnot heat-engine conversion. |
 
-- The [electrochemistry notes](../physical/04_electrochemistry_i.md) and [cell/measurement figures](../physical/images/05_cells_potentiometer.svg) show electron flow and the role of a salt bridge.
+- The electrochemistry notes and cell/measurement figures show electron flow and the role of a salt bridge.
 - Dry/fuel-cell reactions depend on design; identify cell/electrolyte before half-reactions.
 
 ### 4.3 Corrosion: oxygenated neutral-water iron — School foundation
 
-- Corrosion: metal electrochemical oxidation + cathodic reduction.
+- Corrosion: electrochemical oxidation of a metal coupled with a reduction reaction at a cathodic region.
 - Wet metal surface: local anode/cathode regions.
 - Iron anode: $\mathrm{Fe\to Fe^{2+}+2e^-}$.
 - Neutral/alkaline oxygen cathode: $\mathrm{O_2+2H_2O+4e^-\to4OH^-}$.
@@ -345,10 +345,10 @@
 ### 5.3 Arrhenius, collision theory and factors
 
 - Arrhenius relation:
-  \[
+  $$
   k=Ae^{-E_a/(RT)};\qquad \ln k=\ln A-\frac{E_a}{RT};\qquad
   \ln\left(\frac{k_2}{k_1}\right)=\frac{E_a}{R}\left(\frac1{T_1}-\frac1{T_2}\right).
-  \]
+  $$
 - $\ln k$ vs $1/T$: slope $-E_a/R$; use kelvin, natural logarithms.
 - $\log_{10}k$ vs $1/T$: slope $-E_a/(2.303R)$.
 - **Temperature example.** $E_a=50.0\;\mathrm{kJ\,mol^{-1}}$, $T_1=300$ K, $T_2=310$ K:
@@ -356,10 +356,10 @@
 - **Collision theory:** rate depends on collision frequency, fraction with energy $\ge E_a$, orientation factor.
 - Activation energy alone omits orientation/solvent effects.
 - **Activated-complex (Eyring) equation** for a unimolecular (one-molecule) first-order step:
-  \[
+  $$
   k=\kappa\frac{k_BT}{h}\exp\left(-\frac{\Delta G^\ddagger}{RT}\right)
   =\kappa\frac{k_BT}{h}\exp\left(\frac{\Delta S^\ddagger}{R}\right)\exp\left(-\frac{\Delta H^\ddagger}{RT}\right).
-  \]
+  $$
   - $\kappa$ is the transmission coefficient: the fraction of transition-state crossings that lead to products. Ideal transition-state theory often uses $\kappa\approx1$.
   - $\Delta G^\ddagger=\Delta H^\ddagger-T\Delta S^\ddagger$.
   - Bimolecular step: standard-state concentration factors needed for correct units; do not use first-order form unchanged.
@@ -371,7 +371,7 @@
   - Solvent/pH/light may alter mechanism/speciation.
 - Equilibrium constant $K$: equilibrium ratio; rate constant $k$: approach rate.
 - A catalyst changes the rate, not $K$.
-- Study the exam-level complex reactions in [Physical Ch. 7](../physical/07_kinetics_of_complex_reactions.md). Review the school/B.Sc. rate laws here first if needed.
+- Study the exam-level complex reactions in . Review the school/B.Sc. rate laws here first if needed.
 
 ## 6. Gas Kinetic Theory, Surface Tension and Viscosity
 
@@ -382,39 +382,39 @@
   - Elastic collisions.
   - Intermolecular forces negligible except during collisions.
 - Gas pressure: molecular momentum transfer to walls. Kinetic relation:
-  \[
+  $$
   p=\tfrac13\rho c_{rms}^2;\qquad
   c_{rms}=\sqrt{3RT/M},\quad c_{avg}=\sqrt{8RT/\pi M},\quad c_{mp}=\sqrt{2RT/M}.
-  \]
+  $$
   Thus $c_{mp}<c_{avg}<c_{rms}$; use molar mass $M\;\mathrm{kg\,mol^{-1}}$ with $R$.
 - Higher $T$ → broader Maxwell speed distribution, shifted to higher speeds.
 - Same $T$: lighter gas → distribution shifted to higher speeds.
 - Curve area: total number or fraction of molecules.
 - ![Maxwell–Boltzmann speed distributions at two temperatures](images/phys_maxwell_speeds.svg)
 - Q20 tests the relation between entropy and multiplicity: $W=\exp(S/k_B)$.
-- See the [statistical-thermodynamics chapter](../physical/13_statistical_thermodynamics.md) for the difference between multiplicity and the Boltzmann population factor.
+- See the statistical-thermodynamics chapter for the difference between multiplicity and the Boltzmann population factor.
 - Van der Waals equation for $n$ mol:
-  \[
+  $$
   \left(p+\frac{a n^2}{V^2}\right)(V-nb)=nRT.
-  \]
+  $$
   - $a$: intermolecular attraction correction.
   - $b$: molecular excluded-volume correction.
   - At the critical point (molar form): $V_{m,c}=3b$, $p_c=a/(27b^2)$, $T_c=8a/(27Rb)$, $Z_c=3/8$.
 - For hard-sphere molecules of diameter $d$ and number density $N/V$, the mean free path is:
-  \[
+  $$
   \lambda=\frac{1}{\sqrt2\pi d^2(N/V)}=\frac{k_BT}{\sqrt2\pi d^2p}.
-  \]
+  $$
 - **Scale check.** At 300 K, 1 bar, $d\approx0.37$ nm, $\lambda\approx7\times10^{-8}$ m (about 70 nm). Higher pressure shortens $\lambda$; higher T at fixed pressure lengthens it.
 
 ### 6.2 Surface tension — B.Sc. core
 
 - **Surface tension:** $\gamma=F/L=dW/dA$; its units are N m⁻¹ or J m⁻².
-- Surface molecules: excess free energy; surfactants lower water $\gamma$.
+- Molecules at a surface have excess free energy compared with those in the bulk; surfactants lower water's surface tension $\gamma$.
 - Young–Laplace pressure: liquid drop $\Delta p=2\gamma/r$; soap bubble has two surfaces, $\Delta p=4\gamma/r$.
 - Capillary rise/depression for circular tube:
-  \[
+  $$
   h=\frac{2\gamma\cos\theta}{\rho gr}.
-  \]
+  $$
   Water in clean glass: wetting ($\theta<90^\circ$) → rise; mercury/nonwetting: $\cos\theta<0$ → depression.
 - Measurements: capillary rise, stalagmometer drop weight/number, du Noüy ring.
 - Control temperature/cleanliness; trace surfactant affects surface tension.
@@ -424,9 +424,9 @@
 - Newtonian fluid: dynamic viscosity $\eta=\tau/(du/dy)$ (Pa·s).
 - Kinematic viscosity $\nu=\eta/\rho$ (m² s⁻¹).
 - Poiseuille laminar flow through capillary:
-  \[
+  $$
   \frac{V}{t}=\frac{\pi r^4\Delta p}{8\eta l}.
-  \]
+  $$
   Flow $\propto r^4$; radius calibration essential.
 - Low Reynolds number: small-sphere Stokes drag $F_d=6\pi\eta r v$.
 - Falling-sphere viscometry: terminal speed + tube-wall corrections.
@@ -457,16 +457,16 @@
 
 - At fixed $P$, a binary system has $F'=3-P$: one phase → 2 variables; two phases → 1; three-phase invariant point → 0.
 - On a $T$–composition diagram at fixed pressure, horizontal tie-line endpoints give coexisting phase compositions $x_\alpha,x_\beta$; overall composition $z$ gives amounts:
-  \[
+  $$
   \frac{n_\alpha}{n_\beta}=\frac{x_\beta-z}{z-x_\alpha};\quad
   f_\alpha=\frac{x_\beta-z}{x_\beta-x_\alpha};\quad
   f_\beta=\frac{z-x_\alpha}{x_\beta-x_\alpha}.
-  \]
+  $$
 - **Example.** $x_\alpha=0.20,x_\beta=0.80,z=0.50$: equal phase amounts. If total is 10 mol, each phase has 5 mol.
 - Lever rule: mass-balance ratio along tie line.
 - Determine equilibrium phase compositions before phase amounts.
 - This single tie-line form does not directly apply to ternary diagrams.
-- Related proxy stem: Teacher 26018 Q55 asks which data the lever rule needs; the index is a different-post cue, not a validated target item.
+
 
 ![Schematic binary eutectic phase diagram](images/phys_binary_eutectic.svg)
 
@@ -481,16 +481,15 @@
 | Mg–Zn | Binary metallic system; inspect for terminal solid solutions/intermetallic compounds and liquidus/eutectic/peritectic features. Count only phases actually present at the stated point; use the diagram rather than assuming a simple eutectic. |
 | Partially miscible liquids | Two liquid phases in miscibility gap; tie-line ends are conjugate compositions. At fixed $T,P$, both phase compositions are fixed; overall composition changes relative amounts. UCST/LCST marks merging of liquid phases. |
 
-- Existing figures: [one-component water phase boundary](../physical/images/08_phase_equilibrium.svg), [UCST/LCST miscibility](../physical/images/01_miscibility_cst.svg), [binary VLE](../physical/images/01_solution_vle.svg).
 - Two-phase region: bulk composition differs from each phase composition.
-- PYQ cue: 26018 Q55 lever rule. Target syllabus lists partial miscibility/CST, diagrams and phase compositions, but does not explicitly name Gibbs phase rule; include this as a supporting formula.
+- Gibbs phase rule supports phase-diagram interpretation; apply it when the number of components, phases and variables are given.
 
 ## 8. Separation Processes: Distillation, Extraction and Industry
 
 ### 8.1 Distillation and solvent extraction — B.Sc. process supplement
 
 - **Distillation:** differing volatilities → vapor enriched in more volatile component.
-- Fractionating column: repeated vapor–liquid equilibrium; VLE diagram → bubble/dew compositions.
+- In a fractionating column, repeated vapor–liquid equilibrium (VLE) stages enrich the vapor. A VLE diagram gives bubble-point and dew-point compositions.
 - **Simple distillation:** widely separated boiling points or volatile product from nonvolatile material.
 - **Fractional distillation:** closer boiling points.
 - **Azeotrope:** equal vapor/liquid compositions; ordinary fractionation cannot cross it.
@@ -498,11 +497,11 @@
 - Requirements: two layers, chemical compatibility, recoverability, suitable volatility/safety.
 - For dilute neutral solute $S$, the distribution law is $K_D=C_{org}/C_{aq}$ at fixed $T$.
 - Same molecular species in both phases; no association/ionization. Aqueous $V_a$, organic $V_o$:
-  \[
+  $$
   \text{fraction left after one extraction}=\frac{V_a}{V_a+K_DV_o};
   \quad \text{after }n\text{ equal extractions}=
   \left(\frac{V_a}{V_a+K_D(V_o/n)}\right)^n.
-  \]
+  $$
 - **Example:** $K_D=4$, $V_a=100$ mL, total organic solvent = 100 mL.
   - One extraction leaves $100/(100+400)=0.20$ of the solute.
   - Two extractions with 50 mL each leave $[100/(100+200)]^2=0.111$.
@@ -536,9 +535,9 @@
 - Equilibrium: no net flux.
 - Chemical, electrical or thermal potential gradient → transport.
 - Near equilibrium: linear phenomenological relation (measured, macroscopic):
-  \[
+  $$
   J_i=\sum_j L_{ij}X_j,\qquad \dot{s}_{\rm prod}=\sum_iJ_iX_i\ge0,
-  \]
+  $$
 - Here $J_i$ are fluxes and $X_i$ are their conjugate driving forces (the matching thermodynamic forces; often gradients).
 - $L_{ij}$ are transport coefficients. $\dot{s}_{\rm prod}$ is the rate of entropy production per unit volume.
 - Use consistent force sign convention.
@@ -551,11 +550,11 @@
   - Sedimentation potential: moving particles drag their counterion atmosphere and generate voltage.
 - For one fixed geometry, volume flow $Q$ and current $I$ can be linked to pressure and voltage differences.
 - The coefficients include the geometry and length of the system:
-  \[
+  $$
   \begin{pmatrix}Q\\ I\end{pmatrix}=
   \begin{pmatrix}L_{pp}&L_{pV}\\L_{Ip}&L_{IV}\end{pmatrix}
   \begin{pmatrix}\Delta P\\\Delta V\end{pmatrix}.
-  \]
+  $$
 - **Open circuit** ($I=0$): $\Delta V_{str}/\Delta P=-L_{Ip}/L_{IV}$.
   - The resulting voltage opposes pressure-driven transport of net diffuse-layer charge.
 - **Blocked flow** ($Q=0$): $\Delta P_{eo}/\Delta V=-L_{pV}/L_{pp}$.
@@ -563,9 +562,9 @@
 - Onsager reciprocity makes the cross-coefficients equal only when fluxes and forces use the correct conjugate normalization (a matching choice of definitions and units).
 - Reverse voltage/pressure direction → sign changes.
 - For a thin double layer and a weak field, the Helmholtz–Smoluchowski mobility magnitude is:
-  \[
+  $$
   |\mu_e|=|v/E|\approx\epsilon|\zeta|/\eta,
-  \]
+  $$
 - Here $\epsilon$ is permittivity, $\zeta$ is zeta potential and $\eta$ is viscosity.
 - Applicability depends on geometry, ionic strength and double-layer thickness.
 - **Capillary assumptions:**
@@ -592,7 +591,7 @@
   - Minimum mass, in mg, of protective colloid that prevents colour change or coagulation in a standard gold sol after a specified amount of NaCl is added.
   - Smaller value → better protection in this test.
 - Electrophoresis → particle mobility/charge; electro-osmosis → liquid flow through porous material. Both depend on pH, ionic strength and particle size.
-- **Emulsion:** liquid dispersed in liquid; O/W and W/O identify continuous liquid.
+- **Emulsion:** droplets of one liquid dispersed in another. Oil-in-water (O/W) has water as the continuous phase; water-in-oil (W/O) has oil as the continuous phase.
 - Emulsifier lowers interfacial free energy and stabilizes droplets; failure by coalescence or creaming.
 - **Gel:** liquid trapped in 3D network; **syneresis:** liquid release from network.
 
@@ -616,10 +615,10 @@ flowchart LR
 - Prolate: cigar-shaped; oblate: disk-shaped.
 - $J=0,1,2,...$; $K=-J,...,+J$ gives the angular-momentum projection along the unique symmetry axis.
 - For a prolate top with $A>B=C$, in wavenumber units:
-  \[
+  $$
   \tilde E_{J,K}=B J(J+1)+(A-B)K^2,\quad
   A=\frac{h}{8\pi^2cI_a},\;B=\frac{h}{8\pi^2cI_b}.
-  \]
+  $$
 - Oblate top: use its own rotational constant/convention; do not use prolate $A>B$ formula.
 - For an oblate top with $A=B>C$ and $K$ on the unique $c$ axis, $\tilde E_{J,K}=B J(J+1)+(C-B)K^2$.
 - **Parallel rotational spectrum:** dipole along symmetry axis; $\Delta J=\pm1,\Delta K=0$; gaps depend on $J$.
@@ -640,13 +639,13 @@ flowchart LR
 
 - Centrifugal stretching → smaller level spacing at high $J$.
 - With centrifugal distortion constant $D$:
-  \[
+  $$
   \tilde F(J)=BJ(J+1)-DJ^2(J+1)^2.
-  \]
+  $$
 - Pure rotational transition $J\to J+1$:
-  \[
+  $$
   \tilde\nu_J=2B(J+1)-4D(J+1)^3.
-  \]
+  $$
 - Low $J$: nearly equal line spacings; high-$J$ decrease → estimate $D$.
 - For a diatomic vibration–rotation band in the harmonic approximation, $Δv=+1$ and $Δ J=\pm1$.
   - P branch: $ΔJ=-1$; R branch: $ΔJ=+1$.
@@ -666,7 +665,7 @@ flowchart LR
   - Additional $K$-selection depends on polarizability-tensor symmetry; state the model/component used.
 - Vibrational Raman activity requires $(\partial\alpha/\partial Q)_0\ne0$.
 - Rotational lines on allowed vibrational bands; compare Raman/IR selection rules and molecular symmetry.
-- Reuse [IR/Raman fundamentals and rotational Raman rules](../physical/11_infrared_raman_spectroscopy.md); this section adds the symmetric-top and non-rigid-rotor degree-level extension.
+- Reuse ; this section adds the symmetric-top and non-rigid-rotor degree-level extension.
 - **Homonuclear diatomic bond length:** no permanent dipole → no pure microwave rotational spectrum.
 - Find $B$ from rotational Raman spacing or resolved rotational lines in allowed electronic band.
 - Then $I=h/(8\pi^2cB)$ ($B$ in wavenumbers); $r=\sqrt{I/\mu}$.
@@ -676,13 +675,13 @@ flowchart LR
 - **Diffusion control:** $k_D=4\pi R(D_A+D_B)N_A$ in $\mathrm{m^3\,mol^{-1}\,s^{-1}}$ for a spherical encounter radius $R$ and fully reactive encounters in dilute solution.
 - Higher viscosity usually slows diffusion → lower limiting rate.
 - **Lindemann–Hinshelwood mechanism:** $A+M\rightleftharpoons A^*+M$, followed by $A^*\to P$.
-- Steady state: $v=k_1k_2[A][M]/(k_{-1}[M]+k_2)$.
-  - Low pressure: $v\propto[A][M]$.
+- Steady state: $v=k_1k_2A/(k_{-1}[M]+k_2)$.
+  - Low pressure: $v\proptoA$.
   - High pressure: $v\propto[A]$.
 - **Surface pathways:** Langmuir–Hinshelwood: two adsorbed reactants ($v\propto\theta_A\theta_B$ for an elementary surface step).
 - Eley–Rideal: one gas-phase and one adsorbed reactant ($v\propto p_A\theta_B$).
 - **Fast reactions:** stopped-flow mixes reagents rapidly → measures signal after flow stops.
-- Flash photolysis: short light pulse creates transient species → measure decay. [HPU M.Sc. syllabus, CHEM 103 units IV–V](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf)
+- Flash photolysis: short light pulse creates transient species → measure decay. 
 
 ## 11. Physical-Chemistry Practical Guide
 
@@ -705,15 +704,15 @@ flowchart LR
 
 - Burette sheet identifies fixed aliquot and titrant.
 - Concentration relation: 1:2 stoichiometry; do not assume $M_1V_1=M_2V_2$.
-- The Class XII syllabus names these two standardization pairings; see the [official practical syllabus](https://www.hpbose.org/Admin/Upload/Sylla.Chem.12.04.08.2025.pdf).
+
 - **Titration:** rinse burette with titrant; pipette fixed aliquot.
 - Add suitable indicator; titrate to persistent endpoint color.
 - Repeat to closely agreeing, concordant titres (burette-delivered volumes).
 - For $aA+bB\to products$:
-  \[
+  $$
   \frac{C_AV_A}{a}=\frac{C_BV_B}{b};
   \quad\text{equivalently }bC_AV_A=aC_BV_B.
-  \]
+  $$
   Use stoichiometric coefficients, not an unexamined $M_1V_1=M_2V_2$.
 - Both initial/final burette readings contribute uncertainty.
 - Concordant titres improve repeatability, not systematic calibration error.
@@ -766,9 +765,9 @@ flowchart LR
 ### 11.5 Daniell-cell concentration-response experiment — School
 
 - A Zn/Cu Daniell cell is **not** a concentration cell: $\mathrm{Zn|Zn^{2+}||Cu^{2+}|Cu}$, with salt bridge and voltmeter. At 298 K:
-  \[
+  $$
   E=E^\circ-\frac{0.05916}{2}\log_{10}\frac{a_{Zn^{2+}}}{a_{Cu^{2+}}}.
-  \]
+  $$
 - Vary one electrolyte concentration; allow open-circuit reading to stabilize.
 - Fix temperature, electrode polish/area, salt bridge and immersion depth.
 - Plot $E$ vs $\log Q$ → Nernst check.
@@ -796,7 +795,7 @@ flowchart LR
   $(u_y/y)^2\approx(u_a/a)^2+(u_b/b)^2+(u_c/c)^2$.
 - For $y=a+b$, absolute uncertainties add in quadrature: $u_y^2=u_a^2+u_b^2$ (independent random uncertainties).
 - Non-uniform sampling can dominate instrument error; mix, take representative portions, preserve/label, record blanks/standards.
-- Practice cue: 26018 Q2 uncertainty propagation and Q24 precision-vs-accuracy; different post code, do not use marked options as validated answers.
+
 
 ### 11.8 Illustrative student project: compare water hardness — School foundation / practical enrichment
 
@@ -823,9 +822,9 @@ flowchart LR
 | Source C | 12.40, 12.50, 12.60 | 12.50 | 250 |
 
 - **Calculation:** 1 mol EDTA complexes 1 mol total Ca$^{2+}$/Mg$^{2+}$. For $V_s=50.0$ mL, $C_{EDTA}=0.0100$ mol L$^{-1}$:
-  \[
+  $$
   n_{EDTA}=C_{EDTA}V_{EDTA}/1000,\qquad H=\frac{n_{EDTA}(100.09\;\mathrm{g\,mol^{-1}})(1000\;\mathrm{mg/g})}{V_s/1000\;\mathrm L}.
-  \]
+  $$
   - Use $V_{EDTA}$ and $V_s$ in mL in the first expression.
   - Source A: $n_{EDTA}=0.0100(8.20)/1000=8.20\times10^{-5}$ mol.
   - $H=(8.20\times10^{-5})(100.09)(1000)/(50.0/1000)=164$ mg L$^{-1}$ as CaCO$_3$ (3 s.f.).
@@ -851,25 +850,25 @@ flowchart LR
 | Method family | Measured signal / basic principle | Typical output or use |
 |---|---|---|
 | UV–visible | Absorption during electronic transitions; $A=\varepsilon lc$ in the linear range. | Estimate concentration and study chromophores/conjugation. Check the blank, path length and calibration range. |
-| IR / Raman | Molecular vibrations absorb IR or scatter light inelastically; activity depends on dipole change or polarizability change. | Identify functional groups, bonding and symmetry. Use both spectra because their selection rules differ. |
-| NMR / EPR | NMR detects nuclear-spin resonance; EPR detects unpaired-electron spin resonance in a magnetic field. | Study chemical environments and structures, or radicals and paramagnetic species. |
-| NQR | Nuclei with $I\ge1$ resonate in local electric-field gradients, usually without an applied magnetic field. | Study local symmetry and bonding in solids. Frequency depends on the quadrupole moment and field-gradient tensor. |
+| IR / Raman | Molecular vibrations absorb infrared (IR) radiation or scatter light inelastically; activity depends on dipole change or polarizability change. | Identify functional groups, bonding and symmetry. Use both spectra because their selection rules differ. |
+| NMR / EPR | Nuclear magnetic resonance (NMR) detects nuclear-spin resonance; electron paramagnetic resonance (EPR) detects unpaired-electron spin resonance in a magnetic field. | Study chemical environments and structures, or radicals and paramagnetic species. |
+| NQR | Nuclear quadrupole resonance (NQR): nuclei with $I\ge1$ resonate in local electric-field gradients, usually without an applied magnetic field. | Study local symmetry and bonding in solids. Frequency depends on the quadrupole moment and field-gradient tensor. |
 | Mass spectrometry | Separates ions by $m/z$ using electric/magnetic fields or analyzer timing. | Measure mass/isotope patterns and fragmentation. Ionization may fragment analytes or ionize some selectively. |
 | Chromatography | Separates substances by differences in partitioning or adsorption as the mobile phase moves. | Measure retention, separate components and quantify them. Select suitable stationary/mobile phases. |
 | Electroanalysis | Analyte activity/concentration changes a measured potential, current, charge or conductance. | Includes potentiometry, voltammetry, coulometry and conductivity measurements. |
 | X-ray diffraction | Lattice planes scatter X-rays constructively: $n\lambda=2d\sin\theta$ (Bragg law). | Find crystal spacing, identify phases and refine crystal structure. |
 | Thermal analysis | Measure mass or heat flow as temperature changes in a controlled program (TGA, DSC/DTA). | Study decomposition, phase changes, oxidation and heat-capacity events. |
 
-- Different-post 26018 Q34 (NMR) and Q42 (UV solvent effects) are practice cues, not target-post weighting; use the original paper and compare with the spectroscopy chapters.
+
 
 ### 12.2 Advanced quantum and solid-state bridge — Optional
 
 - **Free-electron polyene model:** treat the conjugated $π$ electrons approximately as particles in a one-dimensional box of effective length $L$:
-  \[
+  $$
   E_n=\frac{n^2h^2}{8m_eL^2},\qquad \Delta E_{H\to L}=E_{n_H+1}-E_{n_H}=\frac{(2n_H+1)h^2}{8m_eL^2},\qquad \lambda_{max}\approx\frac{hc}{\Delta E}.
-  \]
+  $$
   - For an even $N_\pi$ chain, two electrons fill each level: $n_H=N_\pi/2$. Butadiene ($N_\pi=4$) has $n_H=2$, $n_L=3$, and a box-model gap $5h^2/(8m_eL^2)$; hexatriene ($N_\pi=6$) has $n_H=3$, $n_L=4$, and gap $7h^2/(8m_eL^2)$.
-  - Longer conjugated chain → smaller HOMO–LUMO gap, longer-wavelength absorption.
+  - A longer conjugated chain generally reduces the gap between the highest occupied molecular orbital (HOMO) and lowest unoccupied molecular orbital (LUMO), shifting absorption to a longer wavelength.
   - Trend model: limited quantitative accuracy due to endpoint length, electron interactions and bond alternation.
   - For a particle in a symmetric box, dipole-allowed transitions have opposite parity (in particular $Δ n$ odd).
 - **Variational principle:** any normalized trial wavefunction gives an upper bound for the ground-state energy, $E_0\le\langle\psi_{trial}|\hat H|\psi_{trial}\rangle$.
@@ -880,11 +879,11 @@ flowchart LR
 - **Quantum tunnelling:**
   - Classically forbidden barrier: finite transmission probability.
   - Transmission falls roughly exponentially with barrier width and $\sqrt{m(V-E)}$.
-  - Revisit [the original tunnelling diagram](../physical/images/14_tunnelling.svg) and the particle-in-a-box, oscillator and rotor models in Physical Ch. 14.
+  - Revisit the original tunnelling diagram and the particle-in-a-box, oscillator and rotor models in Physical Ch. 14.
 - **Crystal structure:**
   - Lattice + basis → repeating solid.
   - Unit cell: minimum translational description.
-  - Miller indices label lattice planes; use the existing [crystal-plane diagram](../physical/images/02_crystal_planes.svg) with Bragg’s law above.
+  - Miller indices label lattice planes; use the existing crystal-plane diagram with Bragg’s law above.
 - **Band picture:**
   - Overlapping/partly filled bands → metallic conduction.
   - Small band gap → semiconductor behavior.
@@ -961,7 +960,7 @@ flowchart LR
 > - Use the reagent’s actual commercial composition and prescribed standardization method.
 
 - **Related CHEM302 synthesis routes:**
-  - [Inorganic supplement §7.4](inorganic.md#74-industrial-chemicals-and-environment-hpu-bsc-chem302-dse-optional) has representative Haber–Bosch, Contact and Solvay process cues.
+  - Inorganic supplement §7.4 has representative Haber–Bosch, Contact and Solvay process cues.
   - This section focuses on the industrial and environmental curriculum comparison.
 
 ### 13.3 Industrial metallurgy and high-purity metals
@@ -988,7 +987,7 @@ flowchart LR
   3. Recover metal by cementation, precipitation or electrowinning.
   - Oxide-copper leach: $\mathrm{CuO+H_2SO_4\to CuSO_4+H_2O}$.
   - Cement with iron: $\mathrm{Fe+CuSO_4\to FeSO_4+Cu}$.
-  - SX–EW can replace cementation for suitable ores.
+  - Solvent extraction followed by electrowinning (SX–EW) can replace cementation for suitable ores: extraction concentrates the metal, then electrolysis deposits it.
   - Manage acid drainage, tailings and metal-bearing spent liquor.
 
 | Named refining / preparation method | Representative route and fit | Environmental / safety cue |
@@ -1062,7 +1061,7 @@ flowchart LR
   - Reduce emissions at source; neutralize affected water only after ecological assessment.
 - **Ozone chemistry:**
   - Stratospheric O$_3$ absorbs harmful UV; ground-level O$_3$ harms lungs/vegetation.
-  - CFC photolysis releases Cl radicals: $\mathrm{Cl\cdot+O_3\to ClO\cdot+O_2}$; $\mathrm{ClO\cdot+O\to Cl\cdot+O_2}$ (net $\mathrm{O_3+O\to2O_2}$).
+  - Ultraviolet light breaks down chlorofluorocarbons (CFCs), releasing Cl radicals: $\mathrm{Cl\cdot+O_3\to ClO\cdot+O_2}$; $\mathrm{ClO\cdot+O\to Cl\cdot+O_2}$ (net $\mathrm{O_3+O\to2O_2}$).
   - NO$_x$ also catalyzes ozone loss aloft.
   - Control ozone-depleting substances under applicable phaseout/containment rules; replace and recover refrigerants responsibly.
 - **Greenhouse effect:** greenhouse gases absorb and re-emit outgoing infrared radiation. Higher concentrations change Earth's energy balance and climate.
@@ -1174,7 +1173,7 @@ flowchart LR
 | Practical named in HPU syllabus | Core principle / equation / reporting cue |
 |---|---|
 | Dissolved oxygen (Winkler) | Fix sample promptly. Dissolved O$_2$ forms MnO$_2$: $\mathrm{2Mn^{2+}+O_2+4OH^-\to2MnO_2+2H_2O}$. Acid + iodide → iodine: $\mathrm{MnO_2+2I^-+4H^+\to Mn^{2+}+I_2+2H_2O}$. Titrate iodine: $\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$. Report mg O$_2$/L; avoid bubbles/delays before fixation. |
-| COD | Reflux sample with known excess acidified dichromate; back-titrate unused oxidant with FAS; blank + prescribed catalyst/chloride masking. Reduction half-reaction: $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$. $\mathrm{COD\ (mg/L)=(A-B)N\times8000/V_s}$; $A$ and $B$ are the blank and sample FAS volumes (mL), $N$ is FAS normality, and $V_s$ is sample volume (mL). Dichromate/acid/metal waste: hazardous. |
+| COD | Reflux sample with known excess acidified dichromate; back-titrate unused oxidant with ferrous ammonium sulfate (FAS); use a blank and the prescribed catalyst/chloride masking. Reduction half-reaction: $\mathrm{Cr_2O_7^{2-}+14H^++6e^-\to2Cr^{3+}+7H_2O}$. $\mathrm{COD\ (mg/L)=(A-B)N\times8000/V_s}$; $A$ and $B$ are the blank and sample FAS volumes (mL), $N$ is FAS normality, and $V_s$ is sample volume (mL). Dichromate/acid/metal waste: hazardous. |
 | BOD$_5$ | Measure DO before/after 5 days in dark at prescribed $20^\circ$C; apply dilution, seed, blank corrections as needed. Simplified form: $\mathrm{BOD_5=(D_i-D_f)/P}$ mg/L, where $P$ is the sample-volume fraction. Prevent bottle air gain/loss. |
 | Available chlorine in bleach | Acidify aliquot with excess KI; titrate released I$_2$ with standard thiosulfate. Available Cl$_2$ equivalent: $n(Cl_2)=n(I_2)=\tfrac12n(S_2O_3^{2-})$. Convert this to mass % of the sample. Protect sample from light/acid fumes; use actual mass and blank. |
 | Chloride / salinity estimate | Mohr titration measures chloride: $\mathrm{Ag^++Cl^-\to AgCl(s)}$. First excess Ag$^+$ forms red-brown $\mathrm{Ag_2CrO_4}$ endpoint. Known suitable matrix: chloride estimates salinity, not all salts in mixed water. AgNO$_3$/chromate is **not** a sulfate assay. |
@@ -1206,9 +1205,9 @@ flowchart LR
 > - This is a short concept map, not a business, investment or legal course.
 
 - **Related topics:**
-  - For distillation, extraction, leaching, absorption/adsorption, equipment, scale-up and clean technology, see [§8 Separation Processes](#8-separation-processes-distillation-extraction-and-industry).
-  - CHEM302 chemical/manufacturing examples are in [§13](#13-optional-hpu-bsc-chem302-industrial-chemistry-and-environment).
-  - Related inorganic products are cross-linked in [Inorganic supplement §7.4](inorganic.md#74-industrial-chemicals-and-environment-hpu-bsc-chem302-dse-optional).
+  - For distillation, extraction, leaching, absorption/adsorption, equipment, scale-up and clean technology, see .
+  - CHEM302 chemical/manufacturing examples are in .
+  - Related inorganic products are cross-linked in .
 
 ### 14.1 Society and chemical literacy
 
@@ -1216,7 +1215,7 @@ flowchart LR
 |---|---|
 | Air and water; trace pollutants | Which chemical species is present, at what concentration, and how can people or organisms contact it? How does it change, and how uncertain is the measurement? Distinguish a substance's hazard from the risk at a given dose/exposure. See the pollutant, monitoring and treatment maps in §13.5–13.6. |
 | Natural/renewable, fossil and nuclear energy | Compare energy conversion, material/feed needs, life-cycle emissions, waste, reliability and local/ecosystem effects. Do not compare only emissions where energy is used. See §13.7. |
-| Plastics and natural analogues; proteins and nucleic acids | Compare monomers/building blocks, how structure affects properties and function, production route, durability, biodegradation and disposal. See the [Organic supplement](organic.md) for polymers and biomolecules. |
+| Plastics and natural analogues; proteins and nucleic acids | Compare monomers/building blocks, how structure affects properties and function, production route, durability, biodegradation and disposal. See the Organic supplement for polymers and biomolecules. |
 | Reactivity: combustion, drugs and genetic engineering | Trace structure → chemical change → product/use → exposure and waste. Compare benefits, selectivity, safety, environmental fate, evidence and alternatives. Being “natural” or “synthetic” alone does not prove safety. |
 
 **Chemical-literacy checklist:**
@@ -1260,7 +1259,7 @@ flowchart LR
 - Protection depends on work; a brand name cannot patent a chemical process.
 - In India, IP India summarizes patent criteria as a **new** product/process, an **inventive step** and **industrial applicability**, subject to legal exclusions.
   - Patent claims state the protection requested. A patent applies only in its territory and lasts for a limited time; filing requires public disclosure.
-  - Public disclosure can affect novelty; check current rule before presentation/publication.
+  - Public disclosure before filing can destroy patent novelty.
 - Known molecule, natural discovery, business idea or routine formulation: do not assume patentability.
   - Real cases: search prior art, record inventor/ownership, consult qualified IP professional.
   - Exam-level overview, not legal advice.
@@ -1269,8 +1268,8 @@ flowchart LR
 
 > **Scope:** CHEM205 is a Semester II General Elective in HPU M.Sc. CBCS 2022–23.
 > - It is not part of the supplied HPRCA topic list or a universal M.Sc. core requirement.
-> - Official course outline: [p. 17 of the HPU M.Sc. syllabus](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf).
-> - This short extension covers its named subtopics for comparison; CHEM302's separate industrial-environment course is in [§13](#13-optional-hpu-bsc-chem302-industrial-chemistry-and-environment).
+> - Official course outline: .
+> - This short extension covers its named subtopics for comparison; CHEM302's separate industrial-environment course is in .
 > - The same HPU source labels CHEM205 GE, while CHEM203 is a core paper.
 
 ![Sources, environmental compartments, pollutant fate, exposure, analysis and control](images/phys_chem205_fate.svg)
@@ -1279,23 +1278,23 @@ flowchart LR
 
 - **Air:** atmospheric layers, composition and radiation balance.
   - Particles, ions/radicals, photochemistry: carbon/nitrogen/sulfur oxides, acid rain, smog, greenhouse warming, ozone depletion, controls.
-  - Atmospheric chemistry and control examples: [§13.5](#135-air-pollution-atmospheric-chemistry-and-controls).
+  - Atmospheric chemistry and control examples: .
   - Use the HPU/HPBOSE level required by the question.
 - **Water bodies:** lake, river, stream, sea, groundwater composition depends on geology, flow, salinity, temperature, dissolved organic matter.
   - Hydrological cycle and catchment inputs.
 - **Natural-water complexation:** ligands (metal-binding ions/molecules), e.g. organic matter, carbonate, chloride, bind dissolved metals:
-  \[
+  $$
   \mathrm{M^{z+}+L^{n-}\rightleftharpoons ML^{(z-n)+}}.
-  \]
+  $$
   - Complexation changes free-ion activity, solubility, transport, bioavailability and analytical recovery.
   - Total-metal and free-metal measurements represent different amounts.
 - **Microbial redox:** organic matter oxidation coupled to reduction of other substances.
   - Possible electron-acceptor sequence: dissolved O$_2$, nitrate, Mn(IV)/Fe(III) oxides, sulfate and CO$_2$.
   - Examples of reduction half-reactions:
-  \[
+  $$
   \mathrm{NO_3^-+2H^++2e^-\to NO_2^-+H_2O};\qquad
   \mathrm{SO_4^{2-}+10H^++8e^-\to H_2S+4H_2O}.
-  \]
+  $$
   - Microbial electron-transfer examples; actual products depend on pH, substrates, organisms and redox conditions.
 - **Water pollution:** identify whether the pollutant is an inorganic ion/metal, organic chemical/pesticide, industrial/domestic effluent, radioactive material or oil.
   - Include eutrophication and acid-mine drainage.
@@ -1303,7 +1302,7 @@ flowchart LR
   - Acid mine drainage: sulfide oxidation → acidity + dissolved Fe/metals → other contaminants mobilized.
   - Domestic wastewater: remove solids → aerobic activated sludge/trickling filter → settling → disinfection.
   - Anaerobic sludge digestion → biogas.
-  - Select industrial treatment for the pollutant and matrix; see [§13.6](#136-water-pollution-treatment-and-industrial-effluents).
+  - Select industrial treatment for the pollutant and matrix; see .
 - **Soil/lithosphere:** mineral particles, organic matter, water, air and biota.
   - Essential macronutrients: N, P, K, Ca, Mg, S; smaller-amount nutrients: Fe, Mn, Zn, Cu, B, Mo, Cl and Ni.
   - Excess fertilizer → salinization/acidification or nutrient leaching; pesticides may persist, sorb or transform.
@@ -1317,7 +1316,7 @@ flowchart LR
 
 | Course analyte / concern | Measurement cue | Environmental or biological effect cue |
 |---|---|---|
-| DO, BOD, COD | Winkler, oxygen-demand tests and calculated dilution corrections; see [§13.9](#139-chem302-practical-cues). | Low DO stresses aquatic organisms; high BOD/COD → oxygen-consuming load (COD may include non-biodegradable oxidizable material). |
+| DO, BOD, COD | Winkler, oxygen-demand tests and calculated dilution corrections; see . | Low DO stresses aquatic organisms; high BOD/COD → oxygen-consuming load (COD may include non-biodegradable oxidizable material). |
 | Fluoride | Ion-selective electrode or validated colorimetric method; calibrate, control pH/interferences. | Deficiency/excess differ; chronic excess → dental/skeletal fluorosis. |
 | Oil and grease | Solvent extraction plus gravimetric or instrumental determination; matrix blanks/recovery matter. | Coating, oxygen-transfer disruption and toxic hydrocarbons; effects depend on composition and exposure. |
 | As, Cd, Hg, Pb, Zn, Cu, Cr | Total/dissolved distinction + digestion/speciation as required; AAS/ICP methods are common (see §15.3). | As: chronic systemic toxicity; Cd: kidney/bone; Hg: nervous system/kidney; Pb: nervous system/blood; Cr(VI): toxic/carcinogenic; Zn/Cu are essential but harmful in excess. Oxidation state and dose matter. |
@@ -1341,11 +1340,11 @@ flowchart LR
 
 | Method | Signal / good first choice | Key caveat |
 |---|---|---|
-| AAS | Atomic absorption measures metals (e.g. Pb, Cd, Cu, Zn, Cr) after suitable preparation. | Calibrate with standards; digestion → total recoverable metal; speciation requires separate method. |
+| AAS | Atomic absorption spectroscopy measures metals (e.g. Pb, Cd, Cu, Zn, Cr) after suitable preparation. | Calibrate with standards; digestion → total recoverable metal; speciation requires separate method. |
 | UV–visible | Absorbance of a coloured species or validated derivatized analyte (e.g., nutrient/metal complexes). | Selective reagent, blank and matrix correction are essential; a UV–Vis signal is not automatically analyte-specific. |
 | IR | Molecular vibration bands for functional groups/organic contaminant fingerprints, especially concentrated or isolated samples. | Mixtures/water and overlapping bands complicate trace quantification; often pair with separation. |
-| HPLC | HPLC: nonvolatile, polar or heat-sensitive organic pollutants, including many pesticides/transformation products. | Choose detector/mobile phase; check extraction, recovery, matrix effects. |
-| GC | GC: volatile/semi-volatile organics (e.g. hydrocarbons, solvents); suitable detector or MS. | Nonvolatile/heat-sensitive compounds may need derivatization or another method; control headspace/sample loss. |
+| HPLC | High-performance liquid chromatography separates nonvolatile, polar or heat-sensitive organic pollutants, including many pesticides/transformation products. | Choose detector/mobile phase; check extraction, recovery, matrix effects. |
+| GC | Gas chromatography separates volatile/semi-volatile organics (e.g. hydrocarbons, solvents); use a suitable detector or mass spectrometry (MS). | Nonvolatile/heat-sensitive compounds may need derivatization or another method; control headspace/sample loss. |
 
 **Method selection:**
 1. Define matrix and measurand (total, dissolved, free, speciated); estimate concentration range/detection limit.
@@ -1380,50 +1379,4 @@ flowchart LR
   - For the ideal 1:1 equation, $\%AE\approx100(88.11)/(46.07+60.05)=83.0\%$.
   - This is theoretical atom placement, not isolated yield or a complete sustainability score; solvent, energy, toxicity and waste still matter.
 - Green chemistry is a prevention/design framework, not a substitute for exposure assessment, environmental monitoring or wastewater controls.
-  - Compare these 12 principles with the narrower industrial examples in [CHEM302 §13.8](#138-biocatalysis-in-green-chemistry-and-industry).
-
-## Coverage Checklist
-
-- [x] **HPBOSE XI/B.Sc. foundation:**
-  - Mole/stoichiometry, empirical/molecular formula and limiting-reagent yield.
-  - Systems, laws, calorimetry, enthalpy terms, Hess/Kirchhoff; $K_c/K_p/Q$, Le Chatelier and redox balancing.
-- [x] **HPBOSE XII:** concentration forms, solid solutions, gas solubility, Raoult and all colligative/molar-mass/$i$ problems; electrolysis/Faraday, battery/fuel-cell chemistry, corrosion; elementary kinetics and half-lives.
-- [x] **HPU B.Sc. physical:** gas kinetic theory, Maxwell speeds, van der Waals/critical constants, mean free path, surface tension, viscosity, thermochemistry, reaction order, phase diagrams and separations/process fundamentals.
-- [x] **HPU M.Sc. core:** phase-rule derivation/binary applications; non-equilibrium/electrokinetic terms; colloid stability/double layer/zeta; symmetric-top, non-rigid and rovibrational/Raman extensions.
-- [x] **HPBOSE physical practicals:** standards/titration, pH/equilibrium shifts, kinetics, thermochemistry, cell potential and chromatography/$R_f$.
-  - Includes one illustrative teacher-approved water-hardness project, with controls, observations and safety cues.
-- [x] **Additional named crosswalk items:**
-  - Resonance/solution enthalpy; $K_x$ equilibrium; order-from-rates and transition-state kinetics.
-  - Electro-osmotic/streaming-potential coupling; I$^-$–H$_2$O$_2$ and KIO$_3$–Na$_2$SO$_3$ clocks; dry-cell reactions.
-  - Free-electron polyene model; instrumental families, NQR, advanced quantum/solid-state and biophysical/macromolecular extensions.
-- [x] **Optional CHEM302 DSE extension:**
-  - Industrial gases/inorganic chemicals and production/use/safety/assay cues.
-  - Metallurgy/purification routes, environmental units, water-effluent industries/treatment, energy/nuclear pollution, biocatalysis and practicals.
-  - Labeled historical/elective and summary depth.
-- [x] **Optional CHEM307 SEC extension:**
-  - Process principles/equipment, society/chemical literacy, syllabus example domains.
-  - Business plan/market/project management/routes to market, India/global industry role, finance/break-even example and IP/patents.
-  - Labeled historical/concept-summary depth.
-- [x] **Optional HPU M.Sc. CHEM205 GE:** atmosphere/hydrosphere/lithosphere, natural-water complexation and microbial redox, water quality/toxic effects, AAS/UV–Vis/IR/HPLC/GC monitoring choices, and all 12 Green Chemistry principles.
-  - This is a concise optional GE bridge, not full-course or HPRCA-core coverage.
-- [x] Reused VLE, miscibility, phase-equilibrium, colligative, electrochemical-cell and kinetic figures; added Maxwell-speed, binary-eutectic, symmetric-top, Ellingham and industrial/environmental-flow diagrams.
-
-> **Limit:** The checklist is complete for physical items named in the curriculum crosswalk.
-> - It is not an exhaustive substitute for full university syllabi, textbooks, specialist electives or laboratory manuals.
-> - Optional sections are syllabus-summary depth; follow the course specification where deeper derivations are required.
-
-## Sources and exam alignment
-
-- Official HPBOSE Class XI Chemistry 2025–26, Unit I and its practical/project section, covers mole and formula calculations, stoichiometry, and water hardness/ions. Class XII practicals include standardizing NaOH with oxalic acid and HCl with sodium carbonate. Its project section requires a teacher-approved investigation. These sources support the foundations and paired standardizations in §11.1. [Class XI syllabus](https://www.hpbose.org/Admin/Upload/Sylla.Chem.11.04.08.2025.pdf) · [Class XII syllabus](https://www.hpbose.org/Admin/Upload/Sylla.Chem.12.04.08.2025.pdf)
-- Historical official [HPU B.Sc. Chemistry CBCS 2018–19](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf): core phase/thermochemistry/gas kinetics and optional SEC process material; not a full current NEP syllabus.
-- Official HPU B.Sc. PDF, **CHEM307 SEC pp. 29–30**: [Chemical Technology, Society and Business Skills for Chemistry](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf); prescribed reference includes Hill, McCreary & Kolb, *Chemistry for Changing Times*. The section is historical course-summary depth.
-- The historical HPU B.Sc. syllabus lists **CHEM302TH/PR, pp. 34–35**, as Industrial Chemistry and Environment. Its references include Stocchi, Felder and Rousseau, Kent, Khopkar, and Manahan. This section summarizes those course topics. [HPU B.Sc. syllabus](https://hpuniv.ac.in/upload/syllabus/5b86487c95480FinalsyllabusB.Scchemistry201819.pdf)
-- Official [HPU M.Sc. Chemistry CBCS 2022–23 onward](https://hpuniv.ac.in/upload/syllabus/630f31a8d3213FinalMScChem.pdf): CHEM 203 phase rule, non-equilibrium thermodynamics and colloids; CHEM 103 rotational/rovibrational/Raman spectra; optional Semester II GE CHEM205 Environmental Chemistry (p. 17), summarized selectively in §15.
-- Technical cross-checks: U.S. DOE [steam-methane reforming](https://www.energy.gov/cmei/fuels/hydrogen-production-natural-gas-reforming); U.S. EPA [wastewater treatment train](https://www.epa.gov/sites/default/files/2020-10/documents/c4s03.pdf), [air-emission measurement methods](https://www.epa.gov/sites/default/files/2015-05/documents/part_75_cems_field_audit_manual.pdf), and [electrostatic precipitators](https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-electrostatic-precipitators); USGS [hydrologic cycle](https://www.usgs.gov/faqs/what-earths-water-cycle) and [BOD](https://www.usgs.gov/water-science-school/science/biochemical-oxygen-demand-bod-and-water); NRC [nuclear emergency preparedness](https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-emergency-preparedness-at-nuclear-power-plants); UNEP [ozone science and protection](https://ozone.unep.org/20-questions-and-answers).
-- Official IP India [patentability overview](https://ipindia.gov.in/pages/patents/learn/basics-of-patents/which-inventions-can-be-patented): included for the high-level India criteria only; consult current law and qualified counsel for an actual IP question.
-- [HPRCA supplied syllabus](../../syllabus.pdf); [physical outline and source maps](../../physical_outline/SYLLABUS_COVERAGE.md); [DeVoe phase-rule chapter](../../raw_data/03_physical_chemistry/lt_devoe_thermo/14_13_The_Phase_Rule_and_Phase_Diagrams.md); [molecular-spectroscopy notes](../../raw_data/03_physical_chemistry/lt_physical_libretexts/14_13_Molecular_Spectroscopy.md); [chemical-thermodynamics notes](../../raw_data/03_physical_chemistry/lt_physical_libretexts/20_19_The_First_Law_of_Thermodynamics.md).
-- [Teacher Chemistry 26018 question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md): Q2, Q12, Q14, Q19–21, Q24, Q31, Q52, Q55 and Q62 are practice cues only. The paper is a **different post code**, auto-extracted and not a verified answer key; it does not establish target-post topic weighting.
-
-> **Source note:** HPU B.Sc. 2018–19 content is a historical comparator; its SEC/DSE material is optional.
-> - HPU M.Sc. electives are specialization-dependent.
-> - The supplied HPRCA exam syllabus is narrower than these full curricula; the supplement labels extended material so it can be revised selectively.
+  - Compare these 12 principles with the narrower industrial examples in .

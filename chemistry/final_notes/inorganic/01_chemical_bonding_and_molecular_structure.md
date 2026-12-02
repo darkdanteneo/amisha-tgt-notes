@@ -69,7 +69,7 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 5. Covalent bonding: valence-bond approach
 
-- VB theory: covalent bond = overlap of suitable AOs containing opposite-spin electrons.
+- Valence bond (VB) theory: a covalent bond forms when suitable atomic orbitals (AOs), each containing an electron of opposite spin, overlap.
 - Head-on overlap → σ; side-on overlap → π (nodal plane contains bond axis).
 - Double bond: σ + π; triple bond: σ + 2π.
 
@@ -81,12 +81,12 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ![NCERT hydrogen molecule energy curve](images/ncert_h2_energy.png)
 
-*Source: NCERT Class XI Chemistry, Chemical Bonding, PDF p. 19, figure 4.8.*
 
 ## 6. VSEPR and molecular shapes
 
+- Valence shell electron pair repulsion (VSEPR) theory predicts shape from repulsion between electron domains around the central atom.
 - Central-atom electron domains arrange to minimise repulsion; multiple bond = one domain.
-- Repulsion: LP–LP > LP–BP > BP–BP; lone pairs normally occupy more space.
+- Repulsion: LP–LP > LP–BP > BP–BP, where LP = lone pair and BP = bonding pair; lone pairs normally occupy more space.
 - Molecular shape: atom positions only; exclude lone pairs.
 
 | Domains | Formula | Shape and example | Ideal parent angle |
@@ -140,7 +140,6 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ![NCERT water geometry](images/ncert_water.png)
 
-*Source: NCERT Class XI Chemistry, Chemical Bonding, PDF p. 23, figures 4.12–4.14.*
 
 ## 7. Resonance and resonance structures
 
@@ -155,7 +154,7 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 ## 8. Molecular orbital approach: LCAO foundations
 
-- AOs combine → MOs extending over molecule; effective combination requires compatible symmetry, appreciable overlap and reasonably close AO energies.
+- In the linear combination of atomic orbitals (LCAO) model, AOs combine to form molecular orbitals (MOs) extending over the molecule. Effective combination requires compatible symmetry, appreciable overlap and reasonably close AO energies.
 - **MO combinations:**
   - Constructive → lower-energy bonding MO; increased internuclear electron density.
   - Destructive → antibonding MO (*); internuclear node.
@@ -165,6 +164,7 @@ $$\Delta H_f^\circ=\Delta H_{\mathrm{sub}}+\tfrac12 D(X_2)+IE_1+\Delta H_{\mathr
 
 $$\text{Bond order}=\frac{N_b-N_a}{2}$$
 
+- $N_b$ and $N_a$: numbers of electrons in bonding and antibonding MOs, respectively.
 - Unpaired electrons → paramagnetism.
 - Bond order: useful for comparing related species; simple MO predictions have limits.
 
@@ -187,7 +187,6 @@ $$\int |\psi|^2\,d\tau=1$$
 
 ![NCERT bonding and antibonding orbital combinations](images/ncert_orbital_combinations.png)
 
-*Source: NCERT Chemical Bonding, PDF page 29, Figure 4.20.*
 
 **Past-paper extension — dimer of transition metals:**
 - Five d orbitals per metal → five bonding MOs (one σ, two π, two δ) + five matching antibonding MOs.
@@ -222,7 +221,6 @@ $$\int |\psi|^2\,d\tau=1$$
 
 ![NCERT molecular orbital configurations](images/ncert_mo_b2_ne2.png)
 
-*Source: NCERT Class XI Chemistry, Chemical Bonding, PDF p. 32, figure 4.21.*
 
 ## 11. Heteronuclear diatomics: CO, NO and NO⁺
 
@@ -246,7 +244,7 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
 ## 12. Comparison of valence-bond and molecular-orbital approaches
 
 - VB Theory: describes bonds through orbital overlap and uses direction, hybridisation and resonance to explain bonding and shape.
-- MO: electrons in molecule-wide orbitals; simple treatment predicts bond order and unpaired electrons.
+- MO theory places electrons in orbitals spread over the molecule; its simple treatment predicts bond order and unpaired electrons.
 - Complementary quantum descriptions: elementary Lewis/VB alone does not readily explain O₂ paramagnetism; MO configuration does.
 - VSEPR: approximate geometry from electron domains, not detailed electronic spectrum.
 
@@ -260,7 +258,7 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
 
 **Dipole example**
 
-- $r=1.00\ Å, one full elementary charge: μ_ionic = 4.80 D
+- $r=1.00\,\text{Å}$ and one full elementary charge: $\mu_{\rm ionic}=4.80\,\text{D}$.
 - $\mu_{\rm obs}=1.20\ \mathrm D$ → estimated ionic character $=100(1.20/4.80)=25\%$.
 
 **Valence-MO configurations**
@@ -272,12 +270,6 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
 - $\mathrm{O_2}: (\sigma 2s)^2(\sigma^*2s)^2(\sigma 2p)^2(\pi 2p)^4(\pi^*2p)^2$.
 - $\mathrm{F_2}: (\sigma 2s)^2(\sigma^*2s)^2(\sigma 2p)^2(\pi 2p)^4(\pi^*2p)^4$.
 
-### Previous-paper anchors
-
-- The local Teacher Chemistry 2026 paper asks about ionic charge and radius versus lattice energy (questions 6 and 46), LCAO normalisation (question 29), and the application of the Born–Haber cycle (question 35).
-- Comparable crystal structures: larger ionic charges and smaller interionic separation generally raise the magnitude of lattice energy. The Born–Haber cycle uses Hess's law to calculate lattice enthalpy indirectly.
-- These examples demonstrate question styles; one response sheet cannot establish the full future paper's depth or guarantee a pass.
-
 ### Fast recall: lattice energy, Born–Haber signs and LCAO
 
 - **Lattice trend:** at comparable structure, larger ionic charges and shorter ion–ion distance increase $|U|$. If $U$ is defined as the positive **dissociation** enthalpy, lattice formation contributes $-U$ to the Born–Haber sum.
@@ -286,4 +278,3 @@ Valence-level configurations in the usual qualitative ordering (omit core 1s):
   - Dissolution also depends on entropy: $\Delta G=\Delta H-T\Delta S$.
 - **LCAO normalisation:** for individually normalised AOs with overlap $S=\langle\phi_A|\phi_B\rangle$, $N_+=[2(1+S)]^{-1/2}$ and $N_-=[2(1-S)]^{-1/2}$ for $\psi_+=N_+(\phi_A+\phi_B)$ and $\psi_-=N_-(\phi_A-\phi_B)$. If $S=0$, both reduce to $1/\sqrt2$.
 - **Shape check:** $AX_4E$ has five electron domains; one equatorial lone pair in the trigonal-bipyramidal arrangement gives a seesaw molecular shape (e.g. $SF_4$).
-

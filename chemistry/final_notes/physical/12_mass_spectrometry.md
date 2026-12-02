@@ -1,12 +1,12 @@
 # Unit 1(c)(xii): Mass Spectrometry
 
-> - Use $m/z$. Most EI ions: single charge → numerical $m/z$ ≈ ion mass in u.
+> - Use mass-to-charge ratio $m/z$. Most electron-ionization (EI) ions have one charge, so numerical $m/z$ ≈ ion mass in u.
 > - Peak/pathway intensities depend on ion source and collision energy.
 
 ## 1. Introduction, Mass Definitions, High-Resolution MS, and Isotopes
 
 ### 1.1 Principle and mass-spectrum terms
-- Mass spectrometry: gas-phase ion formation → separation by $m/z$ → relative abundance; destructive ion chemistry, not absorption.
+- Mass spectrometry forms gas-phase ions, separates them by $m/z$ and measures relative abundance. It involves destructive ion chemistry, not absorption.
 - **Mass spectrum:**
   - Plot: $m/z$ vs relative abundance; base peak = 100%.
   - Molecular ion $M^{+\bullet}$: molecule loses one electron → radical cation.
@@ -20,8 +20,8 @@
 - Above: **neutral atomic masses** for formula sums.
   - Singly charged positive ion: subtract electron mass (0.00054858 u).
   - Singly charged negative ion: add electron mass.
-  - HRMS: use charge-aware ionic $m/z$; electron correction cancels between singly charged positive ions.
-- **HRMS:** resolving power $R=m/\Delta m$; mass error ppm $=10^6(m_{obs}-m_{calc})/m_{calc}$.
+  - In high-resolution mass spectrometry (HRMS), calculate ionic $m/z$ with charge included; electron corrections cancel between singly charged positive ions.
+- **HRMS:** resolving power $R=m/\Delta m$; mass error in parts per million (ppm) $=10^6(m_{obs}-m_{calc})/m_{calc}$.
   - Example: neutral-formula masses CO (27.9949) and C$_2$H$_4$ (28.0313) differ by 0.0364 u.
   - Singly charged positive ions: same separation after electron-mass correction.
   - Required $R\approx28/0.0364\approx770$ (practical value depends on peak definition).
@@ -44,7 +44,7 @@
 | Field desorption (FD) | Sample on emitter; field plus heating desorbs/ionizes | Commonly $[M+H]^+$ or cationized ions (e.g. $[M+Na]^+$); polar, nonvolatile or thermally labile samples. Ion type depends on sample and conditions. |
 | Fast atom bombardment (FAB) | keV Ar/Xe neutral atoms bombard analyte in glycerol/thioglycerol/nitrobenzyl-alcohol matrix | Soft $[M+H]^+$ / $[M-H]^-$, suited to polar/ionic analytes |
 | Negative-ion mode | Electron capture or proton abstraction | $M^{\bullet-}$, $[M-H]^-$; sensitive for electrophiles, nitro/halogenated compounds, acids |
-| MALDI | UV-absorbing matrix co-crystallized with analyte; laser plume and proton transfer | Mostly singly charged ions, gentle for peptides, proteins, polymers; commonly coupled to TOF |
+| Matrix-assisted laser desorption/ionization (MALDI) | UV-absorbing matrix co-crystallized with analyte; laser plume and proton transfer | Mostly singly charged ions, gentle for peptides, proteins, polymers; commonly coupled to time-of-flight (TOF) analysis |
 
 - EI ions fragment after ionization; preserve isotope, charge, odd/even electron state. CI protonation usually shifts apparent mass +1 u; distinguish $M^{+\bullet}$ from $[M+H]^+$.
 - Methane CI: electron impact produces reagent ions CH$_5^+$, C$_2$H$_5^+$.
@@ -64,7 +64,7 @@
 - Vacuum (~10$^{-5}$–10$^{-7}$ torr in conventional systems) limits collisions; sample inlet: direct vapor/probe, GC-MS or LC-MS.
 - Magnetic sector: acceleration $zeV=mv^2/2$ and magnetic curvature $zevB=mv^2/r$ give $m/z=eB^2r^2/(2V)$. Scan $B$ or $V$ → successive ions transmitted.
 - Double focusing: electrostatic analyzer (energy) + magnetic sector (direction) → improved resolution/exact mass.
-- **Quadrupole:** four rods with combined DC/RF potentials.
+- **Quadrupole:** four rods with combined direct-current (DC) and radiofrequency (RF) potentials.
   - Only stable trajectories of selected $m/z$ pass.
   - Compact and fast, usually unit-mass resolution; common in GC-MS/LC-MS.
 - **TOF:** ions of charge $ze$ accelerated through $V$, drift length $L$.
@@ -86,7 +86,7 @@
 - **Nitrogen rule (neutral molecule or EI molecular radical cation):** even nominal mass ↔ even number of N; odd nominal mass ↔ odd number of N.
   - Protonated even-electron ions: shifted parity.
   - Do not apply neutral/$M^{+\bullet}$ parity directly to $[M+H]^+$.
-- **DBE/IHD:** $\mathrm{DBE}=C-(H+X)/2+N/2+1$.
+- **Double-bond equivalent (DBE), or index of hydrogen deficiency (IHD):** $\mathrm{DBE}=C-(H+X)/2+N/2+1$.
   - $X$ = monovalent halogens; omit O and S.
   - Ring or double bond = 1 DBE; triple bond = 2 DBE.
   - Closed-shell neutral formulas: integer DBE expected.
@@ -98,7 +98,7 @@
 
 ## 5. Fragmentation Factors and Mechanisms
 
-- Drivers: lower-energy/stable cations or radicals, resonance, substitution, neighboring heteroatom, strain relief, stable neutral loss, accessible transition state.
+- Fragmentation is favoured by stable cations or radicals, resonance, substitution, nearby heteroatoms, strain relief, stable neutral losses and accessible transition states.
 - Stevenson rule: charge tends toward lower-ionization-energy fragment (more stable cation). Typical carbocation stability: resonance-stabilized (allyl/benzyl/tropylium, acylium/iminium) > 3° > 2° > 1° > methyl.
 - EI odd-electron $M^{+\bullet}$: radical loss → even-electron cation; neutral loss → odd-electron ion.
 - Even-electron ions: usually closed-shell neutral loss → even-electron ion; radical loss exceptional.
@@ -115,7 +115,7 @@
   - Pentan-2-one example: $\mathrm{CH_3COCH_2CH_2CH_3^{+\bullet}}\to\mathrm{C_3H_6O^{+\bullet}}$ ($m/z$ 58) + $\mathrm{C_2H_4}$.
   - No accessible $\gamma$-H → no classic McLafferty route.
 - Examples: butanal $72\to44$; 2-pentanone $86\to58$; carboxylic acids often $m/z$ 60, methyl esters 74, ethyl esters 88.
-- **Alkene example:** label the chain away from the double bond $\alpha,\beta,\gamma$. In 2-methylpent-1-ene, a $\gamma$-H can move to the terminal alkene carbon while the $\alpha$–$\beta$ bond breaks. Loss of ethene from the molecular ion at $m/z$ 84 gives $\mathrm{C_4H_8^{+\bullet}}$ at $m/z$ 56. [NIST EI reference spectrum](https://webbook.nist.gov/cgi/cbook.cgi?ID=C763291&Mask=220D)
+- **Alkene example:** label the chain away from the double bond $\alpha,\beta,\gamma$. In 2-methylpent-1-ene, a $\gamma$-H can move to the terminal alkene carbon while the $\alpha$–$\beta$ bond breaks. Loss of ethene from the molecular ion at $m/z$ 84 gives $\mathrm{C_4H_8^{+\bullet}}$ at $m/z$ 56. 
 
 ## 6. Common Functional-Group Fragment Clues
 
@@ -169,22 +169,3 @@
 ![Pentan-2-one McLafferty rearrangement and labelled EI isotope/fragment spectrum](images/12_mclafferty_and_spectrum.svg)
 
 ![Mass spectrometer workflow and an illustrative spectrum](images/12_ms_workflow.svg)
-
-## Syllabus coverage check
-
-- [x] EI, CI, FD/FI, FAB, negative-ion MS, TOF-MALDI, ion products, use cases and method-selection contrasts.
-- [x] Ion analysis/analyzers, detector types, relative abundance and isotope patterns.
-- [x] Molecular/base peak, metastable peak derivation and example, Nitrogen rule, DBE and Rule of 13.
-- [x] Fragmentation factors, functional-group clues, RDA, γ-H/α–β McLafferty flow and two integrated UV/IR/NMR/MS exercises.
-- [x] Formulas are given with units or stated nominal-mass convention; pathway examples are worked.
-
-## Sources
-
-- [Outline and source map](../../physical_outline/12_mass_spectrometry.md)
-- [Van Bramer, Mass Spectrometry (LibreTexts)](../../raw_data/03_physical_chemistry/lt_mass_spec_vanbramer/)
-- [LibreTexts Organic Spectroscopy, Mass Spectrometry](../../raw_data/02_organic_chemistry/lt_organic_spectroscopy/03_2_Mass_Spectrometry.md)
-- [ePGP organic spectroscopy modules P12 M-24–M-35](../../raw_data/02_organic_chemistry/epgp/P12_Organic_Spectroscopy/)
-
-> **Source caveat:**
-> - The local notes mention negative-ion mode but do not develop its electron-capture energy regimes at the same depth as EI/CI.
-> - RDA is only briefly treated locally; the reaction pattern here is a concise general mechanism, and exact product branching is structure-dependent.

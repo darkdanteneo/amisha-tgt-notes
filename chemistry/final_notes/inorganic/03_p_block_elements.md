@@ -35,7 +35,7 @@
 
 ### Diborane and borohydrides
 
-- Electron-deficient `B₂H₆`: 4 terminal B–H `2c–2e` bonds + 2 bridging B–H–B `3c–2e` bonds.
+- Electron-deficient `B₂H₆`: 4 terminal B–H two-centre, two-electron (2c–2e) bonds and 2 bridging B–H–B three-centre, two-electron (3c–2e) bonds.
 - Preparation:
 
 `2NaBH₄ + I₂ → B₂H₆ + 2NaI + H₂`
@@ -48,7 +48,7 @@
 
 ![Diborane terminal and bridging bonds](images/epgp_diborane.png)
 
-*e-PG Pathshala, P11 module 21, PDF p. 4. Terminal and bridging B–H bonds are distinguishable; the drawing is a bonding model.*
+- Terminal B–H: 2c–2e bond; bridging B–H–B: 3c–2e bond.
 
 ### Oxides, oxyacids, halides, borax and borazine
 
@@ -252,28 +252,8 @@
   - Xenon hydrate: commonly `Xe·5.75H₂O`; composition varies with occupancy.
   - Xe + water at suitable low temperature / high pressure → hydrate; warming / depressurising releases Xe.
   - Xenon-hydrate references:
-    - [Clathrate study](https://www.mathnet.ru/php/archive.phtml?jrnid=mendc&option_lang=eng&paperid=4905&wshow=html).
-    - [Composition/structure summary](https://chem.libretexts.org/Bookshelves/General_Chemistry/Map%3A_Chemistry_-_The_Central_Science_%28Brown_et_al.%29/22%3A_Chemistry_of_the_Nonmetals/22.04%3A_Group_17-_The_Halogens).
+    - .
+    - .
 
-## 10. Quick review and syllabus check
 
-- Distinguish `CaC₂` (hydrolyses to acetylene) from hard network `SiC`.
-- Explain why boric acid is Lewis acidic; count O–H bonds for phosphorus-acid basicity; predict `XeF₂` and `XeF₄` shapes.
-- Groups 13/14, B compounds, carbon forms/carbides: §§1–3.
-- Nitrogen and phosphorus hydrides, oxides, oxyacids and halides: §§4–5.
-- Halogens/interhalogens/pseudohalogens/polyhalides: §§6–7.
-- Noble-gas occurrence/history/isolation, xenon fluorides/oxides/oxyfluorides, KrF₂ and clathrates: §§8–9.
-
-- **Sources:** [NCERT Class XI, Periodicity](../../raw_data/01_inorganic_chemistry/ncert_11_part1/kech103.pdf);
-- [Saito, nonmetallic elements](<../../raw_data/01_inorganic_chemistry/lt_inorganic_saito/05_4_Chemistry_of_Nonmetallic_Elements.md>);
-- [local compound-preparation reference](../../extracted_reference/01_inorganic_chemistry/08_compound_preparations_and_redox.md);
-- [chapter outline](../../inorganic_outline/03_p_block_elements.md).
-- For xenon hydrolysis and oxyfluoride chemistry, see [local Saito chapter](<../../raw_data/01_inorganic_chemistry/lt_inorganic_saito/05_4_Chemistry_of_Nonmetallic_Elements.md>) and the [primary chemistry review](https://www.tau.ac.il/~jortner/Publications/Pub1-200/61.pdf).
-- Xenon geometry and hydrate examples are cross-checked against:
-  - [Bristol ChemLabS VSEPR](https://www.inchm.bris.ac.uk/schools/vsepr/examples/xeof4.htm).
-  - [IGNOU p-block course material](https://www.egyankosh.ac.in/bitstream/123456789/15622/1/Unit-11.pdf).
-  - The [xenon-hydrate clathrate study](https://www.mathnet.ru/php/archive.phtml?jrnid=mendc&option_lang=eng&paperid=4905&wshow=html).
-
-- **Previous-paper prompt:** local 26018 Q43's original page-19 options distinguish acetylide `C₂²⁻`/`C≡C` bonding and calcium's cation role; Q3/Q32/Q4 also touch pseudohalogens, atmospheric noble gases and boric-acid structure.
-- This is a different post code; its marked choices are not an authenticated key.
-- Use the [question index](../../extracted_reference/00_previous_papers/02_teacher_26018_question_index.md) only for practice.
+- **Key distinctions:** acetylide ions contain a `C₂²⁻` unit with a C≡C bond; calcium is the cation. Know pseudohalogens, atmospheric noble gases and boric-acid structure.

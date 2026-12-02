@@ -1,6 +1,6 @@
 # 06. ICT in the Teaching–Learning Process
 
-**Exam map:** Educational technology is a designed learning process, not just devices. For Q7, CAI's core is **learner–computer interaction/interactivity with immediate feedback**. Select tools by the learning goal, access and equity.
+**Educational technology:** a designed learning process, not just devices. **CAI:** learner–computer interaction with immediate feedback. Select tools by learning goal, access and equity.
 
 ## 1. Educational Technology: concept and scope
 
@@ -9,7 +9,7 @@
 - ET uses a planned approach to design, use and evaluate processes and resources that support learning and improve performance.
 - **Narrow/hardware view:** computer, projector, smartboard, lab apparatus.
 - **Broad view:** instructional design, programmed materials, teaching strategies, media, assessment and management.
-- ICT is a subset/resource within ET; effective ET also asks what learners should learn, how to teach it, and how to check learning.
+- Information and Communication Technology (ICT) provides digital tools within ET. Effective ET also asks what learners should learn, how to teach it and how to check learning.
 
 ### 1.2 Approaches to Educational Technology
 
@@ -36,7 +36,7 @@
 
 - **System:** operating system and utilities.
 - **Application:** document editor, spreadsheet, presentation, database.
-- **Educational:** CAI courseware, LMS, simulation, e-assessment.
+- **Educational:** computer-assisted instruction (CAI) courseware, learning management systems (LMS), simulations and e-assessment.
 - **Communication:** email, messaging, video conference.
 
 ## 3. Computer-Assisted Instruction (CAI) — Q7
@@ -78,7 +78,7 @@
 
 ### 3.3 Advantages of CAI
 
-- Self-paced practice; immediate feedback; adaptive path; multimedia visualisation; progress record; repeat access; reduces repetitive teacher marking.
+- CAI lets learners practise at their own pace, repeat lessons and receive immediate feedback. Some programs adapt the next task to a learner's response, show multimedia and record progress; they can also reduce repetitive marking.
 - Can support learners in remote settings if device, power and accessible content are available.
 
 ### 3.4 Limitations of CAI
@@ -140,6 +140,7 @@
 
 ### 6.1 SAMR (Puentedura)
 
+- SAMR names four ways technology can change a learning task: Substitution, Augmentation, Modification and Redefinition.
 1. **Substitution:** digital worksheet replaces paper worksheet; no task change.
 2. **Augmentation:** same worksheet with instant hint/feedback.
 3. **Modification:** shared digital lab report with peer comments and live data analysis redesigns the task.
@@ -150,11 +151,12 @@
 
 ### 6.2 TPACK (Mishra & Koehler)
 
+- TPACK means Technological Pedagogical Content Knowledge: knowledge of how technology, teaching methods and subject content work together.
 - Effective technology integration combines **Content Knowledge (CK)**, **Pedagogical Knowledge (PK)** and **Technology Knowledge (TK)**.
 - **Knowledge intersections:**
-  - PCK: teaching content.
-  - TCK: using technology to represent content.
-  - TPK: technology supporting pedagogy.
+  - Pedagogical Content Knowledge (PCK): choosing ways to teach a particular subject or concept.
+  - Technological Content Knowledge (TCK): using technology to represent or investigate that content.
+  - Technological Pedagogical Knowledge (TPK): understanding how technology can support teaching methods.
   - **TPACK:** choosing technology and pedagogy that represent the specific content and meet learner needs.
 - Chemistry example: PhET gas simulation is TPACK only when the teacher knows gas laws (CK), inquiry/scaffolding (PK), and simulation controls/limits (TK).
 
@@ -182,9 +184,8 @@
 | EDUSAT, Vidyamitra | Earlier satellite/broadcast education initiatives; useful for remote-reach examples |
 | PMGDISHA | Rural digital literacy |
 
-- **SWAYAM’s four quadrants:** video lectures, downloadable readings, self-assessment and a discussion forum. Activities such as games can appear inside a course. [Ministry of Education](https://pmevidya.education.gov.in/swayam-portal.html)
+- **SWAYAM’s four quadrants:** video lectures, downloadable readings, self-assessment and a discussion forum. Activities such as games can appear inside a course. 
 
-- Match the name to its function; platform status/details evolve, so use the term required by the syllabus and verify current implementation before describing it as active.
 
 ### 7.2 NEP-2020 on ICT
 
@@ -239,17 +240,3 @@
   - Radio broadcast extends information reach.
   - CAI requires learner–computer response/feedback.
   - Linear and branching programmed instruction differ in whether a wrong answer changes the path.
-
-## Syllabus coverage check
-
-- [x] ET/ICT definitions, hardware/software, CAI modes/features, e-learning, LMS/MOOC and chemistry digital tools; remote radio is contrasted with connected CAI (reach vs interaction).
-- [x] SAMR, TPACK, Bloom's Digital Taxonomy; Indian initiatives and NEP-2020.
-- [x] Linear/branching programmed instruction with response-path figure and worked branch, PSI, digital divide, privacy and safety.
-
-## Local sources
-
-- [Detailed chapter outline](../../bed_outline/06_ict_in_teaching_learning_process.md)
-- [Educational technology: theory and practice](../../raw_data/04_bed_pedagogy/specialized_topics/Educational_technology.md)
-- [Science education: chemistry tools and pedagogy](../../raw_data/04_bed_pedagogy/specialized_topics/Science_education.md)
-- [BDU: Critical Understanding of ICT (PDF)](../../raw_data/04_bed_pedagogy/university_pdfs/BDU_Critical_Understanding_of_ICT.pdf)
-- [SCERT Delhi: ICT in Education (PDF)](../../raw_data/04_bed_pedagogy/university_pdfs/SCERT_Delhi_ICT_in_Education.pdf)

@@ -4,13 +4,15 @@
 
 ![Named reactions grouped by their bond-forming pattern](images/10_named_reaction_map.svg)
 
+- In the schemes, `Ph` means phenyl (`C₆H₅`), `Δ` means heating, and work-up is the final treatment used to isolate the product.
+
 - **Perkin condensation**
   - **Transformation:** Aromatic aldehyde + acid anhydride with α-H → α,β-unsaturated aromatic acid
   - **Reagents / mechanism:** Alkali carboxylate; anhydride enolate + aldehyde → dehydration → hydrolysis
   - **Example / cue:** `PhCHO + (CH₃CO)₂O —NaOAc, Δ; H₃O⁺→ PhCH=CHCO₂H` (cinnamic acid); salicylaldehyde → o-hydroxycinnamic acid → possible coumarin closure.
 - **Michael addition**
   - **Transformation:** Enolate/carbanion donor + α,β-unsaturated carbonyl → 1,4-addition product (often 1,5-dicarbonyl)
-  - **Reagents / mechanism:** Base → stabilized nucleophile → β-C attack → H⁺ addition
+  - **Reagents / mechanism:** Base forms a stabilized nucleophile, which attacks the β-carbon; protonation gives the addition product.
   - **Example / cue:** Diethyl malonate + methyl vinyl ketone → 1,5-dicarbonyl. Hard nucleophile: often 1,2-carbonyl attack; stabilized enolate: often 1,4-β-C attack.
 - **Robinson annulation**
   - **Transformation:** Enolate donor + enone → cyclohexenone ring
@@ -18,7 +20,7 @@
   - **Example / cue:** Cyclohexanone + methyl vinyl ketone/base → fused enone. Identify Michael donor/acceptor before ring closure.
 - **Dieckmann condensation**
   - **Transformation:** α,ω-diester → cyclic β-ketoester
-  - **Reagents / mechanism:** Intramolecular Claisen, matching alkoxide; product enolate drives equilibrium; acid work-up
+  - **Reagents / mechanism:** An intramolecular Claisen condensation uses an alkoxide matching the ester group. Deprotonation of the product drives the equilibrium; acid work-up protonates it.
   - **Example / cue:** Diethyl adipate `NaOEt/EtOH`, then `H₃O⁺` → 5-membered β-ketoester. Five-/six-membered closures common.
 - **Stobbe condensation**
   - **Transformation:** Aldehyde/ketone + dialkyl succinate → alkylidene-succinic acid half-ester
@@ -29,12 +31,12 @@
   - **Reagents / mechanism:** Amine + `CH₂O` → iminium; carbonyl enol/enolate attacks iminium C
   - **Example / cue:** `RCOCH₃ + CH₂O + HNR₂ → RCOCH₂CH₂NR₂` (schematic). Iminium: electron-pair acceptor.
 - **Knoevenagel condensation**
-  - **Transformation:** Aldehyde/ketone + active methylene (`CH₂` between EWGs) → alkene
+  - **Transformation:** Aldehyde/ketone + active methylene (`CH₂` between electron-withdrawing groups, EWGs) → alkene
   - **Reagents / mechanism:** Weak amine/base → carbanion addition → dehydration
   - **Example / cue:** `PhCHO + CH₂(CN)₂ —piperidine→ PhCH=C(CN)₂ + H₂O`. Active methylene: malonates, cyanoacetates, malononitrile.
 - **Benzoin condensation**
   - **Transformation:** Two aromatic aldehydes without α-H → α-hydroxy ketone
-  - **Reagents / mechanism:** `CN⁻`, thiamine or N-heterocyclic carbene catalyst; aldehyde carbonyl polarity reversal (**umpolung**)
+  - **Reagents / mechanism:** `CN⁻`, thiamine or an N-heterocyclic carbene catalyst reverses the usual polarity of one aldehyde carbonyl (**umpolung**).
   - **Example / cue:** `2 PhCHO —CN⁻→ PhCOCH(OH)Ph` (benzoin). Catalyst makes one aldehyde C nucleophilic.
 - **Wittig reaction**
   - **Transformation:** Aldehyde/ketone + phosphonium ylide → alkene + `Ph₃P=O`
@@ -58,7 +60,7 @@
   - **Example / cue:** `RCO₂R′ + OH⁻ → RCO₂⁻ + R′OH`; acid work-up gives `RCO₂H`. Base hydrolysis effectively irreversible: carboxylate formation.
 - **Epoxidation**
   - **Transformation:** Alkene → three-membered cyclic ether
-  - **Reagents / mechanism:** Peracid (`mCPBA`) transfers O concertedly; alternatively Sharpless `Ti(OiPr)₄/(±)-DET/TBHP` for allylic alcohols
+  - **Reagents / mechanism:** A peracid such as meta-chloroperoxybenzoic acid (`mCPBA`) transfers O concertedly. For allylic alcohols, Sharpless epoxidation uses `Ti(OiPr)₄`, chiral diethyl tartrate (DET) and tert-butyl hydroperoxide (TBHP).
   - **Example / cue:** Peracid epoxidation stereospecific: cis alkene → cis epoxide; trans → trans.
     - Enones: nucleophilic `HOO⁻` epoxidation via conjugate addition/cyclization.
 
@@ -66,7 +68,7 @@
 
 ### Michael versus direct carbonyl addition
 
-- α,β-Unsaturated carbonyl `O=C–Cα=Cβ`: resonance → electrophilic carbonyl C and β-C.
+- In an α,β-unsaturated carbonyl `O=C–Cα=Cβ`, resonance makes both the carbonyl C and β-C electrophilic; nucleophiles may attack either site.
 - **1,2-addition:** Nu attacks carbonyl C; strong basic organolithium/Grignard reagents often favour this.
 - **1,4-addition:** stabilized enolate/carbanion attacks β-C → proton transfer/tautomerization restores carbonyl.
 - Conjugate addition: β-C attack; track new bond and π-bond movement.
@@ -97,7 +99,6 @@
 - Acid work-up → intramolecular lactonization → coumarin.
   - Phenolic OH becomes part of lactone.
   - Open-chain intermediate: possible positive neutral-FeCl₃; coumarin: negative.
-- This is a useful product-sequence cue in the indexed 26018 paper (Q16; different post code); the index is a practice prompt, not an authenticated answer key.
 
 ![Salicylaldehyde Perkin sequence: open-chain intermediate, lactonization and ferric-chloride cue](images/10_perkin_coumarin_sequence.svg)
 
@@ -124,7 +125,7 @@
 
 ### Hydroboration stereochemistry/regiochemistry
 
-- Four-centred TS: H/B add **syn**; B generally to less substituted C (**anti-Markovnikov**).
+- In a four-centred transition state (TS), H and B add **syn**. B generally attaches to the less substituted C (**anti-Markovnikov**).
 - Alkaline peroxide: C–B → C–OH with retention; net H/OH addition syn.
 - Example: `CH₃CH=CH₂ →[1. BH₃·THF; 2. H₂O₂/OH⁻] CH₃CH₂CH₂OH`.
 - Terminal alkyne: bulky 9-BBN/`Sia₂BH` favours single hydroboration; peroxide → enol → aldehyde.
@@ -145,10 +146,3 @@
 - Hydrocarboxylation uses `CO + H₂O`; hydroformylation uses `CO + H₂` and produces aldehydes.
 - Base-promoted ester hydrolysis yields a carboxylate; protonate in work-up to isolate the acid.
 - Peracid epoxidation preserves alkene cis/trans geometry; nucleophilic enone epoxidation proceeds through an enolate intermediate.
-
-## Syllabus coverage check
-
-- Perkin, Michael, Robinson, Dieckmann, Stobbe, Mannich, Knoevenagel, Benzoin, Wittig: reaction table and mechanism snapshots.
-- Hydroboration, hydrocarboxylation, ester hydrolysis and epoxidation: table and dedicated mechanism notes.
-
-**Sources:** [chapter outline](../../organic_outline/10_common_organic_reactions_and_mechanisms.md); e-PG Pathshala P09 modules 04, 07, 10, 12, 20; [Morsch, carbonyl condensations](../../raw_data/02_organic_chemistry/lt_organic_morsch/24_23_Carbonyl_Condensation_Reactions.md); local named-reaction notes: [Perkin](../../raw_data/02_organic_chemistry/specialized_topics/Perkin_reaction.md), [Michael](../../raw_data/02_organic_chemistry/specialized_topics/Michael_reaction.md), [Robinson](../../raw_data/02_organic_chemistry/specialized_topics/Robinson_annulation.md), [Dieckmann](../../raw_data/02_organic_chemistry/specialized_topics/Dieckmann_condensation.md), [Stobbe](../../raw_data/02_organic_chemistry/specialized_topics/Stobbe_condensation.md), [Mannich](../../raw_data/02_organic_chemistry/specialized_topics/Mannich_reaction.md), [Knoevenagel](../../raw_data/02_organic_chemistry/specialized_topics/Knoevenagel_condensation.md), [Benzoin](../../raw_data/02_organic_chemistry/specialized_topics/Benzoin_condensation.md), [Wittig](../../raw_data/02_organic_chemistry/specialized_topics/Wittig_reaction.md), [Hydroboration](../../raw_data/02_organic_chemistry/specialized_topics/Hydroboration–oxidation_reaction.md).

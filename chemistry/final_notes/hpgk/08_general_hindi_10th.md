@@ -101,6 +101,7 @@
 ### वाक्य के प्रकार, पदक्रम और रचना
 
 - रचना के आधार पर: सरल (एक मुख्य उपवाक्य), संयुक्त (दो स्वतंत्र उपवाक्य, प्रायः `और/लेकिन` से), मिश्र (मुख्य + आश्रित उपवाक्य)।
+- उदाहरण: `रीना पढ़ती है` सरल है; `रीना पढ़ती है और मोहन लिखता है` संयुक्त है; `जब रीना पढ़ती है, तब मोहन लिखता है` मिश्र है।
 - अर्थ / उद्देश्य के आधार पर: विधानवाचक, प्रश्नवाचक, आज्ञार्थक / इच्छार्थक, विस्मयादिबोधक, निषेधवाचक।
 - सामान्य पदक्रम कर्ता–कर्म–क्रिया, पर जोर / शैली से बदल सकता है: `रीना ने पुस्तक पढ़ी`। क्रिया प्रायः अंत में आती है।
 - उपवाक्य-चिह्न: `जो मेहनत करता है, वह सफल होता है`—आश्रित संबंधवाचक उपवाक्य।
@@ -315,7 +316,7 @@
 - **तथ्य / उल्लेख नहीं:** प्रश्न का खास शब्द खोजें और उसके आसपास का वाक्य पढ़ें। ‘उल्लेख नहीं’ में प्रमाण वाले विकल्प काटें। समान अर्थ वाले दूसरे शब्द भी प्रमाण हो सकते हैं।
 - **शीर्षक / मुख्य भाव:** विषय और लेखक की मुख्य बात साथ लें। किसी एक उदाहरण या बहुत व्यापक विषय वाला विकल्प छोड़ें।
 - **अनुमान / भाव:** पाठ के संकेतों से सबसे छोटा निष्कर्ष निकालें। ‘कुछ’ को ‘सभी’ या ‘संभव’ को ‘निश्चित’ करने वाला विकल्प जाँचें।
-- **प्रसंग में अर्थ / विलोम:** शब्द की जगह सरल समानार्थी रखकर वाक्य पढ़ें। विलोम पूछे जाने पर उसी अर्थ का उलटा चुनें। [HPBOSE कक्षा 10 हिन्दी आदर्श प्रश्नपत्र](https://hpbose.org/Admin/Upload/10_17_10_2026_HINDI_MQP2026-27.pdf)
+- **प्रसंग में अर्थ / विलोम:** शब्द की जगह सरल समानार्थी रखकर वाक्य पढ़ें। विलोम पूछे जाने पर उसी अर्थ का उलटा चुनें। 
 
 **समयबद्ध अभ्यास**
 
@@ -377,31 +378,3 @@
 - **परीक्षा अभ्यास:** गद्य में कथन–कारण / पात्र-घटना; पद्य में भाव, बिंब और अलंकार; कृतिका में पाठ-संदर्भ सहित व्याख्या। बोर्ड model paper से प्रश्न-रूप देखें; पूरे पाठ-सार को रटने के बजाय हर निर्धारित पाठ की कथ्य, पात्र / वक्ता और एक प्रमाणित घटना / पंक्ति जानें।
 
 ![पठन से सार-लेखन तक का अभ्यास क्रम](images/08_reading_writing.svg)
-
-## पिछले प्रश्नपत्र
-
-### प्रश्न और स्रोत पृष्ठ की पहचान
-
-- मूल PDF पृष्ठ पर प्रश्न संख्या, पूरा गद्यांश / विकल्प, विराम / रेखांकन और पोस्ट कोड दर्ज करें; OCR में मात्रा और संयुक्ताक्षर बिगड़ सकते हैं।
-- पाठ्यपुस्तक प्रश्न में निर्धारित Kshitij / Sparsh संस्करण और संबंधित पाठ देखें; प्रश्न के शब्दों को सुधारकर अर्थ न बदलें।
-
-### अभ्यर्थी के चयन, चिह्नित उत्तर और सत्यापित उत्तर में अंतर
-
-- अभ्यर्थी का चयन, स्क्रीन पर चिह्नित विकल्प और अंतिम आधिकारिक उत्तर-कुंजी अलग चीजें हैं। पहले व्याकरण / पाठ-साक्ष्य से उत्तर हल करें, फिर key से तुलना करें।
-- स्थानीय [HPRCA CBSE Chemistry Teacher 2026, Post Code 26018 response sheet](../../raw_data/00_syllabus_and_pyqs/HPRCA_CBSE_Chemistry_Teacher_2026_PostCode_26018.pdf) अलग पोस्ट कोड का है; यह अभ्यास-संकेत मात्र है, इस परीक्षा की भविष्यवाणी नहीं।
-- [HPRCA Computer Teacher 26032 response sheet](../../../computer/raw_data/00_syllabus_and_pyqs/hprca_computer_teacher_paper_26032_2026.pdf) तथा [searchable extraction](../../../computer/raw_data/00_syllabus_and_pyqs/hprca_computer_teacher_paper_26032_2026.txt) से Q5/Q13/Q16/Q25/Q27 के विकल्प देखे गए। Q27 के मूल p. 40 चित्र में रेखांकन **मुख्य** शब्द के नीचे है; “अतिथि” वाक्य में उसके बाद आता है।
-- Chemistry 26018 Q4/Q10/Q13/Q14/Q18 stem और विकल्प PDF के text layer में उपलब्ध हैं; कुछ विकल्प चित्रित scan में नहीं दिखते। Q13/Q14 के उत्तर इस नोट में जोड़े गए हैं। Q13 का `क्रियाविशेषण` लेबल और `तेज़ गाड़ी` पदक्रम अस्पष्ट है, इसलिए विकल्प B के साथ सावधानी लिखी है। हरे रंग / अभ्यर्थी चयन को official key न मानें।
-- स्थानीय स्रोत: [हिन्दी रूपरेखा](../../hpgk_outline/08_general_hindi_10th.md); [Hindustani grammar scrape](../../raw_data/05_general_awareness_hp/specialized_topics/Hindustani_grammar.md) (secondary; वर्गीकरण / पाठ-संपादन जाँचें); [हिन्दी व्याकरण PDF](../../raw_data/05_general_awareness_hp/extra_notes/Hindi_Vyakaran_Notes.pdf); [दूसरा स्थानीय व्याकरण PDF](../../raw_data/05_general_awareness_hp/extra_notes/Hindi_Vyakaran_JKPPG.html.pdf); [क्षितिज कक्षा 10](../../raw_data/05_general_awareness_hp/ncert_10_hindi_kshitij/); [स्पर्श कक्षा 10](../../raw_data/05_general_awareness_hp/ncert_10_hindi_sparsh/); [extracted language reference](../../extracted_reference/05_general_awareness_hp/02_reasoning_english_hindi.md).
-- **Board cross-check:** [HPBOSE Class 10 Hindi syllabus (2024)](https://www.hpbose.org/Admin/Upload/Sy.Hnd.10.27.06.2024.pdf) includes grammar through द्विकर्मक / प्रेरणार्थक, परसर्ग, agreement, वाक्य-रचना, वाच्य and word meaning; it prescribes क्षितिज भाग–2 / कृतिका भाग–2. The [HPBOSE Hindi model paper 2026–27](https://hpbose.org/Admin/Upload/10_17_10_2026_HINDI_MQP2026-27.pdf) confirms the 80-mark mix, unseen passage, textbook analysis and current writing formats. Check both official [syllabus](https://www.hpbose.org/Syllabus.aspx) and [model-paper](https://www.hpbose.org/ModelQuesPpr.aspx) indexes if the exam session changes.
-- **Visual-source limitation:** the 2024 syllabus PDF uses a legacy font; its searchable text garbles Devanagari, and the browser PDF viewer returned a blank page during this audit. The grammar / reading list is a working board benchmark, not a visually verified transcription; confirm it from a rendered copy when available.
-- शब्दार्थ cross-check: [हिन्दवी—सुमार्ग](https://www.hindwi.org/hindi-dictionary/meaning-of-sumaarg), [गूलर का फूल](https://www.hindwi.org/hindi-dictionary/meaning-of-guular-kaa-phuul), [निर्निमेष](https://www.hindwidictionary.com/meaning-of-nirnimesh) and [रेख़्ता—टाट उलटना](https://rekhtadictionary.com/meaning-of-taat-ulatnaa?lang=hi). मुहावरे को वाक्य-संदर्भ से समझें; “गूलर का फूल” का आशय दुर्लभता है, वनस्पति का शाब्दिक दावा नहीं।
-- शब्द-व्युत्पत्ति / संधि-विच्छेद के कुछ उदाहरण विद्यालयी परंपरा में भिन्न मिल सकते हैं; परीक्षा के निर्दिष्ट पाठ्य-पुस्तक रूप को प्राथमिकता दें।
-
-### Coverage check
-
-- [x] शब्द-भेद: संज्ञा, लिंग / वचन, सर्वनाम, विशेषण / विशेष्य, सकर्मक / अकर्मक / सहायक क्रिया, क्रियाविशेषण, संबंध / समुच्चय / विस्मयबोधक, कारक / विभक्ति।
-- [x] रूप / वाक्य: काल, वाच्य, रचना / उद्देश्य, पदक्रम, सामंजस्य, अशुद्धि / विराम / वर्तनी और हल किए अभ्यास।
-- [x] शब्द-रचना: स्वर / व्यंजन / विसर्ग संधि, समास के मुख्य भेद / विग्रह, उपसर्ग / प्रत्यय, तत्सम / तद्भव / देशज / विदेशी।
-- [x] शब्द-भंडार: पर्याय / विलोम / अनेकार्थी / समोच्चारित, एक-शब्द, मुहावरे / लोकोक्तियाँ, वर्तनी / अर्थ-भेद और अभ्यास।
-- [x] पठन / लेखन / साहित्य: अपठित गद्यांश, तथ्य / अनुमान, शीर्षक, अनुच्छेद / पत्र / सूचना / सार, प्रक्रिया, गद्य / पद्य / भाव / शैली, पाठ-आधारित प्रश्न।
-- [x] Previous-paper source / key caveat and one original reading-writing flow diagram included.

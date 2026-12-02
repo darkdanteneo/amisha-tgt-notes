@@ -2,8 +2,8 @@
 
 ## Why ordinary aryl halides resist substitution
 
-- Aryl `C(sp²)–X`: short/strong, partial double-bond character by resonance; ordinary alkyl `S_N2` backside attack unavailable.
-- Unactivated `Ar–X` ionization → highly unstable phenyl cation; ordinary aryl halides resist usual `S_N1`.
+- The aryl `C(sp²)–X` bond is relatively short and strong, with partial double-bond character from resonance. Ordinary alkyl-type `S_N2` backside attack is unavailable.
+- Ionization of unactivated `Ar–X` would form a highly unstable aryl cation, so ordinary aryl halides resist the usual `S_N1` pathway.
 - Main routes:
   - Addition–elimination (`S_NAr`).
   - Elimination–addition through benzyne.
@@ -19,7 +19,7 @@
 | `S_NAr` addition–elimination | `Ar–X` activated by an ortho/para electron-withdrawing group (EWG), such as `–NO₂`, `–CN` or `–CHO`; strong Nu | Meisenheimer σ-complex | Nu adds first; leaving group leaves after ring-charge stabilization |
 | `S_N1` of aryl diazonium | `ArN₂⁺`, weak Nu/solvent | `Ar⁺` (often tight ion pair) + `N₂` | First-order N₂ loss; not `S_N1` of `ArCl` |
 | Benzyne elimination–addition | Strong base, heat; an ortho-H is required | Aryne (benzyne) | HX elimination → Nu addition; cine/regioisomer mixtures; isotope evidence |
-| `S_RN1` | SET donor, light/electrochemical/reductive conditions; often electron-poor `ArX` | Radical anion, `Ar•`, product radical anion | Radical inhibitor/light/SET evidence; chain propagation |
+| `S_RN1` | Single-electron transfer (SET) donor, light/electrochemical/reductive conditions; often electron-poor `ArX` | Radical anion, `Ar•`, product radical anion | Radical inhibitor/light/SET evidence; chain propagation |
 
 | Fast discriminator | `S_NAr` | Benzyne | Ullmann | Ziegler alkylation |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 
 ### `S_NAr` (addition–elimination)
 
-- Slow nucleophile addition (common): $v=k[\mathrm{ArX}][\mathrm{Nu^-}]$.
+- Slow nucleophile addition (common): $v=k\mathrm{ArX}$.
 - Mechanism:
   1. `Nu⁻` attacks X-bearing C; often rate-determining.
   2. Non-aromatic Meisenheimer σ-adduct; negative charge delocalizes onto ortho/para EWGs.
@@ -48,9 +48,9 @@
   - Net: `C₅H₅N + NH₃ → C₅H₆N₂ + H₂`.
   - Hydride loss restores aromaticity; proton transfer to ammonia releases `H₂`.
 
-![Original e-PG Pathshala Chichibabin addition–elimination mechanism](images/source_p05_m32_chichibabin.png)
+![Chichibabin addition–elimination mechanism](images/source_p05_m32_chichibabin.png)
 
-*Source figure crop: e-PG Pathshala P05 M32, p. 7; use the balanced net equation above for recall.*
+- Chichibabin amination: addition–elimination at activated pyridine C2; hydride loss restores aromaticity.
 
 ### `S_N1` of arenediazonium ions
 
@@ -60,7 +60,7 @@
   - Tight ion pair/solvent capture may occur.
   - High-energy aryl cation: not a normal long-lived free ion.
 - Weak nucleophile traps aryl electrophile (e.g. water → phenol under suitable conditions); iodide and other substitutions also possible.
-- Sandmeyer: Cu(I)-mediated with radical/SET character; distinguish from solvent capture after diazonium ionization.
+- Sandmeyer reaction: copper(I)-mediated substitution with radical or single-electron transfer (SET) character. Distinguish it from solvent capture after diazonium ionization.
 
 ### Benzyne (elimination–addition)
 
@@ -74,9 +74,9 @@
 - Substituted benzynes: compare ortho deprotonations, aryne C polarization, sterics, protonation.
   - Mixtures likely unless symmetry/strong bias selects one site.
 
-![Original e-PG Pathshala benzyne trapping example](images/source_p05_m32_benzyne_regio.png)
+![Benzyne trapping and regioisomer formation](images/source_p05_m32_benzyne_regio.png)
 
-*Source figure crop: e-PG Pathshala P05 M32, physical PDF p. 9 (printed footer p. 8); this illustrates aryne trapping, not a universal regioselectivity rule.*
+- Either benzyne carbon may be attacked; substituted benzynes can give regioisomer mixtures.
 
 ### `S_RN1` radical–nucleophilic chain
 
@@ -115,10 +115,3 @@
 2. **Chlorobenzene + `NaNH₂`/liq. `NH₃`:** no ortho EWG, so choose benzyne elimination–addition; aniline is formed, with isotope/regioisomer considerations for substituted substrates.
 3. **Arenediazonium salt + warm water:** diazonium solvolysis can replace `N₂⁺` with `OH`; do not call it `S_N1` of a haloarene.
 4. **Aryl halide + light/electron donor + nucleophile:** test for `S_RN1`; radical inhibition and chain behavior distinguish it from polar `S_NAr`.
-
-## Syllabus coverage check
-
-- `S_NAr`, diazonium `S_N1`, benzyne, `S_RN1`; substrate/leaving-group/nucleophile effects: mechanism table and sections above.
-- Von Richter, Sommelet–Hauser, Smiles, Ullmann, Ziegler alkylation and Schiemann: named-reaction table.
-
-**Sources:** [chapter outline](../../organic_outline/09_aromatic_nucleophilic_substitution.md); e-PG Pathshala P05 modules 32–35; [NCERT, Haloalkanes and Haloarenes](../../raw_data/02_organic_chemistry/ncert_12_part2/lech201.pdf); [Von Richter](../../raw_data/02_organic_chemistry/specialized_topics/Von_Richter_reaction.md), [Sommelet–Hauser](../../raw_data/02_organic_chemistry/specialized_topics/Sommelet–Hauser_rearrangement.md), [Smiles](../../raw_data/02_organic_chemistry/specialized_topics/Smiles_rearrangement.md), [Ullmann](../../raw_data/02_organic_chemistry/specialized_topics/Ullmann_reaction.md), [Balz–Schiemann](../../raw_data/02_organic_chemistry/specialized_topics/Balz–Schiemann_reaction.md). Ziegler alkylation is named in the syllabus; the local outline maps it to organolithium addition at C2/LiH loss, but local teaching sources do not establish complete scope/conditions. See the original [Ziegler–Zeiser paper](https://doi.org/10.1002/jlac.19314850111) before extending the schematic.

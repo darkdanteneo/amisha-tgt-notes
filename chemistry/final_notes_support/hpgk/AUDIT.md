@@ -17,13 +17,13 @@ Scope source: [supplied HPRCA syllabus](../../syllabus.pdf), Section 3; heading 
 
 | Supplied syllabus heading | Final notes | Coverage evidence |
 |---|---|---|
-| General knowledge, including Himachal Pradesh | [1. Himachal Pradesh](01_himachal_pradesh_gk.md); [2. India and world](02_general_knowledge_india.md) | HP formation, geography, ecology, economy, culture, institutions, local government and district associations; Constitution, history/culture, physical/economic geography, international waterways, organisations and basic economy. |
-| Current affairs | [3. Current affairs](03_current_affairs.md) | Dated snapshot through 29 Nov 2026. Deliberately outside this static implementation / audit. |
-| Everyday science | [4. Everyday science](04_everyday_science.md) | School-level physics, chemistry, biology, health, environment and devices; equations, units, calculations, experiments and diagram interpretation. |
-| Logical reasoning | [5. Logical reasoning](05_logical_reasoning.md) | Series, coding, analogies, relations, seating / boxes, deduction, counting, probability, charts and data sufficiency. |
-| Social Science (10th standard) | [6. Social Science](06_social_science_10th.md) | HPBOSE / NCERT history, geography, democratic politics, economics and seven Disaster Management units; map and source practice. |
-| General English (10th standard) | [7. General English](07_general_english_10th.md) | Grammar, transformations, vocabulary, reading, writing formats and a clearly labelled Matric literature benchmark. |
-| General Hindi (10th standard) | [8. सामान्य हिन्दी](08_general_hindi_10th.md) | शब्द-भेद, वाक्य / रूप, शब्द-रचना, शब्दार्थ, अपठित पठन, लेखन और पाठ्य-सूची benchmark. |
+| General knowledge, including Himachal Pradesh | [1. Himachal Pradesh](../../final_notes/hpgk/01_himachal_pradesh_gk.md); [2. India and world](../../final_notes/hpgk/02_general_knowledge_india.md) | HP formation, geography, ecology, economy, culture, institutions, local government and district associations; Constitution, history/culture, physical/economic geography, international waterways, organisations and basic economy. |
+| Current affairs | [3. Current affairs](../../final_notes/hpgk/03_current_affairs.md) | Dated snapshot through 29 Nov 2026. Deliberately outside this static implementation / audit. |
+| Everyday science | [4. Everyday science](../../final_notes/hpgk/04_everyday_science.md) | School-level physics, chemistry, biology, health, environment and devices; equations, units, calculations, experiments and diagram interpretation. |
+| Logical reasoning | [5. Logical reasoning](../../final_notes/hpgk/05_logical_reasoning.md) | Series, coding, analogies, relations, seating / boxes, deduction, counting, probability, charts and data sufficiency. |
+| Social Science (10th standard) | [6. Social Science](../../final_notes/hpgk/06_social_science_10th.md) | HPBOSE / NCERT history, geography, democratic politics, economics and seven Disaster Management units; map and source practice. |
+| General English (10th standard) | [7. General English](../../final_notes/hpgk/07_general_english_10th.md) | Grammar, transformations, vocabulary, reading, writing formats and a clearly labelled Matric literature benchmark. |
+| General Hindi (10th standard) | [8. सामान्य हिन्दी](../../final_notes/hpgk/08_general_hindi_10th.md) | शब्द-भेद, वाक्य / रूप, शब्द-रचना, शब्दार्थ, अपठित पठन, लेखन और पाठ्य-सूची benchmark. |
 
 ## Chapter depth review
 
@@ -184,8 +184,8 @@ Excluded items are report-year rankings, scheme launches, current statistics, ev
 ## 2025 TGT follow-up: speed and depth
 
 - Screened the final comprehension blocks of **15 local 2025 TGT papers** (eight Non-Medical 25002 and seven Medical 25003). Each ends with an English passage set, Q198–200, for **45 question slots**. Reviewed representative stems and reasoning/GK items across those papers. These are different posts and this targeted review gives no overall score estimate.
-- **Comprehension:** previous examples covered detail and inference with answers next to each prompt. The paper sample also asks for a title or theme, contextual meaning or antonym, **NOT mentioned**, tone, structure, fact identification and real-life transfer. See Non-Medical file 4 Q198–200 for title/inference/structure, file 8 Q198–200 for theme/antonym/application and Medical file 7 Q198–200 for structure/fact/title. Added paragraph mapping, option checks and a two-paragraph timed MCQ set to [English](07_general_english_10th.md). Added a separate Hindi MCQ drill using the Matric model paper as a benchmark for unseen Hindi.
-- **Reasoning:** the old notes already handled alphabet shifts, neighbour windows and linear boxes. Repeated 2025 formats needed distinct procedures. Added shuffled code intersection (Non-Medical file 1 Q114, p. 4), digit transformation and tally (Medical file 1 Q120, p. 3), and inward circular seating with a direction diagram (Non-Medical file 6 Q13, p. 1). Each has a worked question and a fresh solved variant. [Reasoning](05_logical_reasoning.md)
+- **Comprehension:** previous examples covered detail and inference with answers next to each prompt. The paper sample also asks for a title or theme, contextual meaning or antonym, **NOT mentioned**, tone, structure, fact identification and real-life transfer. See Non-Medical file 4 Q198–200 for title/inference/structure, file 8 Q198–200 for theme/antonym/application and Medical file 7 Q198–200 for structure/fact/title. Added paragraph mapping, option checks and a two-paragraph timed MCQ set to [English](../../final_notes/hpgk/07_general_english_10th.md). Added a separate Hindi MCQ drill using the Matric model paper as a benchmark for unseen Hindi.
+- **Reasoning:** the old notes already handled alphabet shifts, neighbour windows and linear boxes. Repeated 2025 formats needed distinct procedures. Added shuffled code intersection (Non-Medical file 1 Q114, p. 4), digit transformation and tally (Medical file 1 Q120, p. 3), and inward circular seating with a direction diagram (Non-Medical file 6 Q13, p. 1). Each has a worked question and a fresh solved variant. [Reasoning](../../final_notes/hpgk/05_logical_reasoning.md)
 - **Readiness:** reasoning is the strongest area for the observed formats. Comprehension now has a usable method and timed practice. Speed under exam conditions remains unmeasured, and passage difficulty can vary. Static GK is a useful core, with the thinnest breadth in district-specific geography and heritage, and national books, awards, sports and other isolated one-line facts. This review adds sourced facts where there was concrete evidence and a small award-category table for breadth.
 
 | Spot-check item | Coverage before this pass | Result |
@@ -247,11 +247,11 @@ This is a separate state-GK follow-up; it does not change the 58-item 2026 teach
 
 | # | Final chapter | Detailed outline |
 |---:|---|---|
-| 1 | [Himachal Pradesh GK](01_himachal_pradesh_gk.md) | [Outline](../../hpgk_outline/01_himachal_pradesh_gk.md) |
-| 2 | [India and world GK](02_general_knowledge_india.md) | [Outline](../../hpgk_outline/02_general_knowledge_india.md) |
-| 3 | [Current affairs](03_current_affairs.md) | [Outline](../../hpgk_outline/03_current_affairs.md) |
-| 4 | [Everyday science](04_everyday_science.md) | [Outline](../../hpgk_outline/04_everyday_science.md) |
-| 5 | [Logical reasoning](05_logical_reasoning.md) | [Outline](../../hpgk_outline/05_logical_reasoning.md) |
-| 6 | [Social Science](06_social_science_10th.md) | [Outline](../../hpgk_outline/06_social_science_10th.md) |
-| 7 | [General English](07_general_english_10th.md) | [Outline](../../hpgk_outline/07_general_english_10th.md) |
-| 8 | [सामान्य हिन्दी](08_general_hindi_10th.md) | [Outline](../../hpgk_outline/08_general_hindi_10th.md) |
+| 1 | [Himachal Pradesh GK](../../final_notes/hpgk/01_himachal_pradesh_gk.md) | [Outline](../../hpgk_outline/01_himachal_pradesh_gk.md) |
+| 2 | [India and world GK](../../final_notes/hpgk/02_general_knowledge_india.md) | [Outline](../../hpgk_outline/02_general_knowledge_india.md) |
+| 3 | [Current affairs](../../final_notes/hpgk/03_current_affairs.md) | [Outline](../../hpgk_outline/03_current_affairs.md) |
+| 4 | [Everyday science](../../final_notes/hpgk/04_everyday_science.md) | [Outline](../../hpgk_outline/04_everyday_science.md) |
+| 5 | [Logical reasoning](../../final_notes/hpgk/05_logical_reasoning.md) | [Outline](../../hpgk_outline/05_logical_reasoning.md) |
+| 6 | [Social Science](../../final_notes/hpgk/06_social_science_10th.md) | [Outline](../../hpgk_outline/06_social_science_10th.md) |
+| 7 | [General English](../../final_notes/hpgk/07_general_english_10th.md) | [Outline](../../hpgk_outline/07_general_english_10th.md) |
+| 8 | [सामान्य हिन्दी](../../final_notes/hpgk/08_general_hindi_10th.md) | [Outline](../../hpgk_outline/08_general_hindi_10th.md) |
