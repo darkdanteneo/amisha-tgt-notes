@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Magnetic field around a current-carrying wire</title>
+  <desc id="desc">A current directed out of the page produces circular magnetic field lines directed counterclockwise by the right-hand thumb rule.</desc>
+  <defs>
+    <marker id="field-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#267ba3"/></marker>
+  </defs>
+  <rect width="1000" height="340" fill="#f7fafc"/>
+  <text x="35" y="40" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">Right-hand thumb rule: current sets the circular field direction</text>
+  <g fill="none" stroke="#267ba3" stroke-width="3">
+    <circle cx="320" cy="185" r="48"/>
+    <circle cx="320" cy="185" r="88"/>
+    <circle cx="320" cy="185" r="128"/>
+  </g>
+  <g fill="none" stroke="#267ba3" stroke-width="3" marker-end="url(#field-arrow)">
+    <path d="M368 210 V160"/>
+    <path d="M408 226 V144"/>
+    <path d="M448 242 V128"/>
+  </g>
+  <circle cx="320" cy="185" r="22" fill="#fff" stroke="#c6533f" stroke-width="3"/>
+  <circle cx="320" cy="185" r="7" fill="#c6533f"/>
+  <text x="500" y="196" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#17324d">wire: current out of page (⊙)</text>
+  <g font-family="Arial, sans-serif" fill="#17324d">
+    <text x="600" y="115" font-size="19" font-weight="700">Hand rule</text>
+    <text x="600" y="150" font-size="17">Thumb → conventional current</text>
+    <text x="600" y="181" font-size="17">Curled fingers → magnetic field B</text>
+    <text x="600" y="232" font-size="16">Here: current toward you → field counterclockwise</text>
+    <text x="600" y="261" font-size="16">Reverse current → reverse field direction</text>
+    <text x="35" y="320" font-size="14" fill="#50677a">Concentric lines are a cross-section schematic; denser lines indicate a stronger field near the wire.</text>
+  </g>
+</svg>

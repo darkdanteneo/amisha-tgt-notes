@@ -1,0 +1,427 @@
+--- PAGE 1 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Paper  No. : 01-Fundamentals of Analytical Chemistry 
+Module      :39- Evaluation and processing of analytical data (stastical 
+treatment of data) 
+Principal Investigator: 
+Dr.NutanKaushik, Senior Fellow  
+The Energy and Resouurces Institute (TERI), New Delhi 
+Co-Principal Investigator: 
+Dr. Mohammad Amir, Professor of Pharm. Chemistry, 
+JamiaHamdard University, New Delhi 
+Paper Coordinator: 
+Prof. Rajeev Jain, Professor of Chemistry, Jiwaji 
+University, Gwalior 
+Content Writer: 
+Prof. Rajeev Jain, Professor of Chemistry, Jiwaji 
+University, Gwalior 
+Content Reviwer: 
+Dr. NimishaJadon, Assistant Professor, Jiwaji University, 
+Gwalior
+
+--- PAGE 2 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Description of Module 
+Subject Name 
+Analytical Chemistry / Instrumentation 
+Paper Name 
+Fundamentals of Analytical Chemistry 
+Module Name/Title 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+ 
+Module Id 
+39 
+Pre-requisites 
+ 
+Objectives 
+ 
+Keywords
+
+--- PAGE 3 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+ 
+Paper: Fundamentals of Analytical Chemistry 
+Module:39 
+Evaluation and Processing of Analytical Data (Statistical Treatment of 
+Data) 
+ 
+Introduction 
+A deep knowledge of statistical analysis is required for a successful analysis. Statistics is 
+necessary to understand the significance of the data collected. 
+Errors encountered during an analysis 
+ 
+Errors affecting an experimental result are categorized into following 
+1. Systematic (determinate) errors: The magnitude of systematic errors can be determined and 
+thus they can be avoided. These are of following types: 
+a. Operational and personal errors: Analyst is responsible for these type of errors and these are not 
+connected with method orprocedure. These errors occur when correct method is not followed. These 
+errors may arise from in ability of analyst to make certain observations accurately.  
+b. Instrumental and reagent errors: Faulty construction of balances, attack of reagents upon 
+glassware, use of uncalibrated weights, glassware, volatilization of platinum at very high 
+temperatures; and use of reagents consisting impurities are sources of reagent errors. 
+c. Errors of method: Due to incorrect sampling and incompletion of a reaction, these errors 
+originate. Dueto solubility of precipitates, co-precipitation, and post-precipitation, 
+decomposition, or volatilization of weighingforms on ignition, and precipitationof substances 
+other than the desired ones, these type of errors are encountered in gravimetric analysis.  
+d. Additive and proportional errors:  The Absolute value of an additive error is not 
+dependent on quantity of analyte present in determination. Absolute value of proportional 
+error is dependent on the quantity of desired substance.
+
+--- PAGE 4 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+2. Random (indeterminate) errors: These errors occur with slightvariations in successive 
+measurements made by same analyst under similar experimental conditions. When large 
+number of observations are received and it can be shown in Fig. 1.From error curve it is clear 
+that: (a) chances of occurrence ofsmall errorsis more than large ones; and (b) positive 
+andnegative errors of similarmagnitude have equal probability to occur. 
+ 
+Fig. 1 Gaussian distribution curve 
+ 
+Characterization of Errors 
+a. Accuracy 
+An accurate result is one that agrees closely with true value of a measured quantity.Absolute 
+method and the comparativemethod are the two methods to determine accuracy. 
+b. Precision 
+Precision is known as concordance of series of measurements of same quantity. Precision is 
+divided into two categories: repeatability and reproducibility. Precision obtained when all 
+measurements are done by same analyst during asingle period of labwork, under similar 
+experimental conditions is known as Repeatability. Precision obtained under different 
+experimental conditions, including that between analysts, or between lab sessions for a 
+singleanalyst is known as Reproducibility. 
+Minimizing Errors 
+Followingmethods can be used to reduce systematic errors:
+
+--- PAGE 5 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+a. Instrument calibration: Calibration of all instruments is necessary and appropriate 
+corrections should be applied to original measurements.  
+b. Running a blank determination: Here a separate determination is carried out without the 
+sample, under same conditions as are employed in determination of sample.  
+c. Running a control determination: Here determination is done under similar experimental 
+conditions upon amount of standard substance containing same weight of component as is 
+included in unknown sample. Weight of the component in theunknown can then be calculated 
+by the following relation: 
+Result found for standard               =                         Weight of constituent in standard 
+Result found for unknown x 
+Where x is the component  weight. 
+Standard samples are also commercially available.For eg, BCS Certified Reference 
+Materials(CRM) are commercially available and are provided by the Bureau of Analyzed 
+Samples Ltd, Newham Hall,Middlesborough, UK. BCS ReferenceMaterials can be obtained 
+from Community Bureau of Reference, Brussels,Belgium.  
+d. Use of independent methods of analysis:Insome cases,by carrying out the analysis in a 
+differentmanneraccuracy of aresult can be established. For e.g., Strength of  HCl solution can 
+be determined by titration with standard solution of strong base and by precipitation and 
+weighing as AgCl. If the results accessed by various procedures are similar, the probability 
+that the values are correct within small limits of error is very high. 
+e. Running parallel determinations: These are useful in checking the result of a single 
+estimation and show only the precision of the experiment. The components values present in 
+small quantity should not differ among themselves by more than three parts per thousand. If 
+larger differences are observed, analysis done again.
+
+--- PAGE 6 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+f. Standard addition: Known amount of the substance to beanalyzed isadded to sample, and 
+is then determined for total quantity of substancepresent. The variation between analytical 
+results for samples with and without included substance provides recovery of added 
+substance quantity.  
+g. Internal standards: This procedure involves addition of fixed quantity of a reference 
+material to a series of known concentrations of the material to be determined. The ratios of 
+the physical value of the internal standard and the series of known concentrationsare plotted 
+against the concentration values.  
+h. Amplification method: This method is suitable when small quantity of constituents is to be 
+determined.  
+i. Isotopic dilution: The analyte to be measured, containing radioactive isotope, is combined 
+with sample and the analyte then is disengage  in a pure form, which is weighed orotherwise 
+measured.  
+ 
+Use of significant Figures  
+The ten numerals including zero are denoted by the term 'digit' and it is denoting the amount 
+of quantity in  place in which it stands. Digit zero is a significant figure except when it isfirst 
+figure in a number. Recording of observed quantities should be done with one uncertain 
+figure retained.The digits of a number required to indicatethe precision of the determination 
+from which the number was derived are knownas significant figures.Following are some of 
+the rules necessary for statistical calculations: 
+a. Significant figures which give only one uncertain figure in a result or in any data 
+should be retained.  
+b. In rounding off quantities to the correct number of significant figures, add one to the 
+last figure retained if the following figure is 5 or over.
+
+--- PAGE 7 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+c. In addition, or subtraction, each number has many significant figures because of this 
+less amount of known number. 
+d. In multiplication or division, each factor has one more significant figure than is 
+contained in the factor having the maximum uncertainty.  
+Calculators and Microcomputers in analysis 
+The use ofboth logarithms and slide-rules for statistical computations has been greatly 
+replaced by hand-held calculators. Microcomputers facilitate the collection and processing of 
+data. Data may be save in CD, hard discs and floppy for future reference. 
+Mean and Standard Deviation 
+ 
+Standard deviationis themost common statistical terms employedin analytical chemistry. 
+This is also known asroot mean square deviation as it is the square root of mean of the sumof 
+the squares of the differences between the values and the mean of those values and is of 
+particular value in connectionwith the normal distribution. 
+If we consider a series of n observations which are arranged in ascending order of magnitude,  
+x1+x2+x3.. + ... +xn - l +xn 
+the arithmetic mean is given by following relation: 
+ 
+x  =  x1+x2+x3.. + ... +xn - l +xn 
+                            n 
+Spread of values is measured by standard deviation: 
+                s =     ∑ (x-x)2 
+                             n-1 
+Variance is defined as square of standard deviation. 
+Relative Standard Deviation (R.S.D.), is showed through following relation: 
+R.S.D. =   s 
+                 x
+
+--- PAGE 8 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+This measure is usually defined in form of percentage, called as coefficient ofvariation 
+(C.V.): 
+C.V. = s x 100 
+x 
+8. Comparing Results 
+There are two common methods for comparing results: (a) Student's t-testand (b) the 
+variance ratio test (F-test). 
+(i) Student's t-test: This test compares mean from a sample with a standard value and 
+expressessome level of confidence in the significance of comparison. Difference between 
+means of two sets of data x1 and x2can also be tested by the help of this test. 
+Value of t is given by the equation: 
+ 
+t  = (x-µ )  √n 
+                   s 
+where µis true value. 
+(ii) F-test: It is employedfor comparison of precisions of two sets of data. 
+It is calculated by the given equation: 
+F= S2A 
+      S2B 
+Correlation and Regression 
+A calibrationmethod is carried out while using instrumental methods. A calibration curve is 
+obtainedby measuring signal from the instrument for every standard and plotting this 
+responseagainst concentration.  
+Following tests should be used in calibration curve: 
+(i) to establish if graph is linear or a curve; 
+(ii) to determinebest straight line throughout data points.
+
+--- PAGE 9 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+i. Correlation coefficient: Pearson's correlation coefficient r is employed to see if there is a 
+linear relationshipbetween two variables xl and y1. 
+ 
+r     =                       n ∑ xly1-∑ xl∑y1 
+ 
+[n ∑ xl2- (∑ xl)2] [n ∑yl2- (∑yl)2] 
+here n is number of data points. 
+ii.Linear regression: 
+Best straight line through data points is estimated by linear regression. Straight line equation 
+is: 
+y= ax + b 
+where  y (dependent variable) is plotted vsx(independent variable). 
+Following equations are useful in obtaining regression line'yon x', slope of line (a) and 
+intercepton y-axis (b): 
+a    =n ∑ xly1-∑ xl∑y1 
+               n ∑ xl2- (∑ xl)2]  
+and b = y–ax  
+ 
+Where,  x = mean of all values of x1  
+             y = mean of all values of y1. 
+Use of statistics in analysis 
+Statistics is an indispensable tool. Use of statistics can inhibit wrong judgments based on 
+insufficientinformation. Moreover, there is the rapidly growing field of Chemometrics, which 
+is explain as application of mathematical and statistical procedures to design and/or to 
+optimize analyze methods, and also to furnish chemical information by analysis of related 
+data.  
+INDICATING AND RECORDING DEVICES
+
+--- PAGE 10 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+ Meters: A simple meter is one of the popular and widely used output systems for instruments.  
+It is suitable when only a few readings are required from each sample, provided that a high 
+degree of precision or a large number of samples is not involved. Common examples are 
+laboratory pH meters, oxygen meters and colorimeters.  
+Digital Indicators: As an alternative to meter, a digital indicator isemployed to give a 
+reading equivalent to that provided by meter. The digital display system is preferable because 
+it is clearer and eliminates errors that may be made in reading the meter, it occupies less 
+space, and it may be more accurate.  
+Pen Recorders: Where more detailed information is required, such as that provided by an 
+infrared or NMR spectrometer, earlier a pen recorder was used. This usually be of the 
+potentiometric type, that is, an automatic recording potentiometer. In this type the input 
+voltage signal is compared with a reference voltage generated by a moving contact on the 
+potentiometer slide wire. The difference is converted to an a.c. signal, and the amplified 
+output is fed to a phase-sensitive motor. This moves the sliding contact to balance the 
+input and reference voltages. Since a null-balance system is used the response of the 
+recorder is independent of the linearity of the amplifier.  
+Galvanometer Recorders or Oscillographs: 
+For highest recording speeds the pen is replaced by a reflecting galvanometer with an 
+ultraviolet radiation source and UV -sensitive recording paper.  
+This type of recorder was widely used for mass spectrometry, and several separate 
+galvanometers in the one recorder provide overlapping sensitivity ranges. This had 
+resulted in the development of a number of ink-writing oscillographs in which a relatively 
+high writing speed is obtained by forcing a stream of ink out of the pen under pressure. A 
+much clearer and more permanent record results but the maximum recording speed is 
+limited to about 50 m/sec.
+
+--- PAGE 11 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+Integrators 
+The determination of the area under individual peaks is very important in NMR 
+spectroscopy and in gas chromatography. The areas of the individual peaks in NMR 
+spectrum provide a measure of the relative number of protons (or other nuclei) of a 
+particular type in the sample molecule. In gas chromatography the area of an individual 
+peak in the chromatogram is proportional to the quantity of that particular component in 
+the sample.  
+The area is a more reliable measure than peak height because it is not dependent on the 
+shape of the peak and of minor changes in the column operating conditions. However, it 
+should be noted that the area figure is not a direct measure of the component 
+concentration. There is a proportionality factor that is dependent on both the sample 
+component and the detector.  
+Ball-and -Disc Integrator:  
+It consists of a flat disc driven at constant speed by a synchronous motor, two balls whose 
+speed of rotation is determined by their position on the rotating disc, and a counter. This 
+type of integrator has been used extensively for the measurement of gas chromatographic 
+peak areas, but it is unsuitable for the measurement of very narrow peaks because of the 
+inertia inherent in the system.  
+Electronic Analog Integrator: 
+In a typical NMR spectrometer, integration is done electronically and the integral is 
+recorded on the same chart as the original spectrum.  
+Operational amplifiers, so called because they are employed in analog computers to carry 
+out various mathematical operations, are characterized by high gain, high stability, and 
+low current drain. The basic operational amplifier is a three-terminal device, with two 
+inputs and an output, and is represented by the triangular symbol. The amplifier provides
+
+--- PAGE 12 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+a positive output to one input and an inverted (or negative) output to the other, all referred 
+to a common ground. Normally, feedback between output and input is provided by a 
+resistor, but if this is replaced by a capacitor the device acts as an integrator. 
+Digital Integrators:  
+A simple form of digital integrator consists of a voltage-to frequency converter and an 
+electronic counter that counts the number of impulses.  
+Computing Integrators: 
+Computing integrators accept detector calibration factors and then print out a complete 
+analysis in terms of component percentages. The insertion of detector calibration factors 
+and the calculation of the final analysis results can also be done separately with a 
+programmable calculator.  
+Digital computers: 
+In comparison with special devices such as the computing integrator, the general purpose 
+digital computer offers a greater degree of flexibility and the ability to handle very large 
+quantities of information. Furthermore, because of its speed of operation and storage 
+capacity, a computer is generally capable of handling more than one instrument at a time.  
+Digital computers are now being used extensively for the processing of analytical data 
+from many different instruments, for the interpretation of results, and for instrument 
+control. One of the more important applications is the determination of crystal structures 
+from X-ray diffraction data. Computer controlled diffractometers are becoming 
+increasingly common.  
+Operational amplifiers 
+Operational amplifier circuits are used in three main areas: in processing data from 
+instruments, in instrument control systems (particularly for electrochemistry), and in
+
+--- PAGE 13 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Evaluation and Processing of Analytical Data (Statistical Treatment of Data) 
+analog computers. The operational amplifier has a high gain, typically 104 to 105, high 
+stability, low input current drain, and low output impedance.  
+ 
+ 
+ 
+ 
+I. 
+Do you know? 
+1. A calibration curve is obtainedby determining signal from instrument for 
+every standard and plotting this responseagainst concentration. 
+2. Hand-held calculators have replaced use ofboth logarithms and slide-rules for 
+statistical computations. 
+3. Since reproducibility includes additional sources of variability, the 
+reproducibilityof an analysis can be no better than its repeatability. 
+4. Errors affect an experimental result and it can be easily categorized in 'systematic' 
+and 'random' errors.  
+II. 
+Interesting facts: 
+1. A simple meter is one of the commonest output systems for analytical 
+instruments. 
+2. Operational amplifier circuits are used in three main areas: in processing data 
+from instruments, in instrument control systems and in analog computers. 
+3. Digital computers are now being used extensively for the processing of 
+analytical data from many different instruments, for the interpretation of 
+results, and for instrument control.

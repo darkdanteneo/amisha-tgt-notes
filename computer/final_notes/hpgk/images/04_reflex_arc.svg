@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title desc">
+  <title id="title">Reflex arc pathway</title>
+  <desc id="desc">A stimulus is detected by a receptor; a sensory neuron carries the signal to a central relay, and a motor neuron activates an effector for a rapid response.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+  <rect width="1100" height="310" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">Reflex arc: rapid, automatic response through a central relay</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="105" width="135" height="80" rx="12" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/>
+    <text x="97" y="138" font-size="16" font-weight="700" fill="#17324d">STIMULUS</text><text x="97" y="162" font-size="13" fill="#263b4d">e.g. heat</text>
+    <rect x="205" y="105" width="135" height="80" rx="12" fill="#e6eef5" stroke="#66829a" stroke-width="2"/>
+    <text x="272" y="138" font-size="16" font-weight="700" fill="#17324d">RECEPTOR</text><text x="272" y="162" font-size="13" fill="#263b4d">detects change</text>
+    <rect x="380" y="105" width="145" height="80" rx="12" fill="#e6eef5" stroke="#66829a" stroke-width="2"/>
+    <text x="452" y="138" font-size="16" font-weight="700" fill="#17324d">SENSORY</text><text x="452" y="162" font-size="13" fill="#263b4d">neuron → CNS</text>
+    <rect x="565" y="105" width="145" height="80" rx="12" fill="#f7e9f2" stroke="#9c4f7a" stroke-width="2"/>
+    <text x="637" y="138" font-size="16" font-weight="700" fill="#17324d">CNS RELAY</text><text x="637" y="162" font-size="13" fill="#263b4d">spinal cord / brainstem</text>
+    <rect x="750" y="105" width="145" height="80" rx="12" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/>
+    <text x="822" y="138" font-size="16" font-weight="700" fill="#17324d">MOTOR</text><text x="822" y="162" font-size="13" fill="#263b4d">neuron → effector</text>
+    <rect x="935" y="105" width="135" height="80" rx="12" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/>
+    <text x="1002" y="138" font-size="16" font-weight="700" fill="#17324d">EFFECTOR</text><text x="1002" y="162" font-size="13" fill="#263b4d">muscle / gland</text>
+  </g>
+  <text x="1002" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#50677a">response</text>
+  <g fill="none" stroke="#476985" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M165 145 H200"/><path d="M340 145 H375"/><path d="M525 145 H560"/><path d="M710 145 H745"/><path d="M895 145 H930"/>
+  </g>
+  <text x="35" y="238" font-family="Arial, sans-serif" font-size="15" fill="#50677a">Sensory = toward CNS; motor = away from CNS. The brain can receive information while the rapid response is underway.</text>
+  <text x="35" y="270" font-family="Arial, sans-serif" font-size="14" fill="#50677a">Teaching schematic; actual pathways vary with receptor, relay and response.</text>
+</svg>

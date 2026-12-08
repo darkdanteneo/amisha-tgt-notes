@@ -1,0 +1,4397 @@
+{
+  "658": {
+    "folder": "01_inorganic_chemistry/epgp/P03_Inorganic_I",
+    "modules": [
+      {
+        "id": "8818",
+        "name": "M-01. VSEPR Theory",
+        "et": [
+          "Chemistry/03_Inorganic_Chemistry-I__(Stereochemistry)/01._Valence-shell_electron-pair_repulsion_(vsepr)_theory/et/8818_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "14948",
+        "name": "M-02. Walsh diagram",
+        "et": [
+          "S000005CH\\P000658\\M014948\\ET\\1515585502CHE_P3_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "9100",
+        "name": "M-03. d\u03c0-p\u03c0 bonds",
+        "et": [
+          "Chemistry/03_Inorganic_Chemistry-I__(Stereochemistry)/03._d_-p__bonding/et/9100_et_ET_3.pdf"
+        ]
+      },
+      {
+        "id": "8820",
+        "name": "M-04. Bent rule and energetics of hybridisation",
+        "et": [
+          "Chemistry/03_Inorganic_Chemistry-I__(Stereochemistry)/4._Bent_rule_and_energetics_of_hybridisation/et/8820_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "14009",
+        "name": "M-05. Metal-ligand equilibria in solution",
+        "et": [
+          "S000005CH\\P000658\\M014009\\ET\\1456899566CHE_P3_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "26155",
+        "name": "M-06. Factors affecting stability of complexes",
+        "et": [
+          "S000005CH\\P000658\\M026155\\ET\\1515585646CHE_P3_M6_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "26156",
+        "name": "M-07. Determination of Stability Constant by Polarographic method",
+        "et": [
+          "S000005CH\\P000658\\M026156\\ET\\1515585699CHE_P3_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "26157",
+        "name": "M-08. Determination of Stability Constant by Solvent Extraction Method",
+        "et": [
+          "S000005CH\\P000658\\M026157\\ET\\1515585942CHE_P3_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "26158",
+        "name": "M-09. Determination of Stability constants by Ion Exchange Method ",
+        "et": [
+          "S000005CH\\P000658\\M026158\\ET\\1515585966CHE_P3_M9etext.pdf"
+        ]
+      },
+      {
+        "id": "26160",
+        "name": "M-10. Determination of stability constant by Complexometric titration method",
+        "et": [
+          "S000005CH\\P000658\\M026160\\ET\\1515585990CHE_P3_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "26161",
+        "name": "M-11. Determination of stability constant by Mole Ratio and Yatsimirskii Methods",
+        "et": [
+          "S000005CH\\P000658\\M026161\\ET\\1515586115CHE_P3_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "26162",
+        "name": "M-12. Determination of Stability constant by conditional constant",
+        "et": [
+          "S000005CH\\P000658\\M026162\\ET\\1515586179CHE_P3_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "26163",
+        "name": "M-13. Determination of stability constant by Potentiometric titrations -I",
+        "et": [
+          "S000005CH\\P000658\\M026163\\ET\\1515586275CHE_P3_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "26164",
+        "name": "M-14. Determination of stability constant by Potentiometric titrations -II",
+        "et": [
+          "S000005CH\\P000658\\M026164\\ET\\1515586328CHE_P3_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "26165",
+        "name": "M-15. Determination of Constant by Job&#039;s method",
+        "et": [
+          "S000005CH\\P000658\\M026165\\ET\\1515586346CHE_P3_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "26166",
+        "name": "M-16. Determination of stability constant by Bjerrum\u2019s method",
+        "et": [
+          "S000005CH\\P000658\\M026166\\ET\\1515586435CHE_P3_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "26167",
+        "name": "M-17. Determination of stability constant by Curve Fitting Method and Elimination Method",
+        "et": [
+          "S000005CH\\P000658\\M026167\\ET\\1515586461CHE_P3_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "19068",
+        "name": "M-18. Energy Profile Diagram",
+        "et": [
+          "S000005CH\\P000658\\M019068\\ET\\1515586488CHE_P3_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "19069",
+        "name": "M-19. Energy Profile Diagram-2 (Applications and Limitations )",
+        "et": [
+          "S000005CH\\P000658\\M019069\\ET\\1515586522CHE_P3_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "19070",
+        "name": "M-20. Chemical reactivity of Transition metal complexes ",
+        "et": [
+          "S000005CH\\P000658\\M019070\\ET\\1515586550CHE_P3_M20_e-text.pdf"
+        ]
+      },
+      {
+        "id": "19071",
+        "name": "M-21. Inert and Labile Complexes: Part - I (Valence Bond Theory Approach)",
+        "et": [
+          "S000005CH\\P000658\\M019071\\ET\\1515586601CHE_P3_M21_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19072",
+        "name": "M-22. Inert and Labile Complexes:  Crystal Field Theory Approach",
+        "et": [
+          "S000005CH\\P000658\\M019072\\ET\\1515586647CHE_P3_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "19073",
+        "name": "M-23. Mechanism for substitution reaction",
+        "et": [
+          "S000005CH\\P000658\\M019073\\ET\\1537162014CHE_P3_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "19074",
+        "name": "M-24. Kinetics of octahedral subsitution",
+        "et": [
+          "S000005CH\\P000658\\M019074\\ET\\1515586696CHE_P3_M24_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19075",
+        "name": "M-25. Acid and Base hydrolysis, Reaction without metal ligand bond cleavage",
+        "et": [
+          "S000005CH\\P000658\\M019075\\ET\\1515586718CHE_P3_M25_etext.pdf"
+        ]
+      },
+      {
+        "id": "19076",
+        "name": "M-26. Mechanism for substitution--reaction in square planar complexes",
+        "et": [
+          "S000005CH\\P000658\\M019076\\ET\\1515586760CHE_P3_M26_etext_final.pdf"
+        ]
+      },
+      {
+        "id": "19077",
+        "name": "M-27. Trans Effect (Principle and Theory)",
+        "et": [
+          "S000005CH\\P000658\\M019077\\ET\\1515586784CHE_P3_M27_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19078",
+        "name": "M-28. Trans Effect-Applications",
+        "et": [
+          "S000005CH\\P000658\\M019078\\ET\\1515586808CHE_P3_M28_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19081",
+        "name": "M-29. Redox Reactions: Electron Transfer Reactions",
+        "et": [
+          "S000005CH\\P000658\\M019081\\ET\\1515586829CHE_P3_M29_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19082",
+        "name": "M-30. Mechanisms of Redox Reactions: Outer Sphere Reactions",
+        "et": [
+          "S000005CH\\P000658\\M019082\\ET\\1515586855CHE_P3_M30_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19083",
+        "name": "M-31. Factors Affecting Outer Sphere Reactions ",
+        "et": [
+          "S000005CH\\P000658\\M019083\\ET\\1515586909CHE_P3_M31_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19085",
+        "name": "M-32. Mechanisms of Redox Reactions: Inner Sphere Reactions",
+        "et": [
+          "S000005CH\\P000658\\M019085\\ET\\1515586930CHE_P3_M32_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19086",
+        "name": "M-33. Factors Affecting Inner Sphere Reactions ",
+        "et": [
+          "S000005CH\\P000658\\M019086\\ET\\1515586952CHE_P3_M33_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19087",
+        "name": "M-34. Marcus-Huss Theory",
+        "et": [
+          "S000005CH\\P000658\\M019087\\ET\\1515586972CHE_P3_M34_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19088",
+        "name": "M-35. Cross Reactions and Marcus-Huss relation",
+        "et": [
+          "S000005CH\\P000658\\M019088\\ET\\1515586995CHE_P3_M35_e-Text.pdf"
+        ]
+      }
+    ]
+  },
+  "662": {
+    "folder": "01_inorganic_chemistry/epgp/P07_Inorganic_II",
+    "modules": [
+      {
+        "id": "4801",
+        "name": "M-01. Crystal Field Theory",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/01.Crystal_Field_Theory/et/4801_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4802",
+        "name": "M-02. Crystal Field Theory-II",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/02.Crystal_Field_Theory-II/et/4802_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4803",
+        "name": "M-03. Crystal Field Theory-III",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/03.Crystal_Field_Theory-III/et/4803_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5478",
+        "name": "M-04. Crystal Field Theory- Distortion, Color &amp; Magnetism",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/04.Crystal_Field_Theory-_Distortion,_Color_&_Magnetism/et/5478_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5480",
+        "name": "M-05. Molecular Orbital Theory",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/05.Molecular_Orbital_Theory/et/5480_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4804",
+        "name": "M-06. Molecular Orbital Theory-II",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/06.Molecular_Orbital_Theory-II/et/4804_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4805",
+        "name": "M-07. Molecular Orbital Theory(Square-Planar Complexes)",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/07.Molecular_Orbital_Theory(Square-Planar_Complexes)/et/4805_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4806",
+        "name": "M-08. Molecular Orbital Theory(Tetrahedral Complexes)",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/08.Molecular_Orbital_Theory(Tetrahedral_Complexes)/et/4806_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7434",
+        "name": "M-09. Electronic spectra of coordination complexes-I",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/09._Electronic_spectra_of_coordination_complexes-I/et/7434_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "9101",
+        "name": "M-10. Electronic spectra of coordination complexes - II",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/10._Electronic_spectra_of_coordination_complexes_-_II/et/9101_et_ET_10.pdf"
+        ]
+      },
+      {
+        "id": "7435",
+        "name": "M-11. Electronic spectra of coordination complexes- III",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/11._Electronic_spectra_of_coordination_complexes-III/et/7435_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "7436",
+        "name": "M-12. Electronic spectra of coordination complexes- IV",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/12._Electronic_spectra_of_coordination_complexes-IV/et/7436_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "9102",
+        "name": "M-13. Electronic spectra of coordination complexes - V",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/13._Electronic_spectra_of_coordination_complexes_-_V/et/9102_et_ET_13.pdf"
+        ]
+      },
+      {
+        "id": "9103",
+        "name": "M-14. Electronic spectra of coordination complexes - VI",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/14._Electronic_spectra_of_coordination_complexes_-_VI/et/9103_et_ET_14.pdf"
+        ]
+      },
+      {
+        "id": "9104",
+        "name": "M-15. Electronic spectra of coordination complexes - VII",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/15._Electronic_spectra_of_coordination_complexes_-_VII/et/9104_et_ET_15.pdf"
+        ]
+      },
+      {
+        "id": "9105",
+        "name": "M-16. Electronic spectra of coordination complexes - VIII",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/16._Electronic_spectra_of_coordination_complexes_-_VIII/et/9105_et_ET_16.pdf"
+        ]
+      },
+      {
+        "id": "9106",
+        "name": "M-17. Electronic spectra of coordination complexes - IX",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/17._Electronic_spectra_of_coordination_complexes_-_IX/et/9106_et_ET_17.pdf"
+        ]
+      },
+      {
+        "id": "10466",
+        "name": "M-18. Electronic spectra of coordination complexes- X",
+        "et": [
+          "S000005CH\\P000662\\M010466\\ET\\s000005ch-p000662-m010466-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "5482",
+        "name": "M-19. Isomerism Part I",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/19.Isomerism_Part_I/et/5482_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5485",
+        "name": "M-20. Isomerism part II",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/20.Isomerism_part_II/et/5485_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4807",
+        "name": "M-21. Isomerism part III",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/21.Isomerism_part_III/et/4807_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5487",
+        "name": "M-22. Isomerism part IV",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-II/22.Isomerism_part_IV/et/5487_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10510",
+        "name": "M-23. Stereochemical Notation in Coordination Chemistry",
+        "et": [
+          "S000005CH\\P000662\\M010510\\ET\\s000005ch-p000662-m010510-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "10464",
+        "name": "M-24. Optical Activity of Enantiomers",
+        "et": [
+          "S000005CH\\P000662\\M010464\\ET\\s000005ch-p000662-m010464-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "10465",
+        "name": "M-25. Spectroscopic methods for determination of Absolute Configuration of Coordination Complexes",
+        "et": [
+          "S000005CH\\P000662\\M010465\\ET\\s000005ch-p000662-m010465-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "6384",
+        "name": "M-26. Assingmnet of the Absolute Configuration of Chiral Coordination Complexes",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/26.Assingmnet_of_the_Absolute_Configuration_of_Chiral_Coordination_Complexes/et/6384_et_CHE__P7_M26_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "6385",
+        "name": "M-27. Magnetic Properties",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/27.Magnetic_Properties/et/6385_et_CHE__P7_M27_e-text.pdf"
+        ]
+      },
+      {
+        "id": "6386",
+        "name": "M-28. Diamagentism",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/28.Diamagentism/et/6386_et_CHE__P7_M28_e-text.pdf"
+        ]
+      },
+      {
+        "id": "7482",
+        "name": "M-29. Paramagnetism",
+        "et": [
+          "S000005CH\\P000662\\M007482\\ET\\s000005ch-p000662-m007482-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "6387",
+        "name": "M-30. Van Vleck Equation",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/30.Van_Vleck_Equation/et/6387_et_CHE_P7_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "6388",
+        "name": "M-31. Magnetic Properties of Transition metal ions",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/31.Magnetic_Properties_of_Transition_metal_ions/et/6388_et_CHE__P7_M31_e-text.pdf"
+        ]
+      },
+      {
+        "id": "7498",
+        "name": "M-32. Spin crossover",
+        "et": [
+          "S000005CH\\P000662\\M007498\\ET\\s000005ch-p000662-m007498-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "8821",
+        "name": "M-33. Anomalous magnetic moment",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/33._Anomalous_magnetic_moment/et/8821_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "8822",
+        "name": "M-34. Models for Anomalous Magnetic Moments",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/34._Models_for_Anomalous_Magnetic_Moments/et/8822_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "8824",
+        "name": "M-35. Magnetic exchange coupling part \u2013 i",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/35._Magnetic_exchange_coupling_part_\u2013_i/et/8824_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "8825",
+        "name": "M-36. Magnetic exchange interaction part \u2013 ii",
+        "et": [
+          "Chemistry/07.Inorganic_Chemistry-II/36._Magnetic_exchange_interaction_part_\u2013_ii/et/8825_et_ET.pdf"
+        ]
+      }
+    ]
+  },
+  "666": {
+    "folder": "01_inorganic_chemistry/epgp/P11_Inorganic_III",
+    "modules": [
+      {
+        "id": "4829",
+        "name": "M-01. Acidity, Metal carbonyls, their classification and general features",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/01.Acidity,_Metal_carbonyls,_their_classification_and_general_features/et/4829_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4830",
+        "name": "M-02. Routes for the synthesis of metal carbonyls",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/02.Routes_for_the_synthesis_of_metal_carbonyls/et/4830_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4831",
+        "name": "M-03. Structure of metal carbonyls : The 18- Electron rule",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/03.Structure_of_metal_carbonyls_and_18-electron_rule_applied_to_them/et/4831_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5817",
+        "name": "M-04. Molecular orbitals of CO and Nature of bonding in metal carbonyls",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/04.Molecular_orbitals_of_CO_and_Nature_of_bonding_in_metal_carbonyls/et/5817_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4832",
+        "name": "M-05. Reaction of metal carbonyls",
+        "et": [
+          "S000005CH\\P000666\\M004832\\ET\\1459149192CHE_P11_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "4833",
+        "name": "M-06. Elementary ideas of IR spectroscopy and evidences in favour of M CO \u00cf\u20ac-bonding",
+        "et": [
+          "S000005CH\\P000666\\M004833\\ET\\1459149296CHE_P11_M6_Etext.pdf"
+        ]
+      },
+      {
+        "id": "4834",
+        "name": "M-07. Application of IR spectroscopy in the identification of terminal and bridging CO groups",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/07.Application_of_IR_spectroscopy_in_the_determination_of_symmetry_of_metal_carbonyls/et/4834_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6391",
+        "name": "M-08. Applications of IR Spectroscopy in the identification of conformers and bond angle in metal carbonyls",
+        "et": [
+          "S000005CH\\P000666\\M006391\\ET\\15324345336391_et_che_p11_m8_e-text.pdf"
+        ]
+      },
+      {
+        "id": "6392",
+        "name": "M-09. Metal nitrosyls, their classification and general routes for their preparations",
+        "et": []
+      },
+      {
+        "id": "5553",
+        "name": "M-10. Molecular orbitals of NO and structure and bonding of metal nitrosyls",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/10.Molecular_orbitals_of_NO_and_structure_and_bonding_of_metal_nitrosyls/et/5553_et_et.pdf"
+        ]
+      },
+      {
+        "id": "14908",
+        "name": "M-11. Reactions of Metal Nitrosyl Complexes",
+        "et": []
+      },
+      {
+        "id": "8826",
+        "name": "M-12. Dinitrogen complexes and their preparation",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/12._and_Dinitrogen_complexes_and_their_preparation/et/8826_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "6393",
+        "name": "M-13. Modes of coordination and bonding in dinitrogen complexes",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/13.Modes_of_coordination_and_bonding_in_dinitrogen_complexes/et/6393_et_CHE_P11_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "5554",
+        "name": "M-14. Nitrogen fixation and role of dinitrogen complexes in it",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/14.Nitrogen_fixation_and_role_of_dinitrogen_complexes_in_it/et/5554_et_et.pdf"
+        ]
+      },
+      {
+        "id": "8827",
+        "name": "M-15. Dioxygen Complexes",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/15._Dioxygen_Complexes/et/8827_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6394",
+        "name": "M-16. Transport and Storage of Oxygen in animals by dioxygen complexes: activation of dioxygen molecules in transition metal dioxygen complexes",
+        "et": [
+          "S000005CH\\P000666\\M006394\\ET\\1459166270CHE_P11_M16_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9107",
+        "name": "M-17. The characteristics of tertiary phosphines as ligand and preparation of their complexes",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/17._The_characteristics_of_tertiary_phosphines_as_ligand_and_preparation_of_their_complexes/et/9107_et_ET_17.pdf"
+        ]
+      },
+      {
+        "id": "14909",
+        "name": "M-18. Stucture, bonding and reactions of complexes of tertiary phosphines",
+        "et": []
+      },
+      {
+        "id": "4835",
+        "name": "M-19. Nomenclature and classification of higher boranes",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/19.Nomenclature_and_classification_of_higher_boranes/et/4835_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4836",
+        "name": "M-20. STYX rules and structure of higher boranes",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/20.STYX_rules_and_structure_of_higher_boranes/et/4836_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4837",
+        "name": "M-21. Bonding in higher boranes",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/21.Bonding_in_higher_boranes/et/4837_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5555",
+        "name": "M-22. Carboranes and general routes for their preparation",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/22.Carboranes_and_general_routes_for_their_preparation/et/5555_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4838",
+        "name": "M-23. Structure and bonding of carboranes",
+        "et": [
+          "Chemistry/Inorganic_Chemistry-III/23.Structure_and_bonding_of_carboranes/et/4838_et_et.pdf"
+        ]
+      },
+      {
+        "id": "14010",
+        "name": "M-24. Carboranes as ligands and their complexes",
+        "et": [
+          "S000005CH\\P000666\\M014010\\ET\\1456900972CHE_P11_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "4839",
+        "name": "M-25. Metalloboranes and their preparation",
+        "et": [
+          "S000005CH\\P000666\\M004839\\ET\\1456901012CHE_P11_M25_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13968",
+        "name": "M-26. Metallocarboranes and their preparation",
+        "et": [
+          "S000005CH\\P000666\\M013968\\ET\\1455785782CHE_P11_M26_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14910",
+        "name": "M-27. Structure and bounding and metalloborances and metalloborances",
+        "et": []
+      },
+      {
+        "id": "14911",
+        "name": "M-28. Metal-metal bonds and their evidences",
+        "et": []
+      },
+      {
+        "id": "9108",
+        "name": "M-29. Metal-metal bonds and their evidences",
+        "et": [
+          "Chemistry/11.Inorganic_Chemistry-III/29._Metal-metal_bonds_and_their_evidences/et/9108_et_ET_29.pdf"
+        ]
+      },
+      {
+        "id": "27006",
+        "name": "M-30. Preparation, structure, bonding and reactions of metal halide clusters",
+        "et": []
+      },
+      {
+        "id": "14411",
+        "name": "M-31. Preparation  and reactions of metal clusters",
+        "et": [
+          "S000005CH\\P000666\\M014411\\ET\\1456901129CHE_P11_M31_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14011",
+        "name": "M-32. Polynuclear metal carbonyls and their structure",
+        "et": [
+          "S000005CH\\P000666\\M014011\\ET\\1456901066CHE_P11_M32_eText.pdf"
+        ]
+      },
+      {
+        "id": "14413",
+        "name": "M-33. Preparation, structure and bonding of compounds having M-M multiple bonds",
+        "et": [
+          "S000005CH\\P000666\\M014413\\ET\\1456901599CHE_P11_M33_eText.pdf"
+        ]
+      },
+      {
+        "id": "14414",
+        "name": "M-34. Polyatomic zintl cations &amp; anions and chevrel phases",
+        "et": [
+          "S000005CH\\P000666\\M014414\\ET\\1456901728CHE_P11_M34_etext.pdf"
+        ]
+      },
+      {
+        "id": "27007",
+        "name": "M-35. Stereo-chemical Non-rigidity in Metal Cluster, Electronic Structure of clusters with \u03c0-acid ligands &amp; capping principle",
+        "et": []
+      }
+    ]
+  },
+  "670": {
+    "folder": "01_inorganic_chemistry/epgp/P15_Bioinorganic",
+    "modules": [
+      {
+        "id": "14420",
+        "name": "M-01. Introduction: Bioinorganic Chemistry",
+        "et": [
+          "S000005CH\\P000670\\M014420\\ET\\1456913196CHE_P15_M1_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13990",
+        "name": "M-02. Metal ions in biological systems",
+        "et": [
+          "S000005CH\\P000670\\M013990\\ET\\1455878156CHE_P15_M2_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14786",
+        "name": "M-03.Essential and trance metals",
+        "et": [
+          "S000005CH\\P000670\\M014786\\ET\\1515748742CHE_P15_M3_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "4810",
+        "name": "M-04. Toxicity and chelation therapy",
+        "et": [
+          "Chemistry/Bioinorganic_Chemistry____/04.Toxicity_and_chelation_therapy/et/4810_et_CHE_P15_M4_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13991",
+        "name": "M-05. Role of metal ions in Biological Systems (I)",
+        "et": [
+          "S000005CH\\P000670\\M013991\\ET\\1455878224CHE_P15_M5_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14544",
+        "name": "M-06. Role of metal ions in Biological Systems (II)",
+        "et": [
+          "S000005CH\\P000670\\M014544\\ET\\1515748856CHE_P15_M6_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14545",
+        "name": "M-07. Structure and functions of cell membrane",
+        "et": [
+          "S000005CH\\P000670\\M014545\\ET\\1515748886CHE_P15_M7_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14787",
+        "name": "M-08. Ion transport thought cell membrance, Na+K+pump,",
+        "et": [
+          "S000005CH\\P000670\\M014787\\ET\\1515748906CHE_P15_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "14788",
+        "name": "M-09. Biomineralization",
+        "et": [
+          "S000005CH\\P000670\\M014788\\ET\\1515749164CHE_P15_M9_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14790",
+        "name": "M-10. Glucose storage",
+        "et": [
+          "S000005CH\\P000670\\M014790\\ET\\1515749186CHE_P15_M10_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14792",
+        "name": "M-11. Bioenergetics and ATP cycle",
+        "et": [
+          "S000005CH\\P000670\\M014792\\ET\\1515749251CHE_P15_M11_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13992",
+        "name": "M-12. Chlorophyll",
+        "et": [
+          "S000005CH\\P000670\\M013992\\ET\\1455878292CHE_P15_M12_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14794",
+        "name": "M-13. Photosystem I and photosystem ll in cleavage of water,",
+        "et": [
+          "S000005CH\\P000670\\M014794\\ET\\1515749274CHE_P15_M13_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14798",
+        "name": "M-14. DNA polymerisation Model system.",
+        "et": [
+          "S000005CH\\P000670\\M014798\\ET\\1515749294CHE_P15_M14_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13993",
+        "name": "M-15. Lewis acid catalysis and regulation",
+        "et": [
+          "S000005CH\\P000670\\M013993\\ET\\1455878335CHE_P15_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "13994",
+        "name": "M-16. Zinc enzymes Part 1",
+        "et": [
+          "S000005CH\\P000670\\M013994\\ET\\1455878385CHE_P15_M16_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13995",
+        "name": "M-17. Zinc enzymes Part 2",
+        "et": [
+          "S000005CH\\P000670\\M013995\\ET\\1455878437CHE_P15_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "13996",
+        "name": "M-18. Zinc Part- III (Zinc Finger Proteins)",
+        "et": [
+          "S000005CH\\P000670\\M013996\\ET\\1455878496CHE_P15_M18_e-text.pdf"
+        ]
+      },
+      {
+        "id": "14015",
+        "name": "M-19. Oxygen Carriers",
+        "et": []
+      },
+      {
+        "id": "14016",
+        "name": "M-20. Transport and Storage of Dioxygen: Heme proteins and oxygen uptake",
+        "et": [
+          "S000005CH\\P000670\\M014016\\ET\\1537272294CHE_P15_M20_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14816",
+        "name": "M-21. Haemoglobin",
+        "et": [
+          "S000005CH\\P000670\\M014816\\ET\\1515741736CHE_P15_M21_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14817",
+        "name": "M-22.  Structure and function of haemoglobin ",
+        "et": [
+          "S000005CH\\P000670\\M014817\\ET\\1515742521CHE_P15_M22_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14818",
+        "name": "M-23. Iron transport and storage proteins",
+        "et": [
+          "S000005CH\\P000670\\M014818\\ET\\1515742566CHE_P15_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "14819",
+        "name": "M-24.  Catalase and peroxidises",
+        "et": [
+          "S000005CH\\P000670\\M014819\\ET\\1515742602CHE_P15_M24_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14820",
+        "name": "M-25. Model synthetic complexes of iron, cobalt and copper",
+        "et": [
+          "S000005CH\\P000670\\M014820\\ET\\1515742834CHE_P15_M25_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14546",
+        "name": "M-26. Metalloproteins",
+        "et": [
+          "S000005CH\\P000670\\M014546\\ET\\1515747025CHE_P15_M26_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14821",
+        "name": "M-27. Iron sulphur proteins",
+        "et": [
+          "S000005CH\\P000670\\M014821\\ET\\1515747056CHE_P15_M27_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14822",
+        "name": "M-28. Synthetic models",
+        "et": [
+          "S000005CH\\P000670\\M014822\\ET\\1515747144CHE_P15_M28_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14826",
+        "name": "M-29. Nitrogenase: Biological nitrogen fixation (I)",
+        "et": [
+          "S000005CH\\P000670\\M014826\\ET\\1515747215CHE_P15_M29_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9116",
+        "name": "M-30. Biological nitrogen fixation (II)",
+        "et": [
+          "Chemistry/15.Bioinorganic_Chemistry____/30._Biological_nitrogen_fixation_(I)/et/9116_et_ET_30.pdf"
+        ]
+      },
+      {
+        "id": "9117",
+        "name": "M-31. Molybdenum nitrogenase",
+        "et": [
+          "S000005CH\\P000670\\M009117\\ET\\1537273092CHE_P15_M31_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9118",
+        "name": "M-32. Spectroscopic and other evidence",
+        "et": [
+          "S000005CH\\P000670\\M009118\\ET\\1537273389CHE_P15_M32_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9119",
+        "name": "M-33. Other nitrogenases model systems",
+        "et": [
+          "S000005CH\\P000670\\M009119\\ET\\1537273610CHE_P15_M33_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9120",
+        "name": "M-34. Physical methods-I",
+        "et": [
+          "S000005CH\\P000670\\M009120\\ET\\1537273753CHE_P15_M34_etext.pdf"
+        ]
+      },
+      {
+        "id": "14947",
+        "name": "M-35. Physical methods Part-II",
+        "et": [
+          "S000005CH\\P000670\\M014947\\ET\\1515748443CHE_P15_M35_etext.pdf"
+        ]
+      }
+    ]
+  },
+  "1627": {
+    "folder": "01_inorganic_chemistry/epgp/Analyt_P01_Fundamentals",
+    "modules": [
+      {
+        "id": "27060",
+        "name": "M-01. Role of analytical chemistry",
+        "et": [
+          "S000944AC\\P001627\\M027060\\ET\\15239561711E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27061",
+        "name": "M-02. Classification of analytical methods",
+        "et": [
+          "S000944AC\\P001627\\M027061\\ET\\1523956189Module2Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27062",
+        "name": "M-03. Types of instrumental methods",
+        "et": [
+          "S000944AC\\P001627\\M027062\\ET\\1523956209Module-03Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27063",
+        "name": "M-04. Instruments for analysis-I",
+        "et": [
+          "S000944AC\\P001627\\M027063\\ET\\1523956235Module-04Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27064",
+        "name": "M-05. Instruments for analysis-II",
+        "et": [
+          "S000944AC\\P001627\\M027064\\ET\\1523956325Module-05Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27065",
+        "name": "M-06. Instruments for analysis-III",
+        "et": [
+          "S000944AC\\P001627\\M027065\\ET\\1523956358Module-06Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27066",
+        "name": "M-07. Solution reactions",
+        "et": [
+          "S000944AC\\P001627\\M027066\\ET\\15239564287modulee-Text.pdf"
+        ]
+      },
+      {
+        "id": "27067",
+        "name": "M-08. Laboratory procedures and good laboratory practices",
+        "et": [
+          "S000944AC\\P001627\\M027067\\ET\\1523956501Module-08Paper1-IE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27068",
+        "name": "M-09. Steps involved in Quantitative analysis",
+        "et": [
+          "S000944AC\\P001627\\M027068\\ET\\1523956529Module-09Paper1-E-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27069",
+        "name": "M-10. Neatness and cleanliness in laboratory",
+        "et": [
+          "S000944AC\\P001627\\M027069\\ET\\1523956570Module-10Paper1-E-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27070",
+        "name": "M-11. Common apparatus and basic techniques",
+        "et": [
+          "S000944AC\\P001627\\M027070\\ET\\1523956716Module-11Paper1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27071",
+        "name": "M-12. Calibration of glasswares and instruments",
+        "et": [
+          "S000944AC\\P001627\\M027071\\ET\\1523956735Module-12Paper-1-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27072",
+        "name": "M-13. Chemical Equilibrium ",
+        "et": [
+          "S000944AC\\P001627\\M027072\\ET\\1523956771Module-13-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27073",
+        "name": "M-14. Stoichiometric calculations",
+        "et": [
+          "S000944AC\\P001627\\M027073\\ET\\1523956817Module-14-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27074",
+        "name": "M-15. Introduction to Titrimetric analysis",
+        "et": [
+          "S000944AC\\P001627\\M027074\\ET\\1523956899Module-15-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27075",
+        "name": "M-16. Acids, bases and their salts and complexes (Monoprotic systems)",
+        "et": [
+          "S000944AC\\P001627\\M027075\\ET\\1523957218Module-16-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27076",
+        "name": "M-17.  polyprotic systems",
+        "et": [
+          "S000944AC\\P001627\\M027076\\ET\\1523957252Module-17-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27077",
+        "name": "M-18. Comlexometrictitration",
+        "et": [
+          "S000944AC\\P001627\\M027077\\ET\\1523957270Module-18-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27078",
+        "name": "M-19. Precipitation Titration",
+        "et": [
+          "S000944AC\\P001627\\M027078\\ET\\1523957299Module-19-E-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27079",
+        "name": "M-20. Redox Titration",
+        "et": [
+          "S000944AC\\P001627\\M027079\\ET\\1523957331Module-20-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27080",
+        "name": "M-21. Gravimetric methods",
+        "et": [
+          "S000944AC\\P001627\\M027080\\ET\\1523957418Module-21-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27081",
+        "name": "M-22. Extraction methods",
+        "et": [
+          "S000944AC\\P001627\\M027081\\ET\\1523957448Module-22-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27082",
+        "name": "M-23. Chromatographic methods- I",
+        "et": [
+          "S000944AC\\P001627\\M027082\\ET\\1523957481Module-23-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27083",
+        "name": "M-24. Chromatographic methods- II",
+        "et": [
+          "S000944AC\\P001627\\M027083\\ET\\1523957502Module-24-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27084",
+        "name": "M-25. Chromatographic methods- III",
+        "et": [
+          "S000944AC\\P001627\\M027084\\ET\\1523957535Module-25-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27085",
+        "name": "M-26. Ion exchange methods",
+        "et": [
+          "S000944AC\\P001627\\M027085\\ET\\1523957577Module-26-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27086",
+        "name": "M-27. Molecular spectroscopy",
+        "et": [
+          "S000944AC\\P001627\\M027086\\ET\\1523957610Module-27-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27087",
+        "name": "M-28. Atomic absorption spectroscopy",
+        "et": [
+          "S000944AC\\P001627\\M027087\\ET\\1523957639Module-28-E-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27089",
+        "name": "M-29. Flame emission spectroscopy",
+        "et": [
+          "S000944AC\\P001627\\M027089\\ET\\1523957670Module-29-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27088",
+        "name": "M-30. Atomic emission spectroscopy",
+        "et": [
+          "S000944AC\\P001627\\M027088\\ET\\1523957705Module-30-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27091",
+        "name": "M-31. Radioanalytical methods",
+        "et": [
+          "S000944AC\\P001627\\M027091\\ET\\152395805931modulee-text.pdf"
+        ]
+      },
+      {
+        "id": "27092",
+        "name": "M-32. Thermoanalytical method- I",
+        "et": [
+          "S000944AC\\P001627\\M027092\\ET\\152395808332e-Text.pdf"
+        ]
+      },
+      {
+        "id": "27093",
+        "name": "M-33. Thermoanalytical method- II",
+        "et": [
+          "S000944AC\\P001627\\M027093\\ET\\152395813433moduleetext.pdf"
+        ]
+      },
+      {
+        "id": "27094",
+        "name": "M-34. Electroanalytical method- I",
+        "et": [
+          "S000944AC\\P001627\\M027094\\ET\\1523958160Module-34-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27095",
+        "name": "M-35. Electroanalytical method- II",
+        "et": [
+          "S000944AC\\P001627\\M027095\\ET\\1523958190Module-35-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27096",
+        "name": "M-36. Automatic analyzers and process control",
+        "et": [
+          "S000944AC\\P001627\\M027096\\ET\\1523958238Module-36-E-TEXT(1.pdf"
+        ]
+      },
+      {
+        "id": "27097",
+        "name": "M-37. Clinical chemistry",
+        "et": [
+          "S000944AC\\P001627\\M027097\\ET\\1523958269Module-37-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27098",
+        "name": "M-38. Kinetic methods of analysis",
+        "et": [
+          "S000944AC\\P001627\\M027098\\ET\\1523958295Module-38-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27099",
+        "name": "M-39. Evaluation and processing of analytical data",
+        "et": [
+          "S000944AC\\P001627\\M027099\\ET\\1523958316Module-39-E-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "27100",
+        "name": "M-40. Environmental sampling and analysis",
+        "et": [
+          "S000944AC\\P001627\\M027100\\ET\\1523958336Module-40-E-TEXT.pdf"
+        ]
+      }
+    ]
+  },
+  "1632": {
+    "folder": "01_inorganic_chemistry/epgp/Analyt_P06_Atomic_Spectroscopy",
+    "modules": [
+      {
+        "id": "28138",
+        "name": "M-01. History of Atomic Absorption spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028138\\ET\\1520579859Q1M1.pdf"
+        ]
+      },
+      {
+        "id": "28139",
+        "name": "M-02. Theory and Principle of AAS",
+        "et": [
+          "S000944AC\\P001632\\M028139\\ET\\1520579895Q1M2.pdf"
+        ]
+      },
+      {
+        "id": "28140",
+        "name": "M-03. Instrumentation of AAS",
+        "et": [
+          "S000944AC\\P001632\\M028140\\ET\\1520579937Q1M3.pdf"
+        ]
+      },
+      {
+        "id": "28141",
+        "name": "M-04. Sample preparation",
+        "et": [
+          "S000944AC\\P001632\\M028141\\ET\\1520579997Q1M4.pdf"
+        ]
+      },
+      {
+        "id": "28142",
+        "name": "M-05. Application of AAS in analysis of heavy metals in environment",
+        "et": [
+          "S000944AC\\P001632\\M028142\\ET\\1520580028Q1M5.pdf"
+        ]
+      },
+      {
+        "id": "28143",
+        "name": "M-06. Application of AAS in analysis of heavy metals in  water",
+        "et": [
+          "S000944AC\\P001632\\M028143\\ET\\1520585895Q1.M6.AnalysisofheavymetalsinwaterbyAAS.pdf"
+        ]
+      },
+      {
+        "id": "28144",
+        "name": "M-07. Application of AAS in analysis of heavy metals in pharmaceutical products",
+        "et": [
+          "S000944AC\\P001632\\M028144\\ET\\1520580070Q1M7.pdf"
+        ]
+      },
+      {
+        "id": "28145",
+        "name": "M-08. Fluorescence Histroy",
+        "et": [
+          "S000944AC\\P001632\\M028145\\ET\\1520579377Q1.M8.pdf"
+        ]
+      },
+      {
+        "id": "28146",
+        "name": "M-09. Theory of Fluorescence and Phosphorescence",
+        "et": [
+          "S000944AC\\P001632\\M028146\\ET\\1520579086Q1M9.pdf"
+        ]
+      },
+      {
+        "id": "28147",
+        "name": "M-10. Instrumentation of Fluorescence And Phosphorescence",
+        "et": [
+          "S000944AC\\P001632\\M028147\\ET\\1520580159Q1M10.pdf"
+        ]
+      },
+      {
+        "id": "28148",
+        "name": "M-11. Factors affecting Fluorescence",
+        "et": [
+          "S000944AC\\P001632\\M028148\\ET\\1520579143Q1M11.pdf"
+        ]
+      },
+      {
+        "id": "28149",
+        "name": "M-12. fluorophores",
+        "et": [
+          "S000944AC\\P001632\\M028149\\ET\\1520585982Q1.M12.pdf"
+        ]
+      },
+      {
+        "id": "28150",
+        "name": "M-13. Fluorophores -Special and specific Fluorophores",
+        "et": [
+          "S000944AC\\P001632\\M028150\\ET\\1520580212Q1M13.pdf"
+        ]
+      },
+      {
+        "id": "28151",
+        "name": "M-14. Novel Fluorophores",
+        "et": [
+          "S000944AC\\P001632\\M028151\\ET\\1520580243Q1M14.pdf"
+        ]
+      },
+      {
+        "id": "28152",
+        "name": "M-15. Quenching of Fluorescence",
+        "et": [
+          "S000944AC\\P001632\\M028152\\ET\\1520580268Q1M15.pdf"
+        ]
+      },
+      {
+        "id": "28153",
+        "name": "M-16. Application of Quenhing",
+        "et": [
+          "S000944AC\\P001632\\M028153\\ET\\1520580368Q1M16.pdf"
+        ]
+      },
+      {
+        "id": "28154",
+        "name": "M-17. Sensing application of Quenching",
+        "et": [
+          "S000944AC\\P001632\\M028154\\ET\\1520578943Q1M17.pdf"
+        ]
+      },
+      {
+        "id": "28155",
+        "name": "M-18. Fluorescence Anisotropy",
+        "et": [
+          "S000944AC\\P001632\\M028155\\ET\\1520579202Q1M18.pdf"
+        ]
+      },
+      {
+        "id": "28156",
+        "name": "M-19. Protein Fluorescence",
+        "et": [
+          "S000944AC\\P001632\\M028156\\ET\\1520580556Q1M19.pdf"
+        ]
+      },
+      {
+        "id": "28157",
+        "name": "M-20. Chemiluminescence theory and principle",
+        "et": [
+          "S000944AC\\P001632\\M028157\\ET\\1520585926Q1.M20Chemiluminescenefinal.pdf"
+        ]
+      },
+      {
+        "id": "28158",
+        "name": "M-21. Factors affecting Chemiluminescence",
+        "et": [
+          "S000944AC\\P001632\\M028158\\ET\\1520585748Q1M21.pdf"
+        ]
+      },
+      {
+        "id": "28159",
+        "name": "M-22. Instrumentation for Chemiluminescence measurments",
+        "et": [
+          "S000944AC\\P001632\\M028159\\ET\\1520585790Q1M22.pdf"
+        ]
+      },
+      {
+        "id": "28160",
+        "name": "M-23. Application of Chemiluminescence",
+        "et": [
+          "S000944AC\\P001632\\M028160\\ET\\1520585814Q1M23.pdf"
+        ]
+      },
+      {
+        "id": "28161",
+        "name": "M-24. Flame emission spectroscopy; theory ans instrumentation",
+        "et": [
+          "S000944AC\\P001632\\M028161\\ET\\1520579039Q1M24.pdf"
+        ]
+      },
+      {
+        "id": "28162",
+        "name": "M-25. Atomization",
+        "et": [
+          "S000944AC\\P001632\\M028162\\ET\\1520579257Q1M25.pdf"
+        ]
+      },
+      {
+        "id": "28163",
+        "name": "M-26. Flame Emission Spectroscopy: Applications",
+        "et": [
+          "S000944AC\\P001632\\M028163\\ET\\1520579348Q1M26.pdf"
+        ]
+      },
+      {
+        "id": "28164",
+        "name": "M-27. Inductively Coupled Plasma\u2014AAS",
+        "et": [
+          "S000944AC\\P001632\\M028164\\ET\\1520579801Q1.M27ICP-AASpdf"
+        ]
+      },
+      {
+        "id": "28165",
+        "name": "M-28. Arc Spark Optical Emission spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028165\\ET\\1520579545Q1.M28.pdf"
+        ]
+      },
+      {
+        "id": "28166",
+        "name": "M-29. Interferences in AAS",
+        "et": [
+          "S000944AC\\P001632\\M028166\\ET\\1520585953Q1.M29.pdf"
+        ]
+      },
+      {
+        "id": "28167",
+        "name": "M-30. Introduction to Mass Spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028167\\ET\\152395966830QuadrantIE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "28168",
+        "name": "M-31. Ionization Techniques in Mass Spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028168\\ET\\152395968731QuadrantIE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "28169",
+        "name": "M-32. Analyzers in Mass Spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028169\\ET\\152395971232QuadrantIE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "28170",
+        "name": "M-33. &quot;FRAGMENTATIUON PATTERN OF  ORGANIC MOLECULES UNDER  ELECTRON IONIZATION MASS SPECTROMETRY (EI MS) part 1&quot;",
+        "et": [
+          "S000944AC\\P001632\\M028170\\ET\\152395974133QuadrantIE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "28171",
+        "name": "M-34. &quot;FRAGMENTATIUON PATTERN OF  ORGANIC MOLECULES UNDER  ELECTRON IONIZATION MASS SPECTROMETRY (EI MS) part 2&quot;",
+        "et": [
+          "S000944AC\\P001632\\M028171\\ET\\152395976134QuadrantIE-TEXT.pdf"
+        ]
+      },
+      {
+        "id": "28172",
+        "name": "M-35. Applications of Mass Spectrometry",
+        "et": [
+          "S000944AC\\P001632\\M028172\\ET\\152395978135QuadrantIE-TEXT.pdf"
+        ]
+      }
+    ]
+  },
+  "656": {
+    "folder": "02_organic_chemistry/epgp/P01_Organic_I_Bonding_Stereo",
+    "modules": [
+      {
+        "id": "14005",
+        "name": "M-01. Revisit to Electronic Effects: Inductive and Mesomeric Effects",
+        "et": [
+          "S000005CH\\P000656\\M014005\\ET\\1456897461CHE_P1_M1_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14006",
+        "name": "M-02. Resonance, Conjugation and Cross Conjugation",
+        "et": [
+          "S000005CH\\P000656\\M014006\\ET\\1456897516CHE_P1_M2_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14406",
+        "name": "M-03. Hyper-Conjugation ",
+        "et": [
+          "S000005CH\\P000656\\M014406\\ET\\1456899116CHE_P1_M3_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14007",
+        "name": "M-04. Applications of Electronic Effects ",
+        "et": [
+          "S000005CH\\P000656\\M014007\\ET\\1456899003CHE_P1_M4_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9385",
+        "name": "M-05. Tautomerism",
+        "et": [
+          "S000005CH\\P000656\\M009385\\ET\\1456899163CHE_P1_M5_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14008",
+        "name": "M-06. Aromaticity \u2013Part-1",
+        "et": [
+          "S000005CH\\P000656\\M014008\\ET\\1456899210CHE_P1_M6_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "26148",
+        "name": "M-07. Annulenes",
+        "et": [
+          "S000005CH\\P000656\\M026148\\ET\\1515563845CHE_P1_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "26149",
+        "name": "M-08. Aromaticity of fused rings",
+        "et": [
+          "S000005CH\\P000656\\M026149\\ET\\1515563870CHE_P1_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "26150",
+        "name": "M-09. Homoaromaticity ",
+        "et": [
+          "S000005CH\\P000656\\M026150\\ET\\1515563895CHE_P1_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "14913",
+        "name": "M-10. Bonds weaker than covalent- addition compounds",
+        "et": [
+          "S000005CH\\P000656\\M014913\\ET\\1515563946CHE_P1_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "14529",
+        "name": "M-11. Crown Ethers, Complexes and Cryptands",
+        "et": [
+          "S000005CH\\P000656\\M014529\\ET\\1515563972CHE_P1_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "26151",
+        "name": "M-12. Inclusion compounds",
+        "et": [
+          "S000005CH\\P000656\\M026151\\ET\\1515564024CHE_P1_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "14915",
+        "name": "M-13. Cyclodextrins - 1",
+        "et": [
+          "S000005CH\\P000656\\M014915\\ET\\1515564053CHE_P1_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "14916",
+        "name": "M-14. Cyclodextrins - II",
+        "et": [
+          "S000005CH\\P000656\\M014916\\ET\\1515564091CHE_P1_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "14917",
+        "name": "M-15. Catenanes and rotaxanes",
+        "et": [
+          "S000005CH\\P000656\\M014917\\ET\\1515564117CHE_P1_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "14918",
+        "name": "M-16. Conformational analysis of cycloalkanes",
+        "et": [
+          "S000005CH\\P000656\\M014918\\ET\\1515564149CHE_P1_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "14919",
+        "name": "M-17. Conformational analysis",
+        "et": [
+          "S000005CH\\P000656\\M014919\\ET\\1515564176CHE_P1_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "14407",
+        "name": "M-18. Elements of symmetry",
+        "et": [
+          "S000005CH\\P000656\\M014407\\ET\\1456899371CHE_P1_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "14530",
+        "name": "M-19. Prostereoisomerism (Prochirality)",
+        "et": [
+          "S000005CH\\P000656\\M014530\\ET\\1515564809CHE_P1_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "14922",
+        "name": "M-20. Threo and erythro ismores",
+        "et": [
+          "S000005CH\\P000656\\M014922\\ET\\1515564846CHE_P1_M20_etext.pdf"
+        ]
+      },
+      {
+        "id": "14924",
+        "name": "M-21. Methods of resolution ",
+        "et": [
+          "S000005CH\\P000656\\M014924\\ET\\1515564883CHE_P1_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "14927",
+        "name": "M-22. Optical purity",
+        "et": [
+          "S000005CH\\P000656\\M014927\\ET\\1515564926CHE_P1_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "14928",
+        "name": "M-23. Diastreotropic faces atoms and group",
+        "et": [
+          "S000005CH\\P000656\\M014928\\ET\\1515564961CHE_P1_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "14929",
+        "name": "M-24. Stereoselective and streospecific synthesis",
+        "et": [
+          "S000005CH\\P000656\\M014929\\ET\\1515565139CHE_P1_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "14930",
+        "name": "M-25. Regioselective synthesis",
+        "et": [
+          "S000005CH\\P000656\\M014930\\ET\\1515565547CHE_P1_M25_etext.pdf"
+        ]
+      },
+      {
+        "id": "14931",
+        "name": "M-26. Chemoselective synthesis",
+        "et": [
+          "S000005CH\\P000656\\M014931\\ET\\1515565570CHE_P1_M26_etext.pdf"
+        ]
+      },
+      {
+        "id": "14932",
+        "name": "M-27. Asymmetric Synthesis",
+        "et": [
+          "S000005CH\\P000656\\M014932\\ET\\1515565597CHE_P1_M27_etext.pdf"
+        ]
+      },
+      {
+        "id": "14933",
+        "name": "M-28. Stereoisomerism (Atropisomersim) of Biaryl",
+        "et": [
+          "S000005CH\\P000656\\M014933\\ET\\1515565691CHE_P1_M28_etext.pdf"
+        ]
+      },
+      {
+        "id": "14408",
+        "name": "M-29. Chirality Axis- Stereochemistry of Allenes",
+        "et": [
+          "S000005CH\\P000656\\M014408\\ET\\1536915851CHE_P1_M29_etext.pdf"
+        ]
+      },
+      {
+        "id": "14409",
+        "name": "M-30. Spiranes",
+        "et": [
+          "S000005CH\\P000656\\M014409\\ET\\1536916568CHE_P1_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "14935",
+        "name": "M-31. Chirality due to helical shape, cram,s rule and prelog, s rule",
+        "et": [
+          "S000005CH\\P000656\\M014935\\ET\\1515565807CHE_P1_M31_etext.pdf"
+        ]
+      },
+      {
+        "id": "14937",
+        "name": "M-32. Dynamic stereochemistry (acylic and cyclic)",
+        "et": [
+          "S000005CH\\P000656\\M014937\\ET\\1515565837CHE_P1_M32_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14938",
+        "name": "M-33. Qualitative correlation between conformation and reactivity",
+        "et": [
+          "S000005CH\\P000656\\M014938\\ET\\1515565863CHE_P1_M33_etext.pdf"
+        ]
+      },
+      {
+        "id": "14940",
+        "name": "M-34. Curtn-hammett principle ",
+        "et": [
+          "S000005CH\\P000656\\M014940\\ET\\1515565889CHE_P1_M34_etext.pdf"
+        ]
+      },
+      {
+        "id": "14941",
+        "name": "M-35. Stereochemistry of the compounds containing nitrogen, sulphur and phosphorus",
+        "et": [
+          "S000005CH\\P000656\\M014941\\ET\\1515566345CHE_P1_M35_e-Text.pdf"
+        ]
+      }
+    ]
+  },
+  "660": {
+    "folder": "02_organic_chemistry/epgp/P05_Organic_II_Mech1",
+    "modules": [
+      {
+        "id": "4784",
+        "name": "M-01. Types of Organic Reactions",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/01.Types_of_Organic_Reactions/et/4784_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4785",
+        "name": "M-02. Overview of different types of Organic Reaction Mechanisms",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/02.Types_of_Organic_Reaction_Mechanisms/et/4785_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5547",
+        "name": "M-03. Thermodynamic and kinetic requirements of a reaction",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/03.Thermodynamic_and_kinetic_requirements_of_a_reaction/et/5547_et_et.pdf"
+        ]
+      },
+      {
+        "id": "9386",
+        "name": "M-04. Intermediates, Transition states, Potential energy diagrams and Hammond\u2019s postul",
+        "et": [
+          "S000005CH\\P000660\\M009386\\ET\\s000005ch-p000660-m009386-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "7422",
+        "name": "M-05. Methods of determining mechanisms and Isotope effects",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/05._Methods_of_determining_mechanisms_and_Isotope_effects/et/7422_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "4786",
+        "name": "M-06. Generation, Structure, Stability and Reactivity of Carbocations",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/06.Generation,_Structure,_Stability_and_Reactivity_of_Carbocations/et/4786_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4787",
+        "name": "M-07. Generation, structure, stability and reactivity of carbanions",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/07.Generation,_structure,_stability_and_reactivity_of_carbanions/et/4787_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4788",
+        "name": "M-08. Generation, structure, stability and reactivity of free radicals",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/08.Generation,_structure,_stability_and_reactivity_of_free_radicals/et/4788_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10066",
+        "name": "M-09. Reactive intermediates Carbenes and Nitrenes ",
+        "et": [
+          "S000005CH\\P000660\\M010066\\ET\\s000005ch-p000660-m010066-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "7425",
+        "name": "M-10. Linear free energy relationship, the Hammett equation and substituent and reaction constants",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/10._Linear_free_energy_relationship,_the_Hammett_equation_and_substituent_and_reaction_constants/et/7425_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "4789",
+        "name": "M-11. Introduction to SN2",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/11.Introduction_to_SN2/et/4789_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5548",
+        "name": "M-12. SN1 Reactions",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/12.SN1_Reactions/et/5548_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4790",
+        "name": "M-13. Mixed SN1 and SN2",
+        "et": [
+          "Chemistry/Organic_Chemistry-II/13.Mixed_SN1_and_SN2/et/4790_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4791",
+        "name": "M-14. SET Reactions",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/14.SET_Reactions/et/4791_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10300",
+        "name": "M-15. The Neighbouring Mechanism, Neighbouring Group Participation by \u03c0 and \u03c3 Bonds",
+        "et": [
+          "S000005CH\\P000660\\M010300\\ET\\s000005ch-p000660-m010300-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "4792",
+        "name": "M-16. Neighbouring group participation in SN reactions, Anchimeric assistance",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/16.Neighbouring_group_participation_in_SN_reactions,_Anchimeric_assistance/et/4792_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7426",
+        "name": "M-17. Nucleophilic Substitution at an Allylic, Aliphatic Trigonal and SNi Reactions and Nucleophilic Substitution at a Vinylic Carbon, Reactivity Effects of Substrate",
+        "et": [
+          "S000005CH\\P000660\\M007426\\ET\\s000005ch-p000660-m007426-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "5549",
+        "name": "M-18. Reactivity Effects of Attacking Nucleophile, Leaving Group and Reaction Medium",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/18.Reactivity_Effects_of_Attacking_Nucleophile,_Leaving_Group_and_Reaction_Medium/et/5549_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10319",
+        "name": "M-19. Ambident nucleophile and regioselectivity",
+        "et": [
+          "S000005CH\\P000660\\M010319\\ET\\s000005ch-p000660-m010319-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "5663",
+        "name": "M-20. Common Carbocation Rearrangements and non classical Norbornyl cation",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/20.Common_Carbocation_Rearrangements_and_non_classical_Norbornyl_cation/et/5663_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5550",
+        "name": "M-21. Phase transfer catalysis",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/21.Phase_transfer_catalysis/et/5550_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10325",
+        "name": "M-22. Ultrasound",
+        "et": [
+          "S000005CH\\P000660\\M010325\\ET\\s000005ch-p000660-m010325-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "5551",
+        "name": "M-23. SE2 Reactions ",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/23.SE2_Reactions/et/5551_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5521",
+        "name": "M-24. SEi Reactions",
+        "et": [
+          "S000005CH\\P000660\\M005521\\ET\\1459144354CHE_P5_M24_e-text.pdf"
+        ]
+      },
+      {
+        "id": "5552",
+        "name": "M-25. SE1 reactions",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/25.SE1_reactions/et/5552_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4793",
+        "name": "M-26. Effect of substrates, leaving group and the solvent polarity on the reactivity in electrophilic aliphatic subsitutions reactions",
+        "et": [
+          "S000005CH\\P000660\\M004793\\ET\\15324332234793_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4794",
+        "name": "M-27. Substitution accompanied by double bond shifts",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/27.Substitution_accompanied_by_double_bond_shifts/et/4794_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10329",
+        "name": "M-28. Arenium ion mechanism in electrophilic aromatic substitution, orientation and reactivity, energy profile diagrams",
+        "et": [
+          "S000005CH\\P000660\\M010329\\ET\\s000005ch-p000660-m010329-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "7430",
+        "name": "M-29. Electrophilic aromatic substitution: the ortho/para ipso attack, orientation in other ring systems",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/29._Electrophilic_aromatic_substitution__the_ortho/para_ipso_attack,_orientation_in_other_ring_systems/et/7430_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "7431",
+        "name": "M-30. Aromatic electrophilic substitution: quantitative treatment of reactivity in substrates and electrophiles",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/30._Aromatic_electrophilic_substitution__quantitative_treatment_of_reactivity_in_substrates_and_electrophiles/et/7431_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "7432",
+        "name": "M-31. Diazonium coupling, Vilsmeir reaction and Gattermann-Koch reaction",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/31._Diazonium_coupling,_Vilsmeir_reaction_and_Gattermann-Koch_reaction/et/7432_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "7433",
+        "name": "M-32. Aromatic nucleophilic substitution",
+        "et": [
+          "Chemistry/05.Organic_Chemistry-II/32._Aromatic_nucleophilic_substitution/et/7433_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "4795",
+        "name": "M-33. SRN1 mechanisms",
+        "et": [
+          "S000005CH\\P000660\\M004795\\ET\\s000005ch-p000660-m004795-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "10344",
+        "name": "M-34. Reactivity-effect of substrate structure, leaving group and attacking nucleophile in nucleophilic aromatic substitution reactions",
+        "et": [
+          "S000005CH\\P000660\\M010344\\ET\\s000005ch-p000660-m010344-et-v1.pdf"
+        ]
+      },
+      {
+        "id": "10352",
+        "name": "M-35. The Von Richter, Sommelet-Hauser and Smiles rearrangements",
+        "et": [
+          "S000005CH\\P000660\\M010352\\ET\\s000005ch-p000660-m010352-et-v1.pdf"
+        ]
+      }
+    ]
+  },
+  "664": {
+    "folder": "02_organic_chemistry/epgp/P09_Organic_III_Mech2",
+    "modules": [
+      {
+        "id": "10714",
+        "name": "M-01. Structure and stability of free radicals",
+        "et": []
+      },
+      {
+        "id": "10715",
+        "name": "M-02. Free Radical Reactions - I",
+        "et": []
+      },
+      {
+        "id": "10716",
+        "name": "M-03. Free Radicals Reactions-II",
+        "et": []
+      },
+      {
+        "id": "14531",
+        "name": "M-04. Free Radical Reactions - III",
+        "et": []
+      },
+      {
+        "id": "14528",
+        "name": "M-05. NGP in Free Radicals and Bridgehead Systems",
+        "et": [
+          "S000005CH\\P000664\\M014528\\ET\\1457329577CHE_P9_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "9404",
+        "name": "M-06. Cheletropic reactions",
+        "et": []
+      },
+      {
+        "id": "4811",
+        "name": "M-07. Nucleophilic and Free Radical Addition Reactions of Alkenes",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/07.Nucleophilic_and_Free_Radical_Addition_Reactions_of_Alkenes/et/4811_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4812",
+        "name": "M-08. Addition Reactions of Allenes and Alkynes",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/08.Addition_Reactions_of_Allenes_and_Alkynes/et/4812_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4813",
+        "name": "M-09. Hydrogenation of C-C multiple bonds and aromatic rings",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/09.Hydrogenation_of_C-C_multiple_bonds_and_aromatic_rings/et/4813_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4814",
+        "name": "M-10. Hydroboration Reaction",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/10.Hydroboration_Reaction/et/4814_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4815",
+        "name": "M-11. Michael Reaction and Addition to Cyclopropane Ring",
+        "et": []
+      },
+      {
+        "id": "4816",
+        "name": "M-12. Sharpless Asymmetric Epoxidation",
+        "et": [
+          "S000005CH\\P000664\\M004816\\ET\\1456900007CHE_P9_M12_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10523",
+        "name": "M-13. Addition of Grignard reagent",
+        "et": [
+          "S000005CH\\P000664\\M010523\\ET\\1456900062CHE_P9_M13_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10524",
+        "name": "M-14. Addition of organozinc and organolithium reagents to carbonyl and unsaturated carbonyl compounds",
+        "et": [
+          "S000005CH\\P000664\\M010524\\ET\\1455785587CHE_P9_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "10525",
+        "name": "M-15. WITTIG REACTION",
+        "et": [
+          "S000005CH\\P000664\\M010525\\ET\\1456900153CHE_P9_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "10526",
+        "name": "M-16. Reduction by Metal hydrides \u2013 Part-I",
+        "et": [
+          "S000005CH\\P000664\\M010526\\ET\\1456900203CHE_P9_M16_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10527",
+        "name": "M-17. Reduction by Metal hydrides \u2013 Part-II",
+        "et": [
+          "S000005CH\\P000664\\M010527\\ET\\1456900264CHE_P9_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "4817",
+        "name": "M-18. Aldol Condensation",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/18.Aldol_Condensation/et/4817_et_et.pdf"
+        ]
+      },
+      {
+        "id": "10528",
+        "name": "M-19. Perkin and Knoevenagel condensation",
+        "et": [
+          "S000005CH\\P000664\\M010528\\ET\\1455785668CHE_P9_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "10529",
+        "name": "M-20. Claisen condensation and Mannich reaction",
+        "et": [
+          "S000005CH\\P000664\\M010529\\ET\\1456900366CHE_P9_M20_etext.pdf"
+        ]
+      },
+      {
+        "id": "10530",
+        "name": "M-21. Named Reactions: Benzoin Condensation and Stobbe Condensation",
+        "et": [
+          "S000005CH\\P000664\\M010530\\ET\\1456900426CHE_P9_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "4818",
+        "name": "M-22. Elimination Reactions: E1 and E2 mechanisms-Part-I",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/22.Elimination_Reactions__E1_and_E2_mechanisms-Part-I/et/4818_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6389",
+        "name": "M-23. Elimination Reaction: E1 and E2 mechanisms Part - II",
+        "et": [
+          "S000005CH\\P000664\\M006389\\ET\\1459165743CHE_P9_M23_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "4819",
+        "name": "M-24. The E1cB Elimination",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/24.The_E1cB_Elimination/et/4819_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4820",
+        "name": "M-25. Mechanism and orientation in Pyrolytic elimination",
+        "et": [
+          "Chemistry/Organic_Chemistry_III/25.Mechanism_and_orientation_in_Pyrolytic_elimination/et/4820_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6390",
+        "name": "M-26. Molecular orbital symmetry and Frontier molecular orbitals",
+        "et": [
+          "Chemistry/09.Organic_Chemistry-III/26.Molecular_orbital_symmetry_and_Frontier_molecular_orbitals/et/6390_et_CHE_P9_M26_etext.pdf"
+        ]
+      },
+      {
+        "id": "4821",
+        "name": "M-27. Classification of pericyclic reactions",
+        "et": []
+      },
+      {
+        "id": "4822",
+        "name": "M-28. Woodward Hoffmann correlation diagrams",
+        "et": []
+      },
+      {
+        "id": "4823",
+        "name": "M-29. Electrocyclic reactions",
+        "et": []
+      },
+      {
+        "id": "4824",
+        "name": "M-30. Cycloaddition",
+        "et": []
+      },
+      {
+        "id": "4825",
+        "name": "M-31. Cheletropic reactions",
+        "et": []
+      },
+      {
+        "id": "4826",
+        "name": "M-32. Sigmatropic rearrangements",
+        "et": []
+      },
+      {
+        "id": "4827",
+        "name": "M-33. Cope, Claisen and aza-Cope rearrangements",
+        "et": []
+      },
+      {
+        "id": "4828",
+        "name": "M-34. Fluxional tautomerism",
+        "et": []
+      },
+      {
+        "id": "5522",
+        "name": "M-35. Ene Reaction",
+        "et": []
+      }
+    ]
+  },
+  "667": {
+    "folder": "02_organic_chemistry/epgp/P12_Organic_Spectroscopy",
+    "modules": [
+      {
+        "id": "5556",
+        "name": "M-01. UV-Visible Spectroscopy and Instrumentation Technique",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/01.UV-Visible_Spectroscopy_and_Instrumentation_Technique/et/5556_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5557",
+        "name": "M-02. Nature of electronic transitions and the factors affecting it",
+        "et": []
+      },
+      {
+        "id": "5558",
+        "name": "M-03. Woodward Fieser Rule and applications of UV spectroscopy",
+        "et": []
+      },
+      {
+        "id": "5559",
+        "name": "M-04. Basic principles and Instrumentation for IR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/04.Basic_principles_and_Instrumentation_for_IR_spectroscopy/et/5559_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7483",
+        "name": "M-05. Applications of UV spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/05._Applications_of_UV_spectroscopy/et/7483_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7484",
+        "name": "M-06. Basic principles of IR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/06._Basic_principles_of_IR_spectroscopy/et/7484_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7485",
+        "name": "M-07. Instrumentation for IR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/07._Instrumentation_for_IR_spectroscopy/et/7485_et_et.pdf"
+        ]
+      },
+      {
+        "id": "9109",
+        "name": "M-08. Factors affecting vibrational frequencies and IR Spectroscopy of Hydrocarbons",
+        "et": [
+          "S000005CH\\P000667\\M009109\\ET\\1459227637CHE_P12_M8_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7497",
+        "name": "M-09. Characteristic vibrational freqencies of functional groups",
+        "et": [
+          "S000005CH\\P000667\\M007497\\ET\\1459227853CHE_P12_M9_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9412",
+        "name": "M-10. Application of IR spectroscopy and interpretation of IR spectrum",
+        "et": [
+          "S000005CH\\P000667\\M009412\\ET\\1455785885CHE_P12_M10_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7486",
+        "name": "M-11. Introduction to NMR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/11._Introduction_to_NMR_spectroscopy/et/7486_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7487",
+        "name": "M-12. Instrumentation and sample handling in NMR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/12._Instrumentation_and_sample_handling_in_NMR_spectroscopy/et/7487_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7488",
+        "name": "M-13. Chemical shift and its measurement",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/13._Chemical_shift_and_its_measurement/et/7488_et_et.pdf"
+        ]
+      },
+      {
+        "id": "9110",
+        "name": "M-14. Factors affecting Chemical Shift",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/14._Factors_affecting_Chemical_Shift/et/9110_et_ET_14.pdf"
+        ]
+      },
+      {
+        "id": "8831",
+        "name": "M-15. Spin-Spin coupling",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/15._Spin-Spin_coupling/et/8831_et_et.pdf"
+        ]
+      },
+      {
+        "id": "8832",
+        "name": "M-16. 1H NMR chemical shifts for common functional groups",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/16._1H_NMR_chemical_shifts_for_common_functional_groups/et/8832_et_et.pdf"
+        ]
+      },
+      {
+        "id": "9111",
+        "name": "M-17. First order and second order spectra",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/17._First_order_and_second_order_spectra/et/9111_et_ET_17.pdf"
+        ]
+      },
+      {
+        "id": "9441",
+        "name": "M-18. Simpalification of second order spectra",
+        "et": [
+          "S000005CH\\P000667\\M009441\\ET\\1455786125CHE_P12_M18_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9112",
+        "name": "M-19. NMR Spectroscopy of N, P and F-atoms",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/19._NMR_Spectroscopy_of_N,_P_and_F-atoms/et/9112_et_ET_19.pdf"
+        ]
+      },
+      {
+        "id": "9113",
+        "name": "M-20. Applications of PMR in structural elucidation of simple and complex compounds and 2-D NMR spectroscopy",
+        "et": [
+          "Chemistry/12.Organic_Spectroscopy/20._Applications_of_PMR_in_structural_elucidation_of_simple_and_complex_compounds_and_2-D_NMR_spectroscopy/et/9113_et_ET_20.pdf"
+        ]
+      },
+      {
+        "id": "13969",
+        "name": "M-21. Basic Concept of 13C NMR",
+        "et": [
+          "S000005CH\\P000667\\M013969\\ET\\1455786233CHE_P12_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "13977",
+        "name": "M-22. Applications of 13C NMR ",
+        "et": [
+          "S000005CH\\P000667\\M013977\\ET\\1455786656CHE_P12_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "13978",
+        "name": "M-23. Advance NMR Techniques",
+        "et": [
+          "S000005CH\\P000667\\M013978\\ET\\1455786715CHE_P12_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "9442",
+        "name": "M-24. Mass Spectrometry: Theory, instrumentation and modifications",
+        "et": [
+          "S000005CH\\P000667\\M009442\\ET\\1455786764CHE_P12_M24_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9114",
+        "name": "M-25. Terms in mass spectrometry, Nitrogen rule, Rule of thirteen and Isotopic abundance",
+        "et": [
+          "S000005CH\\P000667\\M009114\\ET\\1455786849CHE__P12_M25_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9443",
+        "name": "M-26. General Fragmentation Rules",
+        "et": [
+          "S000005CH\\P000667\\M009443\\ET\\1455786956CHE_P12_M26_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13979",
+        "name": "M-27. Fragmentation of various classes of organic molecules",
+        "et": [
+          "S000005CH\\P000667\\M013979\\ET\\1455787019CHE_P12_M27_etext.pdf"
+        ]
+      },
+      {
+        "id": "13980",
+        "name": "M-28. \u03b1-, \u03b2-, allylic, benzylic cleavage and McLafferty rearrangement",
+        "et": [
+          "S000005CH\\P000667\\M013980\\ET\\1455787080CHE_P12_M28_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "9115",
+        "name": "M-29. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass- Part I",
+        "et": [
+          "S000005CH\\P000667\\M009115\\ET\\1455787138CHE_P12_M29_etext.pdf"
+        ]
+      },
+      {
+        "id": "13981",
+        "name": "M-30. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part II",
+        "et": [
+          "S000005CH\\P000667\\M013981\\ET\\1455787242CHE_P12_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "13982",
+        "name": "M-31. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part III",
+        "et": [
+          "S000005CH\\P000667\\M013982\\ET\\1455787303CHE_P12_M31_etext.pdf"
+        ]
+      },
+      {
+        "id": "13983",
+        "name": "M-32. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part IV",
+        "et": [
+          "S000005CH\\P000667\\M013983\\ET\\1455787377CHE_P12_M32_etext.pdf"
+        ]
+      },
+      {
+        "id": "13984",
+        "name": "M-33. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part V",
+        "et": [
+          "S000005CH\\P000667\\M013984\\ET\\1455787432CHE_P12_M33_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13985",
+        "name": "M-34. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part VI",
+        "et": [
+          "S000005CH\\P000667\\M013985\\ET\\1455877684CHE_P12_M34_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13986",
+        "name": "M-35. Combined problem on UV, IR, 1H NMR, 13C NMR and Mass - Part VII",
+        "et": [
+          "S000005CH\\P000667\\M013986\\ET\\1455877785CHE_P12_M35_etext.pdf"
+        ]
+      }
+    ]
+  },
+  "669": {
+    "folder": "02_organic_chemistry/epgp/P14_Organic_IV_Synthesis",
+    "modules": [
+      {
+        "id": "19143",
+        "name": "M-01. Fundamentals of disconnection approach",
+        "et": [
+          "S000005CH\\P000669\\M019143\\ET\\1515665975CHE_P14_M1_etext.pdf"
+        ]
+      },
+      {
+        "id": "26475",
+        "name": "M-02. Synthons, Synthetic equivalents and Retrosynthetic analysis",
+        "et": [
+          "S000005CH\\P000669\\M026475\\ET\\1515665996CHE_P14_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "26476",
+        "name": "M-03. One Group C-X Disconnections",
+        "et": [
+          "S000005CH\\P000669\\M026476\\ET\\1515666017CHE_P14_M3_etext.pdf"
+        ]
+      },
+      {
+        "id": "26477",
+        "name": "M-04. Two group C-X disconnections",
+        "et": [
+          "S000005CH\\P000669\\M026477\\ET\\1515666038CHE_P14_M4_etext.pdf"
+        ]
+      },
+      {
+        "id": "26478",
+        "name": "M-05. C-C disconnections of alcohols\\",
+        "et": [
+          "S000005CH\\P000669\\M026478\\ET\\1515666059CHE_P14_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "26479",
+        "name": "M-06. C-C Disconnections of carbonyl compounds \u2013 I",
+        "et": [
+          "S000005CH\\P000669\\M026479\\ET\\1515666865CHE_P14_M6_etext.pdf"
+        ]
+      },
+      {
+        "id": "26480",
+        "name": "M-07. C-C Disconnections of carbonyl compounds \u2013 II",
+        "et": [
+          "S000005CH\\P000669\\M026480\\ET\\1515666893CHE_P14_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "26481",
+        "name": "M-08. Stereo and regioselectivity in retrosynthesis",
+        "et": [
+          "S000005CH\\P000669\\M026481\\ET\\1515666933CHE_P14_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "26482",
+        "name": "M-09. Protection and deprotection",
+        "et": [
+          "S000005CH\\P000669\\M026482\\ET\\1515666955CHE_P14_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "26483",
+        "name": "M-10. Disconnection approach for amines and related compounds",
+        "et": [
+          "S000005CH\\P000669\\M026483\\ET\\1515666992CHE_P14_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "26484",
+        "name": "M-11. Disconnection approach for small carbocyclic rings",
+        "et": [
+          "S000005CH\\P000669\\M026484\\ET\\1515667031CHE_P14_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "26485",
+        "name": "M-12. Disconnection approach for normal to large carbocyclic rings",
+        "et": [
+          "S000005CH\\P000669\\M026485\\ET\\1515667147CHE_P14_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "26486",
+        "name": "M-13. Disconnection approach for saturated heterocyclic compounds",
+        "et": [
+          "S000005CH\\P000669\\M026486\\ET\\1515667223CHE_P14_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "26487",
+        "name": "M-14. Disconnection approach for unsaturated heterocyclic compounds",
+        "et": [
+          "S000005CH\\P000669\\M026487\\ET\\1515667244CHE_P14_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "26488",
+        "name": "M-15. Tandem and Domino reaction",
+        "et": [
+          "S000005CH\\P000669\\M026488\\ET\\1515667264CHE_P14_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "26489",
+        "name": "M-16. Total synthesis of complex organic compounds using disconnection approaches",
+        "et": [
+          "S000005CH\\P000669\\M026489\\ET\\1515667304CHE_P14_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "14417",
+        "name": "M-17. Principles of molecular associations and organizations: Non-covalent synthesis",
+        "et": [
+          "S000005CH\\P000669\\M014417\\ET\\1456908915CHE_P14_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "13987",
+        "name": "M-18. Self-assembly and self-organisation",
+        "et": [
+          "S000005CH\\P000669\\M013987\\ET\\1455877848CHE_P14_M18_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13988",
+        "name": "M-19. Supramolecular reactivity and catalysis",
+        "et": [
+          "S000005CH\\P000669\\M013988\\ET\\1455878056CHE_P14_M19_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "13989",
+        "name": "M-20. Molecular and supramolecular devices",
+        "et": [
+          "S000005CH\\P000669\\M013989\\ET\\1455878106CHE_P14_M20_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14532",
+        "name": "M-21. Ion  Channels",
+        "et": [
+          "S000005CH\\P000669\\M014532\\ET\\1515667363CHE_P14_M21_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14012",
+        "name": "M-22. Novel liquid crystals",
+        "et": [
+          "S000005CH\\P000669\\M014012\\ET\\1456912923CHE_P14_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "14533",
+        "name": "M-23. Gelators, Fibres and Adhesives",
+        "et": [
+          "S000005CH\\P000669\\M014533\\ET\\1515667389CHE_P14_M23_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14013",
+        "name": "M-24. Dendrimers",
+        "et": [
+          "S000005CH\\P000669\\M014013\\ET\\1456913012CHE_P14_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "14534",
+        "name": "M-25. Organic solids, Organic conductors and Organic super-conductors",
+        "et": [
+          "S000005CH\\P000669\\M014534\\ET\\1515667417CHE_P14_M25_etext.pdf"
+        ]
+      },
+      {
+        "id": "14014",
+        "name": "M-26. Catenanes and Rotaxanes",
+        "et": [
+          "S000005CH\\P000669\\M014014\\ET\\1456913078CHE_P14_M26_etext.pdf"
+        ]
+      },
+      {
+        "id": "14535",
+        "name": "M-27. Chemistry of Small Ring Compounds",
+        "et": [
+          "S000005CH\\P000669\\M014535\\ET\\1515667524CHE_P14_M27_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "14536",
+        "name": "M-28. Chemistry of Medium and Large Ring Compounds",
+        "et": [
+          "S000005CH\\P000669\\M014536\\ET\\1515667547CHE_P14_M28_etext.pdf"
+        ]
+      },
+      {
+        "id": "14537",
+        "name": "M-29. Tropones and Tropolones",
+        "et": [
+          "S000005CH\\P000669\\M014537\\ET\\1515667568CHE_P14_M29_etext.pdf"
+        ]
+      },
+      {
+        "id": "14538",
+        "name": "M-30. Azulenes",
+        "et": [
+          "S000005CH\\P000669\\M014538\\ET\\1515667602CHE_P14_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "14539",
+        "name": "M-31. Metallocenes",
+        "et": [
+          "S000005CH\\P000669\\M014539\\ET\\1515667648CHE_P14_M31_etext.pdf"
+        ]
+      },
+      {
+        "id": "14540",
+        "name": "M-32. ANNULENES",
+        "et": [
+          "S000005CH\\P000669\\M014540\\ET\\1515667669CHE_P14_M32_etext.pdf"
+        ]
+      },
+      {
+        "id": "14541",
+        "name": "M-33. BRIDGED RINGS",
+        "et": [
+          "S000005CH\\P000669\\M014541\\ET\\1515667692CHE_P14_M33_etext.pdf"
+        ]
+      },
+      {
+        "id": "14542",
+        "name": "M-34. CAGED MOLECULES",
+        "et": [
+          "S000005CH\\P000669\\M014542\\ET\\1515667710CHE_P14_M34_etext.pdf"
+        ]
+      },
+      {
+        "id": "14543",
+        "name": "M-35. Adamantane",
+        "et": [
+          "S000005CH\\P000669\\M014543\\ET\\1515667733CHE_P14_M35_etext.pdf"
+        ]
+      }
+    ]
+  },
+  "671": {
+    "folder": "02_organic_chemistry/epgp/P16_Bioorganic_Biophysical",
+    "modules": [
+      {
+        "id": "8794",
+        "name": "M-01. Cell structure and techniques",
+        "et": [
+          "S000005CH\\P000671\\M008794\\ET\\1455006507CHE_P16_M1etext.pdf"
+        ]
+      },
+      {
+        "id": "5560",
+        "name": "M-02. Constituents of Cells; Lipids",
+        "et": [
+          "S000005CH\\P000671\\M005560\\ET\\1455006668CHE_P16_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "6395",
+        "name": "M-03. Sugars and Polysaccharides",
+        "et": [
+          "S000005CH\\P000671\\M006395\\ET\\1455007224CHE_P16_M3_etext.pdf"
+        ]
+      },
+      {
+        "id": "7489",
+        "name": "M-04. Amino acids and related molecules",
+        "et": [
+          "S000005CH\\P000671\\M007489\\ET\\1455007285CHE_P16_M4-etext.pdf"
+        ]
+      },
+      {
+        "id": "8819",
+        "name": "M-05. Nucleotides and polynucleotides",
+        "et": [
+          "S000005CH\\P000671\\M008819\\ET\\1455007450CHE_P16_M5-etext.pdf"
+        ]
+      },
+      {
+        "id": "5561",
+        "name": "M-06. Structure of DNA",
+        "et": [
+          "S000005CH\\P000671\\M005561\\ET\\1455007548CHE_P16_M6_etext.pdf"
+        ]
+      },
+      {
+        "id": "8823",
+        "name": "M-07. Protein structure",
+        "et": [
+          "S000005CH\\P000671\\M008823\\ET\\1455007644CHE_P16_M7-etext.pdf"
+        ]
+      },
+      {
+        "id": "5562",
+        "name": "M-08. Introduction to Enzymes, their classification and nomenclature",
+        "et": [
+          "S000005CH\\P000671\\M005562\\ET\\1455007696CHE_P16_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "5563",
+        "name": "M-09. Extraction and Purification of Enzymes",
+        "et": [
+          "S000005CH\\P000671\\M005563\\ET\\1455007733CHE_P16_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "8834",
+        "name": "M-10. Gel permeation chromatography",
+        "et": [
+          "S000005CH\\P000671\\M008834\\ET\\1455007800CHE_P16_M10etext.pdf"
+        ]
+      },
+      {
+        "id": "5564",
+        "name": "M-11. Ion Exchange Chromatography",
+        "et": [
+          "S000005CH\\P000671\\M005564\\ET\\1455012178CHE_P16_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "5565",
+        "name": "M-12. Mass Spectrometry Analysis of Proteins and Peptides",
+        "et": [
+          "S000005CH\\P000671\\M005565\\ET\\1455012203CHE_P16_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "5566",
+        "name": "M-13. Hydrodynamic Properties of Macromolecules-I",
+        "et": [
+          "S000005CH\\P000671\\M005566\\ET\\1455012232CHE_P16_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "5567",
+        "name": "M-14. Hydrodynamic properties of Macromolecules- II",
+        "et": [
+          "S000005CH\\P000671\\M005567\\ET\\1455012257CHE_P16_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "6396",
+        "name": "M-15. Thermodynamics of enzymes catalysed reactions",
+        "et": [
+          "S000005CH\\P000671\\M006396\\ET\\1455012326CHE_P16_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "5568",
+        "name": "M-16. Enzyme Kinetics-I",
+        "et": [
+          "S000005CH\\P000671\\M005568\\ET\\1455012358CHE_P16_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "5569",
+        "name": "M-17. Enzyme Kinetics-II",
+        "et": [
+          "S000005CH\\P000671\\M005569\\ET\\1455012430CHE_P16_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "6397",
+        "name": "M-18. Enzyme Inhibitions",
+        "et": [
+          "S000005CH\\P000671\\M006397\\ET\\1455012476CHE_P16_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "8837",
+        "name": "M-19. General mechanisms of enzyme action-I",
+        "et": [
+          "S000005CH\\P000671\\M008837\\ET\\1455016539CHE_P16_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "6398",
+        "name": "M-20. General Mechanisms of Enzyme Action -II",
+        "et": [
+          "S000005CH\\P000671\\M006398\\ET\\1455016569CHE_P16_M20_Etext.pdf"
+        ]
+      },
+      {
+        "id": "6399",
+        "name": "M-21. Bisubstrate Reactions",
+        "et": [
+          "S000005CH\\P000671\\M006399\\ET\\1455016670CHE_P16_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "8839",
+        "name": "M-22. Mechanism of enzyme catalyzed reactions \u2013I- chymotrypsin",
+        "et": [
+          "S000005CH\\P000671\\M008839\\ET\\1455016750CHE_P16_M22_Etext.pdf"
+        ]
+      },
+      {
+        "id": "6400",
+        "name": "M-23. Mechanism of Enzyme catayzed Reactions II (Lysozyme)",
+        "et": [
+          "S000005CH\\P000671\\M006400\\ET\\1455016826CHE_P16_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "6401",
+        "name": "M-24. Ridonuclease and carboxypeptidase A",
+        "et": [
+          "S000005CH\\P000671\\M006401\\ET\\1455017824CHE_P16_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "8840",
+        "name": "M-25. Coenzyme-I : Coenzyme A, TPP, B12 and biotin",
+        "et": [
+          "S000005CH\\P000671\\M008840\\ET\\1455017908CHE_P16_M25etext.pdf"
+        ]
+      },
+      {
+        "id": "8841",
+        "name": "M-26. Co-enzyme II ",
+        "et": [
+          "S000005CH\\P000671\\M008841\\ET\\1455017960CHE_P16_M26-etext.pdf"
+        ]
+      },
+      {
+        "id": "8842",
+        "name": "M-27. Co-enzyme-III pyridoxal phosphate",
+        "et": [
+          "S000005CH\\P000671\\M008842\\ET\\1455018046CHE_P16_M27-etext.pdf"
+        ]
+      },
+      {
+        "id": "8843",
+        "name": "M-28. Biotechnological applications-I , immobilised enzymes",
+        "et": [
+          "S000005CH\\P000671\\M008843\\ET\\1455018112CHE_P16_M28_etext.pdf"
+        ]
+      },
+      {
+        "id": "8845",
+        "name": "M-29. Enzyme in food",
+        "et": [
+          "S000005CH\\P000671\\M008845\\ET\\1455018206CHE_P16_M29e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7493",
+        "name": "M-30. Enzymes as targets or drug design ",
+        "et": [
+          "S000005CH\\P000671\\M007493\\ET\\1455018269CHE_P16_M30_Etext.pdf"
+        ]
+      },
+      {
+        "id": "6402",
+        "name": "M-31. Enzymes in clinical use, Diagnotics and reagents",
+        "et": [
+          "S000005CH\\P000671\\M006402\\ET\\1455018316CHE_P16_M31_Etext.pdf"
+        ]
+      },
+      {
+        "id": "8846",
+        "name": "M-32. Therapeutic uses of enzymes",
+        "et": [
+          "S000005CH\\P000671\\M008846\\ET\\1455018404CHE_P16_M32_etext.pdf"
+        ]
+      },
+      {
+        "id": "8847",
+        "name": "M-33. Electrophoresis and isotopes in biology",
+        "et": [
+          "S000005CH\\P000671\\M008847\\ET\\1455018486CHE_P16_M33_Text.pdf"
+        ]
+      },
+      {
+        "id": "8848",
+        "name": "M-34. Introduction to molecular asymmetry (chirality, enantiomerism, optical activity etc.)",
+        "et": [
+          "S000005CH\\P000671\\M008848\\ET\\1455018550CHE_P16_M34_eText.pdf"
+        ]
+      },
+      {
+        "id": "8849",
+        "name": "M-35. Calixarene, ionophores, micelles, synthetic enzymes or synzymes",
+        "et": [
+          "S000005CH\\P000671\\M008849\\ET\\1455018629CHE__P16_M35_eText.pdf"
+        ]
+      },
+      {
+        "id": "13976",
+        "name": "M-36. Bioinformatics as tools in understanding enzymes",
+        "et": [
+          "S000005CH\\P000671\\M013976\\ET\\1455018703CHE_P16_M36_etext.pdf"
+        ]
+      },
+      {
+        "id": "6403",
+        "name": "M-37. Improving enzyme capacity: protein engineering",
+        "et": [
+          "S000005CH\\P000671\\M006403\\ET\\1455018744CHE_P16_M37_etext.pdf"
+        ]
+      }
+    ]
+  },
+  "657": {
+    "folder": "03_physical_chemistry/epgp/P02_Physical_I_Quantum",
+    "modules": [
+      {
+        "id": "7419",
+        "name": "M-01. Introduction to quantum chemistry",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/01._Introduction_to_quantum_chemistry/et/7419_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "14861",
+        "name": "M-02. Fundamentals of quantum mechanics - I",
+        "et": [
+          "S000005CH\\P000657\\M014861\\ET\\1458637044CHE_P2_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "7421",
+        "name": "M-03. Fundamentals of quantum mechanics \u2013 II",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/03._Fundamentals_of_quantum_mechanics_\u2013_II/et/7421_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "10490",
+        "name": "M-04. Operators in Quantum Mechanics",
+        "et": [
+          "S000005CH\\P000657\\M010490\\ET\\1515567201CHE_P2_M4_etext.pdf"
+        ]
+      },
+      {
+        "id": "10491",
+        "name": "M-05. Particle in a box",
+        "et": [
+          "S000005CH\\P000657\\M010491\\ET\\1515567268CHE_P2_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "10492",
+        "name": "M-06. Linear Harmonic Oscillator I",
+        "et": [
+          "S000005CH\\P000657\\M010492\\ET\\1515567313CHE_P2_M6_eText.pdf"
+        ]
+      },
+      {
+        "id": "10493",
+        "name": "M-07. Linear Harmonic Oscillator II",
+        "et": [
+          "S000005CH\\P000657\\M010493\\ET\\1515567381CHE_P2_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "10494",
+        "name": "M-08. Rigid Rotor I",
+        "et": [
+          "S000005CH\\P000657\\M010494\\ET\\1515567493CHE_P2_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "10495",
+        "name": "M-09. Rigid Rotor II",
+        "et": [
+          "S000005CH\\P000657\\M010495\\ET\\1515575374CHE_P2_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "10496",
+        "name": "M-10. Hydrogen atom I",
+        "et": [
+          "S000005CH\\P000657\\M010496\\ET\\1515575412CHE_P2_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "5832",
+        "name": "M-11. Approximate Methods-Perturbation Theory",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/11.Approximate_Methods-Perturbation_Theory/et/5832_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5833",
+        "name": "M-12. Quantum Chemistry",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/12.Quantum_Chemistry/et/5833_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6374",
+        "name": "M-13. Hydrogen atom IV",
+        "et": [
+          "S000005CH\\P000657\\M006374\\ET\\1536921691CHE_P2_M13_etext_27.12.15.pdf"
+        ]
+      },
+      {
+        "id": "5834",
+        "name": "M-14. Variation Method - Applications",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/14.Variation_Method_-_Applications/et/5834_et_et.pdf"
+        ]
+      },
+      {
+        "id": "6375",
+        "name": "M-15. Theory of Angular Momentum",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/15.Theory_of_Angular_Momentum/et/6375_et_CHE_P2_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "8793",
+        "name": "M-16. Eigen values of angular momentum-ladder operators",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/16._Eigen_values_of_angular_momentum-ladder_operators/et/8793_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "8795",
+        "name": "M-17. Eigen functions of angular momentum",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/17._Eigen_functions_of_angular_momentum/et/8795_et_ET.pdf"
+        ]
+      },
+      {
+        "id": "10497",
+        "name": "M-18. Addition of Angular Momenta I",
+        "et": [
+          "S000005CH\\P000657\\M010497\\ET\\1515575631CHE_P2_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "10498",
+        "name": "M-19. Addition of Angular Momenta II",
+        "et": [
+          "S000005CH\\P000657\\M010498\\ET\\1515575702CHE_P2_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "10499",
+        "name": "M-20. Approximate Method \u2013 Perturbation Theory",
+        "et": [
+          "S000005CH\\P000657\\M010499\\ET\\1515576281CHE_P2_M20_etext.pdf"
+        ]
+      },
+      {
+        "id": "10500",
+        "name": "M-21. Perturbation Theory \u2013 Applications",
+        "et": [
+          "S000005CH\\P000657\\M010500\\ET\\1515576506CHE_P2_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "10501",
+        "name": "M-22. Approximate Method \u2013 Variation Method",
+        "et": [
+          "S000005CH\\P000657\\M010501\\ET\\1515576592CHE_P2_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "10502",
+        "name": "M-23. Variation Method \u2013 Applications",
+        "et": [
+          "S000005CH\\P000657\\M010502\\ET\\1515577018CHE_P2_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "10503",
+        "name": "M-24. Introduction to Electronic Structure of molecules",
+        "et": [
+          "S000005CH\\P000657\\M010503\\ET\\1515577043CHE_P2_M24_etext_revised_28.12.15.pdf"
+        ]
+      },
+      {
+        "id": "10504",
+        "name": "M-25. Molecular Orbital Theory I",
+        "et": [
+          "S000005CH\\P000657\\M010504\\ET\\1536923465CHE_P2_M25_etext_revised_29.12.15.pdf"
+        ]
+      },
+      {
+        "id": "10505",
+        "name": "M-26. Molecular Orbital Theory II",
+        "et": [
+          "S000005CH\\P000657\\M010505\\ET\\1515577254CHE_P2_M28_etext_10.1.16.pdf"
+        ]
+      },
+      {
+        "id": "10506",
+        "name": "M-27. Valance Bond Theory I",
+        "et": [
+          "S000005CH\\P000657\\M010506\\ET\\1536925471CHE_P2_M27_etext_5.1.16.pdf"
+        ]
+      },
+      {
+        "id": "10507",
+        "name": "M-28. Valence Bond Treatment II",
+        "et": [
+          "S000005CH\\P000657\\M010507\\ET\\1515577179CHE_P2_M26_revised_31.12.15.pdf"
+        ]
+      },
+      {
+        "id": "10508",
+        "name": "M-29. Valence Bond Treatment III",
+        "et": []
+      },
+      {
+        "id": "6376",
+        "name": "M-30. Huckel Molecular Orbital Theory- Introduction",
+        "et": []
+      },
+      {
+        "id": "6377",
+        "name": "M-31. Huckel Molecular Orbital Theory - Application Part - I",
+        "et": [
+          "Chemistry/02.Physical_Chemistry-I__/31.Huckel_Molecular_Orbital_Theory_-_Application_Part_-_I/et/6377_et_CHE_P2_M31_etext.pdf"
+        ]
+      },
+      {
+        "id": "6378",
+        "name": "M-32. Huckel Molecular Orbital Theory - Application Part - II",
+        "et": []
+      },
+      {
+        "id": "6379",
+        "name": "M-33. Huckel Molecular Orbital Theory - Application Part - III",
+        "et": []
+      },
+      {
+        "id": "6380",
+        "name": "M-34. Huckel Molecular Orbital Theory - Application Part - IV",
+        "et": []
+      },
+      {
+        "id": "10509",
+        "name": "M-35. Introduction to Extended H\u00fcckel Theory ",
+        "et": [
+          "S000005CH\\P000657\\M010509\\ET\\1516863896CHE_P2_M35_etext_30.8.15.pdf"
+        ]
+      }
+    ]
+  },
+  "661": {
+    "folder": "03_physical_chemistry/epgp/P06_Physical_II_StatThermo_Dynamics_Electro_Polymers",
+    "modules": [
+      {
+        "id": "19096",
+        "name": "M-01.  Introduction to Statistical Thermodynamics",
+        "et": [
+          "S000005CH\\P000661\\M019096\\ET\\1515647578CHE_P6_M1_etext.pdf"
+        ]
+      },
+      {
+        "id": "4798",
+        "name": "M-02. Fundamentals of Maxwell Boltzmann Statistics",
+        "et": [
+          "S000005CH\\P000661\\M004798\\ET\\1515647624CHE_P6_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "4799",
+        "name": "M-03. Most probable Distribution and Concept of Partition function",
+        "et": [
+          "S000005CH\\P000661\\M004799\\ET\\1515647664CHE_P6_M3_etext.pdf"
+        ]
+      },
+      {
+        "id": "19097",
+        "name": "M-04. Quantum Statistics",
+        "et": [
+          "S000005CH\\P000661\\M019097\\ET\\1515647687CHE_P6_M4_etext.pdf"
+        ]
+      },
+      {
+        "id": "19098",
+        "name": "M-05. Concept of Entropy - Statistical Basis",
+        "et": [
+          "S000005CH\\P000661\\M019098\\ET\\1515647709CHE_P6_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "4800",
+        "name": "M-06. Partition function and Thermodynamic properties",
+        "et": [
+          "S000005CH\\P000661\\M004800\\ET\\1515647760CHE_P6_M6_etext.pdf"
+        ]
+      },
+      {
+        "id": "19099",
+        "name": "M-07. Translational Partition functions and Thermodynamic properties",
+        "et": [
+          "S000005CH\\P000661\\M019099\\ET\\1515647782CHE_P6_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "26177",
+        "name": "M-08. Particle behaviour and Thermodynamic properties",
+        "et": [
+          "S000005CH\\P000661\\M026177\\ET\\1515647803CHE_P6_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "26179",
+        "name": "M-09. Particle behaviour and Macroscopic Partition Function",
+        "et": [
+          "S000005CH\\P000661\\M026179\\ET\\1515647823CHE_P6_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "26180",
+        "name": "M-10. Rotational Partition Function and Thermodynamic Properties",
+        "et": [
+          "S000005CH\\P000661\\M026180\\ET\\1515647845CHE_P6_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "26181",
+        "name": "M-11. Vibrational Partition Function and Thermodynamic properties",
+        "et": [
+          "S000005CH\\P000661\\M026181\\ET\\1515647887CHE_P6_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "4387",
+        "name": "M-12. Vibrational Partition Function and Molar Heat Capacities",
+        "et": [
+          "S000005CH\\P000661\\M004387\\ET\\1515647908CHE_P6_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "26182",
+        "name": "M-13. Molar heat capacities and Electronic Partition function",
+        "et": [
+          "S000005CH\\P000661\\M026182\\ET\\1515647940CHE_P6_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "26183",
+        "name": "M-14. Nuclear Partition Function, Residual Entropy and Equilibrium Constant",
+        "et": [
+          "S000005CH\\P000661\\M026183\\ET\\1515647962CHE_P6_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "26184",
+        "name": "M-15. Nuclear spin statistics and Ortho- &amp; para- Hydrogen",
+        "et": [
+          "S000005CH\\P000661\\M026184\\ET\\1515647997CHE_P6_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "19101",
+        "name": "M-16. Chemical Dynamics and Arrehenius Theory",
+        "et": [
+          "S000005CH\\P000661\\M019101\\ET\\1515648050CHE_P6_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "19102",
+        "name": "M-17. Rate Constant and Collision theory",
+        "et": [
+          "S000005CH\\P000661\\M019102\\ET\\1515648089CHE_P6_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "19103",
+        "name": "M-18. Transition State Theory: Thermodynamic Approach",
+        "et": [
+          "S000005CH\\P000661\\M019103\\ET\\1515648111CHE_P6_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "19104",
+        "name": "M-19. Transition State Theory: Statistical Approach",
+        "et": [
+          "S000005CH\\P000661\\M019104\\ET\\1515648135CHE_P6_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "26185",
+        "name": "M-20. Theories of unimolecular reactions - Lindemann Mechanism ",
+        "et": [
+          "S000005CH\\P000661\\M026185\\ET\\1515648167CHE_P6_M20_etext.pdf"
+        ]
+      },
+      {
+        "id": "26186",
+        "name": "M-21. Hinshelwood modification and RRKM Model (Qualitative treatment)",
+        "et": [
+          "S000005CH\\P000661\\M026186\\ET\\1515648242CHE_P6_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "26187",
+        "name": "M-22. Solution Kinetics \u2013 Part I",
+        "et": [
+          "S000005CH\\P000661\\M026187\\ET\\1515648262CHE_P6_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "26188",
+        "name": "M-23. Solution Kinetics \u2013 Part II",
+        "et": [
+          "S000005CH\\P000661\\M026188\\ET\\1515648284CHE_P6_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "26189",
+        "name": "M-24. Solution Kinetics \u2013 Part III",
+        "et": [
+          "S000005CH\\P000661\\M026189\\ET\\1515648305CHE_P6_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "19105",
+        "name": "M-25. Activity and Mean Activity coefficient",
+        "et": [
+          "S000005CH\\P000661\\M019105\\ET\\1515648331CHE_P6_M25_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19106",
+        "name": "M-26. The Debye H\u00fcckel Theory- I",
+        "et": [
+          "S000005CH\\P000661\\M019106\\ET\\1515648397CHE_P6_M26_etext.pdf"
+        ]
+      },
+      {
+        "id": "19107",
+        "name": "M-27. The Debye H\u00fcckel Theory- II",
+        "et": [
+          "S000005CH\\P000661\\M019107\\ET\\1515648422CHE_P6_M27_etext.pdf"
+        ]
+      },
+      {
+        "id": "19108",
+        "name": "M-28. The Debye H\u00fcckel Theory- III",
+        "et": [
+          "S000005CH\\P000661\\M019108\\ET\\1515648468CHE_P6_M28_etext.pdf"
+        ]
+      },
+      {
+        "id": "19109",
+        "name": "M-29. The Debye H\u00fcckel Theory- IV",
+        "et": [
+          "S000005CH\\P000661\\M019109\\ET\\1515648505CHE_P6_M29_etext.pdf"
+        ]
+      },
+      {
+        "id": "26190",
+        "name": "M-30. The Debye H\u00fcckel Theory- V",
+        "et": [
+          "S000005CH\\P000661\\M026190\\ET\\1515649970CHE_P6_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "19110",
+        "name": "M-31. Polymers and their classification",
+        "et": [
+          "S000005CH\\P000661\\M019110\\ET\\1515650790CHE_P6_M31_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19111",
+        "name": "M-32. Concept of Number average and Mass average molecular weights",
+        "et": [
+          "S000005CH\\P000661\\M019111\\ET\\1515650810CHE_P6_M32_etext.pdf"
+        ]
+      },
+      {
+        "id": "19112",
+        "name": "M-33. Flory&#039;s Theory",
+        "et": [
+          "S000005CH\\P000661\\M019112\\ET\\1515650928CHE_P6_M33_etext.pdf"
+        ]
+      },
+      {
+        "id": "19114",
+        "name": "M-34. Method for determining molar masses-I (Osmometry)",
+        "et": [
+          "S000005CH\\P000661\\M019114\\ET\\1515650950CHE_P6_M34_etext.pdf"
+        ]
+      },
+      {
+        "id": "19116",
+        "name": "M-35. Method for determining molar masses-II (Viscometry and Ultacentrifugation)",
+        "et": [
+          "S000005CH\\P000661\\M019116\\ET\\1515651021CHE_P6_M35_etext.pdf"
+        ]
+      }
+    ]
+  },
+  "663": {
+    "folder": "03_physical_chemistry/epgp/P08_Physical_Spectroscopy",
+    "modules": [
+      {
+        "id": "5570",
+        "name": "M-01. Electromagnetic Radiation",
+        "et": [
+          "S000005CH\\P000663\\M005570\\ET\\1454912600CHE_P8_M1_etext.pdf"
+        ]
+      },
+      {
+        "id": "5571",
+        "name": "M-02. Planck&#039;s Distribution Law",
+        "et": [
+          "S000005CH\\P000663\\M005571\\ET\\1454912843CHE__P8_M2_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5572",
+        "name": "M-03. Nature of Electromagnetic Radiation- Particle Character",
+        "et": [
+          "S000005CH\\P000663\\M005572\\ET\\1454921671CHE__P8_M3_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5573",
+        "name": "M-04. Boltzmann population distribution. Interaction of electromagnetic radiation with matter, induced absorption and emission, spontaneous emission. Einstein\u2019s coefficients, relationship between them.",
+        "et": [
+          "S000005CH\\P000663\\M005573\\ET\\1454921694CHE__P8_M4_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "4809",
+        "name": "M-05. Transition probabilities and transition dipole moment, Overview of selection rules",
+        "et": [
+          "S000005CH\\P000663\\M004809\\ET\\1454921715CHE__P8_M5_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5574",
+        "name": "M-06. Einstein&#039;s Coefficients and Lambert-Beer&#039;s Law",
+        "et": [
+          "S000005CH\\P000663\\M005574\\ET\\1454921736CHE__P8_M6_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5575",
+        "name": "M-07. Bohr&#039;s theory and spectra of hydrogen and hydrogen like ions.",
+        "et": [
+          "S000005CH\\P000663\\M005575\\ET\\1454921764CHE__P8_M7_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5576",
+        "name": "M-08. Alkali metal spectra",
+        "et": [
+          "S000005CH\\P000663\\M005576\\ET\\1454921790CHE__P8_M8_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5577",
+        "name": "M-09. Alkali Metal Spectra &amp; Spin-Orbit coupling",
+        "et": [
+          "S000005CH\\P000663\\M005577\\ET\\1454921822CHE__P8_M9_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5578",
+        "name": "M-10. Zeeman effect",
+        "et": [
+          "S000005CH\\P000663\\M005578\\ET\\1454921853CHE__P8_M10_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5579",
+        "name": "M-11. Photoelectron Spectroscopy of Atoms",
+        "et": [
+          "S000005CH\\P000663\\M005579\\ET\\1454921878CHE__P8_M11_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5580",
+        "name": "M-12. Overview of Molecular Spectra, Rigid Diatomic Molecule",
+        "et": [
+          "S000005CH\\P000663\\M005580\\ET\\1454921901CHE__P8_M12_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5581",
+        "name": "M-13. Microwave Spectroscopy",
+        "et": [
+          "S000005CH\\P000663\\M005581\\ET\\1454921923CHE__P8_M13_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5582",
+        "name": "M-14. Rotational Spectra and Bond Lengths of Diatomic Molecules. Effect of Isotopic Substitution. Centrifugal Distortion.",
+        "et": [
+          "S000005CH\\P000663\\M005582\\ET\\15324333065582_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5583",
+        "name": "M-15. Moment of Inertia Tensor",
+        "et": [
+          "S000005CH\\P000663\\M005583\\ET\\1454921968CHE__P8_M15_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5584",
+        "name": "M-16. Classification of Molecules",
+        "et": [
+          "S000005CH\\P000663\\M005584\\ET\\1454922004CHE__P8_M16_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "5585",
+        "name": "M-17. Quantization of Energy and Rotational Spectra of Polyatomic Molecules. The Stark Effect",
+        "et": [
+          "S000005CH\\P000663\\M005585\\ET\\1454922026CHE__P8_M17_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7437",
+        "name": "M-18. Introduction to vibrational spectroscopy, review of linear harmonic oscillator",
+        "et": [
+          "S000005CH\\P000663\\M007437\\ET\\1454924082CHE__P8_M18_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10511",
+        "name": "M-19. Normal coordinates and linear transformations. Concept of normal modes. Assignment of normal modes to irreducible representations",
+        "et": [
+          "S000005CH\\P000663\\M010511\\ET\\1454924190CHE__P8_M19_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7438",
+        "name": "M-20. Result of quantum mechanical treatment, allowed energies, zero-point energy, force constants and bond strengths. Mechanism of infrared radiation absorption. Selection rules for harmonic oscillator",
+        "et": [
+          "S000005CH\\P000663\\M007438\\ET\\1454924242CHE__P8_M20_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7439",
+        "name": "M-21. Comparison with experimental spectra. The potential energy function for a chemical bond, Anharmonicity, Morse potential energy diagram. Modification of selection rules. Overtones and hot bands. Dissociation energies",
+        "et": [
+          "S000005CH\\P000663\\M007439\\ET\\1454924281CHE__P8_M21_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7440",
+        "name": "M-22. Breakdown of the Born-Oppenheimer approximation. Selection rules for rotational-vibrational transitions. P, R branches",
+        "et": [
+          "S000005CH\\P000663\\M007440\\ET\\15324342397440_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7441",
+        "name": "M-23. Normal modes and irreducible representations for polyatomic molecules",
+        "et": [
+          "S000005CH\\P000663\\M007441\\ET\\1454924364CHE__P8_M23_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7442",
+        "name": "M-24. Rayleigh and Raman scattering. Stokes and anti-Stokes lines. Rotational Raman spectroscopy. Polarizability ellipsoid. Selection rules",
+        "et": [
+          "S000005CH\\P000663\\M007442\\ET\\15324343627442_et_et.pdf"
+        ]
+      },
+      {
+        "id": "7443",
+        "name": "M-25. Vibrational Raman spectroscopy. Selection rules. Mutual Exclusion Principle. Polarization of Raman lines",
+        "et": [
+          "S000005CH\\P000663\\M007443\\ET\\1454924451CHE__P8_M25_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "7444",
+        "name": "M-26. Determination of IR and Raman activity of vibrations from character table",
+        "et": [
+          "S000005CH\\P000663\\M007444\\ET\\1454924489CHE__P8_M26_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10512",
+        "name": "M-27. Electronic spectroscopy of molecules. Diatomic molecules. Franck-Condon principle. Vibronic transitions",
+        "et": [
+          "S000005CH\\P000663\\M010512\\ET\\1454581890CHE_P8_M27_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10513",
+        "name": "M-28. Dissociation energies- Predissociation",
+        "et": [
+          "S000005CH\\P000663\\M010513\\ET\\1454581958CHE_P8_M28_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10514",
+        "name": "M-29. Molecular Term Symbols and Selection Rules for Diatomic Molecules",
+        "et": [
+          "S000005CH\\P000663\\M010514\\ET\\1454932275CHE_P8_M29_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10515",
+        "name": "M-30. Photoelectron Spectroscopy of Diatomic Molecules",
+        "et": [
+          "S000005CH\\P000663\\M010515\\ET\\1454932322CHE_P8_M30_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10516",
+        "name": "M-31. Polyatomic molecules: integrated absorption coefficient. Oscillator strengths. Types of transitions. Solvent effects",
+        "et": [
+          "S000005CH\\P000663\\M010516\\ET\\1454932382CHE_P8_M31_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10517",
+        "name": "M-32. Applications of Free Electron Model and HMO theory to electronic spectra of some representative molecules",
+        "et": [
+          "S000005CH\\P000663\\M010517\\ET\\1454932445CHE_P8_M32_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10518",
+        "name": "M-33. Application of HMO theory: cis and trans-butadiene. n-\u03c0* and \u03c0-\u03c0* transitions of formaldehyde",
+        "et": [
+          "S000005CH\\P000663\\M010518\\ET\\1454932515CHE_P8_M33_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10519",
+        "name": "M-34. Excited states: internal and external conversion, fluorescence, intersystem crossing, phosphorescence. Kinetics and rate constants. Stern-Volmer equation",
+        "et": [
+          "S000005CH\\P000663\\M010519\\ET\\1454932575CHE_P8_M34_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10520",
+        "name": "M-35. Nuclear spins. Interaction with a magnetic field. Larmor frequency",
+        "et": [
+          "S000005CH\\P000663\\M010520\\ET\\1454932637CHE__P8_M35_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10521",
+        "name": "M-36. Mechanisms of relaxation: spin-lattice and spin-spin",
+        "et": [
+          "S000005CH\\P000663\\M010521\\ET\\1454932695CHE__P8_M36_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "10522",
+        "name": "M-37. Shielding. Quantum mechanical treatment of a two-spin system.   ",
+        "et": [
+          "S000005CH\\P000663\\M010522\\ET\\1454932748CHE__P8_M37_e-Text.pdf"
+        ]
+      }
+    ]
+  },
+  "665": {
+    "folder": "03_physical_chemistry/epgp/P10_Physical_III_Thermo_Surface_FastKinetics",
+    "modules": [
+      {
+        "id": "19123",
+        "name": "M-01. Introduction to Classical Thermodynamics",
+        "et": [
+          "S000005CH\\P000665\\M019123\\ET\\1515661166CHE_P10_M1_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "19124",
+        "name": "M-02. Zeroth and first law of thermodynamics",
+        "et": [
+          "S000005CH\\P000665\\M019124\\ET\\1515661189CHE_P10_M2_etext.pdf"
+        ]
+      },
+      {
+        "id": "19125",
+        "name": "M-03. Enthalpy and Heat capacity",
+        "et": [
+          "S000005CH\\P000665\\M019125\\ET\\1515661210CHE_P10_M3_etext.pdf"
+        ]
+      },
+      {
+        "id": "19126",
+        "name": "M-04. Isothermal and Adiabatic expansion",
+        "et": [
+          "S000005CH\\P000665\\M019126\\ET\\1515661318CHE_P10_M4_etext.pdf"
+        ]
+      },
+      {
+        "id": "19127",
+        "name": "M-05. Joule Thomson effect",
+        "et": [
+          "S000005CH\\P000665\\M019127\\ET\\1515661337CHE_P10_M5_etext.pdf"
+        ]
+      },
+      {
+        "id": "19128",
+        "name": "M-06. Thermochemistry and Hess\u2019s law",
+        "et": [
+          "S000005CH\\P000665\\M019128\\ET\\1515661404CHE_P10_M6_etext.pdf"
+        ]
+      },
+      {
+        "id": "19129",
+        "name": "M-07. Second law of thermodynamics \u2013 I",
+        "et": [
+          "S000005CH\\P000665\\M019129\\ET\\1515661424CHE_P10_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "19130",
+        "name": "M-08. Second law of thermodynamics \u2013 II",
+        "et": [
+          "S000005CH\\P000665\\M019130\\ET\\1515661443CHE_P10_M8_etext.pdf"
+        ]
+      },
+      {
+        "id": "19131",
+        "name": "M-09. Entropy",
+        "et": [
+          "S000005CH\\P000665\\M019131\\ET\\1515661463CHE_P10_M9_etext.pdf"
+        ]
+      },
+      {
+        "id": "19132",
+        "name": "M-10. Free energy functions and Partial molar properties",
+        "et": [
+          "S000005CH\\P000665\\M019132\\ET\\1515661483CHE_P10_M10_etext.pdf"
+        ]
+      },
+      {
+        "id": "19133",
+        "name": "M-11. Fugacity and Third law of thermodynamics",
+        "et": [
+          "S000005CH\\P000665\\M019133\\ET\\1515661519CHE_P10_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "19134",
+        "name": "M-12. Thermodynamic criteria for non-equilibrium states",
+        "et": [
+          "S000005CH\\P000665\\M019134\\ET\\1515661556CHE_P10_M12_etext.pdf"
+        ]
+      },
+      {
+        "id": "19135",
+        "name": "M-13. Thermodynamic potential",
+        "et": [
+          "S000005CH\\P000665\\M019135\\ET\\1515661585CHE_P10_M13_etext.pdf"
+        ]
+      },
+      {
+        "id": "19136",
+        "name": "M-14. Entropy",
+        "et": [
+          "S000005CH\\P000665\\M019136\\ET\\1515661604CHE_P10_M14_etext.pdf"
+        ]
+      },
+      {
+        "id": "19137",
+        "name": "M-15. Entropy production",
+        "et": [
+          "S000005CH\\P000665\\M019137\\ET\\1515661622CHE_P10_M15_etext.pdf"
+        ]
+      },
+      {
+        "id": "19138",
+        "name": "M-16. Transformation of fluxes and forces and non-equilibrium stationary states and Phenomenological equations and laws",
+        "et": [
+          "S000005CH\\P000665\\M019138\\ET\\1515661755CHE_P10_M16_etext.pdf"
+        ]
+      },
+      {
+        "id": "19139",
+        "name": "M-17. Curie-prigogine principle",
+        "et": [
+          "S000005CH\\P000665\\M019139\\ET\\1515661782CHE_P10_M17_etext.pdf"
+        ]
+      },
+      {
+        "id": "19140",
+        "name": "M-18. Onsager relation",
+        "et": [
+          "S000005CH\\P000665\\M019140\\ET\\1515661815CHE_P10_M18_etext.pdf"
+        ]
+      },
+      {
+        "id": "19141",
+        "name": "M-19. Electrokinetic effect and thermal diffusion",
+        "et": [
+          "S000005CH\\P000665\\M019141\\ET\\1515661839CHE_P10_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "19142",
+        "name": "M-20. Thermoelectric phenomenon",
+        "et": [
+          "S000005CH\\P000665\\M019142\\ET\\1515661863CHE_P10_M20_etext.pdf"
+        ]
+      },
+      {
+        "id": "26467",
+        "name": "M-21. Adsorption: concept, type and application",
+        "et": [
+          "S000005CH\\P000665\\M026467\\ET\\1515661910CHE_P10_M21_etext.pdf"
+        ]
+      },
+      {
+        "id": "26468",
+        "name": "M-22. Freudlich and Langmuir adsorption isotherm",
+        "et": [
+          "S000005CH\\P000665\\M026468\\ET\\1515661933CHE_P10_M22_etext.pdf"
+        ]
+      },
+      {
+        "id": "26469",
+        "name": "M-23. Surface area of adsorbent and BET adsorption isotherm",
+        "et": [
+          "S000005CH\\P000665\\M026469\\ET\\1515661953CHE_P10_M23_etext.pdf"
+        ]
+      },
+      {
+        "id": "26470",
+        "name": "M-24. Adsorption from solution: surface tension and applications",
+        "et": [
+          "S000005CH\\P000665\\M026470\\ET\\1515661976CHE_P10_M24_etext.pdf"
+        ]
+      },
+      {
+        "id": "26473",
+        "name": "M-25. Gibbs Adsorption equation, surface activity and surface films ",
+        "et": [
+          "S000005CH\\P000665\\M026473\\ET\\1515661998CHE_P10_M25_etext.pdf"
+        ]
+      },
+      {
+        "id": "5514",
+        "name": "M-26. Surfactants",
+        "et": [
+          "Chemistry/10.Physical_Chemistry-III/26.Surfactants/et/5514_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5516",
+        "name": "M-27. Micelle and Critical micelle concentration",
+        "et": [
+          "Chemistry/10.Physical_Chemistry-III/27.Micelle_and_Critical_micelle_concentration/et/5516_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5517",
+        "name": "M-28. Factors affecting CMC of Micelle",
+        "et": [
+          "Chemistry/10.Physical_Chemistry-III/28.Factors_affecting_CMC_of_Micelle/et/5517_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5518",
+        "name": "M-29. Micellar Solubilization",
+        "et": [
+          "Chemistry/10.Physical_Chemistry-III/29.Micellar_Solubilization/et/5518_et_et.pdf"
+        ]
+      },
+      {
+        "id": "5520",
+        "name": "M-30. Thermodynamics of Micellization",
+        "et": [
+          "Chemistry/10.Physical_Chemistry-III/30.Thermodynamics_of_Micellization/et/5520_et_et.pdf"
+        ]
+      },
+      {
+        "id": "18694",
+        "name": "M-31. Kinetics of a Chemical Reaction in Solution Phase",
+        "et": [
+          "S000005CH\\P000665\\M018694\\ET\\1515662156CHE_P10_M31_etext.pdf"
+        ]
+      },
+      {
+        "id": "18695",
+        "name": "M-32.  Reactions in Flow Systems and Kinetics of Fast Reactions",
+        "et": [
+          "S000005CH\\P000665\\M018695\\ET\\1515662178CHE_P10_M32_etext.pdf"
+        ]
+      },
+      {
+        "id": "18696",
+        "name": "M-33. Molecular Reaction Dynamics",
+        "et": [
+          "S000005CH\\P000665\\M018696\\ET\\1515662205CHE_P10_M33_etext.pdf"
+        ]
+      },
+      {
+        "id": "18697",
+        "name": "M-34. Theoretical Calculation of the Rate Constant",
+        "et": [
+          "S000005CH\\P000665\\M018697\\ET\\1515662248CHE_P10_M34_e-Text.pdf"
+        ]
+      },
+      {
+        "id": "18698",
+        "name": "M-35. Electron  Transfer Reactions : The Marcus Theory",
+        "et": [
+          "S000005CH\\P000665\\M018698\\ET\\1515662440CHE_P10_M35_e-Text.pdf"
+        ]
+      }
+    ]
+  },
+  "668": {
+    "folder": "03_physical_chemistry/epgp/P13_Symmetry_Group_Theory",
+    "modules": [
+      {
+        "id": "4840",
+        "name": "M-01. Symmetry Elements and Symmetry Operations Part- 1",
+        "et": [
+          "Chemistry/13.Applications_of_Molecular_Symmetry_and_Group_Theory/01.Symmetry_Elements_and_Symmetry_Operations_Part-_1/et/4840_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4841",
+        "name": "M-02. Symmetry Elements and Symmetry Operations part- 2",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/02.Symmetry_Elements_and_Symmetry_Operations_part-_2/et/4841_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4842",
+        "name": "M-03. Definition of group and its characteristics",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/03.Definition_of_group_and_its_characteristics/et/4842_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4843",
+        "name": "M-04. Products of symmetry operations",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/04.Products_of_symmetry_operations/et/4843_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4844",
+        "name": "M-05. Symmetry equivalent atoms and symmetry equivalent elements",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/05.Symmetry_equivalent_atoms_and_symmetry_equivalent_elements/et/4844_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4845",
+        "name": "M-06. Classification of molecules into point group. Part-1",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/06.Classification_of_molecules_into_point_group._Part-1/et/4845_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4846",
+        "name": "M-07. Classification of molecules into point group part-II",
+        "et": [
+          "S000005CH\\P000668\\M004846\\ET\\1460110701CHE_P13_M7_etext.pdf"
+        ]
+      },
+      {
+        "id": "4847",
+        "name": "M-08. Group multiplication table, symmetry properties of orbitals and group generator",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/08.Group_multiplication_table,_symmetry_properties_of_orbitals_and_group_generator/et/4847_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4848",
+        "name": "M-09. Symmetry and optical activity and dipole moment",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/09.Symmetry_and_optical_activity_and_dipole_moment/et/4848_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4849",
+        "name": "M-10. Representation of point group part-1 matrix algebra",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/10.Representation_of_point_group_part-1_matrix_algebra/et/4849_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4850",
+        "name": "M-11. Representation of point group part-2 atomic orbitals and Cartesian coordinates as the bases",
+        "et": [
+          "S000005CH\\P000668\\M004850\\ET\\1532434960CHE_P13_M11_etext.pdf"
+        ]
+      },
+      {
+        "id": "4851",
+        "name": "M-12. Representation of point group part-3 Unit vectors as the basis for representation",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/12.Representation_of_point_group_part-3_Unit_vectors_as_the_basis_for_representation/et/4851_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4852",
+        "name": "M-13. Representation of point group part-4 Representations for C2h and C3vpoint groups and introduction to reducible representation",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/13.Representation_of_point_group_part-3_Unit_vectors_as_the_basis_for_representation/et/4852_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4853",
+        "name": "M-14. Reducible representation part-2",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/14.Reducible_representation_part-2/et/4853_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4854",
+        "name": "M-15. Irreducible representation part-1",
+        "et": []
+      },
+      {
+        "id": "4855",
+        "name": "M-16. Irreducible representations and great orthogonality Theorem: Part-II",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/16.Irreducible_representations_and_great_orthogonality_Theorem__Part-II/et/4855_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4856",
+        "name": "M-17. Great Orthogonality Theorem and its applications: Part-I",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/17.Great_Orthogonality_Theorem_and_its_applications__Part-I/et/4856_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4857",
+        "name": "M-18. Great Orthogonality Theorem and its applications: Part-II Character table",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/18.Great_Orthogonality_Theorem_and_its_applications__Part-II_Character_table/et/4857_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4858",
+        "name": "M-19. Great Orthogonality Theorem and its applications: Part-III (Construction of Character table)",
+        "et": [
+          "S000005CH\\P000668\\M004858\\ET\\1532435094CHE__P13_M19_etext.pdf"
+        ]
+      },
+      {
+        "id": "4859",
+        "name": "M-20. Direct product representation",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/20.Direct_product_representation/et/4859_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4860",
+        "name": "M-21. Symmetry adapted linear combination of atomic orbitals: Part-I",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/21.Symmetry_adapted_linear_combination_of_atomic_orbitals__Part-1/et/4860_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4861",
+        "name": "M-22. Symmetry adapted linear combinations of atomic orbitals: Part-II",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/22.Symmetry_adapted_linear_combinations_of_atomic_orbitals__Part-II/et/4861_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4862",
+        "name": "M-23. Symmetry Adapted Linear combinations of Atomic Orbitals: Part-III",
+        "et": []
+      },
+      {
+        "id": "4863",
+        "name": "M-24. Group theory and vibrational spectroscopy part-1",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/24.Group_theory_and_vibrational_spectroscopy_part-1/et/4863_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4864",
+        "name": "M-25. Group theory and vibrational spectroscopy part-2",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/25.Group_theory_and_vibrational_spectroscopy_part-2/et/4864_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4865",
+        "name": "M-26. Group theory and vibrational spectroscopy part-3",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/26.Group_theory_and_vibrational_spectroscopy_part-3/et/4865_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4866",
+        "name": "M-27. Group theory and vibrational spectroscopy: Part-IV (Selection rules for IR and Raman spectroscopy)",
+        "et": [
+          "S000005CH\\P000668\\M004866\\ET\\1532435208CHE_P13_M27_etext.pdf"
+        ]
+      },
+      {
+        "id": "4867",
+        "name": "M-28. Group theory and vibrational spectroscopy: Part-V (Classification of vibrational modes)",
+        "et": [
+          "S000005CH\\P000668\\M004867\\ET\\1532493507CHE_P13_M28_etext.pdf"
+        ]
+      },
+      {
+        "id": "4868",
+        "name": "M-29. Group theory and vibrational spectroscopy: Part-VI (Overtones, hot bands, combination/difference band and Fermi resonance)",
+        "et": [
+          "S000005CH\\P000668\\M004868\\ET\\1532435312CHE_P13_M29_etext.pdf"
+        ]
+      },
+      {
+        "id": "4869",
+        "name": "M-30. Group theory and vibrational spectroscopy: Part-VII (Vibrational modes and geometry of molecules)",
+        "et": [
+          "S000005CH\\P000668\\M004869\\ET\\1532493403CHE__P13_M30_etext.pdf"
+        ]
+      },
+      {
+        "id": "4870",
+        "name": "M-31. Symmetry and chemical bonding part-I Brief about theories of chemical bonding",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/31.Symmetry_and_chemical_bonding_part-1_Brief_about_theories_of_chemical_bonding/et/4870_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4871",
+        "name": "M-32. Symmetry and chemical bonding: Part-II (Hybridization)",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/32.Symmetry_and_chemical_bonding__Part-III_(Hybridization)/et/4871_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4872",
+        "name": "M-33. Symmetry and chemical bonding: Part-III (Hybridization)",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/33.Symmetry_and_chemical_bonding__Part-IV_(Hybridization)/et/4872_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4873",
+        "name": "M-34. Symmetry and chemical bonding: Part-IV (Molecular orbital formation)",
+        "et": [
+          "Chemistry/Applications_of_Molecular_Symmetry_and_Group_Theory/34.Symmetry_and_chemical_bonding__Part-V_(Molecular_orbital_formation)/et/4873_et_et.pdf"
+        ]
+      },
+      {
+        "id": "4874",
+        "name": "M-35. Symmetry and chemical bonding part-V MO formation",
+        "et": []
+      }
+    ]
+  },
+  "403": {
+    "folder": "04_bed_pedagogy/epgp/Edu_P03_Learning_Dev",
+    "modules": [
+      {
+        "id": "20189",
+        "name": "M-16. Motivation: Its Meaning and Importance",
+        "et": [
+          "S000012ED\\P000403\\M020189\\ET\\1494998543ePGEDN3.16_etext(Recovered.pdf"
+        ]
+      }
+    ]
+  },
+  "1549": {
+    "folder": "04_bed_pedagogy/epgp/Edu_P10_Teacher_Education",
+    "modules": [
+      {
+        "id": "20207",
+        "name": "M-02. Scope of Teacher Education Programmes in India",
+        "et": [
+          "S000012ED\\P001549\\M020207\\ET\\1495082245ePGEDN_10.2_eText.pdf"
+        ]
+      },
+      {
+        "id": "20208",
+        "name": "M-04. Scenario of Teacher Education in Ancient and Medieval India",
+        "et": [
+          "S000012ED\\P001549\\M020208\\ET\\1495082275ePGEDN_10.04_eText.pdf"
+        ]
+      },
+      {
+        "id": "20209",
+        "name": "M-05. Scenario of Teacher Education in Modern and Contemporary India",
+        "et": [
+          "S000012ED\\P001549\\M020209\\ET\\1495082308ePGEDN_10.5_eText.pdf"
+        ]
+      },
+      {
+        "id": "20210",
+        "name": "M-07. Education in search of identity",
+        "et": [
+          "S000012ED\\P001549\\M020210\\ET\\1495083437ePGEDN_10.7_eText.pdf"
+        ]
+      },
+      {
+        "id": "20211",
+        "name": "M-08. Innovations in teacher education",
+        "et": [
+          "S000012ED\\P001549\\M020211\\ET\\1495084953ePGEDN_10.8_eText.pdf"
+        ]
+      },
+      {
+        "id": "18015",
+        "name": "M-18. Teacher education in India: Issues and Concerns",
+        "et": []
+      },
+      {
+        "id": "20206",
+        "name": "M-21. Teacher Education &amp; School Education Symbiosis",
+        "et": [
+          "S000012ED\\P001549\\M020206\\ET\\1495082210ePGEDN_e-text10.21.pdf"
+        ]
+      },
+      {
+        "id": "20212",
+        "name": "M-29. Methodological issues of Research in Teacher Education",
+        "et": [
+          "S000012ED\\P001549\\M020212\\ET\\1495085009ePGEDN_10.29_etext.pdf"
+        ]
+      },
+      {
+        "id": "20213",
+        "name": "M-32. Researching Pioneer Competencies in India",
+        "et": [
+          "S000012ED\\P001549\\M020213\\ET\\1495085037ePGEDN_e-text10.32.pdf"
+        ]
+      },
+      {
+        "id": "20214",
+        "name": "M-37. Science Education for Wholistic Development of Teachers",
+        "et": [
+          "S000012ED\\P001549\\M020214\\ET\\1495085071ePGEDN_10.37_e-text.pdf"
+        ]
+      },
+      {
+        "id": "20224",
+        "name": "M-40. Teacher in the Digital Age, Issues and Concerns ",
+        "et": []
+      },
+      {
+        "id": "20215",
+        "name": "M-41. Integration of Information and Communication Technology Aided Constructivist Learning approach in Education: Realizing the Dream",
+        "et": [
+          "S000012ED\\P001549\\M020215\\ET\\1495085115ePGEDN_10.41_eText.pdf"
+        ]
+      },
+      {
+        "id": "20216",
+        "name": "M-42. TEACHER TODAY: A REALITY CHECK",
+        "et": [
+          "S000012ED\\P001549\\M020216\\ET\\1495085148ePGEDN_10.42_eText.pdf"
+        ]
+      }
+    ]
+  },
+  "410": {
+    "folder": "04_bed_pedagogy/epgp/Edu_P11_Curriculum_Pedagogy_Assessment",
+    "modules": [
+      {
+        "id": "20223",
+        "name": "M-27. CCE and School based Evaluation",
+        "et": []
+      },
+      {
+        "id": "20220",
+        "name": "M-28. Formative and Summative Evaluation, concept, nature and purpose",
+        "et": []
+      },
+      {
+        "id": "20222",
+        "name": "M-30. Grading and Marking System ",
+        "et": []
+      }
+    ]
+  },
+  "408": {
+    "folder": "04_bed_pedagogy/epgp/Edu_P15_Inclusive_Edu",
+    "modules": [
+      {
+        "id": "20221",
+        "name": "M-01. Professional ethics of inclusive education teachers and teacher educators ",
+        "et": []
+      },
+      {
+        "id": "20217",
+        "name": "M-03. National programmes for children with disability",
+        "et": [
+          "S000012ED\\P000408\\M020217\\ET\\1495101173e-PGEDN_15.03_eText.docx.pdf"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="235" viewBox="0 0 820 235" role="img" aria-labelledby="title desc">
+  <title id="title">Himachal Pradesh government emblem identification checklist</title>
+  <desc id="desc">A schematic, not the official artwork, showing four visual cues in order: Himalayan peaks behind the Ashoka Lion Capital, stylised river-wave lines, and the motto Satyameva Jayate below. Consult the linked Gazette for the official reproduction.</desc>
+  <defs>
+    <style>
+      .title{font:700 22px Arial,sans-serif;fill:#17324d}
+      .head{font:700 15px Arial,sans-serif;fill:#17324d}
+      .body{font:14px Arial,sans-serif;fill:#263746}
+      .small{font:12px Arial,sans-serif;fill:#596c7b}
+      .box{fill:#f5f8fb;stroke:#607f96;stroke-width:1.8}
+      .highlight{fill:#fff1d7;stroke:#be7a2c;stroke-width:1.8}
+      .mountain{fill:none;stroke:#547890;stroke-width:3;stroke-linejoin:round}
+      .wave{fill:none;stroke:#39836c;stroke-width:3;stroke-linecap:round}
+    </style>
+  </defs>
+  <rect width="820" height="235" fill="#fff"/>
+  <text x="32" y="35" class="title">Himachal government emblem: visual identification</text>
+  <text x="32" y="57" class="small">Schematic checklist only — use the linked Gazette for the official reproduction.</text>
+  <rect x="30" y="76" width="760" height="126" rx="10" class="box"/>
+  <g transform="translate(58,94)">
+    <path d="M0 38 L27 9 L48 30 L67 0 L98 38" class="mountain"/>
+    <text x="49" y="60" text-anchor="middle" class="head">Himalayan peaks</text>
+  </g>
+  <text x="187" y="149" class="body">behind</text>
+  <rect x="242" y="101" width="190" height="55" rx="8" class="highlight"/>
+  <text x="337" y="124" text-anchor="middle" class="head">Lion Capital</text>
+  <text x="337" y="144" text-anchor="middle" class="small">of Ashoka</text>
+  <path d="M462 112 C480 101, 498 123, 516 112 S552 123, 570 112" class="wave"/>
+  <path d="M462 130 C480 119, 498 141, 516 130 S552 141, 570 130" class="wave"/>
+  <text x="516" y="171" text-anchor="middle" class="head">river-wave lines</text>
+  <line x1="596" y1="130" x2="632" y2="130" stroke="#607f96" stroke-width="2"/>
+  <rect x="641" y="101" width="131" height="55" rx="8" class="box"/>
+  <text x="706" y="124" text-anchor="middle" class="head">Satyameva</text>
+  <text x="706" y="144" text-anchor="middle" class="head">Jayate</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+  <title id="title">Simple English sentence structure tree</title>
+  <desc id="desc">A sentence splits into subject noun phrase and predicate verb phrase, with modifiers and an object.</desc>
+  <rect width="900" height="420" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#17324d">Sentence = subject + predicate (a useful school-level model)</text>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <rect x="350" y="70" width="200" height="48" rx="9" fill="#e6eef5" stroke="#66829a" stroke-width="2"/><text x="450" y="100" font-size="17" font-weight="700">Sentence</text>
+    <rect x="150" y="165" width="220" height="48" rx="9" fill="#e5f3ed" stroke="#39836c" stroke-width="2"/><text x="260" y="195" font-size="16" font-weight="700">Subject noun phrase</text>
+    <rect x="530" y="165" width="220" height="48" rx="9" fill="#fff0dc" stroke="#d68b2d" stroke-width="2"/><text x="640" y="195" font-size="16" font-weight="700">Predicate verb phrase</text>
+    <rect x="80" y="275" width="260" height="52" rx="9" fill="#fff" stroke="#39836c" stroke-width="2"/><text x="210" y="297" font-size="15">The careful student</text><text x="210" y="317" font-size="13">determiner + adjective + noun</text>
+    <rect x="460" y="275" width="370" height="52" rx="9" fill="#fff" stroke="#d68b2d" stroke-width="2"/><text x="645" y="297" font-size="15">solved the problem quickly</text><text x="645" y="317" font-size="13">verb + object noun phrase + adverb</text>
+  </g>
+  <g stroke="#476985" stroke-width="3" fill="none"><path d="M450 118 V140 H260 V165"/><path d="M450 118 V140 H640 V165"/><path d="M260 213 V275"/><path d="M640 213 V275"/></g>
+  <text x="450" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#50677a">Example sentence: “The careful student solved the problem quickly.”</text>
+</svg>

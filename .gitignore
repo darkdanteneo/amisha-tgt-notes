@@ -1,8 +1,5 @@
 */_tools*
-*/extracted_reference*
 *_outline*
-*raw_data
 *tmp
-*syllabus.pdf
-computer
-notification.pdf
+*node_modules*
+*.pnpm-store*

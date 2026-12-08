@@ -1,0 +1,289 @@
+
+                                                                     Model Question Paper
+                                                                            vk   n”kZ    iz”u     i=
+                                                                  Subject: Computer Science
+                                                                                  Class: +1
+Time : 3 Hrs                                                                                                                                                  MM: 60
+समय:        3    घंटे                                                                                                                                 d   qy vad      : 60
+
+Multiple Choice Questions (1 X12 =12 marks)
+बहु�वक�पीय ��न
+Q no 1. Binary & Decimal number system have how many digits respectively
+              बाइनर� और दशमलव सं�या �णाल� म� �मशः �कतने अंक होते ह�
+       a.     2,9
+       b.     4,10
+       c.     2,10
+       d.     3,9
+
+Q no 2. Disk store 25 GB of data
+
+              �ड�क 25 GB डेटा सं�ह�त करती है
+       a.     BLU ray
+       b.     CD
+       c.     DVD
+       d.     USB
+
+Q no 3. Username in e-mail id must contain
+              ई-मेल आईडी म� उपयोगकता� नाम म� होना चा�हए
+       a.     #
+       b.     @
+       c.     $
+       d.     _
+
+Q no 4. An IP address contains how many nibbles of data
+              एक IP पते म� डेटा के �कतने �नबल होते ह�
+       a.     3
+       b.     5
+       c.     4
+       d.     8
+
+Q no 5.  Desktop publishing is used for
+              डे�कटॉप �काशन का उपयोग �कसके �लए �कया जाता है
+       a.     Presentations
+       b.     Calculation sheets
+       c.     Brochures
+       d.     Text files
+
+Q no 6.  Bitmap images are made up of
+              �बटमैप छ�वयाँ बनी होती ह�
+       a.     bits
+       b.     pixels
+       c.     points
+       d.     stars
+
+
+Q no 7.  HTML is called markup language because it contains
+           HTML को माक�अप भाषा कहा जाता है �य��क इसम� शा�मल है
+     a.    web pages
+     b.    tags
+     c.    angular brackets
+     d.    hyper text
+
+Q no 8.  Multiline comments used in JavaScript have syntax like
+
+           जावाि���ट म� उपयोग क� जाने वाल� म�ट�लाइन �ट�प�णय� का �संटै�स इस �कार है
+     a.    /*   */
+     b.    //
+     c.    <!doctype>
+     d.    Var
+
+Q no 9.  Variable name in JavaScript must start with
+           जावाि���ट म� वे�रएबल का नाम शु� होना चा�हए
+     a.    Underscore
+     b.    Alphabets
+     c.    Numbers
+     d.    Both a & b
+
+Q no 10.  JavaScript is a scripting language
+           जावाि���ट एक ि��ि�टंग भाषा है
+     a.    Server side
+     b.    Client side
+     c.    User side
+     d.    Web side
+
+Q no 11.  Comparison operator in JavaScript also called as
+           जावाि���ट म� तुलना ऑपरेटर को भी कहा जाता है
+     a.    Arithmetic operator
+     b.    Logical Operator
+     c.    Relational operator
+     d.    Assignment operator
+
+Q no 12.  HTML tags are Logical Operator
+           HTML टैग लॉिजकल ऑपरेटर ह�
+     a.    Case sensitive
+     b.    Non case sensitive
+     c.    Lower case
+     d.    Upper case
+
+Answer the following questions (1 X6 = 6 marks)
+�न�न�ल�खत ��न� के उ�र द�
+Q no 13. Android software in smartphones is a type of ______________ software.
+           �माट�फोन म� एं�ॉइड सॉ�टवेयर एक �कार का ______________ सॉ�टवेयर है।
+
+Q no 14. Rules used by internet for transmitting data is called ______________.
+           डेटा संचा�रत करने के �लए इंटरनेट �वारा उपयोग �कए जाने वाले �नयम� को ________ कहा जाता है।
+
+
+Q no 15. Define PPI
+              PPI को प�रभा�षत कर�
+Q no 16. Full form of HTML
+              HTML का पूण� �प
+Q no 17. Define Binary language
+              बाइनर� भाषा को प�रभा�षत कर�
+Q no 18. PARAM 1000 used high level language comes under _______ generations of computer.
+              PARAM 1000 �यु�त उ�च �तर�य भाषा कं�यूटर क� _______ पी�ढ़य� के अंतग�त आती है।
+
+                                            Very short Answer type questions (2X3 = 6 marks)
+                                                                      अ�त लघु उ�र�य ��न
+Q no 19.What do you mean by Computer storage? Define cache memory & register memory.
+              कं�यूटर �टोरेज से आपका �या ता�पय� है? कैश मेमोर� और रिज�टर मेमोर� को प�रभा�षत कर�।
+Q no 20. Define web search engine. Give any two examples of web search engines.
+              वेब सच� इंजन को प�रभा�षत कर�। वेब सच� इंजन के कोई दो उदाहरण द�।
+                                                         Or
+                Differentiate between Bitmap images & vector images.
+              �बटमैप इमेज और वे�टर इमेज के बीच अंतर कर�।
+
+Q no 21. What is electronic mail? Name two different ways to send a copy of e-mail message.
+              इले��ॉ�नक मेल �या है? ई-मेल संदेश क� ��त भेजने के दो अलग-अलग तर�क� के नाम बताएँ।
+
+                                                 Short Answer type questions (3 X 3 = 9marks)
+                                                                           लघु उ�र�य ��न
+Q no 22. Define HTML? Explain Singular tags & container tags in HTML.
+              HTML को प�रभा�षत कर�? HTML म� एकवचन टैग और कंटेनर टैग क� �या�या कर�।
+Q no 23. What is PageMaker? Name any 4 tools used in PageMaker.
+              पेजमेकर �या है? पेजमेकर म� उपयोग �कए जाने वाले �कसी भी 4 टूल के नाम बताएँ।
+                                                         Or
+               Define datatype in JavaScript. Name any two datatypes with syntax.
+              जावाि���ट म� डेटाटाइप को प�रभा�षत कर�। �संटै�स के साथ �कसी भी दो डेटाटाइप के नाम बताएँ।
+
+Q no 24. Write a program in HTML displaying personal info. & tabular academic info. For curriculum vitae.
+              �यि�तगत जानकार� और सारणीब�ध शै��णक जानकार� �द�श�त करते हुए HTML म� एक �ो�ाम
+              �लख�। पा�य�म �ववरण के �लए।
+                                               Long Answer type questions (4 X 3 = 12 marks)
+                                                                           द�घ� उ�र�य ��न
+Q no 25. What are input devices? Explain any 3 input devices ( 50 words each)
+              इनपुट �डवाइस �या ह�? �कसी भी 3 इनपुट �डवाइस (��येक 50 श�द) क� �या�या कर�
+                                                          Or
+              Definition of Guided media & Un-guided media. Give any two examples of each of them.
+              गाइडेड मी�डया और अन-गाइडेड मी�डया क� प�रभाषा। उनम� से ��येक के कोई दो उदाहरण द�।
+
+
+
+Q no 26. Categorise computer networks on the basis of geographical area with illustrative diagrams.
+              भौगो�लक �े� के आधार पर कं�यूटर नेटवक� को उदाहरणा�मक आरेख� के साथ वग�कृत कर�।
+
+Q no 27. How do you code following programs in HTML.
+              आप HTML म� �न�न�ल�खत �ो�ाम को कैसे कोड करते ह�।
+               a.     Room no. wise data of patients in a hospital with patient id.
+                      अ�पताल म� मर�ज� का कमरा नंबर वार डेटा िजसम� मर�ज क� आईडी भी शा�मल है।
+               b.     Food menu list of a restaurant.
+                      एक रे�तरां क� खा�य मेनू सूची।
+
+                                           Very Long Answer type questions (5X 3 = 15 marks)
+                                                                बहुत लंबे उ�र �कार के ��न
+Q no 28. What do you mean by operators in JavaScript? Name & illustrate any 4 types of operators
+              in JavaScript in tabular form.
+              जावाि���ट म� ऑपरेटर से आपका �या मतलब है? जावाि���ट म� �कसी भी 4 �कार के
+
+              ऑपरेटर� का नाम और उदाहरण सारणीब�ध �प म� बताएँ।
+
+Q no 29. Define microphones & give its 2 characteristics. Name & define 3 types of microphones on
+              the basis of directionality.
+              माइ�ोफोन को प�रभा�षत कर� और इसक� 2 �वशेषताएँ बताएँ। �दशा�मकता के आधार पर 3
+
+              �कार के माइ�ोफोन को नाम और प�रभा�षत कर�।
+
+Q no 30. What is conditional statement in JavaScript? Write a program in JavaScript displaying
+              Student’s grade corresponding to percentageobtained as follows.
+              जावाि���ट म� सशत� कथन �या है? जावाि���ट म� एक �ो�ाम �लख� जो �न�न �कार से
+
+              �ा�त ��तशत के अनु�प छा� का �ेड �द�श�त करता है।
+                            Grade A (Percentage > 90%)
+                            Grade B (Percentage >80%&< = 90%)
+                            Grade C (Percentage > 70% &< = 80%)
+                            Grade D (Percentage > 60% &< = 70%)
+                            Grade E (Percentage <60%)
+                                           OR
+               What is Looping statement in JavaScript? Write a program in JavaScript displaying students
+              sitting arrangement & question paper distribution with series as follows for 18 students in
+              Examination hall as follows.
+              जावाि���ट म� लू�पंग �टेटम�ट �या है? जावाि���ट म� एक �ो�ाम �लख� िजसम� 18 छा�� के
+
+              �लए पर��ा हॉल म� छा�� क� बैठने क� �यव�था और ��न प� �वतरण को �ृंखला के साथ
+
+              �द�श�त �कया गया हो। रोल नंबर सीर�ज
+
+                               Roll no                           Series
+                               1                                 A
+                               2                                 B
+                               3                                 C
+
+                               4                                 D
+
+                               5                                 A
+
+
+                                      Blue Print (Distribution of marks)
+
+Sr. No.   Question Type                           Marks Awarded         No. of Questions       Total marks
+1         MCQ’s                                                     1                     12                 12
+2         Single Line Answers/Fill ups                              1                      6                   6
+3         Very Short Answer                                         2                      3                   6
+4         Short Answer                                              3                      3                   9
+5         Very Short Answer                                         4                      3                 12
+6         LongAnswer                                                5                      3                 15
+                                                                             30 Questions            60 marks
+
+
+
+
+
+
+
+
+
+
+
+
+Name: Sandeep Prashar
+
+Subject: Computer Science
+
+Class: +1
+
+School: GSSS Bhoda (Kangra)
+
+
+
+                                    Blue Print (Distribution of marks)                      MM: 60        Time: 3 Hours
+
+  Sr. No.        Question Type                                             Marks Awarded                  No. of Questions                  Total marks
+  1              MCQ’s                                                                              1                               12                         12
+  2              Single Line Answers/Fill ups                                                       1                                 6                           6
+  3              Very Short Answer                                                                  2                                 3                           6
+  4              Short Answer                                                                       3                                 3                           9
+  5              Very Short Answer                                                                  4                                 3                        12
+  6              Long Answer                                                                        5                                 3                        15
+                                                                                                                  30 Questions                      60 marks
+
+
+
+
+                                                     Unit wise/ Chapter wise distribution of marks
+
+                                                                                As per HPBOSE
+
+     Sr. No.                                             Unit Name                                                      Marks Distribution
+  UNIT - I               Fundamentals of Computer                                                                                10 marks
+  UNIT - II              Digital Network Essentials                                                                               8 marks
+  UNIT - III             Desk Top Publishing (Elementary)                                                                         7 marks
+  UNIT - IV              Digital Image Editing                                                                                    7 marks
+  UNIT - V               HTML Fundamentals                                                                                       10 marks
+  UNIT - VI              Advanced Web Publishing (JavaScript)                                                                    12 marks
+  UNIT - VII             Multimedia Applications (Sound & Video Editing)                                                          6 marks
+
+
+Multiple Choice Questions (1 X 12 =12 marks)
+
+Q no 1. Binary & Decimal number system have how many digits respectively
+
+      a.     2,9
+      b.     4,10
+      c.     2,10
+      d.     3,9
+
+Q no 2. VCR stands for
+
+      a.     Video Cassette Recorder
+      b.     Virtual cast recorder
+      c.     Both of these
+      d.     None of these
+
+Q no 3. DTP stands for
+
+      a.     Digital table platform
+      b.     Desktop publication
+      c.     Digital Table print
+      d.     Desktop print
+
+

@@ -1,0 +1,55 @@
+# Organic chemistry: pericyclic and heterocyclic detail
+
+## Orbital phases and electrocyclic reactions
+
+Phases + and − describe signs of the wavefunction, not positive and negative charges. Adjacent lobes of the same phase combine constructively; opposite phases produce a node. Each π MO can hold two opposite-spin electrons. The number of π MOs equals the number of contributing p orbitals. For the simple linear conjugated systems below the signs are an idealized pattern at consecutive carbon atoms; reversing all signs describes the same orbital.
+
+| π system | Occupied ground-state orbitals | Ground-state HOMO phase pattern (one choice) | HOMO nodes | Typical thermal ring closure |
+|---|---|---|---:|---|
+| Ethylene, 2π | ψ₁² | `+ +` | 0 | A 2π electrocycle is a formal limiting example; strain makes simple products exceptional |
+| Butadiene, 4π | ψ₁² ψ₂² | `+ + − −` | 1 | Conrotatory |
+| Hexatriene, 6π | ψ₁² ψ₂² ψ₃² | `+ + − − + +` | 2 | Disrotatory |
+| Allyl cation, 2π | ψ₁² | `+ + +` | 0 | Charged allylic systems need electron count and geometry stated |
+| Allyl radical, 3π | ψ₁² ψ₂¹ | `+ 0 −` for singly occupied nonbonding ψ₂ | 1 node at central atom | Open-shell cases require their own analysis |
+| Allyl anion, 4π | ψ₁² ψ₂² | `+ 0 −` | 1 node at central atom | Different occupancy from allyl cation |
+
+For thermal electrocyclic closure, compare the phases on the terminal lobes that must overlap to make the new σ bond. For 4π butadiene the terminal phase relationships require the two termini to turn in the same rotational sense (conrotation). For 6π hexatriene they turn in opposite senses (disrotation). Exciting an electron changes the occupied frontier orbital and reverses these standard selection rules. This is a symmetry prediction: a reaction may still be slow or unfavourable for energetic or geometric reasons. [P09 M26, pp. 3–5](<../../raw_data/02_organic_chemistry/epgp/P09_Organic_III_Mech2/26_M-26._Molecular_orbital_symmetry_and_Frontier_molecular_orbitals.pdf>); [Morsch chapter 29, sections 29.1–29.4](<../../raw_data/02_organic_chemistry/lt_organic_morsch/30_29_Orbitals_and_Organic_Chemistry_-_Pericyclic_Reactions.md>).
+
+| π electron count | Thermal electrocycle | Photochemical electrocycle |
+|---|---|---|
+| 4n | Conrotatory | Disrotatory |
+| 4n+2 | Disrotatory | Conrotatory |
+
+**Worked problem:** thermal ring opening of cis-3,4-dimethylcyclobutene involves the four electrons of the breaking σ bond and the retained π bond. The 4π process is conrotatory; the Morsch example gives cis,trans-2,4-hexadiene. Reverse the allowed motion for a photochemical process. For a substituted substrate, sketch the initial three-dimensional geometry and apply the motion before assigning cis/trans; memorizing the direction without drawing the substituents is insufficient. The locally saved source has a duplicated label in one octatriene example, so that example has not been repeated here.
+
+## Cycloadditions and sigmatropic rearrangements
+
+In normal-demand Diels–Alder reactions, a diene HOMO interacts with the dienophile LUMO; electron-donating groups on the diene and electron-withdrawing groups on the dienophile commonly improve this interaction. Alternative inverse-electron-demand cases exist. The diene must reach s-cis geometry. Two terminal C–C σ bonds form and a central diene π bond remains. The reaction is suprafacial on both components, so cis substituents of the dienophile remain cis in the product. Butadiene + ethene gives cyclohexene; cyclopentadiene + maleic anhydride yields a norbornene dicarboxylic anhydride framework, commonly with kinetic endo preference. Endo/exo depends on the substituent orientation relative to the bridge; it is not synonymous with cis/trans.
+
+A simple alkene + alkene [2+2] suprafacial/suprafacial concerted path is thermally symmetry-forbidden but can become photochemically allowed after excitation. Some apparent thermal [2+2] transformations use stepwise pathways or unusual components such as ketenes, which can access different orbital geometry; this does not invalidate the concerted selection rule. 1,3-Dipolar [3+2] cycloadditions form five-membered rings, for example azide + alkyne → triazole derivatives; catalytic and uncatalysed versions differ in regioselectivity. Cheletropic reactions form/break two σ bonds at one atom, e.g. SO₂ addition to a diene. See [Morsch chapter 29, sections 29.5–29.6](<../../raw_data/02_organic_chemistry/lt_organic_morsch/30_29_Orbitals_and_Organic_Chemistry_-_Pericyclic_Reactions.md>).
+
+To label a sigmatropic shift, number away from each end of the breaking σ bond; the numbers of the atoms which form the new σ bond give `[i,j]`. For a [1,5]-H shift, the migrating hydrogen remains atom 1 on one side and moves from one terminus to the fifth position of the π system. For [3,3] Cope and Claisen rearrangements, a six-electron cyclic array connects two allyl-like components; the σ bond shifts and π bonds reorganize. A thermal [3,3] process is commonly suprafacial on each component and can pass through a chair-like transition structure when geometry permits. In a Claisen rearrangement an allyl vinyl ether becomes an unsaturated carbonyl compound after enol–keto tautomerization. A Cope rearrangement rearranges a 1,5-diene; substitution and ring strain affect equilibrium. In aza-Cope the appropriate N-containing allyl system participates. Use drawings to track stereochemistry and carbon skeleton; not all substitution patterns permit the same conformer. [Morsch chapter 29, sections 29.7–29.9](<../../raw_data/02_organic_chemistry/lt_organic_morsch/30_29_Orbitals_and_Organic_Chemistry_-_Pericyclic_Reactions.md>).
+
+**Ene reaction:** an alkene containing an allylic H (ene) plus a π-bonded enophile undergoes concerted new σ-bond formation, allylic H transfer and alkene transposition. It is not the same as a [3,3] rearrangement because two reactants may participate and a H is transferred. [Ene topic](../../raw_data/02_organic_chemistry/specialized_topics/Ene_reaction.md).
+
+**Scope limitation:** a full Woodward–Hoffmann orbital-correlation diagram, PMO derivation and all suprafacial/antarafacial carbon-shift rules are not reconstructed here. The shorthand tables apply only where stated, not indiscriminately to all photochemical pathways.
+
+## Heterocyclic aromaticity and substitution
+
+Ring numbering begins at the heteroatom in pyrrole, furan and thiophene: adjacent positions are C2 and C5 (α); the remaining carbons are C3 and C4 (β). All have six π electrons. Pyrrole contributes the N lone pair; furan and thiophene contribute one of the two heteroatom lone pairs. Protonating pyrrole at nitrogen disrupts this donation, explaining its weak basicity. In pyridine, the N p orbital contributes one electron to the aromatic π system; the other lone pair lies in an sp² orbital in the plane and can bind a proton while maintaining aromaticity.
+
+**Why five-membered heteroarenes favour α EAS:** electrophile attack at C2 produces a σ-complex with charge distributed over multiple atoms including the heteroatom; attack at C3 has fewer comparably favourable resonance contributors. Deprotonation restores aromaticity. Pyrrole is particularly sensitive to strong acids, so reaction conditions matter. For instance, bromination under controlled conditions can give 2-bromopyrrole; forcing conditions may give polysubstitution. The local Morsch text accidentally states a `2n+4` aromaticity rule in its objective list; the correct Hückel rule is **4n+2**, used here. [Morsch chapter 24, section 24.9](<../../raw_data/02_organic_chemistry/lt_organic_morsch/25_24_Amines_and_Heterocycles.md>).
+
+**Pyridine EAS and NAS:** ring nitrogen withdraws electron density and is often protonated under strongly acidic conditions. Electrophilic attack at C2 or C4 gives σ-complex resonance forms placing positive charge on nitrogen, an especially unfavourable contribution; substitution at C3 avoids that particular contributor and is favoured in many forcing EAS conditions. By contrast, the electron-poor C2/C4 sites are attractive to nucleophiles. In Chichibabin amination, NH₂⁻ adds to C2 to give an anionic σ adduct; formal hydride loss and work-up restore aromaticity to give 2-aminopyridine. Pyridine N-oxide modifies ring electronics and can alter directing behaviour; do not apply the unsubstituted-pyridine rule automatically.
+
+**Fused rings:** indole's N lone pair participates in a ten-electron conjugated system; C3 electrophilic attack has especially favourable σ-complex resonance while retaining benzenoid character. Quinoline and isoquinoline contain pyridine-like nitrogen; their electron-poor N ring is deactivated towards EAS and substitution commonly occurs on the benzene portion. The Morsch text describes quinoline mixtures at C5/C8 and isoquinoline mainly C5 for the cases discussed, but reagent/conditions determine actual ratios and protonation state. [Morsch 24.9](<../../raw_data/02_organic_chemistry/lt_organic_morsch/25_24_Amines_and_Heterocycles.md>).
+
+## Preparations of fused heterocycles
+
+**Fischer indole synthesis:** a phenylhydrazine and an aldehyde/ketone form a phenylhydrazone; acid promotes tautomerization to an ene-hydrazine, followed by a [3,3]-sigmatropic rearrangement. Re-aromatization of the phenyl ring, intramolecular ring formation and loss of ammonia furnish the indole system. The aryl-bound nitrogen becomes the indole N. Substitution at the initial carbonyl affects the product; examine both potential enehydrazine arrangements for an unsymmetrical ketone. [Fischer indole local topic, mechanism](../../raw_data/02_organic_chemistry/specialized_topics/Fischer_indole_synthesis.md).
+
+**Skraup:** acid dehydrates glycerol to acrolein; aniline participates in conjugate addition, and subsequent cyclization, dehydration and oxidation construct quinoline. An oxidant such as nitrobenzene is commonly part of the classical mixture; modified conditions exist. The local scraped page has a blank mechanism figure, so the detailed electron-arrow sequence remains to be checked in an additional source. [Skraup topic](../../raw_data/02_organic_chemistry/specialized_topics/Skraup_reaction.md).
+
+**Bischler–Napieralski:** an N-acyl β-phenethylamine is activated and cyclodehydrated by a dehydrating reagent such as POCl₃, forming a 3,4-dihydroisoquinoline. Oxidation can then yield isoquinoline. Models involving an activated imidate and a nitrilium intermediate differ in the timing of oxygen removal; the source explicitly notes that conditions affect the pathway. A ring electron-donating substituent can aid intramolecular electrophilic attack. [Bischler–Napieralski local topic, mechanisms and conditions](<../../raw_data/02_organic_chemistry/specialized_topics/Bischler–Napieralski_reaction.md>).
+
+The syllabus also requires preparation and reactions of the simple five- and six-membered heterocycles and full electrophilic-substitution mechanisms for indole, quinoline and isoquinoline. Those details still require a systematic source-based expansion.

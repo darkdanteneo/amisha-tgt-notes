@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="390" viewBox="0 0 700 390" role="img" aria-labelledby="title desc">
+  <title id="title">Direction and displacement example</title>
+  <desc id="desc">Three kilometres north then four kilometres east gives seven kilometres distance and five kilometres displacement.</desc>
+  <rect width="700" height="390" fill="#f7fafc"/>
+  <text x="35" y="38" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#17324d">Distance follows path; displacement joins start to finish</text>
+  <g stroke="#476985" stroke-width="4" fill="none" marker-end="url(#dir)">
+    <path d="M130 300 V130"/><path d="M130 130 H390"/>
+  </g>
+  <path d="M130 300 L390 130" stroke="#c6533f" stroke-width="4" stroke-dasharray="9 6" fill="none"/>
+  <circle cx="130" cy="300" r="8" fill="#17324d"/><circle cx="390" cy="130" r="8" fill="#17324d"/>
+  <g font-family="Arial, sans-serif" fill="#17324d">
+    <text x="90" y="320" font-size="16">Start</text><text x="400" y="135" font-size="16">Finish</text>
+    <text x="145" y="220" font-size="17">3 km north</text><text x="240" y="115" font-size="17">4 km east</text>
+    <text x="245" y="235" font-size="16" fill="#c6533f">5 km NE displacement</text>
+    <text x="500" y="140" font-size="18" font-weight="700">N ↑</text><text x="500" y="175" font-size="16">E →</text><text x="500" y="260" font-size="16">Path distance = 7 km</text>
+  </g>
+  <defs><marker id="dir" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#476985"/></marker></defs>
+</svg>

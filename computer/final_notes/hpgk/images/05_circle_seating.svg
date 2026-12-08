@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="315" viewBox="0 0 640 315" role="img" aria-labelledby="title desc">
+  <title id="title">Six seats numbered clockwise for an inward-facing arrangement</title>
+  <desc id="desc">Slots 0 through 5 clockwise contain I, J, K, V, U and H. From V, moving left clockwise passes U and H before I, so two people sit in between.</desc>
+  <rect width="640" height="315" rx="12" fill="#f6fafb"/>
+  <g font-family="Arial, sans-serif" fill="#17324d">
+    <text x="26" y="34" font-size="22" font-weight="700">Circular seating: count from the named person</text>
+    <circle cx="155" cy="173" r="91" fill="none" stroke="#9ab2bb" stroke-width="2"/>
+    <path d="M151 291 A118 118 0 0 1 124 59" fill="none" stroke="#126a66" stroke-width="4"/>
+    <path d="M134 56L120 53L124 65Z" fill="#126a66"/>
+    <circle cx="155" cy="173" r="3" fill="#126a66"/>
+    <text x="155" y="198" text-anchor="middle" font-size="15">face centre</text>
+    <g fill="#e4f1f0" stroke="#126a66" stroke-width="1.4">
+      <circle cx="155" cy="82" r="21"/><circle cx="234" cy="127" r="21"/>
+      <circle cx="234" cy="218" r="21"/><circle cx="155" cy="264" r="21"/>
+      <circle cx="76" cy="218" r="21"/><circle cx="76" cy="127" r="21"/>
+    </g>
+    <g font-size="16" text-anchor="middle" font-weight="700">
+      <text x="155" y="88">I0</text><text x="234" y="133">J1</text>
+      <text x="234" y="224">K2</text><text x="155" y="270">V3</text>
+      <text x="76" y="224">U4</text><text x="76" y="133">H5</text>
+    </g>
+    <text x="291" y="106" font-size="20" font-weight="700">Facing inward</text>
+    <text x="291" y="139" font-size="17">Left → clockwise (+)</text>
+    <text x="291" y="165" font-size="17">Right → anticlockwise (−)</text>
+    <path d="M291 184H611" stroke="#a7bac4"/>
+    <text x="291" y="219" font-size="19" font-weight="700">V3 → U4 → H5 → I0</text>
+    <text x="291" y="248" font-size="17">U and H are the two people between.</text>
+  </g>
+</svg>

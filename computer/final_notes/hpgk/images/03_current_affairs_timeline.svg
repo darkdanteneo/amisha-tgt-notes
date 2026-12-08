@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="title desc">
+  <title id="title">Selected current-affairs timeline, 2026</title>
+  <desc id="desc">Dated markers for India's budget, major sport, space, HP census schedule, COP31, and November HP events.</desc>
+  <rect width="1100" height="390" fill="#f7fafc"/>
+  <text x="42" y="42" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">Selected 2026 markers — snapshot cutoff 29 November</text>
+  <line x1="85" y1="185" x2="1010" y2="185" stroke="#476985" stroke-width="5"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <circle cx="115" cy="185" r="12" fill="#c6533f"/><text x="115" y="117" font-size="17" font-weight="700" fill="#17324d">1 Feb</text><text x="115" y="225" font-size="15" fill="#263b4d"><tspan x="115">Union Budget</tspan><tspan x="115" dy="20">3 Kartavyas</tspan></text>
+    <circle cx="285" cy="185" r="12" fill="#d68b2d"/><text x="285" y="117" font-size="17" font-weight="700" fill="#17324d">8 Mar</text><text x="285" y="225" font-size="15" fill="#263b4d"><tspan x="285">India wins</tspan><tspan x="285" dy="20">Men's T20 WC</tspan></text>
+    <circle cx="455" cy="185" r="12" fill="#39836c"/><text x="455" y="117" font-size="17" font-weight="700" fill="#17324d">30 Oct</text><text x="455" y="225" font-size="15" fill="#263b4d"><tspan x="455">ISRO launches</tspan><tspan x="455" dy="20">NVS-03 / NavIC</tspan></text>
+    <circle cx="625" cy="185" r="12" fill="#7568a6"/><text x="625" y="117" font-size="17" font-weight="700" fill="#17324d">9–20 Nov</text><text x="625" y="225" font-size="15" fill="#263b4d"><tspan x="625">COP31</tspan><tspan x="625" dy="20">Antalya, Türkiye</tspan></text>
+    <circle cx="795" cy="185" r="12" fill="#c6533f"/><text x="795" y="117" font-size="17" font-weight="700" fill="#17324d">16–24 Nov</text><text x="795" y="225" font-size="15" fill="#263b4d"><tspan x="795">HP Assembly +</tspan><tspan x="795" dy="20">Renuka fair</tspan></text>
+    <circle cx="975" cy="185" r="14" fill="#267ba3"/><text x="975" y="117" font-size="17" font-weight="700" fill="#17324d">26 Nov–3 Dec</text><text x="975" y="225" font-size="15" fill="#263b4d"><tspan x="975">Shimla Flying</tspan><tspan x="975" dy="20">Festival ongoing</tspan></text>
+  </g>
+  <rect x="260" y="310" width="580" height="42" rx="9" fill="#e6eef5"/>
+  <text x="550" y="337" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#17324d">Timeline is a selected sample; verify each event against its linked primary release.</text>
+</svg>

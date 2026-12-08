@@ -1,0 +1,2177 @@
+
+                            Recruitment for the post of Teacher
+  Assessment Name
+                            Computer 26032 3rd July 2026 S2
+  Application Id           Himexam.com
+  Roll No                  Himexam.com
+  Applicant Name           Himexam.com
+  Category                  General
+  Exam Date                 03/07/2026
+  Shift                     12:30 PM - 2:00 PM
+       Himexam.com
+
+
+  Candidate Application
+  Photograph
+
+
+
+
+  Candidate Exam Day
+  Photograph
+
+
+  Note: Please go through the Manual to raise objection (separately enclosed) before
+  filing objections to the answer key.
+  The option highlighted in green colour is the correct answer. The Option IDs on the
+  right-hand side, appearing as Option 1 ID, Option 2 ID, Option 3 ID & Option 4 ID, shall
+  be read as corresponding to Options A, B, C & D, respectively.
+
+Section : Subjects as per Essential Qualification
+
+Q.1 If a transaction T1 fails midway, which mechanism ensures atomicity?
+Ans      A. Commit timestamp ordering.
+
+           B. Write-ahead logging (WAL) and rollback.
+         C. Normalization.
+
+         D. Deadlock detection.
+
+                                                                                       Question Type : MCQ
+                                                                                         Question ID : 4410091491696
+                                                                                          Option 1 ID : 4410095892545
+                                                                                          Option 2 ID : 4410095892542
+                                                                                          Option 3 ID : 4410095892544
+                 HIMEXAM.COM
+                                                                                          Option 4 ID : 4410095892543
+                                                                                               Status : Answered
+                                                                                      Chosen Option : B
+
+Q.2 In C++ programming language, what will be the output if the condition in an if
+     statement evaluates to false?
+Ans      A. The code block inside the if statement is executed
+         B. An error message is displayed
+
+         C. The program terminates immediately
+
+           D. The code block inside the if statement is skipped
+
+                                                                                       Question Type : MCQ
+                                                                                         Question ID : 4410092013504
+                                                                                          Option 1 ID : 4410097928603
+                                                                                          Option 2 ID : 4410097928605
+                                                                                          Option 3 ID : 4410097928606
+                                                                                          Option 4 ID : 4410097928604
+                                                                                               Status : Answered
+                                                                                      Chosen Option : C
+
+Q.3 Which of the following is a strength of the OSI model?
+Ans      A. It is widely implemented in real-world networks
+
+         B. It is more flexible than the TCP/IP model
+         C. It has fewer layers than the TCP/IP model
+
+           D. It provides a clear and detailed framework for network communication
+
+                                                                                       Question Type : MCQ
+                                                                                         Question ID : 4410091491743
+                                                                                          Option 1 ID : 4410095892726
+                                                                                          Option 2 ID : 4410095892729
+                                                                                          Option 3 ID : 4410095892728
+                                                                                          Option 4 ID : 4410095892727
+                                                                                               Status : Answered
+                                                                                      Chosen Option : D
+
+Q.4 What is the primary function of system software?
+Ans        A. To manage hardware resources and provide a platform for running
+     applications
+         B. To create graphics and multimedia content
+
+         C. To connect to the internet and browse websites
+         D. To perform specific tasks for the user, such as word processing
+
+                                                                                      Question Type : MCQ
+                                                                                         Question ID : 441009298233
+                                                                                          Option 1 ID : 4410091160012
+                                                                                          Option 2 ID : 4410091160013
+                                                                                          Option 3 ID : 4410091160014
+                                                                                          Option 4 ID : 4410091160011
+                                                                                               Status : Answered
+                                                                                      Chosen Option : A
+
+Q.5 In the concept of Automata Theory and Formal Languages, if : Σ = {0,1} then
+     how many strings of length 3 are possible?
+Ans      A. 16
+
+         B. 6
+           C. 8
+
+         D. 4
+
+                                                                                      Question Type : MCQ
+                                                                                         Question ID : 4410092013578
+                                                                                          Option 1 ID : 4410097928902
+                                                                                          Option 2 ID : 4410097928899
+                                                                                          Option 3 ID : 4410097928901
+                                                                                          Option 4 ID : 4410097928900
+                                                                                               Status : Answered
+                                                                                      Chosen Option : C
+
+Q.6 Consider a DLL that calls ExitProcess internally. Which of the following
+     statements is most accurate regarding the consequences of such a call?
+Ans      A. Calling ExitProcess from a DLL only affects other DLLs loaded in the same
+     process, leaving the main application thread running.
+           B. Calling ExitProcess from a DLL immediately terminates the entire host
+     process, potentially bypassing DLL or CRT cleanup routines, and may lead to
+     resource leaks.
+         C. Calling ExitProcess from a DLL is safe in all cases because Windows
+     automatically unloads the DLL before terminating the process.
+         D. Calling ExitProcess from a DLL cleanly terminates only the calling thread,
+     leaving other threads in the host process unaffected.
+
+                                                                                      Question Type : MCQ
+                                                                                         Question ID : 4410091437757
+                                                                                          Option 1 ID : 4410095679740
+                                                                                          Option 2 ID : 4410095679738
+                                                                                          Option 3 ID : 4410095679739
+                                                                                          Option 4 ID : 4410095679737
+                                                                                               Status : Answered
+                                                                                      Chosen Option : D
+
+Q.7 Which of the following best defines an Abstract Data Type (ADT) in data
+    structures?
+Ans     A. A specific algorithm for manipulating data in memory
+
+         B. A logical description of data and its operations
+
+        C. A physical layout of data in computer storage
+
+        D. A hardware component used for organizing data
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410092013459
+                                                                           Option 1 ID : 4410097928425
+                                                                           Option 2 ID : 4410097928423
+                                                                           Option 3 ID : 4410097928426
+                                                                           Option 4 ID : 4410097928424
+                                                                               Status : Answered
+                                                                        Chosen Option : B
+
+Q.8 Which of the following best describes the primary goal of the science of
+    building a compiler?
+Ans     A. To optimize code for maximum performance only
+
+        B. To interpret source code without generating machine code
+
+         C. To efficiently and correctly translate source code into machine code
+        D. To detect and report all possible errors in the source code
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410092013479
+                                                                           Option 1 ID : 4410097928503
+                                                                           Option 2 ID : 4410097928505
+                                                                           Option 3 ID : 4410097928506
+                                                                           Option 4 ID : 4410097928504
+                                                                               Status : Answered
+                                                                        Chosen Option : C
+
+Q.9 In a variable‐sized memory partition scheme using first-fit allocation, which
+    of the following is most likely to occur over time?
+Ans     A. The free‐list remains perfectly ordered by size so allocation is optimal.
+
+         B. The free‐list becomes fragmented with many small leftover holes near the
+    beginning, reducing ability to allocate larger jobs.
+        C. First‐fit inherently coalesces adjacent free holes automatically without extra
+    work.
+        D. Free memory remains mostly in one large contiguous block, minimising
+    fragmentation.
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410091491259
+                                                                           Option 1 ID : 4410095890824
+                                                                           Option 2 ID : 4410095890823
+                                                                           Option 3 ID : 4410095890825
+                                                                           Option 4 ID : 4410095890822
+                                                                               Status : Answered
+                                                                        Chosen Option : B
+
+Q.10 Which statement best describes the role of JavaScript in enhancing
+     interactivity on web pages when used alongside HTML and CSS?
+Ans     A. JavaScript only sends data from forms to servers for processing.
+        B. JavaScript defines the visual appearance of web pages using style rules.
+        C. JavaScript structures content and arranges elements on the page.
+          D. JavaScript updates page elements and responds to user actions in real time.
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013491
+                                                                           Option 1 ID : 4410097928551
+                                                                           Option 2 ID : 4410097928554
+                                                                           Option 3 ID : 4410097928552
+                                                                           Option 4 ID : 4410097928553
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.11 Which of the following best describes the role of software architecture during
+     the development activities in software engineering?
+Ans     A. It focuses only on the coding phase of the development process
+        B. It is primarily used to manage user interfaces
+          C. It guides design and implementation decisions
+        D. It replaces all forms of project documentation
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013497
+                                                                           Option 1 ID : 4410097928578
+                                                                           Option 2 ID : 4410097928575
+                                                                           Option 3 ID : 4410097928576
+                                                                           Option 4 ID : 4410097928577
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Q.12 Under which isolation level can phantom reads occur but dirty reads and
+     non-repeatable reads are prevented?
+Ans     A. Serializable
+        B. Read Uncommitted
+        C. Read Committed
+          D. Repeatable Read
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091449482
+                                                                           Option 1 ID : 4410095726393
+                                                                           Option 2 ID : 4410095726394
+                                                                           Option 3 ID : 4410095726392
+                                                                           Option 4 ID : 4410095726395
+                                                                                Status : Answered
+                                                                        Chosen Option : A
+
+Q.13 Given the alphabet {a, b}. Which regular expression in automata theory
+      represents strings containing zero or more 'a' symbols?
+Ans       A. ab
+          B. a?
+          C. a+
+             D. a*
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410092013583
+                                                                                                 Option 1 ID : 4410097928922
+                                                                                                 Option 2 ID : 4410097928921
+                                                                                                 Option 3 ID : 4410097928920
+                                                                                                 Option 4 ID : 4410097928919
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : D
+
+Q.14 Which statement best demonstrates the principle of encapsulation in object-
+      oriented programming?
+Ans          A. A class restricts direct data access and provides manipulation methods
+          B. A subclass uses methods inherited from its parent class without changes
+          C. A method can change the state of an object without restrictions
+          D. An interface defines method signatures without specifying implementation
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410092013467
+                                                                                                 Option 1 ID : 4410097928458
+                                                                                                 Option 2 ID : 4410097928456
+                                                                                                 Option 3 ID : 4410097928455
+                                                                                                 Option 4 ID : 4410097928457
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : D
+
+Q.15 Which step is essential to correctly insert a new node at the beginning of a
+      singly linked list?
+Ans          A. Set the new node's next pointer to the current head
+          B. Modify the tail pointer to point to the new node
+          C. Traverse to the last node before updating pointers
+          D. Assign the head pointer to the new node before linking it
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410092013462
+                                                                                                 Option 1 ID : 4410097928437
+                                                                                                 Option 2 ID : 4410097928436
+                                                                                                 Option 3 ID : 4410097928435
+                                                                                                 Option 4 ID : 4410097928438
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : B
+
+Q.16 Which of the following stage is not included in three stages of Google
+     Search?
+Ans     A. Indexing
+
+        B. Crawling
+
+          C. Searching
+
+        D. Serving Search Results
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 441009151255
+                                                                           Option 1 ID : 441009600231
+                                                                           Option 2 ID : 441009600230
+                                                                           Option 3 ID : 441009600229
+                                                                           Option 4 ID : 441009600232
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.17 Which statement best describes the size of an array declared as 'double
+     data[10];' in C++?
+Ans     A. The array contains 10 elements indexed from 1 to 10
+
+        B. The array size in bytes is always 10
+
+        C. The array contains 11 elements indexed from 0 to 10
+          D. The array contains 10 elements indexed from 0 to 9
+
+                                                                        Question Type : MCQ
+                              HIMEXAM.COM
+                                                                           Question ID : 4410092013684
+                                                                           Option 1 ID : 4410097929304
+                                                                           Option 2 ID : 4410097929305
+                                                                           Option 3 ID : 4410097929306
+                                                                           Option 4 ID : 4410097929303
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.18 Which of the following best describes the purpose of using a function in a
+     C++ program when handling repetitive calculations?
+Ans     A. It significantly decreases compilation time for large programs
+
+        B. It increases the scope of variables throughout the program
+          C. It modularizes the code and enables reuse of logic multiple times
+
+        D. It reduces the need for syntax checking in the main function
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013507
+                                                                           Option 1 ID : 4410097928616
+                                                                           Option 2 ID : 4410097928618
+                                                                           Option 3 ID : 4410097928617
+                                                                           Option 4 ID : 4410097928615
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Q.19 In the context of FSM simulators, what is the primary role of the transition
+         function?
+Ans            A. It provides output symbols during simulation
+
+               B. It initializes the start state before simulation
+
+                  C. It determines the next state based on current state and input symbol
+
+               D. It stores the input tape for processing
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013652
+                                                                                                                                       Option 1 ID : 4410097929178
+                                                                                                                                       Option 2 ID : 4410097929176
+                                                                                                                                       Option 3 ID : 4410097929177
+                                                                                                                                       Option 4 ID : 4410097929175
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+Q.20 Why use WriteConsole over WriteFile for console output?
+Ans               A. WriteConsole automatically handles Unicode character encoding and
+         console-specific formatting, ensuring reliable output without manual byte handling.
+               B. WriteConsole requires fewer system calls, making it ideal for network-based
+         console output.
+               C. WriteConsole allows writing to multiple consoles simultaneously, unlike
+         WriteFile which is single-threaded
+               D. WriteConsole supports encryption for sensitive console data, while WriteFile
+         does not.
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410091438150
+                                                                                                                                       Option 1 ID : 4410095681286
+                                                                                                                                       Option 2 ID : 4410095681288
+                                                                                                                                       Option 3 ID : 4410095681287
+                                                                                                                                       Option 4 ID : 4410095681285
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.21 A 64 MB DRAM has access time = 60 ns. The processor clock period = 10 ns.
+         If the CPU executes instructions at 1 GHz, what is the stall cycles per
+         memory access for DRAM?
+Ans            A. 10 cycles
+
+               B. 100 cycles
+                  C. 6 cycles
+
+               D. 60 cycles
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410091491193
+                                                                                                                                       Option 1 ID : 4410095890563
+                                                                                                                                       Option 2 ID : 4410095890565
+                                                                                                                                       Option 3 ID : 4410095890562
+                                                                                                                                       Option 4 ID : 4410095890564
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+DOWNLOAD HIMEXAM.COM APP
+
+Q.22 Which statement best describes a key distinction between software
+      engineering and traditional engineering disciplines?
+Ans          A. Software engineering focuses on managing change and evolving
+      requirements throughout development.
+          B. Both require systematic processes to achieve quality outcomes.
+
+          C. Traditional engineering involves more mathematical modeling than software
+      engineering.
+          D. Software engineering projects usually require less team collaboration than
+      traditional engineering.
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410092013547
+                                                                                                 Option 1 ID : 4410097928778
+                                                                                                 Option 2 ID : 4410097928776
+                                                                                                 Option 3 ID : 4410097928775
+                                                                                                 Option 4 ID : 4410097928777
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : A
+
+Q.23 Which LinkedIn feature allows users to showcase their work, such as
+      portfolios, presentations, or documents, directly on their profiles?
+Ans       A. The 'Endorsements' section.
+
+          B. The 'Volunteer Experience' section.
+
+             C. The 'Featured' section.
+
+          D. The 'Publications' section.
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410091209714
+                                                                                                 Option 1 ID : 4410094772371
+                                                                                                 Option 2 ID : 4410094772369
+                                                                                                 Option 3 ID : 4410094772368
+                                                                                                 Option 4 ID : 4410094772370
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : D
+
+Q.24 Consider a relation R(StudentID, Course, Grade). If we perform the operation
+      π                 (R), which of the following is most likely to occur, and how is it
+        Course, Grade
+      handled?
+Ans       A. Duplicate tuples may occur, but they are ignored by the query processor.
+
+          B. No duplicates can occur because every combination of Course and Grade is
+      unique.
+          C. Duplicate elimination must be explicitly requested by the user.
+
+             D. Duplicate tuples may occur, and PROJECT automatically removes them to
+      preserve relation semantics.
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410091449471
+                                                                                                 Option 1 ID : 4410095726350
+                                                                                                 Option 2 ID : 4410095726351
+                                                                                                 Option 3 ID : 4410095726349
+                                                                                                 Option 4 ID : 4410095726348
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : D
+
+Q.25 Consider this code snippet:
+      const obj = { a: 1 };
+      Object.freeze(obj);
+      obj.a = 2;
+      console.log(obj.a);
+      Analyse the code and generate the output
+Ans          A. 1
+
+          B. undefined
+
+          C. 2
+
+          D. Throws error
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410091456354
+                                                                                                 Option 1 ID : 4410095753759
+                                                                                                 Option 2 ID : 4410095753760
+                                                                                                 Option 3 ID : 4410095753758
+                                                                                                 Option 4 ID : 4410095753761
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : A
+
+Q.26 A resolver repeatedly receives SERVFAIL from an authoritative cluster for
+      example.edu while DNSSEC is enabled end‑to‑end. Packet traces show valid
+      RRSIG lifetimes but missing DS at the parent. What change restores
+      validation without touching the child zone content?
+Ans       A. Extend the RRSIG expiration on A and AAAA records in example.edu by
+      doubling TTL​
+          B. Disable negative caching by setting SOA MINIMUM to zero in the child
+
+          C. Add more NS records at the child apex pointing to anycast resolvers​
+
+             D. Publish the DS record for example.edu at the .edu parent to anchor the
+      child’s DNSKEY for validators​
+
+                                                                                             Question Type : MCQ
+                                                                                                Question ID : 4410091448449
+                                                                                                 Option 1 ID : 4410095722285
+                                                                                                 Option 2 ID : 4410095722287
+                                                                                                 Option 3 ID : 4410095722286
+                                                                                                 Option 4 ID : 4410095722284
+                                                                                                      Status : Answered
+                                                                                            Chosen Option : D
+
+Q.27 What aspect of interrupts is directly supported by the FIFO property of
+       queues?
+Ans         A. Merging similar interrupts into one
+
+               B. Processing interrupts in the order they are generated
+
+            C. Prioritizing interrupts based on device type
+
+            D. Skipping repeated interrupts from the same device
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013644
+                                                                                                                 Option 1 ID : 4410097929146
+                                                                                                                 Option 2 ID : 4410097929144
+                                                                                                                 Option 3 ID : 4410097929145
+                                                                                                                 Option 4 ID : 4410097929143
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.28 In a load‑word instruction on a multi‑cycle datapath, which is the correct
+       sequence of ALU roles across cycles?
+Ans         A. IF: ALU performs multiply; ID: ALU performs divide; EX: ALU idle; MEM:
+       address on data bus
+               B. IF: ALU adds PC + 4; ID: ALU decodes opcode; EX: ALU adds base + offset;
+       MEM: memory read; WB: write register
+            C. IF: ALU writes memory; ID: ALU sets branch flag; EX: ALU shifts immediate;
+       MEM: ALU drives control bus
+            D. IF: ALU computes branch target; MEM: ALU performs subtraction; WB: ALU
+       generates opcode
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091448164
+                                                                                                                 Option 1 ID : 4410095721140
+                                                                                                                 Option 2 ID : 4410095721141
+                                                                                                                 Option 3 ID : 4410095721142
+                                                                                                                 Option 4 ID : 4410095721143
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.29 Which of the following statements correctly distinguishes between the
+       operation code field and the addressing mode field in an instruction?
+Ans         A. The operation code field determines operand location, while the addressing
+       mode field defines the operation type.
+            B. Both fields jointly determine the arithmetic operation to perform.
+
+            C. Both fields are only used for I/O operations.
+
+               D. The operation code field specifies what operation to perform, while the
+       addressing mode field specifies how to access operands.
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091435433
+                                                                                                                 Option 1 ID : 4410095670258
+                                                                                                                 Option 2 ID : 4410095670259
+                                                                                                                 Option 3 ID : 4410095670261
+                                                                                                                 Option 4 ID : 4410095670260
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : D
+
+Q.30 In the context of finite automata, which statement most accurately describes
+      the acceptance of an input string by a nondeterministic FSM?
+Ans         A. A string is accepted if at least one computation path leads to an accepting
+      state
+          B. A string is accepted if all computation paths end in accepting states
+
+          C. A string is accepted only if the first computation path reaches an accepting
+      state
+          D. A string is accepted only if the last computation path reaches an accepting
+      state
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092013651
+                                                                                          Option 1 ID : 4410097929174
+                                                                                          Option 2 ID : 4410097929173
+                                                                                          Option 3 ID : 4410097929172
+                                                                                          Option 4 ID : 4410097929171
+                                                                                                Status : Answered
+                                                                                      Chosen Option : A
+
+Q.31 What is another term given to the Lexical analyzer phase of compiler design?
+Ans       A. Loader
+
+            B. Scanner
+
+          C. Optimizer
+
+          D. Parser
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092013585
+                                                                                          Option 1 ID : 4410097928929
+                                                                                          Option 2 ID : 4410097928928
+                                                                                          Option 3 ID : 4410097928927
+                                                                                          Option 4 ID : 4410097928930
+                                                                                                Status : Answered
+                                                                                      Chosen Option : D
+
+Q.32 An operator wants to ensure that a backbone never fragments transit traffic.
+      Which configuration is consistent with IPv4 behavior?
+Ans         A. Enforce DF=1 and rely on Path MTU Discovery using ICMP feedback
+
+          B. Increase TTL to avoid fragmentation on small-MTU links
+
+          C. Clear MF on all packets to prevent routers from fragmenting
+          D. Set DF=0 on ingress to guarantee no router drops packets
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410091448437
+                                                                                          Option 1 ID : 4410095722233
+                                                                                          Option 2 ID : 4410095722235
+                                                                                          Option 3 ID : 4410095722234
+                                                                                          Option 4 ID : 4410095722232
+                                                                                                Status : Answered
+                                                                                      Chosen Option : B
+
+Q.33 What is the key principle behind Deep Reinforcement Learning (DRL)
+       algorithms like Deep Q-Networks (DQN)?
+Ans         A. Training autoencoders to reconstruct input data for feature extraction
+
+               B. Using deep neural networks to approximate value functions for high-
+       dimensional states
+            C. Applying dropout in reinforcement learning policies
+
+            D. Using supervised learning with labeled actions for reward signals
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091456597
+                                                                                                                 Option 1 ID : 4410095754711
+                                                                                                                 Option 2 ID : 4410095754710
+                                                                                                                 Option 3 ID : 4410095754713
+                                                                                                                 Option 4 ID : 4410095754712
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.34 In a customer support call center, callers are usually attended in the order
+       they arrive. Which data structure is MOST suitable?
+Ans         A. Tree
+
+            B. Graph
+
+               C. Queue
+
+            D. Stack
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013572
+                                                                                                                 Option 1 ID : 4410097928878
+                                                                                                                 Option 2 ID : 4410097928877
+                                                                                                                 Option 3 ID : 4410097928875
+                                                                                                                 Option 4 ID : 4410097928876
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.35 Which data structure is most suitable and sufficient for implementing a stack
+       using a linked list?
+Ans            A. Singly linked list
+
+            B. Circular linked list
+
+            C. Doubly linked list
+            D. Array
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013570
+                                                                                                                 Option 1 ID : 4410097928867
+                                                                                                                 Option 2 ID : 4410097928870
+                                                                                                                 Option 3 ID : 4410097928868
+                                                                                                                 Option 4 ID : 4410097928869
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : D
+
+Q.36 Which of the following best describes Azure's approach to offering cloud
+       services compared to other major cloud providers?
+Ans            A. Azure offers integrated services with strong hybrid cloud support.
+            B. Azure targets only small businesses with basic storage services.
+            C. Azure focuses only on offering virtual machines for cloud deployment.
+            D. Azure is dedicated solely to supporting open-source tools for cloud
+       management.
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013490
+                                                                                                                 Option 1 ID : 4410097928548
+                                                                                                                 Option 2 ID : 4410097928549
+                                                                                                                 Option 3 ID : 4410097928547
+                                                                                                                 Option 4 ID : 4410097928550
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : A
+
+Q.37 How does data abstraction work in Java?
+Ans         A. By allowing direct access to private fields
+            B. By exposing all internal details
+               C. By providing a simplified interface while hiding implementation
+            D. By using only public methods
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091448845
+                                                                                                                 Option 1 ID : 4410095723834
+                                                                                                                 Option 2 ID : 4410095723832
+                                                                                                                 Option 3 ID : 4410095723833
+                                                                                                                 Option 4 ID : 4410095723835
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.38 Select the pair of components that are considered as the main parts of a
+       CPU.
+Ans         A. Arithmetic Logic Unit (ALU) and Memory Unit
+               B. Arithmetic Logic Unit (ALU) and Control Unit (CU)
+            C. Input Unit and Output Unit
+            D. Control Unit (CU) and Input Unit
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 441009150606
+                                                                                                                 Option 1 ID : 441009597660
+                                                                                                                 Option 2 ID : 441009597662
+                                                                                                                 Option 3 ID : 441009597663
+                                                                                                                 Option 4 ID : 441009597661
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.39 Which of the following CPU scheduling algorithms may suffer from
+     starvation?
+Ans      A. HRRN and SRTF
+         B. HRRN and SJF
+          C. SJF and SRTF
+         D. Only SJF
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410091437788
+                                                                               Option 1 ID : 4410095679863
+                                                                               Option 2 ID : 4410095679862
+                                                                               Option 3 ID : 4410095679864
+                                                                               Option 4 ID : 4410095679861
+                                                                                    Status : Answered
+                                                                            Chosen Option : D
+
+Q.40 In Domain Name System (DNS), which record type is used to specify the mail
+     server responsible for accepting email messages on behalf of a domain?
+Ans       A. MX
+         B. NS
+         C. PTR
+         D. A
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410091491758
+                                                                               Option 1 ID : 4410095892787
+                                                                               Option 2 ID : 4410095892789
+                                                                               Option 3 ID : 4410095892788
+                                                                               Option 4 ID : 4410095892786
+                                                                                    Status : Answered
+                                                                            Chosen Option : D
+
+Q.41 Which statement best describes the primary advantage of using DHTML
+     buttons over traditional HTML buttons in creating interactive web pages?
+Ans       A. DHTML buttons respond dynamically without page reloads
+         B. DHTML buttons are limited to form submissions only
+         C. DHTML buttons require external plugins for basic effects
+         D. DHTML buttons cannot change their appearance when clicked
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410092013493
+                                                                               Option 1 ID : 4410097928562
+                                                                               Option 2 ID : 4410097928559
+                                                                               Option 3 ID : 4410097928560
+                                                                               Option 4 ID : 4410097928561
+                                                                                    Status : Answered
+                                                                            Chosen Option : A
+
+Q.42 Which control flow statement in C++ is most suitable for selecting among
+       multiple discrete values of a single variable?
+Ans            A. switch statement
+            B. while statement
+            C. for statement
+            D. if-else ladder
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013557
+                                                                                                                 Option 1 ID : 4410097928818
+                                                                                                                 Option 2 ID : 4410097928816
+                                                                                                                 Option 3 ID : 4410097928817
+                                                                                                                 Option 4 ID : 4410097928815
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : A
+
+Q.43 What is the unique address assigned to each web page on the Internet
+       called?
+Ans         A. Hyperlink
+               B. Uniform Resource Locator (URL)
+            C. IP Address
+            D. Domain Name
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 441009649936
+                                                                                                                 Option 1 ID : 4410092554013
+                                                                                                                 Option 2 ID : 4410092554014
+                                                                                                                 Option 3 ID : 4410092554011
+                                                                                                                 Option 4 ID : 4410092554012
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.44 Which symbol is typically used to represent a weak entity set in an ER
+       diagram?
+Ans         A. A single rectangle
+               B. A double rectangle
+            C. A double oval
+            D. A diamond with double lines
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013468
+                                                                                                                 Option 1 ID : 4410097928461
+                                                                                                                 Option 2 ID : 4410097928460
+                                                                                                                 Option 3 ID : 4410097928459
+                                                                                                                 Option 4 ID : 4410097928462
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.45 What is an instruction set in computer organization?
+Ans            A. The complete list of operations a CPU can perform
+            B. The software running on the CPU
+            C. A type of memory storage
+            D. A collection of hardware components
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091437865
+                                                                                                                 Option 1 ID : 4410095680170
+                                                                                                                 Option 2 ID : 4410095680172
+                                                                                                                 Option 3 ID : 4410095680171
+                                                                                                                 Option 4 ID : 4410095680169
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : A
+
+Q.46 What parameter specifies the number of bytes to write in WriteFile?
+Ans         A. Overlapped structure
+            B. Buffer pointer
+               C. Byte count
+            D. File handle
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091438112
+                                                                                                                 Option 1 ID : 4410095681148
+                                                                                                                 Option 2 ID : 4410095681146
+                                                                                                                 Option 3 ID : 4410095681147
+                                                                                                                 Option 4 ID : 4410095681145
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.47 Given the following code, what will be the output? int compute(int a, int b = 2)
+       { return a * b; } int main() { std::cout << compute(3); }
+Ans            A. The function will output 6 as the default value for b is used.
+            B. The function will output 5 because b is uninitialized.
+            C. The program will not compile due to missing parameter.
+            D. The output will be undefined due to missing argument.
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410092013686
+                                                                                                                 Option 1 ID : 4410097929313
+                                                                                                                 Option 2 ID : 4410097929314
+                                                                                                                 Option 3 ID : 4410097929311
+                                                                                                                 Option 4 ID : 4410097929312
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : A
+
+Q.48 Which Objected Oriented Programming feature primarily helps in
+     implementing the concept of “data security”?
+Ans     A. Polymorphism
+
+        B. Abstraction
+
+        C. Inheritance
+
+          D. Encapsulation
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091491959
+                                                                           Option 1 ID : 4410095893519
+                                                                           Option 2 ID : 4410095893517
+                                                                           Option 3 ID : 4410095893520
+                                                                           Option 4 ID : 4410095893518
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.49 The max size for column in MS Excel worksheet is _____.
+Ans     A. 150
+          B. 255
+
+        C. 275
+
+        D. 120
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 441009657711
+                                                                           Option 1 ID : 4410092585244
+                                                                           Option 2 ID : 4410092585243
+                                                                           Option 3 ID : 4410092585246
+                                                                           Option 4 ID : 4410092585245
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.50 Which scenario best illustrates the principle of data abstraction in an object-
+     oriented system?
+Ans     A. A class Car uses multiple inheritance to derive features from Vehicle and
+     Machine simultaneously.
+        B. A program stores all vehicle data in a single global structure accessible to
+     every function.
+          C. A class Car hides its engine details and provides a start() method for users
+     to operate the car without knowing how the engine works.
+        D. A class Car allows users to directly modify its engineTemperature variable to
+     simulate overheating.
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091455441
+                                                                           Option 1 ID : 4410095750066
+                                                                           Option 2 ID : 4410095750065
+                                                                           Option 3 ID : 4410095750063
+                                                                           Option 4 ID : 4410095750064
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Q.51 Which of the following context free grammars contain left recursion?
+     S1:
+     S -> aA
+     A -> ABA
+     A -> a
+     B -> b
+
+     S2:
+     S -> AB
+     A -> Dd
+     B -> b
+     D -> Aa
+     D -> d
+
+     S3:
+     S -> aAB
+     A -> aA
+     A -> a
+     B -> bB
+     B -> b
+Ans      A. Only S1 and S3
+
+           B. Only S1 and S2
+
+         C. Only S1
+
+         D. Only S2 and S3
+
+                                                                                 Question Type : MCQ
+                                                                                    Question ID : 4410092013589
+                                                                                     Option 1 ID : 4410097928945
+                                                                                     Option 2 ID : 4410097928943
+                                                                                     Option 3 ID : 4410097928946
+                                                                                     Option 4 ID : 4410097928944
+                                                                                          Status : Answered
+                                                                                 Chosen Option : B
+
+Q.52 Which component of a website uniquely identifies it on the internet?
+Ans      A. Browser
+
+         B. Chatbox
+
+           C. URL
+
+         D. Cache
+
+                                                                                 Question Type : MCQ
+                                                                                    Question ID : 4410091322426
+                                                                                     Option 1 ID : 4410095221211
+                                                                                     Option 2 ID : 4410095221213
+                                                                                     Option 3 ID : 4410095221212
+                                                                                     Option 4 ID : 4410095221214
+                                                                                          Status : Answered
+                                                                                 Chosen Option : C
+
+Q.53 In MS Word, which of the following actions would LEAST likely be directly
+     initiated from the "File" menu, considering its primary function?
+Ans     A. Creating a new blank document based on a template
+        B. Accessing recently opened Word documents
+        C. Saving the current document with a new name
+          D. Adjusting the page margins of the current document
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 441009347582
+                                                                           Option 1 ID : 4410091356501
+                                                                           Option 2 ID : 4410091356500
+                                                                           Option 3 ID : 4410091356499
+                                                                           Option 4 ID : 4410091356498
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.54 How do services relate to protocols in network layering?
+Ans     A. Protocols are abstract, services are concrete
+        B. Services are implementations, protocols are interfaces
+        C. No relationship
+          D. Services define what is provided, protocols define how
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091445121
+                                                                           Option 1 ID : 4410095709071
+                                                                           Option 2 ID : 4410095709069
+                                                                           Option 3 ID : 4410095709072
+                                                                           Option 4 ID : 4410095709070
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.55 Which process model follows strictly sequential phases?
+Ans       A. Waterfall model
+        B. RAD model
+        C. Spiral model
+        D. Agile model
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013602
+                                                                           Option 1 ID : 4410097928995
+                                                                           Option 2 ID : 4410097928998
+                                                                           Option 3 ID : 4410097928996
+                                                                           Option 4 ID : 4410097928997
+                                                                                Status : Answered
+                                                                        Chosen Option : A
+
+Q.56 ____________ security seeks to minimise the vulnerabilities that these
+      proliferating devices bring to organisations.
+Ans       A. Enpoint
+          B. Cloud
+          C. Network
+            D. IoT
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 441009325069
+                                                                                          Option 1 ID : 4410091266575
+                                                                                          Option 2 ID : 4410091266576
+                                                                                          Option 3 ID : 4410091266577
+                                                                                          Option 4 ID : 4410091266574
+                                                                                               Status : Answered
+                                                                                      Chosen Option : C
+
+Q.57 A developer wants to validate user input in a form before submission. Which
+      JavaScript feature allows this validation to occur directly on the client side?
+Ans       A. Dynamic rendering of the Document Object Model
+          B. Asynchronous requests using XMLHttpRequest
+            C. Event-driven scripting using form input events
+          D. Inline CSS styling within the HTML markup
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092013669
+                                                                                          Option 1 ID : 4410097929243
+                                                                                          Option 2 ID : 4410097929244
+                                                                                          Option 3 ID : 4410097929245
+                                                                                          Option 4 ID : 4410097929246
+                                                                                               Status : Answered
+                                                                                      Chosen Option : C
+
+Q.58 Which action can be performed using the ALTER statement in SQL on an
+      existing table?
+Ans       A. Dropping the entire table from the database
+          B. Changing the values in a column
+            C. Adding a new column to the table
+          D. Selecting data from a table
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092013522
+                                                                                          Option 1 ID : 4410097928676
+                                                                                          Option 2 ID : 4410097928678
+                                                                                          Option 3 ID : 4410097928675
+                                                                                          Option 4 ID : 4410097928677
+                                                                                               Status : Answered
+                                                                                      Chosen Option : B
+
+Q.59 How is durability achieved in ACID transactions?
+Ans       A. By logging changes to non-volatile storage before commit
+
+        B. By ensuring atomic execution
+        C. By isolating concurrent transactions
+
+        D. By maintaining consistency checks
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091441606
+                                                                           Option 1 ID : 4410095695074
+                                                                           Option 2 ID : 4410095695072
+                                                                           Option 3 ID : 4410095695071
+                                                                           Option 4 ID : 4410095695073
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.60 Which cloud service model provides a platform for developers to build,
+     deploy, and manage applications without handling the underlying
+     infrastructure?
+Ans       A. Platform as a Service
+
+        B. Database as a Service
+
+        C. Infrastructure as a Service
+        D. Software as a Service
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013540
+                                                                           Option 1 ID : 4410097928750
+                                                                           Option 2 ID : 4410097928748
+                                                                           Option 3 ID : 4410097928747
+                                                                           Option 4 ID : 4410097928749
+                                                                                Status : Answered
+                                                                        Chosen Option : A
+
+Q.61 Which of the following statements best explains why a ROM is classified as a
+     combinational circuit rather than a sequential circuit?
+Ans     A. Because its stored data can be modified using control signals during
+     operation.
+          B. Because its outputs depend only on the current address inputs, not on any
+     previous state.
+        C. Because it requires a clock signal to synchronize data output.
+        D. Because its memory cells are built from flip-flops that retain previous outputs.
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410091435475
+                                                                           Option 1 ID : 4410095670424
+                                                                           Option 2 ID : 4410095670425
+                                                                           Option 3 ID : 4410095670422
+                                                                           Option 4 ID : 4410095670423
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.62 A development team is tasked with improving the robustness of a mission-
+       critical application. Which coding practice is most aligned with achieving this
+       goal?
+Ans         A. Adding more logging statements for traceability
+
+            B. Using only standardized variable naming conventions
+            C. Relying on compiler optimizations for fault tolerance
+
+              D. Implementing systematic error handling and validation routines
+
+                                                                                                      Question Type : MCQ
+                                                                                                         Question ID : 4410092013676
+                                                                                                          Option 1 ID : 4410097929272
+                                                                                                          Option 2 ID : 4410097929273
+                                                                                                          Option 3 ID : 4410097929274
+                                                                                                          Option 4 ID : 4410097929271
+                                                                                                                Status : Answered
+                                                                                                     Chosen Option : D
+
+Q.63 You want to print only specific pages (for example, pages 2, 4, and 6-8) of
+       your document in Microsoft Word. Which is the correct way to do this from
+       the Print menu?
+Ans         A. Click "Quick Print" without changing any settings
+
+              B. Type "2,4,6-8" in the "Pages" box and click "Print"
+
+            C. Change the font size of the pages you want to print
+            D. Select "Print All Pages" and click "Print"
+
+                                                                                                      Question Type : MCQ
+                                                                                                         Question ID : 441009977390
+                                                                                                          Option 1 ID : 4410093862328
+                                                                                                          Option 2 ID : 4410093862326
+                                                                                                          Option 3 ID : 4410093862329
+                                                                                                          Option 4 ID : 4410093862327
+                                                                                                                Status : Answered
+                                                                                                     Chosen Option : B
+
+Q.64 Which of the following statements accurately describes a key difference
+       between array-based and linked list-based stack implementations?
+Ans         A. Linked list-based stacks use less memory than array-based stacks for all
+       cases.
+              B. Array-based stacks have a fixed capacity, while linked list-based stacks can
+       grow dynamically.
+            C. Array-based stacks can grow dynamically, while linked list-based stacks have
+       a fixed capacity.
+            D. Both implementations require resizing operations when full.
+
+                                                                                                      Question Type : MCQ
+                                                                                                         Question ID : 4410092013516
+                                                                                                          Option 1 ID : 4410097928652
+                                                                                                          Option 2 ID : 4410097928651
+                                                                                                          Option 3 ID : 4410097928654
+                                                                                                          Option 4 ID : 4410097928653
+                                                                                                                Status : Answered
+                                                                                                     Chosen Option : B
+
+Q.65 What is the CORRECT term for software designed by hackers to gain illegal
+       access to systems and cause damage?
+Ans         A. Encryption
+
+               B. Malware
+
+            C. Firewall
+
+            D. Antivirus
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 441009119886
+                                                                                                                 Option 1 ID : 441009476646
+                                                                                                                 Option 2 ID : 441009476644
+                                                                                                                 Option 3 ID : 441009476643
+                                                                                                                 Option 4 ID : 441009476645
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.66 In a modern multicore CPU, private L1 caches are typically split, while the
+       shared last-level cache is unified. Which configuration statement is correct?
+Ans            A. L1 is split into I-cache and D-cache per core, while the LLC (e.g., L3) is
+       unified and shared
+            B. L2 is always shared by all sockets in a multi-socket system
+
+            C. L3 is split into separate per-core instruction and data caches
+
+            D. L1 is unified and shared across all cores
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091448176
+                                                                                                                 Option 1 ID : 4410095721197
+                                                                                                                 Option 2 ID : 4410095721199
+                                                                                                                 Option 3 ID : 4410095721198
+                                                                                                                 Option 4 ID : 4410095721196
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.67 Which of the following is a valid way to comment out a single line of
+       JavaScript code?
+Ans
+            A. <!-- This is a comment -->
+
+            B. /* This is a comment */
+               C. // This is a comment
+
+            D. # This is a comment
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091492013
+                                                                                                                 Option 1 ID : 4410095893729
+                                                                                                                 Option 2 ID : 4410095893731
+                                                                                                                 Option 3 ID : 4410095893730
+                                                                                                                 Option 4 ID : 4410095893732
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.68 Which declaration correctly stores string HELLO in C programming
+         language?
+Ans            A. char s = "HELLO";
+                  B. char s[] = "HELLO";
+               C. char s = 'HELLO';
+               D. char s[] = 'HELLO';
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013613
+                                                                                                                                       Option 1 ID : 4410097929040
+                                                                                                                                       Option 2 ID : 4410097929039
+                                                                                                                                       Option 3 ID : 4410097929042
+                                                                                                                                       Option 4 ID : 4410097929041
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.69 Given the following grammar: S -> A B A -> a | ε B -> b Which of the following
+         statements about the FIRST and FOLLOW sets is correct?
+Ans            A. FIRST(A) contains b, and FOLLOW(A) contains a.
+               B. FIRST(A) does not contain epsilon, and FOLLOW(A) is empty.
+               C. FIRST(A) contains a, and FOLLOW(A) contains S.
+                  D. FIRST(A) contains epsilon, and FOLLOW(A) contains b.
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013483
+                                                                                                                                       Option 1 ID : 4410097928519
+                                                                                                                                       Option 2 ID : 4410097928522
+                                                                                                                                       Option 3 ID : 4410097928521
+                                                                                                                                       Option 4 ID : 4410097928520
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+Q.70 Which of the following is a common application area of Artificial Intelligence
+         in the field of healthcare?
+Ans            A. Automated game testing tools
+               B. Intelligent traffic signal control
+                  C. Medical diagnosis support systems
+               D. Automated stock trading platforms
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013485
+                                                                                                                                       Option 1 ID : 4410097928530
+                                                                                                                                       Option 2 ID : 4410097928529
+                                                                                                                                       Option 3 ID : 4410097928528
+                                                                                                                                       Option 4 ID : 4410097928527
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+Q.71 What is a feature of non-preemptive scheduling?
+Ans               A. Once started, a process runs to completion
+               B. Always uses time quanta
+               C. Processes can be interrupted
+               D. Prioritizes short processes
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410091438159
+                                                                                                                                       Option 1 ID : 4410095681322
+                                                                                                                                       Option 2 ID : 4410095681323
+                                                                                                                                       Option 3 ID : 4410095681321
+                                                                                                                                       Option 4 ID : 4410095681324
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.72 A research organization requires a collaborative platform accessible globally
+         with minimal IT overhead. Which SaaS advantage best addresses this
+         requirement?
+Ans            A. Ability to modify application source code
+                  B. Rapid deployment without local installation
+               C. Customization of underlying server hardware
+               D. Support for custom application compilation
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013666
+                                                                                                                                       Option 1 ID : 4410097929234
+                                                                                                                                       Option 2 ID : 4410097929233
+                                                                                                                                       Option 3 ID : 4410097929232
+                                                                                                                                       Option 4 ID : 4410097929231
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.73 Which command is commonly used in Git to copy repository from remote
+         server to local system?
+Ans               A. git clone
+               B. git commit
+               C. git status
+               D. git push
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092013605
+                                                                                                                                       Option 1 ID : 4410097929008
+                                                                                                                                       Option 2 ID : 4410097929009
+                                                                                                                                       Option 3 ID : 4410097929010
+                                                                                                                                       Option 4 ID : 4410097929007
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.74 Which statement best describes the result of applying the 'project' operator
+     in relational algebra to a relation?
+Ans      A. It produces a relation with all columns and all rows from the original relation,
+     keeping duplicates.
+          B. It selects columns and removes duplicate rows.
+
+         C. It produces a relation with selected columns from the original relation, but
+     keeps all duplicate rows.
+         D. It produces a relation with only those rows that satisfy a given condition, not
+     affecting columns.
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410092013469
+                                                                               Option 1 ID : 4410097928466
+                                                                               Option 2 ID : 4410097928463
+                                                                               Option 3 ID : 4410097928464
+                                                                               Option 4 ID : 4410097928465
+                                                                                    Status : Answered
+                                                                            Chosen Option : C
+
+Q.75 Consider a Computer Network scenario. In a packet-switched network, what
+     happens if a packet encounters congestion?
+Ans      A. The packet is rerouted
+
+         B. The packet is delivered out of order
+          C. The packet waits in a queue
+
+         D. The packet is discarded
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410091491747
+                                                                               Option 1 ID : 4410095892743
+                                                                               Option 2 ID : 4410095892745
+                                                                               Option 3 ID : 4410095892744
+                                                                               Option 4 ID : 4410095892742
+                                                                                    Status : Answered
+                                                                            Chosen Option : A
+
+Q.76 Which term refers to the operation that removes the top element from a stack
+     in standard stack terminology?
+Ans      A. Push
+         B. Update
+
+          C. Pop
+
+         D. Peek
+
+                                                                             Question Type : MCQ
+                                                                               Question ID : 4410092013641
+                                                                               Option 1 ID : 4410097929131
+                                                                               Option 2 ID : 4410097929133
+                                                                               Option 3 ID : 4410097929134
+                                                                               Option 4 ID : 4410097929132
+                                                                                    Status : Answered
+                                                                            Chosen Option : C
+
+Q.77 In image recognition, how is deep learning applied?
+Ans         A. By rule-based if-then statements
+            B. By manual feature extraction
+               C. By hierarchical feature learning through convolutional layers
+            D. By simple linear regression
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091470243
+                                                                                                                 Option 1 ID : 4410095808905
+                                                                                                                 Option 2 ID : 4410095808903
+                                                                                                                 Option 3 ID : 4410095808902
+                                                                                                                 Option 4 ID : 4410095808904
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : C
+
+Q.78 Consider a scenario where a class “Outer” contains a non-static nested class
+       “Inner”. Which of the following is the ONLY valid way to instantiate Inner
+       from a method within a separate class “AnotherClass”?
+Ans            A. Inner obj = new Outer().new Inner();
+            B. Inner obj = new Outer.Inner();
+            C. Inner obj = Outer.Inner.new();
+            D. Inner obj = Outer.new Inner();
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 4410091492009
+                                                                                                                 Option 1 ID : 4410095893713
+                                                                                                                 Option 2 ID : 4410095893715
+                                                                                                                 Option 3 ID : 4410095893716
+                                                                                                                 Option 4 ID : 4410095893714
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.79 In MS PowerPoint, which tab allows you to change the font style of the text
+       on your slides?
+Ans            A. Home
+            B. Design
+            C. Transitions
+            D. Insert
+
+                                                                                                             Question Type : MCQ
+                                                                                                                Question ID : 441009209653
+                                                                                                                 Option 1 ID : 441009823870
+                                                                                                                 Option 2 ID : 441009823872
+                                                                                                                 Option 3 ID : 441009823873
+                                                                                                                 Option 4 ID : 441009823871
+                                                                                                                        Status : Answered
+                                                                                                            Chosen Option : A
+
+Q.80 Which of the following statements about formatting text in MS Word 2021 is
+        true?
+Ans             A. The "Font" group on the "Home" tab allows users to change text style, size,
+        and apply bold, italics, or underline.
+             B. Formatting text in MS Word 2021 is only possible while creating the document,
+        not after.
+             C. Text formatting options in Word 2021 are limited to color changes only.
+
+             D. Once text is typed, its font style and size cannot be modified.
+
+                                                                                                                       Question Type : MCQ
+                                                                                                                          Question ID : 4410091239788
+                                                                                                                           Option 1 ID : 4410094892603
+                                                                                                                           Option 2 ID : 4410094892602
+                                                                                                                           Option 3 ID : 4410094892605
+                                                                                                                           Option 4 ID : 4410094892604
+                                                                                                                                  Status : Answered
+                                                                                                                      Chosen Option : A
+
+Q.81 What is the use of Input buffering in the lexical analysis phase of compiler
+        design?
+Ans          A. Generate extra tokens that are not present in the program
+                B. Increase the efficiency of lexical analysis by reducing disk access
+
+             C. To perform syntax anaysis directly without using parse tree
+
+             D. Reduce the memory requirement and symbol table size
+
+                                                                                                                       Question Type : MCQ
+                                                                                                                          Question ID : 4410092013587
+                                                                                                                           Option 1 ID : 4410097928938
+                                                                                                                           Option 2 ID : 4410097928937
+                                                                                                                           Option 3 ID : 4410097928935
+                                                                                                                           Option 4 ID : 4410097928936
+                                                                                                                                  Status : Answered
+                                                                                                                      Chosen Option : B
+
+Q.82 In an associative memory system, the key register (K) defines the bit-level
+        comparison behavior during a search. Which of the following statements
+        accurately describes its technical function?
+Ans          A. It contains the search argument that is simultaneously compared against all
+        memory words.
+             B. It stores the result vector indicating which memory words match the argument.
+             C. It sequentially selects memory addresses for comparison with the argument
+        register.
+                D. It acts as a bitwise mask, enabling comparison only for argument bits
+        corresponding to logical 1s in the key register.
+
+                                                                                                                       Question Type : MCQ
+                                                                                                                          Question ID : 4410091435482
+                                                                                                                           Option 1 ID : 4410095670452
+                                                                                                                           Option 2 ID : 4410095670451
+                                                                                                                           Option 3 ID : 4410095670450
+                                                                                                                           Option 4 ID : 4410095670453
+                                                                                                                                  Status : Answered
+                                                                                                                      Chosen Option : C
+
+Q.83 You are designing an optimizing compiler using the CPF transfer function.
+     When analyzing a loop where the induction variable i is initialized as i = 0, but
+     is incremented as i = i + 1 within the loop body, what constant value, if any,
+     does the transfer function assign to i after the loop?
+Ans       A. The transfer function assigns 0 to i after the loop.
+        B. The transfer function assigns ⊥ to i after the loop.
+        C. The transfer function assigns 1 to i after the loop.
+        D. The transfer function assigns ⊤ to i after the loop.
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013663
+                                                                           Option 1 ID : 4410097929220
+                                                                           Option 2 ID : 4410097929222
+                                                                           Option 3 ID : 4410097929221
+                                                                           Option 4 ID : 4410097929219
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Q.84 Which of the following is an application of Finite state automata?
+Ans     A. Syntax analysis in compilers
+        B. Matrix inversion
+          C. Lexical analysis in compilers
+        D. Semantic analysis in compilers
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092013580
+                                                                           Option 1 ID : 4410097928908
+                                                                           Option 2 ID : 4410097928909
+                                                                           Option 3 ID : 4410097928910
+                                                                           Option 4 ID : 4410097928907
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Q.85 A bank needs reliable Internet for transactions. What device and
+     ISP service best supports this requirement?
+Ans
+        A. Use hub, access Internet via dial-up
+        B. Conﬁgure modem, connect with Wi-Fi service
+          C. Deploy router, rely on high-speed broadband
+        D. Install Ethernet card, use dial-up access
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 441009271678
+                                                                           Option 1 ID : 4410091055489
+                                                                           Option 2 ID : 4410091055487
+                                                                           Option 3 ID : 4410091055488
+                                                                           Option 4 ID : 4410091055486
+                                                                                Status : Answered
+                                                                        Chosen Option : C
+
+Section : General Awareness
+
+Q.1 Which region borders Himachal Pradesh to the east, forming part of its
+       landlocked boundary?
+Ans         A. Punjab
+
+            B. Haryana
+
+            C. Jammu and Kashmir
+
+              D. Tibet (China)
+
+                                                                                                            Question Type : MCQ
+                                                                                                                Question ID : 4410092019502
+                                                                                                                 Option 1 ID : 4410097952052
+                                                                                                                 Option 2 ID : 4410097952051
+                                                                                                                 Option 3 ID : 4410097952050
+                                                                                                                 Option 4 ID : 4410097952049
+                                                                                                                       Status : Answered
+                                                                                                            Chosen Option : D
+
+Q.2 The given sentence has been divided into different segments. Rearrange all
+       the segments to form a coherent statement.
+       case of an 11-year-old boy (P)/ The Review published the extraordinary (Q)/
+       with exceptional mathematical abilities (R)/ on 25 November 1915, the
+       American newspaper(S)
+Ans         A. PRQS
+            B. QSPR
+
+            C. RSQP
+
+              D. SQPR
+
+                                                                                                            Question Type : MCQ
+                                                                                                                Question ID : 4410091385547
+                                                                                                                 Option 1 ID : 4410095472906
+                                                                                                                 Option 2 ID : 4410095472905
+                                                                                                                 Option 3 ID : 4410095472907
+                                                                                                                 Option 4 ID : 4410095472904
+                                                                                                                       Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.3 Which of the following correctly describes a Nadu in the Chola administrative
+       structure during the 11th century?
+Ans         A. A merchant guild supervising trade taxation
+
+              B. A territorial unit comprising a group of villages
+
+            C. A royal office responsible for treasury management
+            D. A temple-based judicial council for disputes
+
+                                                                                                            Question Type : MCQ
+                                                                                                                Question ID : 4410092019781
+                                                                                                                 Option 1 ID : 4410097953155
+                                                                                                                 Option 2 ID : 4410097953158
+                                                                                                                 Option 3 ID : 4410097953156
+                                                                                                                 Option 4 ID : 4410097953157
+                                                                                                                       Status : Answered
+                                                                                                            Chosen Option : B
+
+Q.4 Identify the antonym of the highlighted word in the sentence.
+
+        His reluctant agreement surprised everyone in the meeting.
+Ans           A. unanimous
+              B. doubtful
+              C. sudden
+                 D. eager
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                      Question ID : 4410091673409
+                                                                                                                                       Option 1 ID : 4410096603505
+                                                                                                                                       Option 2 ID : 4410096603503
+                                                                                                                                       Option 3 ID : 4410096603504
+                                                                                                                                       Option 4 ID : 4410096603502
+                                                                                                                                               Status : Answered
+                                                                                                                                 Chosen Option : D
+
+Q.5 निम्नलिखित वाक्य को स्थानवाचक क्रि                   या-विशेषण द्वाारा पूर्ण करें।
+        मैंने अपना बैग ___ कुर्सी        पर रख दिया है।
+Ans           A. एक
+                 B. यहीं
+              C. कल
+              D. आज
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                      Question ID : 4410091117181
+                                                                                                                                       Option 1 ID : 4410094404615
+                                                                                                                                       Option 2 ID : 4410094404612
+                                                                                                                                       Option 3 ID : 4410094404613
+                                                                                                                                       Option 4 ID : 4410094404614
+                                                                                                                                               Status : Answered
+                                                                                                                                 Chosen Option : A
+
+Q.6 In which legislative year did Himachal Pradesh enact the amendment
+        increasing reservation for women to 50% in Panchayati Raj Institutions?
+Ans              A. Amendment Act of 2008
+              B. Amendment Act of 2005
+              C. Amendment Act of 2011
+              D. Amendment Act of 2015
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                      Question ID : 4410092079466
+                                                                                                                                       Option 1 ID : 4410098186162
+                                                                                                                                       Option 2 ID : 4410098186161
+                                                                                                                                       Option 3 ID : 4410098186163
+                                                                                                                                       Option 4 ID : 4410098186164
+                                                                                                                                               Status : Answered
+                                                                                                                                 Chosen Option : B
+
+Q.7 The theme of National Science Day 2026, celebrated by the Ministry of
+    Science and Technology, was which of the following?
+Ans     A. Science for Sustainable Development
+         B. Women in Science: Catalysing Viksit Bharat
+        C. Science and Technology for Inclusive Growth
+        D. Innovation and Research for Atmanirbhar Bharat
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410092058777
+                                                                           Option 1 ID : 4410098105039
+                                                                           Option 2 ID : 4410098105038
+                                                                           Option 3 ID : 4410098105037
+                                                                           Option 4 ID : 4410098105036
+                                                                               Status : Answered
+                                                                        Chosen Option : D
+
+Q.8 In a certain code language, ‘conflict of interest’ is coded as ‘tg pu bv’ and
+    ‘interest in investment’ is coded as ‘kb tg cn’. How is ‘interest’ coded in the
+    given language? (All the codes are two-letter codes only.)
+Ans      A. tg
+        B. kb
+        C. bv
+        D. cn
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410091462029
+                                                                           Option 1 ID : 4410095776221
+                                                                           Option 2 ID : 4410095776218
+                                                                           Option 3 ID : 4410095776220
+                                                                           Option 4 ID : 4410095776219
+                                                                               Status : Answered
+                                                                        Chosen Option : A
+
+Q.9 Which of the following is a notable attraction in Spiti Valley?
+Ans     A. Kangra Fort
+        B. Sissu Lake
+        C. Parvati Temple
+         D. Key Monastery
+
+                                                                        Question Type : MCQ
+                                                                          Question ID : 4410092043617
+                                                                           Option 1 ID : 4410098046874
+                                                                           Option 2 ID : 4410098046876
+                                                                           Option 3 ID : 4410098046875
+                                                                           Option 4 ID : 4410098046877
+                                                                               Status : Answered
+                                                                        Chosen Option : D
+
+Q.10 In April 2026, National Highways Authority of India announced the ‘Arogya
+     Van’ initiative for which purpose?
+Ans     A. Installation of solar lighting systems
+        B. Expansion of green highway corridors
+        C. Development of roadside logistics zones
+          D. Plantation of medicinal tree species
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092058782
+                                                                           Option 1 ID : 4410098105059
+                                                                           Option 2 ID : 4410098105057
+                                                                           Option 3 ID : 4410098105058
+                                                                           Option 4 ID : 4410098105056
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.11 In which year were the economic reforms associated with Liberalisation,
+     Privatisation and Globalisation (LPG) introduced in India?
+Ans     A. 1995
+          B. 1991
+        C. 1980
+        D. 2000
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092019733
+                                                                           Option 1 ID : 4410097952965
+                                                                           Option 2 ID : 4410097952964
+                                                                           Option 3 ID : 4410097952963
+                                                                           Option 4 ID : 4410097952966
+                                                                                Status : Answered
+                                                                        Chosen Option : A
+
+Q.12 Which combination of elements is most commonly found in the molecules
+     that make up living organisms?
+Ans       A. Carbon, hydrogen, oxygen, and nitrogen
+        B. Zinc, copper, cobalt, and iodine
+        C. Sodium, chlorine, potassium, and magnesium
+        D. Calcium, phosphorus, sulfur, and iron
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092019469
+                                                                           Option 1 ID : 4410097951919
+                                                                           Option 2 ID : 4410097951918
+                                                                           Option 3 ID : 4410097951920
+                                                                           Option 4 ID : 4410097951917
+                                                                                Status : Answered
+                                                                        Chosen Option : A
+
+Q.13 दिए गए वाक्यों को ध्यान से पढ़ें और एकवचन कीदृष्टिसे बेमेल वाक्य का चयन करें-
+Ans       A. हरि हमारे मामा हैं।
+
+           B. बालक मैदान में खेल रहे हैं।
+          C. फूल खिल गया है।
+          D. वह अपनी किताब पढ़ रहा है।
+
+                                                                                     Question Type : MCQ
+                                                                                        Question ID : 4410092023318
+                                                                                        Option 1 ID : 4410097966995
+                                                                                        Option 2 ID : 4410097966994
+                                                                                        Option 3 ID : 4410097966992
+                                                                                        Option 4 ID : 4410097966993
+                                                                                             Status : Answered
+                                                                                    Chosen Option : B
+
+Q.14 Which of the following states does NOT share a boundary with Himachal
+      Pradesh?
+Ans       A. Haryana
+           B. Rajasthan
+          C. Punjab
+          D. Uttar Pradesh
+
+                                                                                     Question Type : MCQ
+                                                                                        Question ID : 4410092033748
+                                                                                        Option 1 ID : 4410098008120
+                                                                                        Option 2 ID : 4410098008119
+                                                                                        Option 3 ID : 4410098008121
+                                                                                        Option 4 ID : 4410098008118
+                                                                                             Status : Answered
+                                                                                    Chosen Option : B
+
+Q.15 What role do self-help groups (SHGs) play in improving income among
+      women in Himachal Pradesh?
+Ans       A. Provide large factory employment
+          B. Distribute farming subsidies
+           C. Enable collective savings and micro-enterprises
+          D. Offer government jobs to women
+
+                                                                                     Question Type : MCQ
+                                                                                        Question ID : 4410091992630
+                                                                                        Option 1 ID : 4410097848119
+                                                                                        Option 2 ID : 4410097848118
+                                                                                        Option 3 ID : 4410097848117
+                                                                                        Option 4 ID : 4410097848120
+                                                                                             Status : Answered
+                                                                                    Chosen Option : C
+
+Q.16 निम्नलिखित वाक्यांश के लिए दिए गए विकल्पों में से सही सार्थक शब्द चुनिए-
+      "बिना पलक या निमिष गिराए"
+Ans       A. सव्यसाची
+
+          B. सहोदर
+
+          C. अपरिमेय
+            D. निर्निमेष
+
+                                                                                           Question Type : MCQ
+                                                                                             Question ID : 4410092033075
+                                                                                              Option 1 ID : 4410098005843
+                                                                                              Option 2 ID : 4410098005841
+                                                                                              Option 3 ID : 4410098005840
+                                                                                              Option 4 ID : 4410098005842
+                                                                                                    Status : Answered
+                                                                                          Chosen Option : B
+
+Q.17 A chemist is tasked with distinguishing between a solid element and a solid
+      compound that appear visually similar. Which method would most effectively
+      identify the difference between them?
+Ans       A. Compare the melting temperatures of both samples under controlled
+      laboratory conditions.
+            B. Chemically decompose each sample to determine whether simpler
+      substances are formed.
+          C. Examine the surface structure of both samples using a laboratory microscope.
+          D. Measure the solubility behavior of both samples in water at room temperature.
+
+                                                                                           Question Type : MCQ
+                                                                                             Question ID : 4410092019399
+                                                                                              Option 1 ID : 4410097951642
+                                                                                              Option 2 ID : 4410097951641
+                                                                                              Option 3 ID : 4410097951644
+                                                                                              Option 4 ID : 4410097951643
+                                                                                                    Status : Answered
+                                                                                          Chosen Option : D
+
+Q.18 Choose the correct one word substitute:
+      A person who loves and collects books
+Ans       A. Philanthropist
+
+          B. Cynophile
+            C. Bibliophile
+
+          D. Misanthrope
+
+                                                                                           Question Type : MCQ
+                                                                                             Question ID : 4410091497970
+                                                                                              Option 1 ID : 4410095916945
+                                                                                              Option 2 ID : 4410095916947
+                                                                                              Option 3 ID : 4410095916944
+                                                                                              Option 4 ID : 4410095916946
+                                                                                                    Status : Answered
+                                                                                          Chosen Option : C
+
+Q.19 In the circulatory system, which structure ensures that blood flows in only
+         one direction and prevents backflow within the heart?
+Ans            A. Blood vessels
+
+               B. Ventricles
+
+                  C. Heart valves
+
+               D. Atria
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092019466
+                                                                                                                                       Option 1 ID : 4410097951907
+                                                                                                                                       Option 2 ID : 4410097951905
+                                                                                                                                       Option 3 ID : 4410097951908
+                                                                                                                                       Option 4 ID : 4410097951906
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+Q.20 Which folk dance is performed during Mahasu Jatar in Himachal Pradesh?
+Ans            A. Luddi
+               B. Jhamakda
+
+                  C. Natti
+
+               D. Dhure
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092019525
+                                                                                                                                       Option 1 ID : 4410097952141
+                                                                                                                                       Option 2 ID : 4410097952142
+                                                                                                                                       Option 3 ID : 4410097952144
+                                                                                                                                       Option 4 ID : 4410097952143
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.21 Select the pair which follows the same pattern as that followed by the two
+         pairs given below. Both pairs follow the same pattern.
+         QKT : UOX
+         FJM : JNQ.
+Ans            A. DFJ : HNL
+
+                  B. BGL : FKP
+
+               C. GHI : JKL
+               D. BGL : DKM
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410091579079
+                                                                                                                                       Option 1 ID : 4410096237501
+                                                                                                                                       Option 2 ID : 4410096237500
+                                                                                                                                       Option 3 ID : 4410096237502
+                                                                                                                                       Option 4 ID : 4410096237503
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : B
+
+Q.22 The Southwest Monsoon winds originate over which of the following before
+     entering the Indian peninsula?
+Ans     A. Arctic Ocean
+        B. Mediterranean Sea
+        C. Caspian Sea
+          D. Indian Ocean
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092020533
+                                                                           Option 1 ID : 4410097956174
+                                                                           Option 2 ID : 4410097956171
+                                                                           Option 3 ID : 4410097956173
+                                                                           Option 4 ID : 4410097956172
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.23 Which of the following best explains why electrical wires are typically coated
+     with plastic?
+Ans       A. Plastic prevents electric current from escaping the wire and causing shocks.
+        B. Plastic improves the transmission of electrical signals through the wire.
+        C. Plastic allows the wire to withstand high temperatures without melting.
+        D. Plastic makes the wire stronger and more durable than metal.
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092019403
+                                                                           Option 1 ID : 4410097951658
+                                                                           Option 2 ID : 4410097951657
+                                                                           Option 3 ID : 4410097951659
+                                                                           Option 4 ID : 4410097951660
+                                                                                Status : Answered
+                                                                        Chosen Option : B
+
+Q.24 In April 2026, India added its 99th Ramsar Site with the inclusion of which
+     wetland in Uttar Pradesh?
+Ans     A. Nawabganj Bird Sanctuary
+        B. Sur Sarovar Lake
+          C. Shekha Jheel
+        D. Bakhira Wetland
+
+                                                                        Question Type : MCQ
+                                                                           Question ID : 4410092058787
+                                                                           Option 1 ID : 4410098105077
+                                                                           Option 2 ID : 4410098105076
+                                                                           Option 3 ID : 4410098105079
+                                                                           Option 4 ID : 4410098105078
+                                                                                Status : Answered
+                                                                        Chosen Option : D
+
+Q.25 वाक्य में रेखांकित मुहावरे का सही अर्थ चुनिए-
+         लगातार भारी नुकसान होने के कारण आखिरकार बड़ीी कंपनी के मालिक का भी टाट उलट गया।
+Ans            A. दुकान की      सजावट बदलना
+
+               B. व्यापार का विस्तार होना
+                  C. दिवाला निकलना या पूरी तरह घाटा होना
+               D. नया व्यवसाय शुरू करना
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092023955
+                                                                                                                                       Option 1 ID : 4410097969512
+                                                                                                                                       Option 2 ID : 4410097969513
+                                                                                                                                       Option 3 ID : 4410097969514
+                                                                                                                                       Option 4 ID : 4410097969515
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : C
+
+Q.26 The Panchayat Samiti constituted under Section 78 of the Himachal Pradesh
+         Panchayati Raj Act, 1994, is a local self-government institution at which
+         level?
+Ans            A. Village level
+               B. State level
+                  C. Block level
+               D. District level
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410092019460
+                                                                                                                                       Option 1 ID : 4410097951881
+                                                                                                                                       Option 2 ID : 4410097951884
+                                                                                                                                       Option 3 ID : 4410097951882
+                                                                                                                                       Option 4 ID : 4410097951883
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.27 निम्नलिखित वाक्य के रेखांकित शब्द का पर्या                  यवाची कौन-सा विकल्प नहीं है?
+         'इस कार्यक्रम के मुख्य अतिथि आ गये हैं।'
+Ans               A. मोहित
+
+               B. प्रमुख
+               C. प्रधान
+               D. खास
+
+                                                                                                                                  Question Type : MCQ
+                                                                                                                                       Question ID : 4410091515674
+                                                                                                                                       Option 1 ID : 4410095986100
+                                                                                                                                       Option 2 ID : 4410095986098
+                                                                                                                                       Option 3 ID : 4410095986097
+                                                                                                                                       Option 4 ID : 4410095986099
+                                                                                                                                               Status : Answered
+                                                                                                                                  Chosen Option : A
+
+Q.28 According to the Himachal Pradesh Economic Survey 2025–26, a major
+      feature of structural transformation in the State’s economy is that:
+Ans       A. Industries contribute the entire share of growth
+
+            B. Services and industries dominate the State economy
+
+          C. Hydropower remains the sole driver of development
+
+          D. Agriculture remains the leading source of income
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092019509
+                                                                                          Option 1 ID : 4410097952078
+                                                                                          Option 2 ID : 4410097952079
+                                                                                          Option 3 ID : 4410097952080
+                                                                                          Option 4 ID : 4410097952077
+                                                                                                Status : Answered
+                                                                                      Chosen Option : C
+
+Q.29 Which of the following best explains the constitutional status of Panchayati
+      Raj Institutions (PRIs) under the 73rd Constitutional Amendment Act, 1992?
+Ans       A. Panchayati Raj Institutions are centrally controlled rural administrative units
+      functioning under direct Union Government supervision
+            B. Panchayati Raj Institutions are constitutionally mandated rural local bodies
+      with powers and responsibilities to be devolved by State Legislatures
+          C. Panchayati Raj Institutions are advisory rural committees without any
+      constitutional recognition or statutory backing
+          D. Panchayati Raj Institutions are voluntary rural associations created through
+      executive orders of State Governments
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410092020944
+                                                                                          Option 1 ID : 4410097957817
+                                                                                          Option 2 ID : 4410097957818
+                                                                                          Option 3 ID : 4410097957815
+                                                                                          Option 4 ID : 4410097957816
+                                                                                                Status : Answered
+                                                                                      Chosen Option : B
+
+Q.30 Choose the sentence from the options below that uses the adverb correctly.
+Ans       A. He runs fastly.
+
+            B. He runs fast.
+
+          C. He runs fastly than me.
+          D. He runs more fast.
+
+                                                                                       Question Type : MCQ
+                                                                                          Question ID : 4410091475123
+                                                                                          Option 1 ID : 4410095828044
+                                                                                          Option 2 ID : 4410095828043
+                                                                                          Option 3 ID : 4410095828041
+                                                                                          Option 4 ID : 4410095828042
+                                                                                                Status : Answered
+                                                                                      Chosen Option : B
+
+Q.31 Each letter in the word TRANQUIL is changed to the letter immediately
+       preceding it in the English alphabetical order and then all the letters thus
+       formed are arranged in alphabetical order. Which of the following letters will
+       be fifth from the left in the new group of letters thus formed?
+Ans        A. M
+
+             B. Q
+
+           C. T
+
+           D. Z
+
+                                                                                              Question Type : MCQ
+                                                                                                 Question ID : 4410091406134
+                                                                                                 Option 1 ID : 4410095553684
+                                                                                                 Option 2 ID : 4410095553686
+                                                                                                 Option 3 ID : 4410095553685
+                                                                                                 Option 4 ID : 4410095553683
+                                                                                                       Status : Answered
+                                                                                             Chosen Option : B
+
+Q.32 In the following question, a statement has been given with highlighted text.
+       You are required to replace the text with the correct proverb from the given
+       alternatives.
+       Despite earning a stable income, Karan spent everything on luxuries and
+       entertainment without thinking about the future. His father advised him that
+       financial security in old age and during difficult times depends entirely on
+       what one saves in the present.
+Ans        A. cut your coat according to your cloth
+
+           B. a penny saved is a penny earned
+
+             C. for age and want, save while you may
+
+           D. waste not, want not
+
+                                                                                              Question Type : MCQ
+                                                                                                 Question ID : 4410091537989
+                                                                                                 Option 1 ID : 4410096075228
+                                                                                                 Option 2 ID : 4410096075229
+                                                                                                 Option 3 ID : 4410096075227
+                                                                                                 Option 4 ID : 4410096075230
+                                                                                                       Status : Answered
+                                                                                             Chosen Option : B
+
+     What was the theme of 'World Water Day' 2026?
+Q.33
+Ans       A. Water for Peace
+
+          B. Save Rivers, Save Earth
+
+          C. Water and Climate Change
+
+            D. Water and Gender
+
+                                                                                 Question Type : MCQ
+                                                                                    Question ID : 4410092019454
+                                                                                    Option 1 ID : 4410097951858
+                                                                                    Option 2 ID : 4410097951860
+                                                                                    Option 3 ID : 4410097951857
+                                                                                    Option 4 ID : 4410097951859
+                                                                                          Status : Answered
+                                                                                Chosen Option : B
+
+Q.34 Convert the following sentence into Past Perfect Tense:
+          “She left the office at 6 p.m.”
+Ans                A. She had left the office at 6 p.m.
+
+                B. She had been leaving the office at 6 p.m.
+
+                C. She has left the office at 6 p.m.
+
+                D. She was leaving the office at 6 p.m.
+
+                                                                                                                                    Question Type : MCQ
+                                                                                                                                        Question ID : 4410091072258
+                                                                                                                                         Option 1 ID : 4410094226539
+                                                                                                                                         Option 2 ID : 4410094226542
+                                                                                                                                         Option 3 ID : 4410094226540
+                                                                                                                                         Option 4 ID : 4410094226541
+                                                                                                                                                 Status : Answered
+                                                                                                                                   Chosen Option : A
+
+Q.35 Shahid ranked 67th from the top and 29th from the bottom in his class. How
+          many students are there in his class?
+Ans                A. 95
+
+                B. 93
+
+                C. 91
+                D. 96
+
+                                                                                                                                    Question Type : MCQ
+                                                                                                                                        Question ID : 4410091462451
+                                                                                                                                         Option 1 ID : 4410095777914
+                                                                                                                                         Option 2 ID : 4410095777916
+                                                                                                                                         Option 3 ID : 4410095777915
+                                                                                                                                         Option 4 ID : 4410095777917
+                                                                                                                                                 Status : Answered
+                                                                                                                                   Chosen Option : A
+
+"
+

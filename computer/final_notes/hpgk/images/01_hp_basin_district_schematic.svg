@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="700" viewBox="0 0 1100 700" role="img" aria-labelledby="title desc">
+  <title id="title">Himachal river basins and district associations</title>
+  <desc id="desc">A not-to-scale schematic links five river systems to Himachal districts, tributary junctions, six major pass cues, all five national parks and three Ramsar wetlands. Use an official map for boundaries and exact locations.</desc>
+  <rect width="1100" height="650" fill="#f7fafc"/>
+  <text x="38" y="42" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#17324d">River systems × district associations</text>
+  <text x="39" y="68" font-family="Arial, sans-serif" font-size="15" fill="#526b7b">Schematic only — not a boundary, distance or route map; check the linked Survey of India map for location.</text>
+  <g font-family="Arial, sans-serif">
+    <g>
+      <rect x="38" y="92" width="1024" height="55" rx="8" fill="#e8f1f6"/>
+      <text x="58" y="125" font-size="18" font-weight="700" fill="#17324d">Chenab</text>
+      <text x="235" y="125" font-size="16" fill="#263b4d">Lahaul–Spiti: Chandra + Bhaga meet at Tandi → Chamba district → westward out of HP</text>
+    </g>
+    <g>
+      <rect x="38" y="154" width="1024" height="55" rx="8" fill="#ffffff" stroke="#d6e1e8"/>
+      <text x="58" y="187" font-size="18" font-weight="700" fill="#17324d">Ravi</text>
+      <text x="235" y="187" font-size="16" fill="#263b4d">Chamba district: Ravi valley; Chamera projects are on the Ravi</text>
+    </g>
+    <g>
+      <rect x="38" y="216" width="1024" height="55" rx="8" fill="#e8f1f6"/>
+      <text x="58" y="249" font-size="18" font-weight="700" fill="#17324d">Beas</text>
+      <text x="235" y="249" font-size="16" fill="#263b4d">Kullu → Mandi → Kangra; Pong / Maharana Pratap Sagar is on the Beas</text>
+    </g>
+    <g>
+      <rect x="38" y="278" width="1024" height="55" rx="8" fill="#ffffff" stroke="#d6e1e8"/>
+      <text x="58" y="311" font-size="18" font-weight="700" fill="#17324d">Sutlej</text>
+      <text x="235" y="311" font-size="16" fill="#263b4d">Enters near Shipki La: Kinnaur → Shimla → Bilaspur; Bhakra / Gobind Sagar</text>
+    </g>
+    <g>
+      <rect x="38" y="340" width="1024" height="55" rx="8" fill="#e8f1f6"/>
+      <text x="58" y="373" font-size="18" font-weight="700" fill="#17324d">Yamuna</text>
+      <text x="235" y="373" font-size="16" fill="#263b4d">Shimla: Pabbar → Tons and Giri system → Sirmaur; streams join the Yamuna system</text>
+    </g>
+  </g>
+  <line x1="38" y1="419" x2="1062" y2="419" stroke="#bdcbd5" stroke-width="1.5"/>
+  <g font-family="Arial, sans-serif">
+    <text x="42" y="454" font-size="18" font-weight="700" fill="#17324d">Pass / route cues</text>
+    <text x="42" y="481" font-size="14" fill="#263b4d">Shipki La — Kinnaur / Sutlej entry</text>
+    <text x="42" y="503" font-size="14" fill="#263b4d">Kunzum La — Lahaul ↔ Spiti</text>
+    <text x="42" y="525" font-size="14" fill="#263b4d">Rohtang — Kullu ↔ Lahaul</text>
+    <text x="42" y="547" font-size="14" fill="#263b4d">Baralacha La — Lahaul → Ladakh</text>
+    <text x="42" y="569" font-size="14" fill="#263b4d">Sach Pass — Chamba ↔ Pangi</text>
+    <text x="42" y="591" font-size="14" fill="#263b4d">Jalori — Kullu / Shimla-side route</text>
+
+    <text x="396" y="454" font-size="18" font-weight="700" fill="#17324d">All five national parks</text>
+    <text x="396" y="481" font-size="14" fill="#263b4d">Great Himalayan — Kullu</text>
+    <text x="396" y="503" font-size="14" fill="#263b4d">Khirganga — Kullu</text>
+    <text x="396" y="525" font-size="14" fill="#263b4d">Inderkilla — Kullu</text>
+    <text x="396" y="547" font-size="14" fill="#263b4d">Pin Valley — Lahaul–Spiti</text>
+    <text x="396" y="569" font-size="14" fill="#263b4d">Simbalbara — Sirmaur</text>
+
+    <text x="756" y="454" font-size="17" font-weight="700" fill="#17324d">Ramsar wetlands</text>
+    <text x="756" y="481" font-size="14" fill="#263b4d">Pong — Kangra</text>
+    <text x="756" y="503" font-size="14" fill="#263b4d">Renuka — Sirmaur</text>
+    <text x="756" y="525" font-size="14" fill="#263b4d">Chandratal — Lahaul–Spiti</text>
+  </g>
+  <rect x="38" y="620" width="1024" height="50" rx="8" fill="#fff3dd"/>
+  <text x="550" y="641" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#604817">Protected-area and wetland labels describe different designations;</text>
+  <text x="550" y="659" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#604817">one place may have overlapping designations. This schematic is not a boundary map.</text>
+</svg>

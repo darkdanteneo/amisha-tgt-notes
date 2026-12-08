@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430" role="img" aria-labelledby="title desc">
+  <title id="title">Major Indian river-system flow directions</title>
+  <desc id="desc">A conceptual not-to-scale diagram: Indus flows to the Arabian Sea; Ganga and Brahmaputra flow east to the Bay of Bengal; Narmada and Tapi flow west to the Arabian Sea; Mahanadi, Godavari, Krishna and Kaveri flow east to the Bay of Bengal. It is not a boundary map.</desc>
+  <defs>
+    <marker id="arrowEast" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#237d91"/>
+    </marker>
+    <marker id="arrowWest" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8b5aa5"/>
+    </marker>
+    <style>
+      .title { font: 700 23px Arial, sans-serif; fill: #142b3d; }
+      .sub { font: 14px Arial, sans-serif; fill: #52677b; }
+      .section { font: 700 17px Arial, sans-serif; fill: #25435b; }
+      .river { font: 15px Arial, sans-serif; fill: #18364b; text-anchor: middle; }
+      .sea { font: 700 15px Arial, sans-serif; fill: #174c68; text-anchor: middle; }
+      .box { fill: #f1f7fa; stroke: #b9ccd6; stroke-width: 2; }
+      .seaBox { fill: #e6f4fb; stroke: #4382a4; stroke-width: 2; }
+      .lineE { stroke: #237d91; stroke-width: 3; marker-end: url(#arrowEast); }
+      .lineW { stroke: #8b5aa5; stroke-width: 3; marker-end: url(#arrowWest); }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="918" height="428" rx="18" fill="#f7fafc" stroke="#d7e1e8"/>
+  <text x="28" y="42" class="title">Major river-system directions in India</text>
+  <text x="28" y="67" class="sub">Conceptual flow schematic • tributaries, deltas and boundaries omitted • not a map / not to scale</text>
+
+  <rect x="24" y="92" width="872" height="145" rx="14" fill="#ffffff" stroke="#d7e1e8"/>
+  <text x="46" y="120" class="section">Northern river systems</text>
+  <rect x="46" y="143" width="190" height="64" rx="12" class="seaBox"/>
+  <text x="141" y="180" class="sea">Arabian Sea</text>
+  <line x1="349" y1="175" x2="247" y2="175" class="lineW"/>
+  <rect x="360" y="143" width="195" height="64" rx="12" class="box"/>
+  <text x="457" y="171" class="river"><tspan x="457">Indus system</tspan><tspan x="457" dy="20">Himalayan basin</tspan></text>
+
+  <rect x="578" y="143" width="180" height="64" rx="12" class="box"/>
+  <text x="668" y="171" class="river"><tspan x="668">Ganga + Brahmaputra</tspan><tspan x="668" dy="20">systems</tspan></text>
+  <line x1="763" y1="175" x2="797" y2="175" class="lineE"/>
+  <rect x="807" y="143" width="78" height="64" rx="12" class="seaBox"/>
+  <text x="846" y="171" class="sea"><tspan x="846">Bay of</tspan><tspan x="846" dy="19">Bengal</tspan></text>
+
+  <rect x="24" y="253" width="872" height="150" rx="14" fill="#ffffff" stroke="#d7e1e8"/>
+  <text x="46" y="281" class="section">Peninsular river systems</text>
+  <rect x="46" y="305" width="190" height="64" rx="12" class="seaBox"/>
+  <text x="141" y="342" class="sea">Arabian Sea</text>
+  <line x1="319" y1="337" x2="247" y2="337" class="lineW"/>
+  <rect x="329" y="305" width="200" height="64" rx="12" class="box"/>
+  <text x="429" y="332" class="river"><tspan x="429">Narmada + Tapi</tspan><tspan x="429" dy="20">west-flowing</tspan></text>
+
+  <rect x="547" y="305" width="205" height="64" rx="12" class="box"/>
+  <text x="649" y="332" class="river"><tspan x="649">Mahanadi, Godavari,</tspan><tspan x="649" dy="20">Krishna + Kaveri</tspan></text>
+  <line x1="759" y1="337" x2="795" y2="337" class="lineE"/>
+  <rect x="805" y="305" width="80" height="64" rx="12" class="seaBox"/>
+  <text x="845" y="332" class="sea"><tspan x="845">Bay of</tspan><tspan x="845" dy="19">Bengal</tspan></text>
+</svg>

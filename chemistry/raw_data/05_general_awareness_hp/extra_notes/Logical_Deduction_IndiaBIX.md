@@ -1,0 +1,835 @@
+# Source: https://www.indiabix.com/logical-reasoning/logical-deduction/
+
+Logical Deduction - Logical Reasoning Questions and Answers
+                          
+    
+- # Logical Reasoning - Logical Deduction
+ 
+                     
+                     
+                            
+#### Why should I learn to solve Logical Reasoning questions and answers section on "Logical Deduction"?
+
+                             Learn and practise solving Logical Reasoning questions and answers section on "Logical Deduction" to enhance your skills so that you can clear interviews, competitive examinations, and various entrance tests (CAT, GATE, GRE, MAT, bank exams, railway exams, etc.) with full confidence. 
+                            
+                            
+#### Where can I get the Logical Reasoning questions and answers section on "Logical Deduction"?
+
+                             IndiaBIX provides you with numerous Logical Reasoning questions and answers based on "Logical Deduction" along with fully solved examples and detailed explanations that will be easy to understand. 
+                            
+                            
+#### Where can I get the Logical Reasoning section on "Logical Deduction" MCQ-type interview questions and answers (objective type, multiple choice)?
+
+                             Here you can find multiple-choice Logical Reasoning questions and answers based on "Logical Deduction" for your placement interviews and competitive exams. Objective-type and true-or-false-type questions are given too. 
+                            
+                            
+#### How do I download the Logical Reasoning questions and answers section on "Logical Deduction" in PDF format?
+
+                             You can download the Logical Reasoning quiz questions and answers section on "Logical Deduction" as PDF files or eBooks. 
+                            
+                            
+#### How do I solve Logical Reasoning quiz problems based on "Logical Deduction"?
+
+                             You can easily solve Logical Reasoning quiz problems based on "Logical Deduction" by practising the given exercises, including shortcuts and tricks. 
+                             
+                     
+                         
+                             
+                         
+                     
+                 
+                             
+                            
+             
+                 
+                     
+                          
+ 
+  
+  
+                         
+                             
+                                      Exercise :  Logical Deduction - Section 1                    
+                                     
+                                         
+                                              Logical Deduction - Introduction
+- Logical Deduction - Formulas
+- Logical Deduction - Section 1
+- Logical Deduction - Section 2
+- Logical Deduction - Section 3
+- Logical Deduction - Section 4
+                                        
+                                       
+                                
+
+                                    
+  Directions to Solve                   
+                                    
+
+                                            
+In each question below are given two statements followed by two conclusions numbered I and II. You have to take the given two statements to be true even if they seem to be at variance from commonly known facts. Read the conclusion and then decide which of the given conclusions logically follows from the two given statements, disregarding commonly known facts.
+        
+Give answer:
+        
+            
+- (A) If only conclusion I follows
+            
+- (B) If only conclusion II follows
+            
+- (C) If either I or II follows
+            
+- (D) If neither I nor II follows and
+            
+- (E) If both I and II follow.
+        
+        
+
+                                       
+                                
+                            
+
+                                    
+
+                                           
+1.
+
+Statements: No women teacher can play. Some women teachers are athletes. 
+
+Conclusions:
+ 
+    
+- Male athletes can play. 
+    
+- Some athletes can play. 
+ 
+                                     
+                                    
+
+                                               
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion I follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Either I or II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Neither I nor II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Both I and II follow
+                                                    
+                                            
+                                    
+                                     
+
+                                     
+                                            
+                                            
+                                            
+
+                                                                                                
+
+                                                    
+Answer: Option
+                                                    
+ 
+                                                
+                                                
+Explanation:
+                                                
+
+                                                    
+Since one premise is negative, the conclusion must be negative. So, neither conclusion follows.
+
+Read: Important Rules and Formulas for Logical Deduction.
+
+                                                
+                                                
+                                            
+
+                                            
+
+                                                
+                                            
+
+                                            
+
+                                                
+                                                
+
+                                                    
+ 
+                                                    
+                                                
+                                            
+                                            
+                                            
+
+                                                
+                                                
+                                                
+                                                
+                                                
+                                                
+                                            
+                                     
+                            
+
+                                    
+
+                                           
+2.
+
+Statements: All bags are cakes. All lamps are cakes. 
+
+Conclusions:
+ 
+    
+- Some lamps are bags. 
+    
+- No lamp is bag. 
+ 
+                                     
+                                    
+
+                                               
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion I follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Either I or II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Neither I nor II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Both I and II follow
+                                                    
+                                            
+                                    
+                                     
+
+                                     
+                                            
+                                            
+                                            
+
+                                                                                                
+
+                                                    
+Answer: Option
+                                                    
+ 
+                                                
+                                                
+Explanation:
+                                                
+
+                                                    Since the middle term 'cakes' is not distributed even once in the premises, no definite conclusion follows. However, I and II involve only the extreme terms and form a complementary pair. So, either I or II follows.
+                                                
+                                                
+                                            
+
+                                            
+
+                                                
+                                            
+
+                                            
+
+                                                
+                                                
+
+                                                    
+ 
+                                                    
+                                                
+                                            
+                                            
+                                            
+
+                                                
+                                                
+                                                
+                                                
+                                                
+                                                
+                                            
+                                     
+                            
+
+                                    
+
+                                           
+3.
+
+Statements: All mangoes are golden in colour. No golden-coloured things are cheap. 
+
+Conclusions:
+ 
+    
+- All mangoes are cheap. 
+    
+- Golden-coloured mangoes are not cheap. 
+ 
+                                     
+                                    
+
+                                               
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion I follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Either I or II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Neither I nor II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Both I and II follow
+                                                    
+                                            
+                                    
+                                     
+
+                                     
+                                            
+                                            
+                                            
+
+                                                                                                
+
+                                                    
+Answer: Option
+                                                    
+ 
+                                                
+                                                
+Explanation:
+                                                
+
+                                                    Clearly, the conclusion must be universal negative and should not contain the middle term. So, it follows that 'No mango is cheap'. Since all mangoes are golden in colour, we may substitute 'mangoes' with 'golden-coloured mangoes'. Thus, II follows.
+                                                
+                                                
+                                            
+
+                                            
+
+                                                
+                                            
+
+                                            
+
+                                                
+                                                
+
+                                                    
+ 
+                                                    
+                                                
+                                            
+                                            
+                                            
+
+                                                
+                                                
+                                                
+                                                
+                                                
+                                                
+                                            
+                                     
+                            
+
+                                    
+
+                                           
+4.
+
+Statements: Some kings are queens. All queens are beautiful. 
+
+Conclusions:
+ 
+    
+- All kings are beautiful. 
+    
+- All queens are kings. 
+ 
+                                     
+                                    
+
+                                               
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion I follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Either I or II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Neither I nor II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Both I and II follow
+                                                    
+                                            
+                                    
+                                     
+
+                                     
+                                            
+                                            
+                                            
+
+                                                                                                
+
+                                                    
+Answer: Option
+                                                    
+ 
+                                                
+                                                
+Explanation:
+                                                
+
+                                                    Since one premise is particular, the conclusion must be particular. So, neither I nor II follows.
+                                                
+                                                
+                                            
+
+                                            
+
+                                                
+                                            
+
+                                            
+
+                                                
+                                                
+
+                                                    
+ 
+                                                    
+                                                
+                                            
+                                            
+                                            
+
+                                                
+                                                
+                                                
+                                                
+                                                
+                                                
+                                            
+                                     
+                            
+
+                                    
+
+                                           
+5.
+
+Statements: Some doctors are fools. Some fools are rich. 
+
+Conclusions:
+ 
+    
+- Some doctors are rich 
+    
+- Some rich are doctors. 
+ 
+                                     
+                                    
+
+                                               
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion I follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Only conclusion II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Either I or II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Neither I nor II follows
+                                                    
+                                            
+ 
+                                                    
+
+                                                    
+
+                                                        
+Both I and II follow
+                                                    
+                                            
+                                    
+                                     
+
+                                     
+                                            
+                                            
+                                            
+
+                                                                                                
+
+                                                    
+Answer: Option
+                                                    
+ 
+                                                
+                                                
+Explanation:
+                                                
+
+                                                    Since both the premises are particular, no definite conclusion follows.
+                                                
+                                                
+                                            
+
+                                            
+
+                                                
+                                            
+
+                                            
+
+                                                
+                                                
+
+                                                    
+ 
+                                                    
+                                                
+                                            
+                                            
+                                            
+
+                                                
+                                                
+                                                
+                                                
+                                                
+                                                
+                                            
+                                     
+                            
+                            
+
+ 
+
+ 
+                             
+                        
+                    
+                
+                
+
+                        
+
+                    
+
+                        
+
+                            
+
+
+  
+
+    
+
+    
+       
+
+            
+
+                
+            
+            
+
+            
+##### Current Affairs
+
+            
+Check out the latest current affairs questions and answers.
+            
+        
+      
+    
+    
+
+      
+      
+
+            
+
+                
+            
+            
+
+            
+##### Interview Questions
+
+            
+Check out the latest interview questions and answers.
+            
+        
+      
+    
+    
+
+      
+       
+
+            
+
+                
+            
+            
+
+                
+##### Group Discussions
+
+                
+Check out the latest group discussions.
+            
+        
+      
+      
+    
+  
+
+                        
+                    
+                    
+
+ 
+
+ 
+                    
+
+                        
+
+                            
+Quick links
+                            
+
+                                
+
+                                    
+Quantitative Aptitude
+                                    
+                                        
+- Arithmetic
+                                        
+- Data
+                                            Interpretation
+                                    
+
+                                    
+Verbal (English)
+                                    
+                                        
+- Verbal Ability
+                                        
+- Verbal Test
+                                    
+
+                                    
+Reasoning
+                                    
+                                        
+- Logical
+                                        
+- Verbal
+                                        
+- Nonverbal
+
+                                    
+                                
+                                
+
+                                    
+Programming
+                                    
+                                        
+- Python Programming
+                                        
+- C Programming
+                                        
+- C++ ,    C#
+                                        
+- Java
+                                    
+
+                                    
+Interview
+                                    
+                                        
+- GD
+                                        
+- HR
+                                        
+- Technical Interview
+                                    
+
+                                    
+ Placement Papers
+                                    
+                                        
+- Placement Papers
+                                        
+- Submit
+                                            Paper

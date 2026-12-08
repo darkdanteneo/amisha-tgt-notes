@@ -1,0 +1,358 @@
+--- PAGE 1 ---
+Paper  No. : 01Fundamentals of Analytical Chemistry 
+Module      :18 Complexometric titration 
+Principal Investigator: 
+Dr.NutanKaushik, Senior Fellow  
+The Energy and Resouurces Institute (TERI), New Delhi 
+Co-Principal Investigator: 
+Dr. Mohammad Amir, Professor of Pharm. Chemistry, 
+JamiaHamdard University, New Delhi 
+Paper Coordinator: 
+Prof. Rajeev Jain, Professor of Chemistry, Jiwaji 
+University, Gwalior 
+Content Writer: 
+Prof. Rajeev Jain, Professor of Chemistry, Jiwaji 
+University, Gwalior 
+Content Reviwer: 
+Dr. NimishaJadon, Assistant Professor, Jiwaji University, 
+Gwalior
+
+--- PAGE 2 ---
+Description of Module 
+Subject Name 
+Analytical Chemistry / Instrumentation 
+Paper Name 
+Fundamentals of Analytical Chemistry 
+Module Name/Title 
+Complexometric titrations 
+Module Id 
+18 
+Pre-requisites 
+ 
+Objectives
+
+--- PAGE 3 ---
+Paper: Fundamentals of analytical chemistry 
+ 
+MODULE-18 
+COMPLEXOMETRIC TITRATIONS 
+ 
+ INTRODUCTION 
+Complexometric 
+titrations 
+started 
+with 
+the 
+introduction 
+of 
+ethylenediaminetetraacetic acid (EDTA) and related complexing agents. In 
+this lecture I shall discuss the properties and reactions of complexometric 
+reagents, and some of their important analytical applications.  
+In acomplexed metal ion donor, or ligand, provides the electron pair 
+that is shared between the ligand and the central atom. The ligand must 
+have at least one pair of free electrons. Each metal ion has a characteristic 
+maximum number of coordinate bonds it can form under normal 
+experimental conditions. This maximum number is called the coordination 
+number, which may be two, four, or six; such as, 
+Ag(NH3)2+, ZnCl4-2, Fe(CN)6-3 
+ MONODENTATE LIGANDS 
+Monodentateligandhas only a single pair of free electrons to share and 
+require 2, 4, or 6 ligands to satisfy completely the coordination sphere of 
+the central atom. Some ligands, such as ethylenediamine, H2NCH2CH2NH2, 
+have two or more pairs of electrons to share. They are called bidentate, 
+tridentate, quadridentate, sexadentate, or multidentateligands.  
+Consider the reactions between a central metal ion, Cu+2, and a 
+monodentate ligand, NH3•In the formation of a complex water molecules 
+are replaced from the solvated metal ion, Since the Cu+2 ion has a normal 
+coordination number of four, it can react with four ammonia molecules, 
+but molecules of ammonia react one by one as given in following 
+reactions.  
+         Cu+2 + NH3
+Cu(NH3)+2K1 = 2.0 X 104 
+Cu(NH3)+2 + NH3
+Cu(NH3)2+2K2 = 4.7 X 103 
+Cu(NH3)2+2 + NH3
+Cu(NH3)2+2K3=1.1x103 
+Cu(NH)3+2 + NH3
+Cu(NH3)4+2K4 = 2.0 X 102 
+Each of the K values represents the stepwise formation constant also 
+known as stability constant of the given complex from the next lower 
+complex; that is,  
+Keywords
+
+--- PAGE 4 ---
+The overall reaction is the sum of the partial reactions, and the overall 
+formation constant is the product of the stepwise constants.  
+ Cu+2 + 4NH3
+Cu(NH3)4+2;Kf = K1K2K3K4 = 2.1 X 1013 
+Large value of Kf for Cu(NH3)4+2indicates that the formation reaction is 
+quantitative and be a useful method of titrating copper ion with ammonia 
+(Fig.1).In the figure 1, Curve A, is plotted as -log [Cu+2], or pCu, as a 
+function of mL of added titrant.  
+ 
+Figure 1 Titration curves for Cu+2 with ammonia and trien:  
+                                  A: 0.02 M Cu+2 with 0.02 M NH3 
+                                   B: 0.02 M Cu+2 with 0.02 M trien 
+In curve A, no break is observed at the equivalence point, and the titration 
+is of no use.  The explanation is that formation of Cu(NH3)+2 is never 
+completed because the addition of a second NH3 to a Cu(NH3)+2 is almost 
+as probable as the addition of the first NH3 to the remaining free Cu+2 
+ions;. Near the end point of the overall titration reaction, significant 
+amounts of Cu(NH3)2+2 and Cu(NH3)+2are still left in the solution, and the 
+stoichiometry is fuzzy indeed.  
+ 
+ METAL CHELATES 
+Copper-Trien System: The above titration curve would be better if 
+there were some way of simultaneously adding four ammonia molecules 
+to each copper ion; that is, a method of adding ammonia molecules in 
+bundles of four is needed. There is, in fact, just such a reagent, 
+triethylenetetramine, in which four ammonia molecules are "linked" 
+together with ethylene bridges:
+
+--- PAGE 5 ---
+The trien molecule is a tetradentate ligand which possesses four pairs of 
+free electrons. The coordinate bonds it can form are similar to the Cu-NH3 
+bonds. Due to its flexible structure it "wraps around" a copper ion so that a 
+single trien molecule satisfies the coordination sphere of the metal ion.  
+ 
+ 
+ 
+When a trien molecule reacts with a copper ion, all four coordinate bonds 
+are formed simultaneously. The formation of the first bond brings the next 
+N-atom in close proximity to the Cu ion; thus, the formation of the second 
+bond is more probable than is the case with ammonia molecules, where 
+the second molecule must diffuse from a greater distance. Likewise, the 
+third and fourth bonds are easily and rapidly formed.  
+A multidentate ligand is called a chelating agent from the Greek word 
+"chele" meaning claw. The complex formed is called a chelate as it 
+contains chelate rings involving the central atom as one of the members of 
+the ring structure. Now we can compare the stability of the copper-trien 
+complex with that of the ammonia complex.  
+                                      Cu+2 + trien
+Cu(trien)+2; Kf = 2.5 X 1020 
+Cu+2 + 4NH3
+Cu(NH3)4+2;Kf = 2.1 X 1013 
+Both complexes involve the formation of four Cu-N bonds, but Kf for 
+Cu(trien)+2 is 107 greater than Kf for Cu(NH3)+2.The added stability of the 
+copper-trien complex results from the greater probability of forming a ring 
+as compared to individual NH3 molecules reacting. This phenomenon is 
+called the chelate effect. The chelate effect is at a maximum when five- or 
+six-membered rings can be formed.  
+EDTA Complexes: The titration reaction of copper with trien proceeds 
+in a well-defined manner; the large equilibrium constant provides a sharp 
+end point as shown in Figure 1, Curve B. However the trien is not a widely 
+used titrant, because it is difficult to purify. Chelating agents containing 
+both nitrogen and oxygen atoms are far more versatile. One of the best of 
+these is ethylenediaminetetraacetic acid. Under appropriate experimental 
+conditions EDTA forms complexes with almost all metal ions. The six 
+coordination sites are located in positions that favour the formation of 
+fivemembered chelate rings; thus, the EDTA can "wrap around" a metal 
+ion. Co+2, for example, has a coordination number of six with an octahedral 
+configuration.
+
+--- PAGE 6 ---
+There is a competition in the solution between the metal ion and 
+hydrogen ions seeking the negative sites on the EDTA molecule. The 
+equilibrium situation is determined by relative bond strengths, and the 
+relative concentrations of the various species.  
+ 
+ 
+The "effective" formation constant, K'f, is also called the conditional formation 
+constant, because its numerical value depends on the conditions, especially the 
+pH of the solution. The pH determines the distribution of EDTA species and may 
+also affect the state of the metal ion.  
+TITRATION EQUILIBRIA 
+ 
+For the titration of Zn+2 with EDTA the pH is maintained at nearly 9. In 
+order to prevent precipitation of Zn(OH)2, ammonia-ammonium chloride 
+buffer is used in which the Zn+2 is complexed as Zn(NH3)4+2. At any point in 
+this titration, the total concentration of zinc is:  
+CZn = [Zn+2] + [ZnY-2] + [Zn(NH3)2] + [Zn(NH3)2+2] + [Zn(NH3)3+2] + [Zn(NH3)4+2]  
+For simplification we may consider the total concentration of zinc not 
+including that complexed with EDTA:  
+C’zn = [Zn+2] + [Zn(NH3)+2] + [Zn(NH3)2+2] + [Zn(NH3)3+2] + [Zn(NH3)4+2]  
+and then define the fraction of C’zn which exists as free Zn+2 
+αzn = [Zn+2] / C’zn
+
+--- PAGE 7 ---
+Now we can further adjust the conditional formation constant to take into 
+account the Zn-NH3 complexes:  
+  
+Thus the conditional formation constant, K'f, which governs the success of 
+the titration, depends on αZn and αo. The value of αZn is determined by the 
+concentration of free ammonia in the solution, and the stepwise 
+formation constants of the Zn-NH3 complexes. The value of αo is 
+determined by the pH of the solution, and the stepwise dissociation 
+constants of EDTA. We can also predict that αZn will decrease as [NH3] is 
+increased. Thus K'f will decrease with increasing [NH3] and the titration will 
+be less satisfactory at high concentrations of ammonia. This behavior is 
+shown in Figure 2.
+
+--- PAGE 8 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Complexometric titrations 
+ 
+Figure 2 Titration curves for zinc with EDTA at various concentrations of ammonia at pH = 
+9.26.  
+A: [NH3] = 1.0 F  
+                                                   B: [NH3] = 0.5 F  
+                                                   C: [NH3] = 0.1 F  
+ 
+ COMPLEXIMETRIC INDICATORS 
+ 
+Complexometric indicators are highly colored organic dyes that form chelates of a 
+different color with the metal ion being studied. They perform the same function as an acid-
+base indicator does in an acid-base titration. But the equilibria are much more complicated 
+as the dyes combine not only with metal ions but also with hydrogen ions. Metal ion 
+titrations are generally carried outat constant pH. 
+Eriochrome Black T is typical example of these type of indicators. It has one strong 
+sulphonic acid proton and two weak phenolic protons which can be replaced by a metal ion:  
+ 
+ 
+The equilibria are: 
+ 
+ 
+H2In-
+ H+ + HIn-2 K2 = 5.0 X 10-7 
+ 
+red 
+blue  
+ 
+HIn-2
+ H+ + In-3 
+K3 = 2.5 X 10-12
+
+--- PAGE 9 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Complexometric titrations 
+ 
+blue 
+orange  
+Zn+2 + HIn-2
+ZnIn- + H+k’f 
+ 
+blue 
+red  
+ZnIn- + HY-3
+ ZnY-2 + HIn-2         k » 1   
+ 
+red 
+blue  
+ 
+The stability of the ZnIn- must be greater than the stability of the Zn(NH3)4+2 complex, but 
+less than the stability of the ZnY-2 complex. Now consider the titration of a zinc solution with 
+EDTA in an ammonia buffer at pH=9. When the buffer is added to the zinc solution, the Zn+2 
+forms Zn(NH3)4+2 which is colorless. Addition of the indicator forms a small amount of highly 
+colored red ZnIn-. As the solution is titrated, the reaction involved is:  
+Zn(NH3)4+2+ HY-3
+ ZnY-2 + 3NH3 + NH4+ 
+The small amount of ZnIn- remains as such until the equivalence point is reached, when the 
+first excess EDTA displaces the indicator from its zinc complex. In this case the color changes 
+from red to blue. Under the defined experimental conditions the end point is sharp and 
+could be easily visualised.  
+Other indicators of similar structure are available for a variety of metal-chelate 
+determinations. Each of these requires a particular set of conditions for a specific metal ion:  
+(a) Eriochrome Black T for Ba, Ca, Cd, Mg, Zn.  
+(b) Calmagite, for same metals as Eriochrome Black T. (c) PAN for Cu, Cd and Zn.  
+(d) Murexide for Co, Cu and Ni.  
+(e) Pyrocatechol Violet for AI, Bi, Ga, Tb, Fe, Mn.  
+ 
+ 
+ 
+APPLICATIONS OF EDTA TITRATIONS 
+Almost all metal ions can be determined with EDTA. In addition to the direct titration 
+with a visual indicator, there are severalother methods. Some of the methods are given 
+below: 
+1. Indirect or back titrations: Some metal ions react very slowly with EDTA and their titration 
+would require a long time or higher temperature. Metals such as Cr(Ill), Fe(III), Al(III), and 
+Ti(IV) may be determined by adding an excess of EDTA, followed by back-titration of the 
+excess with a standard Zn+2 or Mg+2 solution.  
+2. Photometric titration: Many chelates are highly colored and are likely to have distinctive 
+absorption spectra that are useful in photometric titrations. The accuracy of the end point is 
+increased by following the color change by spectrophotometric titration.  
+3. Potentiometric titration: A mercury electrode becomes a versatile indicator in chelate 
+titrations. A small amount of mercury in a J-tube serves as an indicator electrode whose 
+potential is a function of the concentration of free mercuric ions.
+
+--- PAGE 10 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Complexometric titrations 
+                         (i) 
+Hg(II) forms an extremely stable EDTA complex (log Kf = 21.8). In a solution containing Hg+2, 
+Y-4, and another metal ion (e.g., Ca+2) the equilibrium will be:  
+HgY-2 + Ca+2
+ Hg+2 +CaY-2 
+                            (ii)  
+During the course of a titration of Ca+2 with EDTA, a small amount of added Hg(II) will be 
+essentially completely complexed and the [HgY-2] will be nearly constant. Therefore, 
+Equation (ii)  can be rearranged, combining all constants, to give:  
+                            (iii)   
+Substituting Equation (iii)  into(i), we obtain:  
+ 
+(iv) 
+Although it would be possible to compute the [Ca+2] from the measured potential during the 
+titration, but is not necessary. The ratio [CaY-2]/[Ca+2] will change drastically in the region of 
+the equivalence point, thus abruptly changing the potential of the mercury electrode. This 
+procedure is applicable to any metal ion, provided the formation constant of its EDTA 
+complex is considerably less than that of the HgY-2 complex.  
+4.Masking agents: Because EDTA forms complexes with nearly all metal ions, samples containing 
+several metal ions cause complications. Some selectivity can be achieved by proper selection 
+of pH; for example, conditional formation constants show that most trivalent metal ions can 
+be titrated below pH 4 while many divalent metals require a pH greater than 8. Further 
+selectivity can be achieved by adding auxiliary complexing agents. The object is to "mask" 
+interfering metal ions without affecting the ion of interest. Cyanide ion is widely used for this 
+purpose because it forms highly stable complexes with Cd, Co, Ni, Zn, and Fe; fluoride ion 
+will "mask" the behavior of Fe, Al, and Mg, and so on.  
+5.Metal ion buffers: A solution containing roughly equal amounts of a complexed metal ion and 
+excess ligand acts to "buffer" the concentration of free metal ion in much the same way as a 
+pH buffer maintains a constant [H+].  
+M + L 
+ ML           (charges omitted) 
+K’f = [ML] / [M][L] 
+                              [M] = [ML] /K’f [L] 
+ 
+                            (v)
+
+--- PAGE 11 ---
+Analytical Chemistry 
+/ Instrumentation 
+Fundamentals of Analytical Chemistry 
+Complexometric titrations 
+By appropriate selection of experimental conditions, the pM of a solution can be maintained 
+near to the log K’fvalue for the conditions extant, even though the metal ion may be 
+generated or consumed by other reactions occurring in the system.  
+ 
+I. 
+Do you know? 
+1. Each metal ion has a characteristic maximum number of coordinate bonds it can form under 
+normal conditions. 
+2. A ligand which has only a single pair of free electrons to share, it will require 2, 4, or 6 ligands 
+to satisfy completely the coordination sphere of the central atom. Such ligands are called 
+monodentate. 
+3. Some ligands, such as ethylenediamine, H2NCH2CH2NH2, have two or more pairs of electrons 
+to share. They are called bidentate, tridentate, quadridentate, sexadentate, or multidentate 
+ligands.  
+4. There is a reagent namedtriethylenetetramine (abbreviation: trien), in which four ammonia 
+molecules are "tied" together with ethylene bridges. 
+5. The terms "formation constant" and "stability constant" are synonymous. 
+ 
+ 
+ 
+II. 
+Interesting facts: 
+1. The trien molecule is a tetradentate ligand possessing four pairs of free electrons. 
+2. Flexible structure of trien molecule permits it to "wrap around" a copper ion so that a single 
+trien molecule satisfies the coordination sphere of the metal ion. 
+3. A multidentate ligand is called a chelating agent from the Greek word "chele" meaning claw. 
+The complex formed is called a chelate; it contains chelate rings involving the central atom 
+as one of the members of the ring structure. 
+4. The chelate effect is at a maximum when five- or six-membered rings can be formed. Smaller 
+rings are highly strained and large rings are less likely to form. 
+5. Chelating agents containing both nitrogen and oxygen atoms are far more versatile. One of 
+the best and most popular of these is ethylenediaminetetraacetic acid.

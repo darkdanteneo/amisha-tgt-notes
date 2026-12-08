@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="380" viewBox="0 0 900 380" role="img" aria-labelledby="title desc">
+  <title id="title">Selected Himachal culture and heritage recall associations</title>
+  <desc id="desc">Five exam cues connect to associations: Kinnaur with Kayang; Chamba Gaddi communities with Dangi and Dandras; bow-and-arrow teams with Thoda; Spiti monasteries with Tabo, Key and Dhankar; and Kangra with the Krishna-Radha Pahari miniature tradition. This is a memory diagram, not a geographic map.</desc>
+  <defs>
+    <style>
+      .title{font:700 23px Arial,sans-serif;fill:#17324d}
+      .head{font:700 16px Arial,sans-serif;fill:#17324d}
+      .body{font:15px Arial,sans-serif;fill:#263746}
+      .note{font:13px Arial,sans-serif;fill:#536779}
+      .card{fill:#f4f8fb;stroke:#68839a;stroke-width:1.8}
+      .cue{fill:#e8f2f8;stroke:#587b94;stroke-width:1.8}
+      .ans{fill:#fff2dc;stroke:#bd782a;stroke-width:1.8}
+    </style>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto">
+      <path d="M0,0 L9,4.5 L0,9 z" fill="#57778f"/>
+    </marker>
+  </defs>
+  <rect width="900" height="380" fill="#fff"/>
+  <text x="32" y="38" class="title">HP culture: cue → association</text>
+  <text x="32" y="61" class="note">Selected high-yield pairs; regional styles overlap. Not a map.</text>
+  <g>
+    <rect x="35" y="82" width="260" height="42" rx="7" class="cue"/>
+    <text x="165" y="108" text-anchor="middle" class="head">Kinnaur</text>
+    <line x1="300" y1="103" x2="376" y2="103" stroke="#57778f" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="390" y="82" width="460" height="42" rx="7" class="ans"/>
+    <text x="620" y="108" text-anchor="middle" class="body">Kayang; Kinnauri shawl</text>
+
+    <rect x="35" y="140" width="260" height="42" rx="7" class="cue"/>
+    <text x="165" y="166" text-anchor="middle" class="head">Chamba Gaddi communities</text>
+    <line x1="300" y1="161" x2="376" y2="161" stroke="#57778f" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="390" y="140" width="460" height="42" rx="7" class="ans"/>
+    <text x="620" y="166" text-anchor="middle" class="body">Dangi and Dandras dances</text>
+
+    <rect x="35" y="198" width="260" height="42" rx="7" class="cue"/>
+    <text x="165" y="224" text-anchor="middle" class="head">Bow-and-arrow dance</text>
+    <line x1="300" y1="219" x2="376" y2="219" stroke="#57778f" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="390" y="198" width="460" height="42" rx="7" class="ans"/>
+    <text x="620" y="224" text-anchor="middle" class="body">Thoda (martial / archery tradition)</text>
+
+    <rect x="35" y="256" width="260" height="42" rx="7" class="cue"/>
+    <text x="165" y="282" text-anchor="middle" class="head">Spiti monasteries</text>
+    <line x1="300" y1="277" x2="376" y2="277" stroke="#57778f" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="390" y="256" width="460" height="42" rx="7" class="ans"/>
+    <text x="620" y="282" text-anchor="middle" class="body">Tabo (murals) · Key (near Kaza) · Dhankar (cliff)</text>
+
+    <rect x="35" y="314" width="260" height="42" rx="7" class="cue"/>
+    <text x="165" y="340" text-anchor="middle" class="head">Kangra miniature school</text>
+    <line x1="300" y1="335" x2="376" y2="335" stroke="#57778f" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="390" y="314" width="460" height="42" rx="7" class="ans"/>
+    <text x="620" y="340" text-anchor="middle" class="body">Pahari painting; Krishna–Radha themes</text>
+  </g>
+</svg>

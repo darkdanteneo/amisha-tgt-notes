@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="430" viewBox="0 0 1050 430" role="img" aria-labelledby="title desc">
+  <title id="title">Simplified household wiring and safety</title>
+  <desc id="desc">Live, neutral and earth wires with fuse, switch, parallel appliances and an earthed metal case.</desc>
+  <rect width="1050" height="430" fill="#f7fafc"/>
+  <text x="38" y="40" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#17324d">Household circuit: parallel loads + protection in the live path</text>
+  <g stroke-width="5" fill="none">
+    <path d="M100 110 H940" stroke="#c6533f"/><path d="M100 185 H940" stroke="#267ba3"/><path d="M100 300 H940" stroke="#39836c"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#17324d">
+    <text x="45" y="116">LIVE</text><text x="35" y="191">NEUTRAL</text><text x="37" y="306">EARTH</text>
+  </g>
+  <g stroke="#c6533f" stroke-width="4" fill="none">
+    <path d="M270 110 V145"/><path d="M270 155 L292 145"/><path d="M300 110 V160"/><path d="M300 160 V185"/>
+    <path d="M500 110 V185"/><path d="M730 110 V185"/>
+  </g>
+  <g stroke="#267ba3" stroke-width="4" fill="none"><path d="M500 185 V220"/><path d="M730 185 V220"/></g>
+  <g fill="#fff" stroke="#476985" stroke-width="3">
+    <rect x="455" y="220" width="90" height="75" rx="8"/><rect x="685" y="220" width="90" height="75" rx="8"/>
+    <rect x="240" y="135" width="90" height="45" rx="7"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#17324d">
+    <text x="285" y="164" font-size="15" font-weight="700">FUSE / MCB</text>
+    <text x="500" y="251" font-size="16" font-weight="700">Lamp</text><text x="500" y="274" font-size="13">load 1</text>
+    <text x="730" y="251" font-size="16" font-weight="700">Appliance</text><text x="730" y="274" font-size="13">load 2</text>
+  </g>
+  <g stroke="#39836c" stroke-width="4" fill="none"><path d="M730 295 V300 H880 V240"/></g>
+  <rect x="835" y="215" width="90" height="55" rx="8" fill="#e5f3ed" stroke="#39836c" stroke-width="3"/>
+  <text x="880" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#17324d">metal case</text>
+  <text x="880" y="257" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" fill="#17324d">earthed</text>
+  <g font-family="Arial, sans-serif" font-size="14" fill="#50677a">
+    <text x="95" y="355">Fuse / breaker interrupts excess current in live conductor.</text>
+    <text x="95" y="380">Earth provides a fault path; it is not the normal return conductor.</text>
+    <text x="95" y="405">Teaching schematic only; follow local electrical code and a qualified electrician.</text>
+  </g>
+</svg>

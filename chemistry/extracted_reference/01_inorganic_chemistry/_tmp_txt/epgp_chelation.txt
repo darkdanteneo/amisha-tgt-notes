@@ -1,0 +1,375 @@
+--- PAGE 1 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+ 
+Subject 
+Chemistry 
+Paper No and Title 
+15. Bioinorganic Chemistry 
+Module No and Title 
+4. Toxicity and chelation therapy 
+Module Tag 
+CHE_P15_M4 
+ 
+TABLE OF CONTENTS 
+1. Learning Outcomes 
+2. Toxicity 
+3. Toxic metals 
+ 
+3.1 Mercury 
+3.2 Cadmium 
+3.3 Lead 
+4. Use of chelating agents in medicine; or chelation therapy  
+5. Summary
+
+--- PAGE 2 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+1.  Learning Outcomes   
+After studying this module, you shall be able to 
+• 
+Know the mechanism of the toxicity of various metals in our body. 
+• 
+Identify the toxic metals, their toxic effects and the reason for their toxicity. 
+• 
+Learn about the chelating therapy and the criteria of a potential chelating drug. 
+• 
+Know about the various chelating agents and their action over the metal poisoning. 
+• 
+Know the mechanism of cisplatin in the fight against cancer. 
+ 
+2. Toxicity 
+Toxicity is the degree to which a substance can damage an organism. Toxicity can refer to the 
+effect on a whole organism, such as an animal, bacterium, or plant, as well as the effect on a 
+substructure of the organism, such as a cell (cytotoxicity) or an organ such as the liver 
+(hepatotoxicity). By extension, the word may be metaphorically used to describe toxic effects on 
+larger and more complex groups, such as the family unit or society at large. 
+ 
+ 
+ 
+Mechanism of the toxicity of metals is very complicated. Generally toxicity of metals may result 
+from one of the following: 
+i) Blocking the essential biological functional groups of biomolecules such as enzymes. 
+Amino acid residues like serine is –OH functional group, cysteine is –SH group and histidine –N 
+group often constitute the active sites of enzymes. A toxic metal ion may bind with these 
+functional groups and block the activity of the enzyme. 
+ii) Displacing the essential metal ions from biomolecules. 
+A biomolecule with a foreign metal ion loses its activity. 
+iii) Modifying the active conformation of biomolecules. 
+Biomolecules are having specific active conformations and if this active conformation is lost due 
+to the coordination of a metal ion, the activity of the biomolecule is lost. 
+ 
+3. Toxic metals
+
+--- PAGE 3 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+3.1 Mercury: 
+Sources of Mercury pollution are industrial waste, mining (as mercury is trace component of 
+many minerals), pesticides, coal &lignite (containing about 100 ppb of Hg). It is a well known 
+toxic metal came to lime light after the incidence of “Minamata disease” in 1953-60 in Japan. 
+One hundred eleven cases of mercury poisoning were reported who had eaten mercury 
+contaminated fish from Minamata Bay. Among them 45 people died. The sea fish were found to 
+be containing 27-102ppm of Hg in the form of methyl mercury. The mercury source was the 
+effluent (Hg containing catalyst wastes) from a vinyl chloride plant (Minamata Chemical 
+Company) releasing into the bay. 
+ 
+ 
+ 
+This was followed by more tragic report of mercury poisoning from Iraq in 1972, where 450 
+villagers died after eating wheat which had been dusted with mercury containing pesticides. 
+These two tragic events boosted the awareness of mercury as pollutant; and ultimately resulting in 
+its being studied more extensively than any other trace elements. 
+Mercury can be toxic by ingestion or inhalation, but the toxicity depends upon the chemical form. 
+Soluble inorganic mercury salts are highly toxic. In excess HgClB2B causes corrosion of the 
+intestinal tract, kidney failure and untimely death. 
+ 
+Reason for Toxicity: Toxicity of mercury is based on the strong affinity (very high formation 
+constant between 1016 and 1022) for the deprotonated forms of thiol ligands such as Cysteine; 
+therefore, thiols, RSH, with sulfhydryl group, -SH are also called mercaptans (Mercurium 
+captans). So Hg (II) binds strongly with the thiol group of proteins and enzymes and this binding 
+changes the confirmation of protein about the active site. Mercury is a soft acid and –S of –SH 
+group is a soft base so strong interaction between mercury and -SH group can be explained on the 
+basis of stronger soft-soft binding. 
+ 
+3.2 Cadmium: 
+The source of Cd pollution in urban areas are metallurgical plants, Cd plating and battery 
+fabricators. Acute Cd poisoning leads to nausea, salivation, vomiting, diarrhea and abdominal 
+pain. Cd deposition tends to be cumulative in the kidney with lower concentrations in the liver. 
+Another characteristics of Cd poisoning is brittleness of bones. Cd occurs in nature in association
+
+--- PAGE 4 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+with Zn minerals. A severe outbreak of chronic Cd poisoning occurred along the Jintsu river of 
+North-West Japan and was known as Itai- Itai or ouch-ouch disease. Over 20 year period around 
+100 people died. In 1961 Cd was found to be the cause. The region was due to a old disused zinc 
+mine and river water which was containing Cd used for irrigation of rice and people died after 
+eating the rice. 
+ 
+ 
+ 
+Reason for toxicity: Cd is similar to zinc. Therefore Cd (II) can displace Zn (II) in many zinc 
+enzymes. Like Hg (II), Cd (II) also binds strongly with the –SH groups of Cysteine residues of 
+enzymes e.g., Carbonic anhydrase, dipeptidase, carboxy peptidase etc. Cd (II) like other toxic 
+metal ions effects the active confirmation of biomolecules due to the strong binding. 
+ 
+3.3 Lead: 
+Sources of pollution: Battery industry is the largest single user of lead. But leaded petrol accounts 
+for more than 20% of total lead consumed per year and 90% of lead released to atmosphere is 
+from gasoline exhaust. The triethyl lead cation, (C2H5)3 Pb+, is formed from tetraethyl lead by the 
+dissociation of a carbanion. Toxicity; of this organometallic cation results from the permeability 
+of membranes, including the very discrimination blood-brain barrier causing several disorders of 
+central and peripheral nervous system (cramps, paralysis, loss of coordination). One of the 
+characteristic symptoms of lead poisoning is anemia. 
+ 
+ 
+Reason for toxicity: Like Hg (II) and Cd (II) lead inhibits SH-enzyme but less strongly. Major 
+biochemical effect of Pb is its interference with heme synthesis by inhibiting several of key 
+enzymes involved in the overall process of heme synthesis. 
+ 
+4. Chelation therapy 
+Use of chelating agents in medicine or chelation therapy 
+Treatment of Metal poisoning detoxification by chelating agents:
+
+--- PAGE 5 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+Mostly the treatment of metal poisoning is done by the use of chelating agents. It is hoped that the 
+chelating agent will form soluble, stable and non-toxic complexes which are readily excreted. 
+ 
+Criteria of a potential chelating drug are as follows - 
+1. It must bind the metal strongly to complete for it with biological ligands and excreting as 
+soluble chelate. 
+2. It should be selective for the metal ion. If it is non-selective then there will be harmful side 
+effects from the removal of other metals, particularly calcium and zinc from the body. 
+3. Chelate must be of low toxicity and not metabolized i.e. it should remain unchanged in 
+biological system. 
+4. It should be capable of penetrating in to metal storage sites. 
+5. Chelate should be less toxic than the ‘free’ metal ions. 
+A suitable multidentate ligand that can satisfy all the coordination positions of the metal ion 
+would be ideally suited in the elimination of the metal ion. So that the chelated metal ion cannot 
+bind to any binding sites of enzymes and proteins e.g. EDTA is the most familiar example of 
+chelating agents used in chelation therapy. 
+ 
+(i) EDTA (Ethylenediamine tetraacetic acid) 
+EDTA was synthesized in Germany in 1930 by Munz as a substitute for the expensive imported 
+chemical citric acid, used as a calcium-sequestering agent in the textile industry. EDTA was 
+patented for this use in 1935. Due to the greater demand of chelating agents for the removal of 
+toxic elements and increasing risk of nuclear fission products entering the human body, Pfeiffer, 
+Schwarzenbach and others introduced EDTA to medical research in 1945. 
+ 
+ 
+The first administration to human beings was in the form of Ni-EDTA complex for the treatment 
+of breast cancer, but it remained unchanged and excreted in the urine. Later in 1952 it was 
+effectively used against lead poisoning. Sodium salt of EDTA depletes blood calcium levels and 
+produces hypocalcaemic tetany. This danger is minimal if calcium disodium EDTA is used as the 
+chelating agent and it has now become the material of choice in cases of lead poisoning. Calcium-
+EDTA has the lowest stability constant in comparison to other metal ions in the body. Hence 
+these metals readily exchange in vivo to form soluble EDTA complexes that are excreted in the 
+urine. Except in massive doses it is almost nontoxic and treatment with [CaNa2BEDTA] results in 
+a rapid depletion of lead.
+
+--- PAGE 6 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+ 
+ 
+Calcium EDTA used for the treatment of lead poisoning, acute iron poisoning and for the removal 
+of radioactive strontium. Other than chelation therapy, in which it is generally administered by 
+intravenous infusion, EDTA has also been used in creams and ointments, and in hair dyes. A 
+novel application of an EDTA chelate is the use of the dicobalt chelate as an antidote in cyanide 
+poisoning; the CN- ion forms a strong complex with the cobalt in the chelate to form a relatively 
+nontoxic and readily excretable species. 
+ 
+(ii) British anti-Lewisite (BAL) or 
+2, 3-dimercapto-1-propanol: It was used by British army during world war to treat patients 
+poisoned by the gas Lewisite ClCH=CHAsCl2. It binds to the enzymes containing SH group. But 
+BAL binds strongly to arsenic and removes it. It is also used for the treatment of poisoning 
+caused by Hg, As, Gold etc. 
+ 
+ 
+(iii) D-Penicillamine: It is used for urinary excretion of copper in Wilson’s disease. 
+ 
+ 
+(iv) Aurine tricarboxylic acid: Effective in the treatment of Beryllium poisoning.
+
+--- PAGE 7 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+ 
+ 
+Drugs appear to involve interaction with metal ions: 
+Many drugs are suspected of acting via chelation e.g. 
+ 
+(v) Diuretics: 
+These are the drugs that promote the formation of urine e.g. Diacarb or acetazolamide. 
+ 
+ 
+ 
+Coordinates with zinc of zinc containing enzyme carbonic anhydrase and stops the enzymatic 
+activity of catalyzing the reaction. CO2 + H2O ↔ H+ + HCO3
+- in which water combines with CO2 
+to form bicarbonate ion. When this reaction stopped, there will not be conversion of 
+carbondioxide and water to bicarbonate ion, resulting in the formation of more urine. 
+ 
+(vi) Disulfiram: Tetraethyl thiuram disulphide  
+Used in the treatment of chronic alcoholism. It inhibits Molybdenum containing metalloenzyme 
+aldehydeoxidase. So the metabolism of ethanol stops with the formation of acetaldehyde 
+producing unpleasant symptoms and discouraging further indulgence. 
+ 
+ 
+Drug inhibits aldehydeoxidase presumably via the soft-soft Mo-S interaction.
+
+--- PAGE 8 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+(vii) Tetracycline and its analogues: It has been shown that there is a correlation between the 
+possession of antibacterial properties and the ability to form stable chelates. Tetracycline and its 
+analogues have a number of sites to form metal chelates of fairly high stability. 
+Certain metal ions stabilize the DNA double helix. Unwinding of helix normally arises from the 
+repulsion between negatively charged phosphate groups. Binding of cations to the phosphate 
+neutralizes the charge and stabilizes the double helix. Mg2+ most effective in stabilizing the 
+structure. It is now generally accepted that the action of the tetracyclines is directed towards the 
+ribosomes of the bacterial cells and hence results in inhibition of protein synthesis. It seems that 
+the ultimate target of tetracydines is the Mg2+ which is necessary for the stabilization and function 
+of the ribosomes. 
+ 
+(viii) Platinum: Chemotherapy is one of the main weapons in the fight against cancer. A crucial 
+event happened in 1962 when B.Rosenberg, a physicist, who was investigating the effect of 
+electric field (using platinum electrodes) on the division of cultured bacterial cell found that the 
+field generated between platinum electrodes seemed to prevent the division of bacterial cell 
+without simultaneous inhibition of bacterial growth which eventually led to the formation of long, 
+filamentous cells. Further experiments showed that it was not the electric field but cis-
+diamminedichloroplatinum (II) {cis [Pt (NH3)2 Cl2]}, later known as cisplatin that were 
+responsible for this effect. 
+ 
+ 
+These species were formed by tiny amounts of platinum from the ‘inert’ electrodes reacting with 
+the chloride and ammonia that were present in the electrolytic medium. In subsequent studies the 
+antitumour activity of cisplatin has been studied in tumors induced in animals and the 
+promising results led to the first clinical trials in 1972. In 1978 it was officially approved as an 
+anticancer drug in US. Since 1983, cisplatin has been the drug with the highest turnover in the 
+United States; annual revenues are in excess of US$ 100 million, and about 30000 patients per 
+year have regularly been treated successfully. For a long time, this compound has topped the list 
+of the most successful patent application granted to American Universities (Michigan State 
+University). Although effective against the broad spectrum of tumors, the compound is almost 
+universally sued in the treatment of testicular and ovarian cancer, as well as some other types of 
+cancer. The cure rate is approaching 100 percent, especially for early-recognized testicular 
+cancer. The most common side effects of a cisplatin therapy include kidney and gastrointestinal 
+problems, including nausea, which may be attributed to the inhibition of enzymes through 
+coordination of the heavy metal platinum to sulfhydryl groups in proteins. Accordingly, a 
+treatment with sulfur compounds such as sodium diethyldithiocarbamate or thiourea and 
+subsequent diuretics may counteract these symptoms. Now it is well established fact that the 
+mechanism of cisplatin is based on Pt- DNA interaction. The first clue came from the filamentous 
+growth observed by Rosenberg. This growth is to be caused by inhibiting DNA replication while 
+the RNA synthesis and protein synthesis are relatively unaffected. Studies in vitro as well as in 
+vivo indicate that Pt binds with N7 of two intrastand adjacent guanine bases of DNA. This 
+binding changes the active conformation of DNA leading to inhibiting of DNA replication or cell
+
+--- PAGE 9 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+division. The binding of cisplatin to DNA seriously interferes with the ability of guanine bases to 
+undergo Watson-Crick base pairing. 
+ 
+ 
+ 
+ 
+Cisplatin is administered by intravenous injection as an aqueous saline solution. Approximately 
+half the platinum binds to serum proteins and is excreted. The rest is distributed among various 
+tissues. In serum, the drug remains largely as cis-Pt (NH3)2 Cl2, owing to the relatively high 
+chloride concentration (0.1M). As a neutral molecule, cisplatin diffuses passively across cell 
+membranes into the cytoplasm, where it encounters a substantially lower chloride ion 
+concentration (3mM). Hydrolysis produces cationic complexes such as cis- [Pt (NH3)2 ( OH2) 
+Cl]+ that diffuses to DNA, itself a polyanion, they bind to form cytotoxic lesions. The hydrolysis 
+reactions of cisplatin are an important aspect of its biological activity. 
+ 
+cis-Pt (NH3)2 Cl2 + H2O ---------- cis- [Pt (NH3)2 ( OH2) Cl]+ + Cl- 
+ 
+Since cis- as well as transplatin alter the double helical structure of DNA and its replication, the 
+answer of the question that why only cis is active, is very interesting. The trans isomer is resorbed 
+more rapidly than cis-platin; however the concentration of the DNA coordinated trans complex 
+begins to decrease after six hours whereas the cis-isomer is then still accumulated in the cell 
+nucleus. Only very little trans compound is still coordinated to DNA after 24 hours. These results 
+indicate that the changes in the DNA structure caused by the trans isomer are sensed differently 
+by the endogenous repair mechanism from those caused by coordination of cisplatin. Recently it 
+has been found that as the cisplatin binds with DNA, a structure specific recognition protein 
+(SSRP) recognizes the bending of DNA containing cis platin and binds with DNA. This protein 
+binds specifically to DNA containing cisplatin and not with trans. Though the mechanism is not 
+clear but this binding of SSRP may be the reason activity of cisplatin and inactivity of trans. 
+ 
+(ix) Lithium: Lithium is used in the treatment of the manic phase of manic depressive patients. 
+One in two thousand people in the U.K. receive such lithium treatment. Manic depressive
+
+--- PAGE 10 ---
+____________________________________________________________________________________________________ 
+CHEMISTRY 
+ 
+PAPER No. : TITLE 
+MODULE No. : TITLE 
+ 
+psychoses involve alternating phases of depression and over excitement. Very little is known 
+about the mechanism of lithium action. From a general point of view it is possible that lithium 
+could be interfering with aspects of Na+, K+, Mg2+ or Ca2+ metabolism. The existenes of diagonal 
+relationship suggests that competition between Li+ and Mg2+ for Mg2+ sites must be considering 
+as a priority. 
+ 
+(xi) Gold: Gold compound were first used in 1927 for the treatment of rheumatoid arthritis and 
+are still used. The major role of gold compounds in chemotherapy involves the treatment of 
+rheumatoid arthritis with gold (I) compounds such as disodium gold (I) thiomalate (Myocrisin). 
+ 
+The actual role of Au (I) in controlling rheumatoid arthritis is uncertain. 
+ 
+5. Summary 
+ 
+• 
+Toxicity is the degree to which a substance can damage an organism. Generally toxicity 
+of metals may result from blocking the essential biological functional groups of 
+biomolecules or displacing the essential metal ions from biomolecules or modifying the 
+active conformation of biomolecules. 
+• 
+Mercury, Cadmium and Lead are three such toxic metals whose effect is very fatal. 
+• 
+Mostly the treatment of metal poisoning is done by the use of chelating agents. It is 
+hoped that the chelating agent will form soluble, stable and non-toxic complexes which 
+are readily excreted. 
+• 
+Many drugs are suspected of acting via chelation e.g. diuretics, disulfiram (tetraethyl 
+thiuram disulphide), tetracycline and its analogues, platinum, lithium, gold etc.
