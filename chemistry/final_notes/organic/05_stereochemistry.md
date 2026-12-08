@@ -150,7 +150,7 @@
   - Twisted axis may be chiral, e.g. BINOL.
   - Small substituents/low barrier → rapid racemization at room temperature.
 - **Other axial/helical cases:** spiranes: shared `sp³` atom between perpendicular rings; helicenes: right-/left-handed `P/M` helicity.
-  - Syllabus emphasis: allenes and biphenyls.
+  - Examples: allenes and biphenyls.
 
 ![Orthogonal allene substituent planes create an axial stereogenic element](images/05_allene_axis.svg)
 
@@ -161,3 +161,48 @@
 3. Does D-glucose mean `(+)-glucose` by definition? **No:** D/L is relative configuration; sign is measured.
 4. Is a racemate a meso compound? **No:** racemate is a mixture of two enantiomers; meso is one achiral molecule with stereogenic centres.
 5. Does a ring flip change cis to trans? **No:** it exchanges axial/equatorial while preserving up/down.
+
+
+## M.Sc. stereochemistry and conformations
+
+| Chirality type | Structural source | Example/cue |
+| --- | --- |
+| Planar | Substituents have non superposable arrangement relative to a constrained plane | [2.2]Paracyclophanes/ansa compounds; assign planar descriptor using adopted CIP/plane convention. |
+| Helical | Twisted fused/conjugated framework | Helicenes: $P$ right handed, $M$ left handed. |
+| Heteroatom | S/P/N stereogenicity with configurational persistence | Sulfoxides/phosphines; ordinary pyramidal tertiary amines invert rapidly unless constrained/quaternized. |
+
+  Lone pair alone does not ensure isolable heteroatom chirality.
+    Inversion barrier/configurational persistence matter.
+    Axial chirality (in the main notes) is a separate type.
+  **Prochiral centre:** achiral atom becomes stereogenic when one of two identical groups changes.
+    Temporarily replace each group, assign R/S → pro R/pro S.
+  **Prochiral face:** one face of a trigonal centre where attack can create a stereogenic centre.
+    Priorities 1→2→3 clockwise → Re; counterclockwise → Si.
+    Reaction at opposite faces can form enantiomers.
+  Enantiotopic replacement → enantiomers; diastereotopic replacement → diastereomers, often different NMR shifts even in achiral solvent.
+  **Asymmetric induction:** chiral environment → diastereomeric transition states with different energies → unequal product amounts.
+  $ee=|n_R n_S|/(n_R+n_S)\times100\%$. A 90:10 ratio is 80% ee.
+  $\mathrm{ee}_{fractional}=\tanh(\Delta\Delta G^\ddagger/2RT)$; use $ee/100$ in this equation.
+  **Strategies:**
+    Resolution or chiral pool starting materials.
+    Chiral auxiliary: attach → control reaction → remove.
+    Chiral reagent or asymmetric catalyst.
+  **Asymmetric synthesis example — Sharpless epoxidation:** allylic alcohol + $Ti(OiPr)_4$, tert butyl hydroperoxide and chiral tartrate → enantioenriched epoxide.
+    Ligand enantiomer controls reacting alkene face.
+    Check substrate orientation against mnemonic/conditions.
+
+## Ring conformation decision
+
+  Cyclohexane chair flip: axial ⇌ equatorial; up/down retained.
+  Bulky groups favour equatorial positions: fewer 1,3 diaxial contacts.
+    Rough order: $t$ Bu $>i$ Pr $>Ph\approx CH_3$.
+    Exact A values: use assigned table.
+  Cis/trans ≠ axial/equatorial: trans 1,2 and cis 1,3 may each be diequatorial.
+  Cis decalin more flexible; trans decalin more rigid. Check ring junction; cis does not imply diaxial.
+
+~~~text
+Chair check: ring flip changes axial < > equatorial; up/down is conserved.
+Draw both chairs  > mark cis/trans up/down  > label axial/equatorial  > compare strain.
+~~~
+
+![Re and Si face assignment at a prochiral trigonal centre](images/org_prochiral_faces.svg)

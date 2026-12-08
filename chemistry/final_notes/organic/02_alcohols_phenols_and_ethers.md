@@ -11,7 +11,7 @@
 - Hydrogen bonding gives alcohols higher boiling points than comparable alkanes or ethers. Lower alcohols mix with water; solubility falls as the carbon chain lengthens.
 - Primary alcohol oxidation: $\mathrm{RCH_2OH\rightarrow RCHO\rightarrow RCOOH}$.
   - Aldehyde: controlled oxidant; distil as formed.
-  - Excess/strong aqueous oxidant → usually acid.
+  - PCC: 1° → aldehyde; excess aqueous dichromate or alkaline KMnO₄: 1° → acid. 2° → ketone; product depends on conditions.
   - Heated Cu: dehydrogenation → aldehyde + `H₂`.
 - Other alcohol preparation routes:
   - Alkene hydration: product position depends on method.
@@ -19,13 +19,12 @@
   - Reduction of aldehyde, acid or ester.
   - `RMgX + H₂C=O`, then `H₃O⁺` → primary alcohol with one extra carbon.
 
-### Primary-alcohol reactions (core syllabus scope)
+### Primary-alcohol reactions
 
 | Reaction | Equation / cue |
 |---|---|
 | With active metal | `2ROH + 2Na → 2RONa + H₂↑` (alkoxide; weaker acid than water) |
 | Substitution | `ROH + HX → RX + H₂O`; rate: substrate, acid, conditions |
-| Esterification | `RCOOH + R′OH ⇌ RCOOR′ + H₂O` (`H⁺`, heat; Fischer esterification) |
 | Dehydration | `RCH₂CH₂OH → RCH=CH₂ + H₂O` (conc. `H₂SO₄`/`H₃PO₄`, heat) |
 | Oxidation | `RCH₂OH → RCHO → RCOOH`; aldehyde requires suitable reagent/work-up |
 
@@ -112,10 +111,28 @@
   - Phenoxide → aryl–O–alkyl ethers.
   - Aryl halides: no ordinary `S_N2`.
 - Intermolecular dehydration: `2ROH ⇌ ROR + H₂O` (acid, lower T; mainly symmetrical ether).
-- Ether cleavage with hot, excess `HI/HBr`:
+- Ether cleavage with hot, excess `HI/HBr`: `Et₂O + HI → EtOH + EtI`; `PhOEt + HI → PhOH + EtI`.
   - Protonate ether O → halide cleaves C–O.
   - Aryl–alkyl ether: aryl–O does not undergo `S_N2`; first products phenol + alkyl halide.
   - Further reaction may convert remaining alkyl group to halide.
 - Uses: solvents (diethyl ether, tetrahydrofuran or THF), anesthetic history, extraction and synthesis; peroxides can accumulate in ethers stored in air/light.
 
 ![Representative preparation and interconversion routes for alcohols, phenols and ethers](images/02_alcohol_phenol_ether_map.svg)
+
+
+## Alcohols, phenols and ethers
+
+| Reaction | Example |
+| --- | --- |
+| 1°/2°/3° alcohols from Grignard reagents | $RMgX+HCHO\xrightarrow{H_3O^+}RCH_2OH$; + aldehyde → 2°; + ketone → 3° alcohol |
+| Alcohols from ester hydrolysis | $RCOOR'+H_2O\xrightarrow{H^+}RCO_2H+R'OH$ (or carboxylate + alcohol under base) |
+| Alcohols by carbonyl / acid / ester reduction | $RCHO\to RCH_2OH$; $R_2CO\to R_2CHOH$ (e.g. $NaBH_4$); acids/esters $\to$ alcohols with strong hydride donor then work up |
+| Conc. $HNO_3$ oxidation | Strong oxidant; alcohol product depends on substrate/severity; no single universal endpoint |
+| Oppenauer oxidation | $R_2CHOH+(CH_3)_2CO\rightleftharpoons R_2CO+(CH_3)_2CHOH$ (Al(OiPr)$_3$, transfer of H) |
+| Diol oxidation (≤C6) | Vicinal diol + periodic acid/lead(IV) reagent → two carbonyl fragments by C–C cleavage |
+| Pinacol–Pinacolone rearrangement | Pinacol $\xrightarrow{H^+,\Delta}$ pinacolone + $H_2O$ (1,2 shift) |
+| Phenol sulfonation | $SO_3/H_2SO_4$ → o /p phenolsulfonic acids; ratio depends on conditions |
+| Reimer–Tiemann | $PhOH+CHCl_3+3NaOH\to o\text{ }HOC_6H_4CHO+3NaCl+2H_2O$ (then acid work up; salicylaldehyde major) |
+| Gattermann–Koch formylation | $ArH+CO+HCl\xrightarrow{AlCl_3/CuCl}ArCHO$. Aromatic formylation; this is not specific to phenols. |
+| Houben–Hoesch condensation | $PhOH+CH_3CN\xrightarrow{HCl,\ ZnCl_2;\ H_2O}p\text{ }HOC_6H_4COCH_3$ (para hydroxyacetophenone major) |
+| Schotten–Baumann benzoylation | $PhOH+PhCOCl+NaOH\to PhOCOPh+NaCl+H_2O$ (phenyl benzoate); aqueous base traps HCl |

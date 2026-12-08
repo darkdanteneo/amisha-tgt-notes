@@ -235,3 +235,128 @@
 ### Previous-paper practice
 
 - octahedral isomerism (Q8), absorption shift/crystal-field splitting (Q37), four-coordinate geometries (Q38), spin crossover (Q53) and factors for large Δo (Q68).
+
+
+## Werner’s coordination model and uses
+
+- Werner distinguished two kinds of valence:
+  - **Primary valence:** oxidation state; ionizable and usually satisfied by anions.
+  - **Secondary valence:** coordination number; directional and satisfied by ligands in a fixed geometry.
+- The species inside brackets is the coordination sphere. Ions outside the brackets are counterions.
+- Classic Co(III)/NH₃/Cl⁻ precipitation series with AgNO₃:
+
+| Compound | Co primary / secondary valence | Cl⁻ outside sphere | AgCl precipitated per formula unit |
+|---|---|---:|---:|
+| [Co(NH₃)₆]Cl₃ | +3 / 6 | 3 | 3 mol |
+| [Co(NH₃)₅Cl]Cl₂ | +3 / 6 | 2 | 2 mol |
+| [Co(NH₃)₄Cl₂]Cl | +3 / 6 | 1 | 1 mol |
+| [Co(NH₃)₃Cl₃] | +3 / 6 | 0 | 0 mol |
+
+- AgCl precipitation supports fixed inner sphere / geometry; octahedral cis/trans `[Co(NH₃)₄Cl₂]⁺` supports directional secondary valence. Werner model alone does not describe modern orbital bonding.
+- **Qualitative analysis:** complexes reveal or mask ions; e.g. deep-blue $[Cu(NH_3)_4]^{2+}$, blood-red Fe³⁺–thiocyanate, cyanide separation complexes; possible test interference.
+- **Extraction:** cyanide leaching → soluble $[Au(CN)_2]^-$ → controlled reduction. Cyanide acutely toxic; industrial chemistry, not classroom preparation.
+
+## Magnetochemistry beyond the spin-only rule
+
+- **Diamagnetic:** all electrons paired; induced moment opposes applied field; $\chi_M<0$.
+- **Paramagnetic:** ≥1 unpaired electron; moment tends to align with field; $\chi_M>0$.
+- Curie law for non-interacting paramagnets: $\chi_M=C/T$; deviations/interactions may be modeled by Curie–Weiss $\chi_M=C/(T-\theta)$.
+- Spin-only: $\mu_{so}=\sqrt{n(n+2)}$ BM, $n$ = unpaired electrons; best when ligand field quenches orbital angular momentum and spin–orbit effects are small.
+- From measured molar susceptibility in cgs units:
+
+$$\mu_{eff}(\mathrm{BM})=2.828\sqrt{\chi_M T}$$
+
+  Here $\chi_M$ is in cm³ mol⁻¹ and $T$ is in K. Use the unit convention that matches the data in the question.
+
+| d⁴ octahedral case | Occupancy | $n$ | $\mu_{so}$ |
+|---|---|---:|---:|
+| High spin | $t_{2g}^3e_g^1$ | 4 | √24 = 4.90 BM |
+| Low spin | $t_{2g}^4$ | 2 | √8 = 2.83 BM |
+
+- **Orbital contribution:** adds to spin moment; ligand-field splitting often quenches it, while spin–orbit coupling / nearby excited states can restore some.
+- **Van Vleck paramagnetism:** field mixes nonmagnetic ground / excited states → temperature-independent contribution approximately $\propto\sum_{n>0}|\langle0|\hat\mu_z|n\rangle|^2/(E_n-E_0)$.
+- Measured moment can differ from spin-only; check temperature dependence, geometry, orbital degeneracy before assigning oxidation/spin state.
+
+**Susceptibility calculation:** if $\chi_M=1.00\times10^{-2}\;\mathrm{cm^3\,mol^{-1}}$ at $T=300\,\mathrm{K}$,
+
+$$\mu_{eff}=2.828\sqrt{(1.00\times10^{-2})(300)}=4.90\;\mathrm{BM}$$
+
+- $\sqrt{24}=4.90$ BM → 4 unpaired electrons (e.g. octahedral HS d⁴), assuming quenched orbital contribution and Curie behaviour.
+
+## Nitrosyl, phosphine and cyanide metal–π bonding
+
+| Ligand | Main donation | Back-bonding / diagnostic | Exam-safe caveat |
+|---|---|---|---|
+| CO | C lone-pair $\sigma$-donation | Metal $d_\pi\to\pi^*(CO)$ lowers $\nu(CO)$. | Frequency depends on charge, geometry and other ligands; compare like structures. |
+| NO | N-end donation; linear and bent geometries differ strongly. | Metal-to-$\pi^*(NO)$ back-donation affects $\nu(NO)$; linear M–N–O often has substantial NO⁺ character, bent NO often more reduced. | Formal donor/electron count depends on convention and covalency; state the convention. |
+| CN⁻ | C-end $\sigma$-donation. | $\pi$-acceptor back-bonding weakens C–N and shifts $\nu(CN)$. | Distinguish terminal M–C≡N from bridging M–CN–M; linkage changes spectra. |
+| PR₃ | P lone-pair $\sigma$-donation; substituents tune donor strength. | Many phosphines can accept some $\pi$-density; they tune metal electron density and CO stretching frequencies in mixed carbonyls. | Donor and steric effects can oppose one another; do not infer a single trend without specifying ligand set. |
+
+![Metal-to-ligand pi back-bonding and its bond-length and IR-frequency effects](images/inorg_metal_pi_bonding.svg)
+
+- Strong-field CN⁻ / CO can stabilise low spin; π acceptors often stabilise low oxidation states; hard electronegative O/F donors often stabilise very high states.
+- Ligand non-innocence can obscure formal oxidation state. Examples: Ni(CO)₄ Ni(0), [Co(CO)₄]⁻ Co(−I), MnO₄⁻ Mn(VII), OsO₄ Os(VIII); ligand stabilisation and covalency matter alongside metal electron count.
+- Compare similar IR spectra: greater ligand $\pi^*$ back-donation usually weakens internal bond and lowers stretching frequency.
+- Useful examples: low-spin $[Fe(CN)_6]^{4-}$ and $[Fe(CN)_6]^{3-}$; nitroprusside $[Fe(CN)_5NO]^{2-}$; and metal carbonyls such as Ni(CO)₄.
+
+**Carbonyl examples**
+
+| Class | Example | Structural / spectroscopy cue |
+|---|---|---|
+| Mononuclear | Ni(CO)₄, Fe(CO)₅ | Terminal CO ligands; tetrahedral Ni(CO)₄ and trigonal-bipyramidal Fe(CO)₅ are common 18-electron examples. |
+| Polynuclear | Mn₂(CO)₁₀, Co₂(CO)₈, Fe₂(CO)₉ | Metal–metal bonding; some structures include bridging CO, whose stretching bands often occur below comparable terminal-CO bands. |
+| Back-bonding comparison | CO-rich low-valent complexes | Greater metal→CO π* donation usually weakens C–O and lowers ν(CO); compare complexes with similar geometry/charge. |
+
+## Host–guest recognition
+
+- **Complementarity:** host prearrangement matches guest size, shape, charge, binding sites. Binding also depends on host/guest desolvation and competing guests.
+- **Spherical cations:** crown O donors; cryptand encloses ion in 3D. 18-crown-6 often binds K⁺; solvent/competition affect selectivity.
+- **Directional guests:** tetrahedral ammonium may fit inward-donor/acceptor receptors, including macrobicyclic/macrotricyclic hosts. Anion receptors often use inward H-bond donors + electrostatics.
+- **Neutral inclusion:** cyclodextrin cavity hosts suitably sized hydrophobic guest → solubility changes/separation.
+- **Mechanical bonds:** catenane = interlocked rings; rotaxane = ring on stoppered axle. Binding-site change can move ring.
+
+## Bioinorganic snapshots
+
+| Site | Metal / role | Structure–function cue |
+|---|---|---|
+| Hemoglobin | Fe in heme binds O₂ reversibly; transports oxygen in blood. | Protein environment tunes affinity; binding is not simply Fe oxidation to Fe(III). |
+| Myoglobin | Fe–heme stores and helps deliver O₂ in muscle. | It has one binding site; its oxygen affinity differs from cooperative hemoglobin. |
+| Chlorophyll | Mg in a tetrapyrrole-like macrocycle. | Absorbs visible light; Mg is coordinated by ring N donors. |
+| Vitamin B₁₂ | Co in corrin macrocycle. | Organocobalt bonds participate in methyl transfer / rearrangement chemistry. |
+| Nitrogenase | Fe–S and Fe–Mo cofactor systems (Mo-nitrogenase). | ATP-coupled electron transfer reduces $N_2$ to ammonia; oxygen-sensitive enzyme. |
+| Carbonic anhydrase | The Zn²⁺ site activates bound water. | It speeds the change between CO₂ and HCO₃⁻; the metal site acts as a Lewis acid. |
+
+- **Essential metals and dose:**
+  - Cu, Fe, Zn, Co, Mo and others are essential in trace amounts but toxic in excess.
+  - Metal identity, oxidation state and bioavailability matter.
+
+## Advanced organometallic catalysis
+
+- **Electron counting:** in the neutral/covalent method, common π ligands donate these numbers of electrons:
+  - $\eta^2$ alkene/alkyne: 2e; $\eta^3$ allyl: 3e.
+  - $\eta^4$ diene: 4e; $\eta^5$ cyclopentadienyl: 5e; $\eta^6$ arene: 6e.
+- Hapticity $\eta^n$: number of adjacent ligand atoms bound to metal; use one electron-counting method throughout.
+- **16/18e guide:** many stable low-oxidation-state complexes approach 18e; square-planar $d^8$ often 16e. Exceptions: early-metal $d^0$, clusters, radicals, noninnocent ligands.
+- **Catalytic steps to recognize:**
+  - Association/dissociation: ligand joins/leaves metal.
+  - Oxidative addition / reductive elimination: bonds add to/leave metal; oxidation state changes.
+  - Alkene/CO migratory insertion / deinsertion: coordinated alkene or CO enters/leaves metal–ligand bond.
+  - β-H elimination: β-carbon H → metal, often forming alkene.
+  - Chain transfer: growing polymer chain moves between active centres.
+  - Fluxionality: rapid exchange of ligand positions/hapticity; e.g. trigonal-bipyramidal Berry pseudorotation.
+- **Phase-transfer catalysis:** crown ether / quaternary-ammonium carrier moves ion pair into organic-substrate phase → nucleophilic substitution despite immiscible initial phases. Consider carrier recovery and solvent/salt waste.
+
+| Process | Representative reaction / catalyst cue | Use and process cue |
+|---|---|---|
+| Homogeneous hydrogenation | $\mathrm{RCH{=}CH_2+H_2\to RCH_2CH_3}$; Wilkinson-type Rh(I) catalyst: H₂ oxidative addition, alkene coordination/insertion, then product-forming elimination. | Alkene reduction; ligand/substrate choice controls rate/selectivity; homogeneous Rh recovery is costly. |
+| Ziegler–Natta polymerization | $\mathrm{n\,CH_2{=}CHCH_3\to[-CH_2-CH(CH_3)-]_n}$ with TiCl₄/Al-alkyl catalyst; repeated coordination–insertion grows the chain. | Polypropylene manufacture; catalyst residues, solvent recovery and heat removal matter. |
+| Wacker oxidation | $\mathrm{CH_2{=}CH_2+\tfrac12O_2\to CH_3CHO}$; PdCl₂/CuCl₂ redox cycle in aqueous chloride. | Acetaldehyde production; chloride corrosion, metal recovery and effluent control. |
+| Hydroformylation (oxo process) | $\mathrm{RCH{=}CH_2+CO+H_2\to RCH_2CH_2CHO}$ and branched $\mathrm{RCH(CH_3)CHO}$; Co or Rh carbonyl hydride. | Aldehydes are feedstocks; ligand controls linear/branched ratio; high-pressure toxic CO/H₂ need containment and catalyst recycle. |
+| Monsanto carbonylation | $\mathrm{CH_3OH+CO\to CH_3COOH}$ using Rh–iodide catalysis. | Acetic acid production; iodide corrosion and Rh recovery are central process constraints. |
+
+- **Clusters:** triangular $\mathrm{Fe_3(CO)_{12}}$, tetrahedral $\mathrm{Co_4(CO)_{12}}$, octahedral $\mathrm{Co_6(CO)_{16}}$, $\mathrm{Re_3Cl_9}$; metal–metal bonds and terminal/bridging CO exchange explain shapes and fluxional spectra.
+- Chiral Rh/Ru: asymmetric alkene hydrogenation; Ni carbonyl/Pd: alkene/alkyne carbonylation. Ligands control rate, regioselectivity, enantioselectivity, metal recovery.
+- Metal carbene $\mathrm{M{=}CR_2}$ vs carbyne $\mathrm{M{\equiv}CR}$: distinct bonding/reactivity. Fischer carbene C often electrophilic; Schrock C often nucleophilic. Alkene metathesis: major metal-carbene use.
+- Homogeneous systems can improve selectivity but complicate catalyst separation; recover Rh/Pd/Co, control metal/iodide waste. Metal carbonyls and CO: serious inhalation hazards.
+
+

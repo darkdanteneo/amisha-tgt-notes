@@ -84,7 +84,7 @@
 - Propagation: `Ar• + Nu⁻ → [ArNu]•⁻`; the product radical anion transfers an electron to another `ArX`, generating `[ArX]•⁻` and neutral `ArNu`.
 - Initiation: light, solvated electrons, electrochemical reduction or donor; oxygen/radical scavengers often inhibit. Chain process; distinct from polar `S_N1`.
 
-## Reactions and rearrangements specifically named in the syllabus
+## Reactions and rearrangements
 
 - Von Richter
   - **Overall cue:** Nitroarene + `KCN`, aqueous ethanol, heat → carboxylic acid

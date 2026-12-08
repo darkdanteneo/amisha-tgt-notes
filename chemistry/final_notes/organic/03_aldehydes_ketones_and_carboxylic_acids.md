@@ -46,7 +46,7 @@
 | Reagent | Product / diagnostic cue |
 |---|---|
 | `NaBH₄` or `LiAlH₄`, then water | Aldehyde → 1° alcohol; ketone → 2° alcohol |
-| `HCN` (generated from `CN⁻/H⁺`) | Cyanohydrin `R₂C(OH)CN` |
+| `HCN` (generated from `CN⁻/H⁺`) | Cyanohydrin: $R_2CO+HCN\rightleftharpoons R_2C(OH)CN$ |
 | `RMgX`, then `H₃O⁺` | New C–C bond; formaldehyde → 1° alcohol; aldehyde → 2°; ketone → 3° alcohol |
 | `NH₂OH` | Oxime `C=NOH`; often E/Z forms possible |
 | 2,4-dinitrophenylhydrazine (2,4-DNPH) | Yellow/orange hydrazone precipitate: indicates an aldehyde or ketone carbonyl but does not distinguish them |
@@ -147,3 +147,51 @@
   - Non-enolizable aldehyde: possible Cannizzaro disproportionation.
   - Mixed aldol: selectivity control avoids mixtures.
 .
+
+
+## Acyl derivatives
+
+  **Nucleophilic acyl substitution:** a nucleophile (Nu) attacks the acyl carbonyl, forming a tetrahedral intermediate. The carbonyl reforms as the leaving group (LG) departs.
+
+~~~text
+R C(=O) LG + Nu   <=>  R C(O )(Nu)(LG)   >  R C(=O) Nu + LG 
+                         tetrahedral intermediate
+~~~
+
+  Typical reactivity: $RCOCl>(RCO)_2O>RCOOR'\approx RCO_2H>RCONH_2>RCO_2^-$.
+  Faster with better leaving group or weaker carbonyl resonance donation.
+  Amides: slow; N donates into $C=O$, $NH_2^-$ is a poor leaving group.
+  More reactive → less reactive derivative: usually easier.
+    Reverse conversion requires activation/special reagents.
+    Conditions/protonation also matter.
+  **Amide resonance:** $R C(=O) NH_2 \leftrightarrow R C( O^ )=NH_2^+$.
+    N lone pair → C=O; weaker C=O and partial C–N double bond character.
+    Partial C–N double bond → restricted rotation, slower nucleophilic acyl substitution.
+    Include both neutral and charge separated contributors.
+
+## HVZ and Reformatsky
+
+  **Hell–Volhard–Zelinsky:** α halogenation of carboxylic acid with α H.
+    $RCH_2CO_2H\xrightarrow{PBr_3,Br_2}RCHBrCOBr\xrightarrow{H_2O}RCHBrCO_2H$.
+    Acid → acyl bromide → enol → α bromo acyl bromide → hydrolysis → acid.
+    Example: propanoic acid → 2 bromopropanoic acid (racemic if stereogenic centre forms in achiral conditions).
+  **Reformatsky:** $\alpha$ haloester + Zn + aldehyde/ketone → beta hydroxy ester after acid work up.
+    $BrCH_2CO_2Et+Zn+PhCHO\xrightarrow{ether}PhCH(OZnBr)CH_2CO_2Et\xrightarrow{H_3O^+}PhCH(OH)CH_2CO_2Et$.
+    Ester stabilized carbon nucleophile adds to aldehyde/ketone; avoids repeated ester carbonyl addition possible with Grignard reagents.
+
+
+## Aldehydes and ketones
+
+| Reaction | Example |
+| --- | --- |
+| Named carbonyl examples | Formaldehyde $HCHO$, acetaldehyde $CH_3CHO$, acetone $(CH_3)_2CO$, benzaldehyde $PhCHO$; classify α H before predicting reaction |
+| Carbonyl from acid chloride | Aldehyde: $RCOCl\xrightarrow{H_2,\ poisoned\ Pd}RCHO$ (Rosenmund); ketone: $RCOCl+R'_2CuLi\to RCOR'$ |
+| Carbonyl from nitrile | Aldehyde: $RCN\xrightarrow{DIBAL H;\ hydrolysis}RCHO$; ketone: $RCN+R'MgX\xrightarrow{hydrolysis}RCOR'$ |
+| Alcohol addition | $R_2CO+2ROH\rightleftharpoons R_2C(OR)_2+H_2O$ (acid; hemiacetal intermediate) |
+| Sodium bisulfite addition | $R_2CO+NaHSO_3\rightleftharpoons R_2C(OH)SO_3Na$ (crystalline adduct for suitable carbonyls) |
+| $NH_2 G$ carbonyl derivatives | $R_2CO+H_2N Z\rightleftharpoons R_2C=N Z+H_2O$; e.g. oxime ($NH_2OH$), hydrazone ($NH_2NH_2$), semicarbazone |
+| Iodoform | $RCOCH_3+3I_2+4OH^- \to RCOO^-+CHI_3+3I^-+3H_2O$; yellow precipitate for methyl ketones/ethanal |
+| Wittig reaction | $R_2C=O+Ph_3P=CHR'\to R_2C=CHR'+Ph_3P=O$ |
+| Benzoin condensation | $2PhCHO\xrightarrow{CN^-\text{ or }NHC}PhCOCH(OH)Ph$ (umpolung) |
+| Meerwein–Ponndorf–Verley (MPV) reduction | $R_2CO+(CH_3)_2CHOH\rightleftharpoons R_2CHOH+(CH_3)_2CO$ (Al(OiPr)$_3$, transfer hydrogenation; complementary to Oppenauer) |
+

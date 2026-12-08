@@ -110,3 +110,37 @@
 
 
 - **Previous-paper practice:** example of a saline hydride (Q26) and the meaning of a terminal hydride ligand (Q67).
+
+
+## Position, isotopes and production
+
+- H: $1s^1$; loses e⁻ → H⁺, gains → H⁻ in ionic hydride, or shares e⁻ covalently. Similarities to alkali metals and halogens, typical member of neither.
+- Isotopes: protium $^{1}H$ (0 neutrons), deuterium $^{2}H=D$ (1), tritium $^{3}H=T$ (2; radioactive β⁻ emitter).
+- Ordinary water contains mainly H₂O with a small natural D fraction; heavy water is D₂O.
+- Industrial hydrogen: steam reforming followed by water-gas shift:
+
+$$\mathrm{CH_4+H_2O(g)\rightleftharpoons CO+3H_2}\quad(\text{endothermic})$$
+$$\mathrm{CO+H_2O(g)\rightleftharpoons CO_2+H_2}\quad(\text{shift})$$
+
+- Electrolysis: $2H_2O\to2H_2+O_2$; low-carbon hydrogen depends on the electricity source.
+- Heavy water: isotope exchange / multiple separation steps. Electrolysis decomposes ordinary H-containing water more readily → residual water enriched in D; one ordinary distillation cannot give useful purity.
+
+## Ortho- and para-hydrogen
+
+- Each proton: nuclear spin $1/2$; total $I=1$ ortho triplet or $I=0$ para singlet. Identical H₂ nuclei link spin symmetry to rotational parity.
+- **Ortho-H₂:** parallel nuclear spins, odd rotational quantum number $J=1,3,…$; three spin substates.
+- **Para-H₂:** antiparallel coupled spins, even $J=0,2,…$; one spin state.
+- Room-temperature equilibrium ≈ 3:1 ortho:para; $J=1$ ortho has 3 nuclear-spin substates. Low T: para dominates ($J=0$ ground); conversion toward para-rich equilibrium releases heat relevant to liquefaction/storage.
+
+## Heavy water, hydrates and hydrogen bonds
+
+| Topic | Core facts | Use / caution |
+|---|---|---|
+| D₂O | Higher molar mass, lower zero-point vibration than H₂O; isotope effects change rates/equilibria. | Neutron moderator/research solvent; excessive replacement of body water harmful; not radioactive. |
+| Hydrate | Crystalline solid containing definite/variable water; e.g. CuSO₄·5H₂O, MgSO₄·7H₂O. | Heat may remove water, change colour/structure; hydration need not be fixed integer. |
+| Clathrate hydrate | Water cages contain guest molecules without ordinary covalent guest bond. | Natural methane hydrate; hydrate can obstruct pipelines; H₂ enclathration is specialised high-pressure case. |
+| Hydrogen bond | $X-H\cdots Y$ association. | Explains water’s unusually high bp, ice lattice/low density, solubility and many hydrate structures. |
+
+- **Water of crystallisation:** part of crystal formula, unlike surface/adsorbed moisture. Heat cautiously with prescribed apparatus: decomposition may release toxic/corrosive material.
+
+

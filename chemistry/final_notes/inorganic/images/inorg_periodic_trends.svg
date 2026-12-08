@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Periodic trend direction map</title>
+  <desc id="desc">Schematic periodic table shows atomic radius generally increasing down and left; ionization enthalpy and electronegativity generally increasing up and right.</desc>
+  <defs>
+    <marker id="arrBlue" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d6598"/></marker>
+    <marker id="arrOrange" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#bd602a"/></marker>
+  </defs>
+  <rect width="900" height="520" rx="18" fill="#fbfcfe"/>
+  <text x="450" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#172b4d">Periodic trends (main-group direction cues)</text>
+  <g fill="#dfeaf5" stroke="#7890a8" stroke-width="1">
+    <rect x="125" y="110" width="84" height="42" rx="5"/><rect x="125" y="158" width="84" height="42" rx="5"/><rect x="125" y="206" width="84" height="42" rx="5"/><rect x="125" y="254" width="84" height="42" rx="5"/>
+    <rect x="221" y="206" width="84" height="42" rx="5"/><rect x="317" y="206" width="84" height="42" rx="5"/><rect x="413" y="206" width="84" height="42" rx="5"/><rect x="509" y="206" width="84" height="42" rx="5"/><rect x="605" y="206" width="84" height="42" rx="5"/><rect x="701" y="206" width="84" height="42" rx="5"/>
+    <rect x="221" y="254" width="84" height="42" rx="5"/><rect x="317" y="254" width="84" height="42" rx="5"/><rect x="413" y="254" width="84" height="42" rx="5"/><rect x="509" y="254" width="84" height="42" rx="5"/><rect x="605" y="254" width="84" height="42" rx="5"/><rect x="701" y="254" width="84" height="42" rx="5"/>
+    <rect x="221" y="302" width="84" height="42" rx="5"/><rect x="317" y="302" width="84" height="42" rx="5"/><rect x="413" y="302" width="84" height="42" rx="5"/><rect x="509" y="302" width="84" height="42" rx="5"/><rect x="605" y="302" width="84" height="42" rx="5"/><rect x="701" y="302" width="84" height="42" rx="5"/>
+  </g>
+  <text x="167" y="137" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#17365d">s block</text>
+  <text x="450" y="232" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#17365d">p block</text>
+  <line x1="175" y1="330" x2="690" y2="120" stroke="#bd602a" stroke-width="5" marker-end="url(#arrOrange)"/>
+  <text x="470" y="112" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#944417">IE₁ / electronegativity generally increase ↗</text>
+  <line x1="675" y1="138" x2="165" y2="342" stroke="#1d6598" stroke-width="5" marker-end="url(#arrBlue)"/>
+  <text x="435" y="378" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#174d74">Atomic radius generally increases ↙</text>
+  <line x1="90" y1="130" x2="90" y2="320" stroke="#1d6598" stroke-width="4" marker-end="url(#arrBlue)"/>
+  <text x="61" y="223" transform="rotate(-90 61 223)" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#174d74">radius increases down</text>
+  <text x="450" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#36485b">Qualitative only: exceptions arise from subshell stability, pairing, shielding, charge and radius convention.</text>
+  <text x="450" y="459" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#36485b">Compare ions at the same oxidation state / coordination before ranking sizes.</text>
+</svg>

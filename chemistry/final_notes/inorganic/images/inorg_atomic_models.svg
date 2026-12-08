@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title desc">
+  <title id="title">Atomic models and the question each model solved</title>
+  <desc id="desc">Timeline from Dalton through quantum mechanics, with the main advance and limitation of each atomic model.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#52647a"/></marker>
+  </defs>
+  <rect width="1100" height="280" rx="16" fill="#f7f9fc"/>
+  <text x="550" y="32" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="700" fill="#172b4d">Atomic model progression</text>
+  <line x1="130" y1="82" x2="970" y2="82" stroke="#52647a" stroke-width="3" marker-end="url(#arrow)"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <g transform="translate(120,82)"><circle r="25" fill="#d8e6f7" stroke="#315b8a" stroke-width="2"/><text y="6" font-size="16" font-weight="700" fill="#17365d">Dalton</text></g>
+    <g transform="translate(330,82)"><circle r="25" fill="#d8e6f7" stroke="#315b8a" stroke-width="2"/><text y="6" font-size="15" font-weight="700" fill="#17365d">Thomson</text></g>
+    <g transform="translate(540,82)"><circle r="25" fill="#d8e6f7" stroke="#315b8a" stroke-width="2"/><text y="6" font-size="14" font-weight="700" fill="#17365d">Rutherford</text></g>
+    <g transform="translate(750,82)"><circle r="25" fill="#d8e6f7" stroke="#315b8a" stroke-width="2"/><text y="6" font-size="15" font-weight="700" fill="#17365d">Bohr</text></g>
+    <g transform="translate(960,82)"><circle r="25" fill="#ccebdc" stroke="#208050" stroke-width="2"/><text y="6" font-size="14" font-weight="700" fill="#145335">Quantum</text></g>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="14" fill="#24364b">
+    <text x="120" y="136" text-anchor="middle" font-weight="700">matter in atoms</text><text x="120" y="158" text-anchor="middle">isotopes break rigid</text><text x="120" y="178" text-anchor="middle">mass identity</text>
+    <text x="330" y="136" text-anchor="middle" font-weight="700">electron discovered</text><text x="330" y="158" text-anchor="middle">no compact nucleus or</text><text x="330" y="178" text-anchor="middle">scattering account</text>
+    <text x="540" y="136" text-anchor="middle" font-weight="700">nuclear atom</text><text x="540" y="158" text-anchor="middle">classical orbit collapse;</text><text x="540" y="178" text-anchor="middle">line spectra unexplained</text>
+    <text x="750" y="136" text-anchor="middle" font-weight="700">H-like line spectra</text><text x="750" y="158" text-anchor="middle">multi-electron atoms and</text><text x="750" y="178" text-anchor="middle">bonding remain unresolved</text>
+    <text x="960" y="136" text-anchor="middle" font-weight="700">orbitals / probabilities</text><text x="960" y="158" text-anchor="middle">chemical structure; no</text><text x="960" y="178" text-anchor="middle">classical electron paths</text>
+  </g>
+  <text x="550" y="238" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#52647a">Each model improves one class of evidence; later models retain useful approximations within their valid scope.</text>
+</svg>

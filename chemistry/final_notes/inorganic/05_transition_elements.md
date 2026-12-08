@@ -28,8 +28,6 @@
 | Cu | [Ar]3d10 4s1 | +1, +2 | Cu+ d10, Cu2+ d9 and often Jahn–Teller distorted |
 | Zn | [Ar]3d10 4s2 | +2 | d10; not a transition element by the strict incomplete-d criterion |
 
-- Transition-metal cations: remove 4s electrons before 3d.
-- Across series: modest atomic-radius contraction; close 3d/4s energies → variable oxidation states; complexes common.
 - Colour: d–d / charge transfer; magnetism: unpaired electrons, with possible orbital / spin–orbit effects.
 
 ## Potassium dichromate from chromite
@@ -121,18 +119,13 @@ Compare reduction products by medium:
 - Cr: close `3d` / `4s` energies → several electrons can bond; not all d electrons equally available.
 - Oxidation states differ in CFSE, bond energy, redox stability; redox stability also depends on medium.
 
-- Balanced preparation summaries; source methods specify reagent order / isolation conditions.
 
 ### Redox and stability links
 
 - **Chromium:**
   - `Cr2O7²− + 14H+ + 6e− → 2Cr3+ + 7H2O`.
   - Acid dichromate: strong oxidant. Chromate/dichromate interconversion: acid–base equilibrium, unchanged Cr oxidation state.
-- **Manganese:** `MnO4−` reduction products depend on medium:
-  - Acid: `Mn2+`.
-  - Near-neutral conditions: `MnO2`.
-  - Strong alkali: `MnO4²−`.
-  - Latimer chain: use standard potentials matching stated pH.
+- Latimer chain: use standard potentials matching stated pH.
 - **Iron stability:**
   - Fe(III): stabilised by many hard-donor / oxygen environments; Fe(II): favoured under reducing conditions.
   - CN⁻ strongly stabilises low-spin iron complexes; compare adjacent-state reduction potentials in the stated medium rather than assuming a universal stability order.
@@ -165,3 +158,58 @@ Compare reduction products by medium:
 
 -  `KMnO₄` reaction conditions (Q22) and why chromium displays multiple oxidation states (Q41).
   
+
+
+## Redox foundation: oxidation numbers and half-reactions
+
+- **Oxidation:** electron loss / oxidation number rises. **Reduction:** electron gain / oxidation number falls.
+- Oxidant is reduced; reductant is oxidized.
+- Oxidation-number rules:
+  - Free element: 0; monatomic ion: equal to its charge; sum of oxidation numbers: equal to the species charge.
+  - O is usually −2 (−1 in peroxides); H is usually +1 with nonmetals (−1 in metal hydrides); F is −1.
+
+**Balance in acidic solution**
+
+1. Split oxidation and reduction half-reactions.
+2. Balance atoms other than O/H; balance O with $H_2O$; H with $H^+$.
+3. Balance charge with $e^-$; multiply to equalize electrons; add and cancel.
+4. Verify atoms and net charge.
+
+**Worked example: permanganate oxidizes iron(II) in acid**
+
+$$\begin{aligned}
+\mathrm{MnO_4^-+8H^++5e^-}&\to\mathrm{Mn^{2+}+4H_2O}\\
+\mathrm{Fe^{2+}}&\to\mathrm{Fe^{3+}+e^-}\quad(\times5)\\
+\hline
+\mathrm{MnO_4^-+8H^++5Fe^{2+}}&\to\mathrm{Mn^{2+}+4H_2O+5Fe^{3+}}
+\end{aligned}$$
+
+- Basic medium: balance as acid → add $OH^-$ to both sides per $H^+$ → $H^++OH^-\to H_2O$ → cancel extra water.
+- Acid: one $\mathrm{MnO_4^-}$ accepts 5e⁻; ratios depend on medium (Mn(VII) may instead stop at MnO₂ / MnO₄²⁻).
+
+## Occurrence, interstitial compounds and alloys
+
+| Family / substance | Occurrence examples | Recall cue |
+|---|---|---|
+| Fe | Hematite Fe₂O₃; magnetite Fe₃O₄ | Common oxides; extraction uses redox and slag chemistry. |
+| Cr | Chromite FeCr₂O₄ | Source of chromium; roasting converts Cr(III) to chromate. |
+| Mn | Pyrolusite MnO₂ | Oxidant / precursor to manganate and permanganate. |
+| Cu | Chalcopyrite CuFeS₂; malachite Cu₂CO₃(OH)₂ | Sulfide and carbonate ore examples. |
+| Lanthanoids | Monazite and bastnäsite minerals | Often mixed; separation exploits small differences across the series. |
+| Actinoids | U occurs in pitchblende/uraninite; Th in monazite | Radioactivity and isotope composition matter in handling and analysis. |
+
+**First-row d-block trends**
+
+| Property across Sc → Zn | Trend / explanation |
+|---|---|
+| Metallic character | All metals; electropositive character generally ↓ modestly/irregularly. |
+| Atomic radius | Gradual contraction: nuclear charge ↑, incomplete 3d shielding. |
+| First ionization enthalpy | Small overall ↑ with irregular 3d/4s occupancy, pairing, exchange effects; not strictly monotonic. |
+| Ionic radius | Generally ↓ for fixed oxidation state/CN; higher charge usually smaller. Compare like species. |
+| Oxidation state | Similar 3d/4s energies → variable states; highest common states peak near middle; lower states more prominent near end. |
+| Colour / magnetism | Partial d shells → common d–d colour / unpaired-spin magnetism; d$^0$/d$^{10}$ often colourless/diamagnetic unless charge transfer or other effect intervenes. |
+| Catalysis | Variable states, coordination, adsorption enable pathways; activity depends on catalyst, surface, reaction; no single series-wide ranking. |
+
+- **Interstitial compound:** small C/N/B/H in metal-lattice holes; Fe₃C, TiC, TiN, metal hydrides. Often hard, high-melting, nonstoichiometric; retain some metallic conductivity; differ from simple molecular compounds.
+- **Alloy:** metallic solid solution or intermetallic phase with altered hardness, corrosion resistance or strength; e.g. Fe–C steel, stainless Fe–Cr–Ni.
+- Do not confuse a substitutional alloy (similar-size atoms replace host atoms) with an interstitial compound (small atoms enter holes).

@@ -18,7 +18,7 @@
 
 ### 1.2 Raoult's Law for Volatile Binary Liquid Mixtures
 
-- Fixed $T$: pure-component saturation pressures $p_A^*,p_B^*$; use consistent pressure units.
+- At fixed $T$, use the pure-component saturation pressures $p_A^*,p_B^*$; convert both to the same pressure unit before calculating $P=p_A+p_B$.
 - Liquid composition $x_A+x_B=1$; equilibrium vapour $y_A+y_B=1$:
   $$
   p_A=x_Ap_A^*,\qquad p_B=x_Bp_B^*,\qquad P=p_A+p_B,\qquad y_i=p_i/P.
@@ -269,3 +269,84 @@
 - **Example:** $K_D=4,\ V_a=100\ {\rm mL}$.
   - One 50 mL extraction leaves $100/(100+200)=1/3$: 66.7% extracted.
   - Two fresh 25 mL portions leave $[100/(100+100)]^2=1/4$: 75% extracted.
+
+## Additional concepts and applications
+
+### Mole, formula and reaction stoichiometry
+
+- **Amount:** $n=m/M$; $M$ molar mass.
+- **Particles:** $N=nN_A$; $N_A=6.022\times10^{23}\;\mathrm{mol^{-1}}$.
+- Gas: $pV=nRT$ at stated $T,P$; assume molar volume only when conditions given.
+- **Empirical and molecular formula workflow:**
+  1. Mass percentages → assume 100 g.
+  2. Element masses → moles → divide by smallest mole amount.
+  3. Scale to whole-number ratio → empirical formula.
+  4. Calculate the dimensionless ratio $M_{\rm molecular}/M_{\rm empirical}$ using the same mass units for both molar masses. It should be a whole number; multiply every empirical-formula subscript by it.
+- **Reaction workflow:**
+  1. Balance equation.
+  2. Convert amounts to moles.
+  3. Divide each mole amount $n_i$ by its stoichiometric coefficient $\nu_i$.
+  4. Smallest $n_i/\nu_i$ → limiting reagent.
+  5. Limiting reagent coefficient ratio → product moles and theoretical yield.
+  - Percent yield $=100(\text{actual}/\text{theoretical})$.
+
+**Worked empirical and molecular formula:** a compound is 40.0% C, 6.7% H and 53.3% O; molar mass is 180 g mol$^{-1}$.
+
+- In 100 g: $n_C=40.0/12.01=3.33$, $n_H=6.7/1.008=6.65$, $n_O=53.3/16.00=3.33$ mol; ratio $1:2:1$ gives empirical formula CH$_2$O.
+- $M_{CH_2O}=30.03$ g mol$^{-1}$; $180/30.03\approx6$, so molecular formula = C$_6$H$_{12}$O$_6$.
+
+**Worked limiting-reagent yield:** $\mathrm{N_2+3H_2\to2NH_3}$; react 28.0 g N$_2$ with 3.00 g H$_2$.
+
+- $n(N_2)=28.0/28.02=0.999$ mol; $n(H_2)=3.00/2.016=1.49$ mol.
+- Compare $n/\nu$: N$_2$, $0.999/1=0.999$; H$_2$, $1.49/3=0.497$. H$_2$ limits; N$_2$ remains in excess.
+- $n(NH_3)=2(0.497)=0.994$ mol; theoretical yield $=0.994(17.03)=16.9$ g NH$_3$ (3 s.f.). Actual yield must be measured; it cannot exceed this ideal value.
+
+### Concentration expressions
+
+| Quantity | Definition | Best use / caution |
+|---|---|---|
+| Molarity ($c$ or $M$) | $n_{solute}/V_{solution}(L)$ | Changes with temperature because solution volume changes. |
+| Molality ($m$) | $n_{solute}/m_{solvent}(kg)$ | Does not change with temperature; use it for $\Delta T_b,\Delta T_f$. |
+| Mole fraction $x_i$ | $n_i/\sum n_i$ | Has no units; all mole fractions sum to 1. Use it in Raoult's and Henry's laws. |
+| Mass fraction / % by mass | $m_i/m_{solution}$; multiply by 100 for % | Specify solute or solvent fraction. |
+| % by volume | $100\,V_{solute}/V_{solution}$ | Use for liquid mixtures; volumes may contract/expand on mixing. |
+| % mass/volume | grams solute per 100 mL final solution | State the final solution volume; do not substitute solvent volume. |
+| ppm (dilute aqueous) | approximately mg solute/kg solution; often mg/L only when density $\approx1\,\mathrm{kg\,L^{-1}}$ | State approximation and matrix. |
+
+- Dilution of same solute: $M_1V_1=M_2V_2$. Solute moles conserved; total volume need not be strictly additive.
+- **Example.** Dissolve 10.0 g NaCl (58.44 g mol⁻¹) to make 250 mL of solution. Then $n=0.1711$ mol and $M=0.684$ mol L⁻¹.
+- If you instead use exactly 250 g of water, the molality is $m=0.684$ mol kg⁻¹. Molality uses the mass of the solvent, not the mass of the final solution.
+- Mixtures/analysis: convert solutes to moles → mole fractions or reaction stoichiometry.
+
+### Solid solutions
+
+- **Solid solutions:**
+  - **Substitutional:** solute atoms replace atoms in the host lattice. This is favoured by similar atom size and crystal structure, and compatible valence. Cu–Ni alloys are a familiar example.
+  - **Interstitial:** small atoms in lattice gaps, e.g. C in Fe, H in Pd.
+  - A solid solution is one solid phase over a range of compositions. An ordered compound may instead have nearly fixed stoichiometry.
+
+### Solvent extraction: practical points and example
+
+- Select immiscible, chemically compatible solvents; consider recoverability, volatility and safety.
+- **Example:** $K_D=4$, $V_a=100$ mL, total organic solvent = 100 mL.
+  - One extraction leaves $100/(100+400)=0.20$ of the solute.
+  - Two extractions with 50 mL each leave $[100/(100+200)]^2=0.111$.
+- Ionizable solute: adjust pH to favor the neutral form. Multiple species: use the distribution ratio instead of simple $K_D$.
+- Avoid emulsions; vent the separatory funnel often.
+
+### Process operations
+
+| Operation | What transfers | Simple equipment / design cue |
+|---|---|---|
+| Absorption | A gas solute moves into a liquid solvent. | Use a packed or tray column. Interfacial area and gas–liquid equilibrium control transfer. |
+| Adsorption | A fluid species collects on a solid surface. | Use batch contact or a fixed bed. A breakthrough curve shows when the bed is becoming exhausted. Plan for regeneration or replacement. |
+| Leaching | A soluble part of a solid feed moves into a solvent. | Agitate or percolate the mixture, then filter the solids. Countercurrent stages save solvent. Particle size and contact time matter. |
+| Distillation | A volatile component moves between liquid and vapour. | A reboiler, trays/packing and condenser form the main equipment. Energy use and relative volatility determine the number of stages needed. |
+| Equipment named in CHEM307 | Reactors; pumps; mills; extruders; emulsifiers/emulgators | Reactors need controlled mixing, heat removal and residence time. Pumps move fluids at the required flow and pressure. Mills reduce particle size but use power and can produce heat and dust. Extruders continuously mix and shape viscous materials. Emulgators use shear to disperse immiscible liquids. An emulsifier is the surfactant; an emulgator is the mixing device. |
+
+- Scale-up changes mixing, heat/mass transfer, pressure drop, safety and residence-time distribution.
+- Preserve controlling conditions where possible; increasing vessel size alone may fail.
+- **Cleaner process choices:**
+  - Use less and safer solvent; recover and reuse solvent.
+  - Save energy through heat integration and prevent waste at its source.
+  - Choose regenerable adsorbents and set safe operating limits.

@@ -1,7 +1,7 @@
 # Electrochemistry-I
 
 > - Conductivity $\kappa$: conductance normalized by cell geometry; molar conductivity $\Lambda_m=\kappa/c$.
-> - Use consistent units; distinguish formula-unit and equivalent concentrations.
+> - For an electrolyte with $n$ equivalents per formula unit, $c_{\rm eq}=nc$ and $\Lambda_{\rm eq}=\Lambda_m/n$ (e.g. CaCl$_2$: $n=2$).
 
 ## 1. Electrical Conductance in Electrolytic Solutions
 

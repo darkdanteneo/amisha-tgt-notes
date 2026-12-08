@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img" aria-labelledby="title desc">
+  <title id="title">NMR correlation methods by connectivity</title>
+  <desc id="desc">Through-bond and through-space NMR experiments and the information they report.</desc>
+  <defs><style>.b{rx:16;stroke:#64748b;stroke-width:2}.h{font:700 22px Arial;fill:#0f172a}.s{font:17px Arial;fill:#334155}</style></defs>
+  <rect width="980" height="470" fill="white"/>
+  <text x="490" y="42" text-anchor="middle" class="h">NMR correlations: bonds vs space</text>
+  <rect x="65" y="90" width="400" height="300" class="b" fill="#eff6ff"/>
+  <text x="265" y="132" text-anchor="middle" class="h">Through-bond</text>
+  <text x="110" y="188" class="s">COSY / TOCSY</text><text x="275" y="188" class="s">H ↔ H coupling network</text>
+  <text x="110" y="243" class="s">HSQC</text><text x="275" y="243" class="s">H ↔ directly bonded C</text>
+  <text x="110" y="298" class="s">HMBC</text><text x="275" y="298" class="s">H ↔ longer-range C</text>
+  <text x="110" y="350" class="s">INDOR / double resonance</text>
+  <rect x="515" y="90" width="400" height="300" class="b" fill="#fce7f3"/>
+  <text x="715" y="132" text-anchor="middle" class="h">Through-space</text>
+  <text x="560" y="198" class="s">NOE / NOESY</text><text x="720" y="198" class="s">nearby nuclei cross-relax</text>
+  <text x="560" y="253" class="s">ROESY</text><text x="720" y="253" class="s">space proximity, alternate regime</text>
+  <text x="560" y="315" class="s">Lanthanide shift reagent</text>
+  <text x="560" y="348" class="s">paramagnetic shifts aid assignment</text>
+  <text x="490" y="435" text-anchor="middle" class="s">Cross-peaks support connectivity/proximity; absence alone is not proof of separation.</text>
+</svg>

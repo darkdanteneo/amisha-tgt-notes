@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360" role="img" aria-labelledby="title desc">
+<title id="title">Hydrogen 1s and 2s radial probability distributions</title>
+<desc id="desc">The hydrogen 1s radial probability has one maximum at the Bohr radius. The 2s radial probability has an inner and outer maximum separated by a radial node at two Bohr radii.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:21px;font-weight:700}.label{font-size:15px}.small{font-size:13px}.axis{stroke:#334155;stroke-width:2}.grid{stroke:#cbd5e1;stroke-width:1;stroke-dasharray:4 5}.s1{fill:none;stroke:#2563eb;stroke-width:4}.s2{fill:none;stroke:#d97706;stroke-width:4}.mark{stroke:#64748b;stroke-width:2;stroke-dasharray:5 4}</style>
+<rect width="820" height="360" rx="16" fill="#f8fafc"/>
+<text x="410" y="31" text-anchor="middle" class="title">Radial probability: a shell is not a fixed-radius orbit</text>
+<line x1="80" y1="300" x2="700" y2="300" class="axis"/><line x1="80" y1="300" x2="80" y2="65" class="axis"/>
+<line x1="200" y1="65" x2="200" y2="300" class="mark"/>
+<text x="390" y="337" text-anchor="middle" class="label">radius, r/a₀</text><text x="28" y="180" text-anchor="middle" class="small" transform="rotate(-90 28 180)">relative P(r)</text>
+<text x="80" y="321" class="small" text-anchor="middle">0</text><text x="140" y="321" class="small" text-anchor="middle">1</text><text x="200" y="321" class="small" text-anchor="middle">2</text><text x="320" y="321" class="small" text-anchor="middle">4</text><text x="440" y="321" class="small" text-anchor="middle">6</text><text x="560" y="321" class="small" text-anchor="middle">8</text><text x="680" y="321" class="small" text-anchor="middle">10</text>
+<path d="M80 300 L110 138 L140 62 L170 103 L200 171 L260 261 L320 291 L380 298 L440 299 L560 300 L680 300" class="s1"/>
+<path d="M80 300 L110 284 L126 277 L140 280 L170 293 L200 300 L260 275 L320 236 L394 216 L440 221 L560 258 L680 284" class="s2"/>
+<text x="148" y="78" class="label" fill="#2563eb">1s maximum: r=a₀</text><text x="207" y="90" class="small">2s radial node: r=2a₀</text><text x="394" y="203" class="label" fill="#d97706">2s outer maximum</text>
+<line x1="520" y1="54" x2="555" y2="54" class="s1"/><text x="563" y="59" class="small">1s</text><line x1="615" y1="54" x2="650" y2="54" class="s2"/><text x="658" y="59" class="small">2s</text>
+</svg>

@@ -55,7 +55,7 @@
 | NO3− | Brown-ring test with Fe2+ and concentrated sulfuric acid | The ring reflects nitrosyl iron complex formation at the interface. Nitrite and other reducing/oxidizing species can interfere. |
 | SO4²− | Acidified Ba2+ solution gives white BaSO4 | Acidification helps distinguish carbonate/sulfite precipitates, but a full interference check is required. |
 | PO4³− | Ammonium molybdate in nitric acid gives a yellow phosphomolybdate precipitate under suitable conditions | Arsenate and conditions affect specificity; use the prescribed confirmatory scheme. |
-| C2O4²− | Ca2+ gives white calcium oxalate; oxalate can reduce acidified permanganate when warmed | Calcium precipitation alone is not unique to oxalate. |
+| C2O4²− | Ca2+ gives white calcium oxalate; oxalate can reduce acidified permanganate when warmed | Calcium precipitation alone is not unique; test a separate aliquot because other reductants interfere. |
 
 Additional preliminary acid-radical cues from the salt-analysis scheme:
 
@@ -65,9 +65,6 @@ Additional preliminary acid-radical cues from the salt-analysis scheme:
 | S2O3²− | Dilute acid gives SO2 and yellow sulfur turbidity | Distinguish from sulfite by sulfur deposition; do not rely on gas odor. |
 | Br− | Conc. H2SO4 may release brown Br2 vapour | Oxidizing acid interferes; confirm by AgNO3 on nitric-acid-treated extract. |
 | I− | Conc. H2SO4 can give violet I2 vapour and may be reduced further to sulfur/H2S | Confirm as yellow AgI insoluble in ammonia; keep iodide separate from chloride/bromide mixtures. |
-| NO3− | Brown-ring test: Fe2+ then carefully layered conc. H2SO4 | Brown ring at interface is due to nitrosyl iron complex; nitrite can interfere. |
-| SO4²− | Acidified BaCl2 gives white BaSO4 | Use an acidified solution to suppress carbonate/sulfite precipitates. |
-| PO4³− | HNO3 + ammonium molybdate, warm: yellow precipitate | Arsenate can respond; interpret with the full scheme. |
 | C2O4²− | Acidified KMnO4 decolorizes on warming; CO2 may be produced | Oxalate should be tested in a separate aliquot; other reductants interfere. |
 
 - Concentrated acid: gas evolution (carbonate, sulfite, sulfide, thiosulfate); redox (bromide, iodide). Follow manual; fumes alone do not identify salt.
@@ -136,3 +133,105 @@ Additional preliminary acid-radical cues from the salt-analysis scheme:
 
 
 - **Previous-paper practice:** when precipitation is favored relative to `Ksp` (Q1) and includes a qualitative-test matching item (Q23).
+
+
+## Basic glasswork and safe practice
+
+- **Cut glass tube/rod:** score one clean line; protect eyes/hands; do not saw repeatedly across the score.
+- **Bend glass:** rotate evenly in a broad flame until softened; bend smoothly without kinking; anneal/cool gradually.
+- **Draw a jet:** soften a short heated section, draw both ends evenly, then cut a clean narrow bore.
+- **Bore a cork:** support it, use a borer slightly smaller than the tube, rotate from both sides, and lubricate with water where permitted.
+- No cracked glass; check grip before clamping hot glass; prescribed apparatus/PPE for heat. Never taste or smell chemicals directly.
+- Hood: H₂S, NOₓ, SO₂, NH₃, halogens, arsenic compounds, concentrated acids. Add acid to water; separate heavy-metal/cyanide waste. Confirm local group reagents/concentrations (schemes vary).
+
+## Systematic salt-analysis workflow
+
+1. **Record** color, physical state, solubility and preliminary flame behavior; use only a small sample.
+2. **Check ammonium first:** warm a fresh portion with NaOH; evolved NH₃ turns moist red litmus blue / forms white fumes with HCl (avoid direct inhalation).
+3. **Prepare original solution** using the course procedure. Avoid carrying group reagents or excess acid into confirmatory tests.
+4. **Separate cation groups** with group reagent; centrifuge/filter, wash precipitate, then confirm constituent ions.
+5. **Test anions on a separate portion** so cation-group reagents do not create false positives; use appropriate acidification and confirmatory reagents.
+6. Report an ion only after a specific confirmatory test and a check for likely interference.
+
+![Original sampling and analytical quality-control workflow](images/inorg_analytical_workflow.svg)
+
+**Flame-test screen (not confirmation):** use a clean wire and a small sample.
+- Na contamination masks weaker colours; cobalt glass reduces yellow interference for K.
+
+| Ion | Typical flame cue |
+|---|---|
+| Li⁺ | Crimson red |
+| Na⁺ | Intense yellow |
+| K⁺ | Lilac |
+| Ca²⁺ | Brick / orange-red |
+| Sr²⁺ | Scarlet red |
+| Ba²⁺ | Apple green |
+| Cu²⁺ | Blue-green |
+
+- Nitrite: iodide–starch is an additional redox screen; confirm because nitrate reduction can form nitrite.
+- Acetate: ferric-ion colour is an additional screen; confirm by an appropriate method.
+
+- Cations: Pb²⁺, Cu²⁺, As³⁺, Al³⁺, Fe³⁺, Mn²⁺, Zn²⁺, Co²⁺, Ni²⁺, Ca²⁺, Sr²⁺, Ba²⁺, Mg²⁺, NH₄⁺; stated practical excludes insoluble salts.
+- Anions: CO₃²⁻, S²⁻, SO₃²⁻, SO₄²⁻, NO₂⁻, NO₃⁻, Cl⁻, Br⁻, I⁻, PO₄³⁻, C₂O₄²⁻, CH₃COO⁻. Use local group scheme and exact confirmatory tests.
+
+## Inorganic preparations and glassware checks
+
+| Preparation | Product / chemistry | Key control / observation |
+|---|---|---|
+| Potash alum | $KAl(SO_4)_2\cdot12H_2O$, a double salt from K⁺, Al³⁺ and sulfate solution. | Hot saturated solution, then controlled cooling gives crystals; wash with a little cold solvent and dry. |
+| Mohr’s salt | $(NH_4)_2Fe(SO_4)_2\cdot6H_2O$. | Acidic solution limits Fe²⁺ oxidation; crystallize without overheating/excess air exposure. |
+| Potassium ferrioxalate | $K_3[Fe(C_2O_4)_3]\cdot3H_2O$, Fe(III) oxalato complex. | Oxidize Fe(II) oxalate in oxalate-rich medium; protect crystals/solutions from strong light because ferrioxalate is photoreactive. |
+
+- Double salt → constituent ions in water; complex salt retains complex ion. Quantitation: calibrate glassware; rinse burette with titrant, pipette with analyte; clear tip bubbles, read meniscus consistently.
+
+## Sampling and matrix analysis
+
+**Before measuring**
+
+- Define sampling unit, location, time, analyte; uneven matrix → combine portions into representative composite. Use clean nonreactive containers; mix and split consistently.
+- Preserve/cool/acidify only as method requires; label, seal, record chain of custody (who/when).
+- Include field/lab blanks, duplicates, standards, spike recovery, matrix-matched calibration where needed. Report detection limit, dilution, uncertainty, method; one aliquot may not represent batch/site.
+
+| Matrix / target | Suitable introductory measurements | Main cautions |
+|---|---|---|
+| Water | pH; acidity/alkalinity titration; hardness Ca/Mg; chloride/sulfate; Fe/metals by colorimetry/AAS/ICP; dissolved oxygen (DO) by Winkler or probe. | Sampling/preservation are analyte-specific; DO changes after collection; color/turbidity can bias optical tests. |
+| Soil | Representative subsamples; pH/slurry; conductivity/salinity; organic matter; extractable nutrients/metals. | Moisture, particle size, extraction ratio and calibration affect results; one garden scoop is not representative. |
+| Food | Screening for starch, reducing sugars/proteins/fats; acidity; e.g. starch in milk, synthetic dye in spices, argemone oil in edible oil, and benzoate/sulfite preservatives by validated extraction + TLC/colorimetry/chromatography. | These are target examples, not a universal recipe or regulatory determination; color tests are presumptive, and regulated contaminants need a validated method/standard. |
+| Cosmetics | pH, colorants/preservatives, and trace metals after suitable digestion/extraction. | Matrix is oily/viscous; extraction recovery and blanks are essential. Do not treat a screening test as a safety certification. |
+
+**Water titrations / DO**
+
+- **Acidity:** known volume + standard base to method endpoint; report agreed equivalent, often mg/L as CaCO₃.
+- **Alkalinity:** standard acid; carbonate, bicarbonate, hydroxide contribute; endpoint separates measured fractions.
+- **Winkler DO:** dissolved O₂ oxidises Mn(II) hydroxide precipitate; acidification releases proportional I₂; titrate with thiosulfate:
+
+$$\mathrm{I_2+2S_2O_3^{2-}\to2I^-+S_4O_6^{2-}}$$
+
+- Fix DO chemically at collection; bubbles, delay, oxidants/reductants, colour/turbidity can bias result.
+
+## TLC, ion exchange, flame photometry and colorimetry
+
+| Method | Principle / simple calculation | Useful for | Limitation |
+|---|---|---|---|
+| Paper chromatography / TLC | Solute partitions/adsorbs between stationary and mobile phases. $R_f=\frac{\text{distance analyte}}{\text{distance solvent front}}$ from the origin. | Leaf pigments, dyes, simple mixture screening. | $R_f$ depends on solvent, plate, temperature and chamber saturation; it is not a universal identity constant. |
+| Ion exchange | Charged solute exchanges with resin counterions; retention depends on charge, hydration, pH and competing ions. | Cation/anion separation, water softening, trace-ion cleanup. | Matrix competition, pH, resin capacity and regeneration affect selectivity. |
+| Flame photometry | Flame excites atoms; element-specific light emission (e.g. Na, K, Li, Ca) is compared with standards. | Alkali/alkaline-earth ions in water/soil extracts. | Ionization, spectral overlap, flame conditions and matrix effects require calibration/interference control. |
+| Colorimetry / UV–Vis | $A=\epsilon bc=-\log_{10}T$ for a suitable dilute absorbing species. | Colored complexes or reagents for metals/nutrients/food screens. | Use a blank, a linear calibration range, and a stable chromophore. Turbidity, stray light, and sample color can change $A$. |
+| AAS / ICP-OES (extension) | AAS: ground-state atoms absorb light specific to an element; ICP-OES: excited atoms/ions in a plasma emit element-specific lines. | Trace-metal assay after digestion/extraction. | Consider cost, sample effects, contamination, calibration, and detection limits. Digestion can create hazards. |
+
+**Paper chromatography: cations-only mixture**
+
+> Official syllabus wording: “Separation of constituents present in an inorganic mixture containing cations only (constituents having wide difference in Rf values to be provided).” The sample should give visible, separate spots. An $R_f$ depends on the method; it is not a fixed value for an ion.
+
+1. Pencil origin; small separated spots of cation mixture and, if supplied, individual standards on same strip.
+2. Specified mobile solvent below origin; cover chamber → capillary rise (paper = stationary phase).
+3. Remove before front reaches top; mark front immediately, dry.
+4. Course-prescribed locating reagent reveals colourless ions; compare same-strip standards or course reference. $R_f=d_{spot}/d_{front}$ from origin.
+5. Report solvent, locating reagent, spot colour, distances, $R_f$; independent confirmation when required.
+
+![Paper chromatogram for a cations-only mixture, with standards and Rf distances](images/inorg_paper_cation_chromatography.svg)
+
+- **Limits:** overlap/overload, mixed ions, uneven solvent rise, solvent/chamber changes can shift $R_f$. Match suggests identity, not proof; use syllabus-required widely separated mixture and same standards/conditions.
+- **Safety:** specified low-risk solvent/developer only; avoid skin contact/inhalation, label waste, follow instructor; no improvised reagents/mobile phases.
+
+- **Beer–Lambert example:** $A=0.400$, $b=1.00$ cm, $\epsilon=2.00\times10^3\;L\,mol^{-1}\,cm^{-1}$ → $c=A/(\epsilon b)=2.00\times10^{-4}\;mol\,L^{-1}$. Real samples: calibration curve rather than one point.

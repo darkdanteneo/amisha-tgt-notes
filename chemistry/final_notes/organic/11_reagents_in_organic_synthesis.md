@@ -149,3 +149,26 @@ Choose reagent by transformation; check substrate, solvent, temperature, moistur
 3. **A Grignard reagent is made in ether, then exposed to water.** It is quenched to `RH`; exclude protic groups until the final work-up.
 4. **How to make a ketone carbon act as a nucleophile?** Convert it to a 1,3-dithiane, deprotonate/alkylate, then regenerate the carbonyl.
 5. **Which reagent is a non-nucleophilic base for a kinetic enolate?** LDA at low temperature.
+
+
+## Organic synthesis reagents
+
+  Gilman $R_2CuLi$
+    **Representative use:** 1,4 conjugate addition to enones; coupling with primary $R'X$; acyl chloride → ketone
+    **Selectivity / limitation:** Softer/less reactive than Grignard.
+      Coupling favours primary, allylic or benzylic $R'X$.
+      Tertiary $R'X$ often eliminates.
+      Results depend on organocuprate mixture/conditions.
+  TMSI
+    **Representative use:** Ether/ester cleavage/dealkylation; iodide attacks alkyl → silylated oxygen product
+    **Selectivity / limitation:** Water sensitive; site depends on substrate. Protect acid /iodide sensitive groups.
+  $SeO_2$
+    **Representative use:** Allylic oxidation (Riley) and some alpha oxidations of carbonyl compounds
+    **Selectivity / limitation:** Requires allylic H; site depends on substitution/conditions. Overoxidation and selenium waste possible.
+  $Bu_3SnH$ + radical initiator
+    **Representative use:** Radical dehalogenation; radical chain reductions/cyclizations
+    **Selectivity / limitation:** Weak C–H donor.
+      May reduce other radical reactive groups.
+      Organotin toxic, difficult to remove; use alternatives where possible, manage waste.
+
+  Learn each reagent transformation, radical/ionic pathway and affected groups.

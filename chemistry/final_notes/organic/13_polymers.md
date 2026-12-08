@@ -42,7 +42,7 @@
 | Syndiotactic | Phenyl groups: alternating sides | Regular; can crystallize |
 | Atactic | Phenyl groups: random sides | Poor packing; conventional PS is largely amorphous |
 
-## 2. Polymer families in the syllabus
+## 2. Polymer families
 
 - **Polyolefins:** polyethylene, `[-CH₂–CH₂-]ₙ`; polypropylene, `[-CH₂–CH(CH₃)-]ₙ`
   - **Preparation / structure:** Ethene/propene addition polymerization: radical or coordination catalysts. Ziegler–Natta/metallocene control branching/tacticity.
@@ -135,3 +135,49 @@
 
 - Water/enzymes can cleave hydrolysable ester/amide links.
 - C–C polyolefin backbones lack this simple cleavage; environment/additives still affect degradation.
+
+
+## Polymer extension
+
+## Chain growth radical kinetics
+
+1. Initiation: $I\xrightarrow{k_d}2R\cdot$; radical rate $R_i=2fk_d[I]$.
+2. Propagation: $P_n\cdot+M\xrightarrow{k_p}P_{n+1}\cdot$; $R_p=k_pM$.
+3. Termination: combination or disproportionation; $P\cdot+P\cdot\xrightarrow{k_t}$ dead polymer.
+4. Steady state: $[P\cdot]\approx\sqrt{fk_d[I]/k_t}$ (convention may change factor 2), so $R_p\propto M^{1/2}$.
+  Polymerization effects:
+    Inhibitor traps radicals; polymerization starts after depletion → **induction period**.
+    Chain transfer shortens chains; monomer reaction may continue.
+  $M_n=\sum N_iM_i/\sum N_i$; $M_w=\sum N_iM_i^2/\sum N_iM_i$; dispersity $Đ=M_w/M_n\ge1$.
+
+## Step growth and properties
+
+  Balanced bifunctional step growth: $X_n=1/(1 p)$, with conversion $p$. At 0.98, $X_n=50$; at 0.99, $X_n=100$. High molar mass requires near complete conversion.
+  Stoichiometric imbalance $r\le1$: $X_n=(1+r)/(1+r 2rp)$; imbalance caps chain length even at high conversion.
+  Functionality $>2$ → branching; above gel point → connected network.
+  Regular linear chains pack more easily.
+    Branching/atactic arrangement ↓ crystallinity.
+    Higher crystallinity often ↑ stiffness, density, barrier performance; may ↓ clarity/impact resistance.
+  Polymer transition temperatures:
+    $T_g$: segmental mobility transition in amorphous regions.
+    Rigid groups/crosslinks ↑ $T_g$; plasticizers usually ↓ it.
+    $T_m$: melting of crystalline regions.
+  Williams–Landel–Ferry (WLF) shift near $T_g$: $\log_{10}a_T= C_1(T T_g)/(C_2+T T_g)$. The shift factor $a_T$ relates polymer behaviour at different temperatures; constants depend on the material and reference temperature.
+  Flory–Huggins model: $\Delta G_{mix}/RT=n_1\ln\phi_1+n_2\ln\phi_2+\chi n_1\phi_2$. $\chi$: polymer segment/solvent contacts.
+  Size exclusion chromatography (SEC), also called gel permeation chromatography (GPC), separates dissolved molecules by hydrodynamic size.
+    Calibration depends on solvent/standards.
+    $M_n$, $M_w$, viscosity average mass are distinct.
+
+```mermaid
+flowchart LR
+  A[Initiator]   > B[Radicals: initiation]
+  B   > C[Growing chain: propagation]
+  C   > D{Termination or transfer}
+  D   >|combination| E[one dead longer chain]
+  D   >|disproportionation| F[two dead chains]
+  D   >|transfer| G[short chain plus new radical]
+  C   > H[conversion p rises]
+  H   > I[step growth needs high p for high Xn]
+```
+
+![Initiation, propagation, termination and chain transfer](images/org_polymer_kinetics.svg)

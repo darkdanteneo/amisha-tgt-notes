@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="430" viewBox="0 0 1000 430" role="img" aria-labelledby="title desc">
+  <title id="title">Water C2v symmetry and hydrogen orbital combinations</title>
+  <desc id="desc">Water lies in the xz plane with C2 axis z. Two hydrogen 1s orbitals make symmetric A1 and antisymmetric B1 combinations, which match oxygen orbitals of the same symmetry.</desc>
+  <rect width="1000" height="430" rx="18" fill="#fbfcfe"/>
+  <text x="500" y="34" text-anchor="middle" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#172b4d">Water: C₂v symmetry → symmetry-matched orbitals</text>
+  <g stroke="#52647a" stroke-width="2" fill="none">
+    <line x1="210" y1="92" x2="210" y2="345"/><line x1="90" y1="218" x2="330" y2="218"/>
+    <line x1="210" y1="218" x2="130" y2="292"/><line x1="210" y1="218" x2="290" y2="292"/>
+    <line x1="600" y1="105" x2="600" y2="335" stroke-dasharray="7 6"/>
+    <line x1="530" y1="220" x2="870" y2="220" stroke-dasharray="7 6"/>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <circle cx="210" cy="218" r="30" fill="#e7a96a" stroke="#8c5420" stroke-width="2"/><text x="210" y="224" font-size="17" font-weight="700" fill="#44260c">O</text>
+    <circle cx="130" cy="292" r="22" fill="#dceafe" stroke="#366497" stroke-width="2"/><text x="130" y="298" font-size="15" font-weight="700" fill="#17365d">H</text>
+    <circle cx="290" cy="292" r="22" fill="#dceafe" stroke="#366497" stroke-width="2"/><text x="290" y="298" font-size="15" font-weight="700" fill="#17365d">H</text>
+    <text x="210" y="78" font-size="15" fill="#33485e">z = C₂ axis</text><text x="320" y="208" font-size="14" fill="#33485e">x</text><text x="215" y="365" font-size="14" fill="#33485e">molecular plane xz</text>
+    <text x="210" y="395" font-size="14" fill="#33485e">σᵥ(xz): molecular plane; σᵥ′(yz): bisector plane</text>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle">
+    <text x="485" y="118" font-size="15" font-weight="700" fill="#17365d">H 1s SALCs</text>
+    <circle cx="485" cy="174" r="24" fill="#cbe9d7" stroke="#26764b" stroke-width="2"/><text x="485" y="180" font-size="15" font-weight="700" fill="#145335">+</text>
+    <circle cx="535" cy="174" r="24" fill="#cbe9d7" stroke="#26764b" stroke-width="2"/><text x="535" y="180" font-size="15" font-weight="700" fill="#145335">+</text>
+    <text x="510" y="220" font-size="14" fill="#145335">symmetric: A₁</text>
+    <circle cx="485" cy="273" r="24" fill="#cbe9d7" stroke="#26764b" stroke-width="2"/><text x="485" y="279" font-size="15" font-weight="700" fill="#145335">+</text>
+    <circle cx="535" cy="273" r="24" fill="#f4d1d1" stroke="#a54646" stroke-width="2"/><text x="535" y="279" font-size="15" font-weight="700" fill="#8f2828">−</text>
+    <text x="510" y="319" font-size="14" fill="#33485e">antisymmetric: B₁*</text>
+    <text x="760" y="135" font-size="15" font-weight="700" fill="#17365d">O valence orbitals</text>
+    <rect x="690" y="155" width="210" height="75" rx="12" fill="#eef3fa" stroke="#8094ab"/><text x="795" y="184" font-size="15" fill="#24364b">A₁: 2s, 2pᶻ</text><text x="795" y="209" font-size="13" fill="#52647a">mix with symmetric SALC</text>
+    <rect x="690" y="252" width="210" height="75" rx="12" fill="#eef3fa" stroke="#8094ab"/><text x="795" y="281" font-size="15" fill="#24364b">B₁: 2pˣ</text><text x="795" y="306" font-size="13" fill="#52647a">mix with antisymmetric SALC</text>
+  </g>
+  <text x="752" y="366" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#52647a">SALC symmetry labels depend on chosen axes; this diagram uses the axes shown.</text>
+</svg>

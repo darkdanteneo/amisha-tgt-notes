@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+  <title id="title">Rigid prolate symmetric-top rotational energy levels</title>
+  <desc id="desc">Rotational energy levels are shown for K equals zero, one, and two as rotational quantum number J increases. Parallel electric-dipole transitions connect neighboring J values at fixed K. The schematic is not to scale.</desc>
+  <rect width="920" height="540" fill="#fff"/>
+  <style>
+    text{font-family:Arial,sans-serif;fill:#18324b}.title{font-size:21px;font-weight:bold}.label{font-size:16px}.small{font-size:13px}.axis{stroke:#18324b;stroke-width:2}.level{stroke:#2879b9;stroke-width:4}.arrow{stroke:#cf5a43;stroke-width:2.5;fill:none}.grid{stroke:#d9e1e7;stroke-width:1;stroke-dasharray:3 5}
+  </style>
+  <defs><marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0L9 4.5L0 9Z" fill="#cf5a43"/></marker></defs>
+  <text x="460" y="36" text-anchor="middle" class="title">Symmetric-top rotation: E/B = J(J+1) + 2K² for A = 3B (schematic)</text>
+  <line x1="105" y1="455" x2="835" y2="455" class="axis"/>
+  <line x1="105" y1="455" x2="105" y2="75" class="axis"/>
+  <text x="470" y="505" text-anchor="middle" class="label">rotational quantum number J</text>
+  <text x="37" y="265" transform="rotate(-90 37,265)" text-anchor="middle" class="label">energy, E/B</text>
+  <text x="205" y="480" text-anchor="middle" class="small">J=0</text><text x="355" y="480" text-anchor="middle" class="small">J=1</text><text x="505" y="480" text-anchor="middle" class="small">J=2</text><text x="655" y="480" text-anchor="middle" class="small">J=3</text><text x="805" y="480" text-anchor="middle" class="small">J=4</text>
+  <g class="grid"><line x1="105" y1="395" x2="835" y2="395"/><line x1="105" y1="335" x2="835" y2="335"/><line x1="105" y1="275" x2="835" y2="275"/><line x1="105" y1="215" x2="835" y2="215"/><line x1="105" y1="155" x2="835" y2="155"/><line x1="105" y1="95" x2="835" y2="95"/></g>
+  <g class="small"><text x="92" y="400" text-anchor="end">0</text><text x="92" y="340" text-anchor="end">10</text><text x="92" y="280" text-anchor="end">20</text><text x="92" y="220" text-anchor="end">30</text><text x="92" y="160" text-anchor="end">40</text><text x="92" y="100" text-anchor="end">50</text></g>
+  <!-- energy scale: y=395-6E; J-column x=205,355,505,655,805 -->
+  <g class="level">
+    <line x1="180" y1="395" x2="230" y2="395"/>
+    <line x1="330" y1="383" x2="380" y2="383"/><line x1="330" y1="371" x2="380" y2="371"/>
+    <line x1="480" y1="359" x2="530" y2="359"/><line x1="480" y1="347" x2="530" y2="347"/><line x1="480" y1="311" x2="530" y2="311"/>
+    <line x1="630" y1="323" x2="680" y2="323"/><line x1="630" y1="311" x2="680" y2="311"/><line x1="630" y1="275" x2="680" y2="275"/><line x1="630" y1="215" x2="680" y2="215"/>
+    <line x1="780" y1="275" x2="830" y2="275"/><line x1="780" y1="263" x2="830" y2="263"/><line x1="780" y1="227" x2="830" y2="227"/><line x1="780" y1="167" x2="830" y2="167"/><line x1="780" y1="83" x2="830" y2="83"/>
+  </g>
+  <g class="small"><text x="237" y="401">K=0</text><text x="385" y="388">K=0</text><text x="385" y="376">K=1</text><text x="535" y="364">K=0</text><text x="535" y="352">K=1</text><text x="535" y="316">K=2</text></g>
+  <path d="M215 390L345 383" class="arrow" marker-end="url(#arr)"/><path d="M365 380L495 359" class="arrow" marker-end="url(#arr)"/><path d="M515 355L645 323" class="arrow" marker-end="url(#arr)"/>
+  <text x="462" y="70" text-anchor="middle" class="label">Parallel dipole: ΔJ = ±1, ΔK = 0. Each K ladder has its own rotational lines.</text>
+  <text x="460" y="527" text-anchor="middle" class="small">For a prolate top, A &gt; B; K labels angular momentum along the unique molecular axis. Not to scale.</text>
+</svg>

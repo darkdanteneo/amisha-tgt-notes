@@ -171,3 +171,30 @@
 | Rigid rotor | Fixed r, free angular motion | $J,m$ | $J(J+1)$; $(2J+1)$ degeneracy |
 | Hydrogenic atom | Coulomb $-Ze^2/(4\pi\epsilon_0r)$ | $n,l,m$ | $-13.606Z^2/n^2$ eV; radial/angular nodes |
 | Barrier | Finite rectangular $V_0>E$ | scattering waves | Exponential attenuation $e^{-2\kappa a}$ |
+
+## Additional concepts and applications
+
+### Advanced quantum and solid-state bridge
+
+- **Free-electron polyene model:** treat the conjugated $π$ electrons approximately as particles in a one-dimensional box of effective length $L$:
+  $$
+  E_n=\frac{n^2h^2}{8m_eL^2},\qquad \Delta E_{H\to L}=E_{n_H+1}-E_{n_H}=\frac{(2n_H+1)h^2}{8m_eL^2},\qquad \lambda_{max}\approx\frac{hc}{\Delta E}.
+  $$
+  - For an even $N_\pi$ chain, two electrons fill each level: $n_H=N_\pi/2$. Butadiene ($N_\pi=4$) has $n_H=2$, $n_L=3$, and a box-model gap $5h^2/(8m_eL^2)$; hexatriene ($N_\pi=6$) has $n_H=3$, $n_L=4$, and gap $7h^2/(8m_eL^2)$.
+  - A longer conjugated chain generally reduces the gap between the highest occupied molecular orbital (HOMO) and lowest unoccupied molecular orbital (LUMO), shifting absorption to a longer wavelength.
+  - Trend model: limited quantitative accuracy due to endpoint length, electron interactions and bond alternation.
+  - For a particle in a symmetric box, dipole-allowed transitions have opposite parity (in particular $Δ n$ odd).
+- **Variational principle:** any normalized trial wavefunction gives an upper bound for the ground-state energy, $E_0\le\langle\psi_{trial}|\hat H|\psi_{trial}\rangle$.
+- Adjust trial-function parameters to lower estimated energy.
+- **First-order non-degenerate perturbation:** $E_n^{(1)}=\langle n^{(0)}|\hat H'|n^{(0)}\rangle$.
+- Valid for perturbation small relative to relevant level separations.
+- Degenerate levels: matrix treatment within degenerate subspace.
+- **Band picture:**
+  - Overlapping/partly filled bands → metallic conduction.
+  - Small band gap → semiconductor behavior.
+  - Large band gap → insulator behavior.
+  - For a simple intrinsic semiconductor, $\sigma=e(n\mu_e+p\mu_h)$; defects/doping can dominate real carrier densities.
+- **Einstein/Debye heat-capacity models:**
+  - Einstein model: same characteristic frequency for each oscillator.
+  - Debye: acoustic modes integrated to cutoff; low-$T$ $C_V\propto T^3$.
+  - Full derivations: specialist depth.

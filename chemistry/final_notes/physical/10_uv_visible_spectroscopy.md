@@ -192,3 +192,19 @@ Number from carbonyl: carbonyl C–$\alpha$–$\beta$–$\gamma$–$\delta$.
   $$pK_a=pH+\log_{10}\frac{A_{In^-}-A}{A-A_{HIn}}.$$
   $A_{In^-},A_{HIn}$: limiting pure-form absorbances.
 - **Other uses:** charge-transfer donor–acceptor complexes form new intense bands (e.g. benzene–I$_2$); DNA melting increases absorbance at 260 nm (hyperchromic effect), allowing $T_m$ estimation.
+
+## Additional concepts and applications
+
+### Instrumental analysis and specialist spectroscopy
+
+| Method family | Measured signal / basic principle | Typical output or use |
+|---|---|---|
+| UV–visible | Absorption during electronic transitions; $A=\varepsilon lc$ in the linear range. | Estimate concentration and study chromophores/conjugation. Check the blank, path length and calibration range. |
+| IR / Raman | Molecular vibrations absorb infrared (IR) radiation or scatter light inelastically; activity depends on dipole change or polarizability change. | Identify functional groups, bonding and symmetry. Use both spectra because their selection rules differ. |
+| NMR / EPR | Nuclear magnetic resonance (NMR) detects nuclear-spin resonance; electron paramagnetic resonance (EPR) detects unpaired-electron spin resonance in a magnetic field. | Study chemical environments and structures, or radicals and paramagnetic species. |
+| NQR | Nuclear quadrupole resonance (NQR): nuclei with $I\ge1$ resonate in local electric-field gradients, usually without an applied magnetic field. | Study local symmetry and bonding in solids. Frequency depends on the quadrupole moment and field-gradient tensor. |
+| Mass spectrometry | Separates ions by $m/z$ using electric/magnetic fields or analyzer timing. | Measure mass/isotope patterns and fragmentation. Ionization may fragment analytes or ionize some selectively. |
+| Chromatography | Separates substances by differences in partitioning or adsorption as the mobile phase moves. | Measure retention, separate components and quantify them. Select suitable stationary/mobile phases. |
+| Electroanalysis | Analyte activity/concentration changes a measured potential, current, charge or conductance. | Includes potentiometry, voltammetry, coulometry and conductivity measurements. |
+| X-ray diffraction | Lattice planes scatter X-rays constructively: $n\lambda=2d\sin\theta$ (Bragg law). | Find crystal spacing, identify phases and refine crystal structure. |
+| Thermal analysis | Measure mass or heat flow as temperature changes in a controlled program (TGA, DSC/DTA). | Study decomposition, phase changes, oxidation and heat-capacity events. |

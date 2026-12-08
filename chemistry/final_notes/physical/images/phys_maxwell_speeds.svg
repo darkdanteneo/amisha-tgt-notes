@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="440" viewBox="0 0 820 440" role="img" aria-labelledby="title desc">
+  <title id="title">Maxwell–Boltzmann molecular speed distributions</title>
+  <desc id="desc">Two normalized speed distributions for the same gas show the higher-temperature curve broader, lower at its peak and shifted to faster speeds. Both curves have equal area.</desc>
+  <defs>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#18324b}.title{font-size:23px;font-weight:700}.label{font-size:16px}.small{font-size:13px}.axis{stroke:#24435e;stroke-width:2}.grid{stroke:#d7e0e8;stroke-width:1}.cool{stroke:#2676b8;stroke-width:4;fill:none}.hot{stroke:#d97835;stroke-width:4;fill:none}.mode{stroke:#7e8f9d;stroke-width:1.5;stroke-dasharray:6 5}
+    </style>
+  </defs>
+  <rect width="820" height="440" fill="#ffffff"/>
+  <text x="410" y="36" text-anchor="middle" class="title">Maxwell–Boltzmann speed distribution (same gas)</text>
+  <line x1="90" y1="350" x2="770" y2="350" class="axis"/>
+  <line x1="90" y1="350" x2="90" y2="75" class="axis"/>
+  <line x1="90" y1="275" x2="770" y2="275" class="grid"/>
+  <line x1="90" y1="200" x2="770" y2="200" class="grid"/>
+  <line x1="90" y1="125" x2="770" y2="125" class="grid"/>
+  <text x="430" y="402" text-anchor="middle" class="label">molecular speed, v</text>
+  <text x="28" y="218" transform="rotate(-90 28,218)" text-anchor="middle" class="label">fraction per speed interval</text>
+  <path d="M92 348 C130 345 145 300 174 213 C197 143 227 99 263 96 C298 93 323 133 347 196 C377 273 406 327 452 344 C480 350 520 350 575 350" class="cool"/>
+  <path d="M92 349 C150 346 180 324 220 275 C269 214 314 164 362 153 C414 141 462 169 500 211 C548 264 580 314 624 339 C655 350 700 350 750 350" class="hot"/>
+  <line x1="263" y1="96" x2="263" y2="350" class="mode"/>
+  <line x1="362" y1="153" x2="362" y2="350" class="mode"/>
+  <text x="263" y="375" text-anchor="middle" class="small">vₘₚ(T₁)</text>
+  <text x="362" y="395" text-anchor="middle" class="small">vₘₚ(T₂)</text>
+  <line x1="545" y1="83" x2="585" y2="83" class="cool"/>
+  <text x="597" y="88" class="small">lower T</text>
+  <line x1="545" y1="108" x2="585" y2="108" class="hot"/>
+  <text x="597" y="113" class="small">higher T</text>
+  <text x="460" y="315" class="small">Equal total area (same molecule count)</text>
+  <text x="90" y="428" class="small">Schematic: T₂ &gt; T₁; increasing T shifts the peak right and lowers/broadens it.</text>
+</svg>

@@ -8,7 +8,7 @@
   - **Σ\*:** all finite strings including ε.
   - **Language:** L ⊆ Σ\*.
 - For alphabet size |Σ|=k, the number of strings of length n is |Σⁿ|=kⁿ. Example: Σ={0,1}, n=3 → 2³=8 strings.
-- **Decision problem:** yes/no for each encoded input. **Decidable:** algorithm/TM halts on every input and answers correctly.
+- **Decision problem:** asks a yes/no question for each encoded input. It is **decidable** if an algorithm or Turing machine (TM) halts on every input and answers correctly.
 - **Recognizable / recursively enumerable:** machine accepts members but may run forever on nonmembers.
 - Undecidable examples: no algorithm solves halting for every program/input; some formal-language equivalence questions are also undecidable.
 
@@ -51,8 +51,8 @@ flowchart BT
 
 ## Regular languages: DFA, NFA and regular expressions
 
-- **DFA:** M=(Q,Σ,δ,q₀,F); exactly one next state for each state/symbol.
-- **NFA:** δ returns a set of possible next states; ε-NFA also allows moves without consuming input. Accept if any path ends in a final state.
+- **Deterministic finite automaton (DFA):** M=(Q,Σ,δ,q₀,F); exactly one next state for each state/symbol.
+- **Nondeterministic finite automaton (NFA):** δ returns a set of possible next states; ε-NFA also allows moves without consuming input. Accept if any path ends in a final state.
 - Every NFA has equivalent DFA; subset construction treats each set of NFA states as a DFA state.
 - **Example: binary strings ending in 01**
 
@@ -99,7 +99,7 @@ B → 0A | 1S | ε
 
 ## Context-free grammars, derivations and normal forms
 
-- **CFG:** G=(V,Σ,P,S): nonterminals V, terminals Σ, productions P, start S.
+- **Context-free grammar (CFG):** G=(V,Σ,P,S), with nonterminals V, terminals Σ, productions P and start symbol S.
 - Example S→aSb | ε generates {aⁿbⁿ | n≥0}; derivation S⇒aSb⇒aaSbb⇒aabb.
 - Parse tree for that derivation of `aabb`:
 
@@ -137,7 +137,7 @@ F → (E) | id
 
 ## Pushdown automata
 
-- PDA adds stack; move depends on state, input/ε and stack top, then changes state/stack.
+- A pushdown automaton (PDA) adds a stack. Each move depends on the state, input or ε, and stack top; it can change the state and stack.
 - Nondeterministic PDA recognizes exactly context-free languages.
 - **CFG–NPDA equivalence:**
   - every CFG can be converted to an equivalent NPDA, and every NPDA has an equivalent CFG
@@ -222,6 +222,30 @@ flowchart LR
     - after the loop, `i` is not a compile-time constant.
 - Errors: lexical (invalid character), syntax (illegal token sequence), semantic (undeclared name/type mismatch), runtime (failure during execution).
 
+## Left recursion, FIRST/FOLLOW and a predictive parse
+
+- **Direct left recursion:** `A → Aα` has the same nonterminal at the left edge of its RHS. Standard removal (when a non-left-recursive alternative exists): `A→Aα₁|…|β₁|…` becomes `A→β₁A′|…`, `A′→α₁A′|…|ε`.
+- **Indirect left recursion:** `A ⇒⁺ Aα` through one or more productions, even if no single rule begins with A. Detect by substituting earlier nonterminals or building left-corner dependencies; inspect reachable chains, not only each RHS's first symbol.
+- Paper Q51 grammars: S1 has direct recursion `A→ABA`; S2 has indirect recursion because `A⇒Dd⇒Aad`; S3 (`A→aA|a`, `B→bB|b`) starts with terminals and is not left-recursive. This conclusion follows the printed productions, independent of candidate selections.
+- **FIRST(X):** terminals that can begin a string derived from X; include ε when X can derive empty. For a sequence, keep scanning right while preceding symbols are nullable. **FOLLOW(A):** terminals that may immediately follow A in a sentential form; include `$` in FOLLOW(start); for `A→αBβ`, add FIRST(β) minus ε to FOLLOW(B), and if β is nullable (or absent), add FOLLOW(A).
+- **Worked Q69 grammar:** `S→AB; A→a|ε; B→b`.
+  - `FIRST(A)={a,ε}`; `FIRST(B)={b}`; therefore `FIRST(S)={a,b}` because A may vanish.
+  - `FOLLOW(S)={$}`; B is at the end of `S→AB`, so `FOLLOW(B)={$}`; `B` follows A, so `FOLLOW(A)` includes `FIRST(B)={b}`.
+  - Predictive parse `b`: stack `S$`, input `b$`; expand `S→AB`, then choose `A→ε` because lookahead is `b`, then `B→b`; match `b`, accept at `$`. An LL(1) table puts `A→a` under lookahead `a` and `A→ε` under `b` via FOLLOW(A); no conflict.
+
+## Loop constant-propagation fixed point
+
+- Use lattice values `⊥` (unreachable/no paths yet), constant `c`, and `⊤` (not one known constant). Join preserves equal constants (`0 ⊔ 0 = 0`) but different values widen (`0 ⊔ 1 = ⊤`). Transfer of `i=i+1` maps constant 0 to 1 and maps `⊤` to `⊤`.
+- For an unknown-iteration loop initialized with `i=0`, the loop header joins entry value 0 with back-edge value 1: `0 ⊔ 1 = ⊤`; iterate again and the back-edge remains `⊤`. At a reachable exit, `i` is therefore not a single compile-time constant (`⊤`). A known exactly-once loop could produce 1; a zero-iteration path can preserve 0. State the loop/exit assumption.
+- The paper's Q83 wording gives initialization and increment but not a guard/iteration count; under the standard conservative loop fixed-point analysis, the answer is `⊤`, not the first-iteration value. The response-sheet “Chosen Option” is unverified and must not override the trace.
+
+**July 2026 paper practice (Q5, Q8, Q13, Q19, Q30–31, Q51, Q69, Q81, Q83–84).** Q5: two-symbol alphabet and length 3 gives `2³=8`; “up to 3” instead sums lengths 0–3 and gives 15. Q8: compiler aims to translate source correctly/efficiently to target machine code; optimization and diagnostics are phases/qualities, not the entire goal. Q13: `a*` includes ε and any count of a, but no b. Q19: transition function maps current state/input symbol to next state(s). Q30: NFA accepts if at least one path reaches final state. Q31: lexical analyzer is scanner; Q81: input buffering reduces per-character I/O overhead; Q84: lexical recognition is a finite-automaton application. Q51/Q69/Q83 are traced above. The response copy shows candidate-selected C on Q69; hand-calculated FIRST/FOLLOW values support the option stating FIRST(A) includes ε and FOLLOW(A) includes b. Q83 candidate selection is also unverified.
+
+**Syllabus check:** alphabets/counting, undecidability/Russell, DFA/NFA/regex/grammar/closure/pumping, CFG/PDA/normal forms, TM/hierarchy, compiler stages/scanner/buffers/FIRST-FOLLOW/recursion/dataflow are covered above.
+
+**Recall:** When can ε be in FIRST? What distinguishes a recognizer from a decider? **Scenario:** predictively parse `b` with the grammar above and explain why the loop value is not constant.
+
+**Sources:** [OpenDSA Formal Languages and Automata](https://opendsa.org/OpenDSA/Books/PIFLAS23/html/); [Stanford CS143](https://web.stanford.edu/class/cs143/); [Stanford constant propagation lecture](https://web.stanford.edu/class/cs143/lectures/lecture15.pdf); evidence [C14](../final_notes_support/evidence/C14.md).
 ## Exam traps
 
 - NFA accepts if any path succeeds; DFA has one next state per input symbol.
@@ -231,9 +255,82 @@ flowchart LR
 - Lexer uses finite-state patterns; nested balanced structure generally needs a parser/stack.
 - Compiler stages may be combined in implementation; their conceptual responsibilities stay distinct.
 
-## Sources
+## Worked automata and grammar transformations
 
-- [OpenDSA Formal Languages and Automata](https://opendsa.org/OpenDSA/Books/PIFLAS23/html/) and [recognizer overview](https://opendsa.org/OpenDSA/Books/Catalog/html/FLOverview.html): automata, pumping, CFG/CNF/GNF, PDA, TM.
-- [Stanford CS143](https://web.stanford.edu/class/cs143/): lexical analysis, parsing, semantic analysis, runtime and code generation; [Lecture 15: global constant propagation](https://web.stanford.edu/class/cs143/lectures/lecture15.pdf) supports the `⊥`/constant/`⊤` lattice example.
-- [HPU M.Sc. Data Science syllabus](https://www.hpuniv.ac.in/upload/syllabus/6221b54ab1ea6MasterofScienceM.Sc.inDataScience.pdf): DSAI-104 / DSAI-201 as higher-level local comparator, not HPRCA requirement.
+### NFA subset construction, including the empty-set trap
 
+Take an NFA over `{0,1}` with start `q0`, final `q2`, and transitions:
+
+| NFA state | on 0 | on 1 |
+|---|---|---|
+| q0 | {q0,q1} | {q0} |
+| q1 | ∅ | {q2} |
+| q2 | ∅ | ∅ |
+
+The initial DFA state is `{q0}`. For each subset and input, union the destinations of every member. A subset is accepting exactly when it contains `q2`.
+
+| DFA subset | on 0 | on 1 | Accept? |
+|---|---|---|---|
+| `{q0}` | `{q0,q1}` | `{q0}` | no |
+| `{q0,q1}` | `{q0,q1}` | `{q0,q2}` | no |
+| `{q0,q2}` | `{q0,q1}` | `{q0}` | yes |
+
+No reachable transition produces the empty subset in this example. In other NFAs, include `∅` as a DFA state when reached; it loops to itself on every symbol. Trace `01`: `{q0}→{q0,q1}→{q0,q2}`, so accept. Trace `00`: `{q0}→{q0,q1}→{q0,q1}`, so reject. This NFA accepts strings ending in `01`.
+
+### CNF conversion with nullable and unit productions
+
+Consider `S→AB | B`, `A→a | ε`, `B→b`. First identify nullable variables: A is nullable, and S is nullable only if a RHS can vanish; here neither RHS vanishes because B is not nullable. Add variants with nullable A omitted: from `S→AB`, add `S→B`. Remove `A→ε`, leaving `A→a`. Now eliminate unit rule `S→B` by copying B's non-unit production `B→b` into S and removing `S→B`.
+
+Result:
+
+```text
+S → AB | b
+A → a
+B → b
+```
+
+This is CNF: each rule is variable-to-two-variables or variable-to-one-terminal. It generates `{ab,b}`, exactly as the original grammar did. For a grammar that generates ε, introduce a fresh start `S0→S | ε` and preserve ε only in that start rule; ensure the fresh start does not occur on any RHS. In longer RHSs, replace terminals by dedicated variables (e.g. `X_a→a`) and split more than two variables into binary rules.
+
+### GNF and left-recursion edge checks
+
+`S→aS | b` is GNF because each right side begins with a terminal and then has zero or more variables; it generates `a*b`. By contrast, `S→Sa | b` is left-recursive and not GNF. Substituting the nonrecursive alternative yields `S→b | bA`, `A→aA | a`, which is GNF and still generates `ba*`, including the string `b`. This small case shows the transformation idea, not a universal one-step recipe: nullable and mutually recursive variables may require ordered substitution and fresh variables, followed by checking language preservation and ε handling.
+
+## PDA, TM, and compiler traces
+
+### PDA trace and rejection cases
+
+For `{aⁿbⁿ | n≥0}`, use stack bottom `Z` and marker `A`. In the a-phase, push A for each `a`; on the first `b`, switch to b-phase and pop one A; pop one per further b. Reject an `a` after the b-phase begins, a `b` when top is Z, or end-of-input with A remaining. Accept at end with Z exposed (empty input is accepted for n=0).
+
+| Input consumed | State | Stack (bottom→top) | Explanation |
+|---|---|---|---|
+| ε | a-phase | Z | n=0; accept at end |
+| a | a-phase | ZA | push |
+| aa | a-phase | ZAA | push |
+| aab | b-phase | ZA | pop |
+| aabb | b-phase | Z | pop; accept at end |
+
+`aabbb` rejects when the third b sees Z; `aaba` rejects because an a arrives after switching phases. A PDA transition must state both the current input (or ε) and stack top; “push/pop” without the phase and end condition is not a complete trace.
+
+### TM transition table for unary increment
+
+For input `111`, a machine that scans right and appends one `1` has transitions `(q,1)→(q,1,R)` and `(q,□)→(halt,1,S)`. Tape/head trace: `111□` (head on first 1) → `111□` (head on blank) → `1111□` (halt). It halts on this input and computes 3→4. A recognizer/decider question is different: a recognizer may loop on a nonmember, while a decider must halt on every input.
+
+### One input through compiler stages
+
+Input: `sum = a + 12;` with `a` and `sum` declared integers. The responsibilities can be traced as:
+
+| Stage | Result / check |
+|---|---|
+| Scanner | `ID(sum), ASSIGN, ID(a), PLUS, INT(12), SEMI`; records source locations |
+| Parser | Assignment node whose expression is `a + 12`; rejects missing semicolon or malformed operand order |
+| Semantic analysis | Resolves both names; checks integer addition and assignment compatibility |
+| IR generation | For example `t1 := a + 12; sum := t1` |
+| Optimization | May fold `2+3` to `5`, but cannot fold `a+12` unless a reaching constant value for a is known |
+| Code generation | Selects target instructions/registers for addition, temporary/result storage and assignment |
+| Assembler/linker | Encodes instructions and resolves external symbols/libraries into executable form |
+
+If `a` is undeclared, that is a semantic error even though tokenization and grammar parsing succeed. If `+` is illegally doubled, the scanner may emit two PLUS tokens and the parser reports a syntax error. This separates stage responsibilities while recognizing that real toolchains may combine stages.
+
+### Dataflow loop: fixed point by repeated iteration
+
+For `i=0; while (condition) { i=i+1; }`, use values `⊥`, constants, and `⊤`; `⊥` means no reachable flow yet, while `⊤` means varying/not one known constant. At the loop header, start with entry value 0. Transfer through the body gives 1; merge entry and back edge: `0 ⊔ 1=⊤`. Transfer from `⊤` through `i=i+1` remains `⊤`, so the next merge is `0⊔⊤=⊤`; the analysis has reached a fixed point. The exit value is not constant under unknown iteration count. If the guard guarantees exactly one iteration, a path-sensitive or sufficiently precise analysis can infer 1; if it can run zero times, exit may merge 0 and 1. Always state the guard/path assumption before claiming a particular constant.

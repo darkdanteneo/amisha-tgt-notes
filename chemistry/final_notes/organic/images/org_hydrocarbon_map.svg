@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="540" viewBox="0 0 1100 540" role="img" aria-labelledby="title desc">
+  <title id="title">Hydrocarbon family conversion map</title>
+  <desc id="desc">Alkanes, alkenes, alkynes and benzene with typical transformations and conditions.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+    <style>
+      .box{rx:18;stroke-width:2}.t{font:700 24px Arial;fill:#0f172a}.s{font:17px Arial;fill:#334155}.a{stroke:#334155;stroke-width:2.5;marker-end:url(#arrow);fill:none}.label{font:16px Arial;fill:#475569}
+    </style>
+  </defs>
+  <rect width="1100" height="540" fill="#fff"/>
+  <text x="550" y="42" text-anchor="middle" class="t">Hydrocarbon transformations: recognize reagent → family</text>
+  <rect x="70" y="105" width="250" height="105" class="box" fill="#dbeafe" stroke="#2563eb"/>
+  <text x="195" y="145" text-anchor="middle" class="t">Alkane</text>
+  <text x="195" y="178" text-anchor="middle" class="s">CₙH₂ₙ₊₂ · sp³</text>
+  <rect x="420" y="105" width="250" height="105" class="box" fill="#dcfce7" stroke="#16a34a"/>
+  <text x="545" y="145" text-anchor="middle" class="t">Alkene</text>
+  <text x="545" y="178" text-anchor="middle" class="s">CₙH₂ₙ · one C=C</text>
+  <rect x="770" y="105" width="250" height="105" class="box" fill="#fef3c7" stroke="#d97706"/>
+  <text x="895" y="145" text-anchor="middle" class="t">Alkyne</text>
+  <text x="895" y="178" text-anchor="middle" class="s">CₙH₂ₙ₋₂ · one C≡C</text>
+  <path d="M420 158H325" class="a"/>
+  <text x="373" y="130" text-anchor="middle" class="label">H₂ / Ni</text>
+  <path d="M670 158H765" class="a"/>
+  <text x="718" y="130" text-anchor="middle" class="label">double dehydrohalogenation</text>
+  <path d="M765 193H675" class="a"/>
+  <text x="720" y="235" text-anchor="middle" class="label">Lindlar → cis; Na/NH₃ → trans</text>
+  <path d="M320 195C350 290 450 290 500 215" class="a"/>
+  <text x="402" y="285" text-anchor="middle" class="label">combustion · radical halogenation · cracking</text>
+  <rect x="365" y="350" width="370" height="110" class="box" fill="#fce7f3" stroke="#db2777"/>
+  <text x="550" y="392" text-anchor="middle" class="t">Benzene / aromatic ring</text>
+  <text x="550" y="425" text-anchor="middle" class="s">6π · substitution restores aromaticity</text>
+  <path d="M545 210V345" class="a"/>
+  <text x="590" y="300" class="label">cyclization / dehydrogenation</text>
+  <text x="550" y="505" text-anchor="middle" class="s">Always balance C/H and identify which alkene carbon becomes each carbonyl in cleavage reactions.</text>
+</svg>

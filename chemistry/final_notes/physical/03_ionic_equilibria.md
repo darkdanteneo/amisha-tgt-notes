@@ -279,7 +279,7 @@
 - Precipitation onset: $Q=K_{sp}$. Calculate precipitant concentration thresholds; selective precipitation requires sufficiently different thresholds.
 - **Example: chloride separation:** initially $[Ag^+]=[Pb^{2+}]=0.010\ {\rm M}$.
   - AgCl starts at $[Cl^-]\approx K_{sp}/[Ag^+]=1.8\times10^{-8}\ {\rm M}$.
-  - For PbCl$_2$, $K_{sp}\approx1.6\times10^{-5}=Pb^{2+}^2$.
+  - For PbCl$_2$, $K_{sp}\approx1.6\times10^{-5}=[\mathrm{Pb}^{2+}][\mathrm{Cl}^-]^2$.
   - Its onset is $[Cl^-]\approx\sqrt{1.6\times10^{-5}/0.010}=0.040\ {\rm M}$.
   - AgCl precipitates first; filter before increasing chloride to precipitate PbCl$_2$.
 - Real separation: account for activity, complexation, co-precipitation and finite reagent addition.
@@ -292,3 +292,32 @@
   $$
 - Since $s\ll0.100$, $s\approx K_{sp}/0.100=1.80\times10^{-9}\ {\rm mol\,L^{-1}}$. Exact positive root $s=[-0.100+\sqrt{0.100^2+4K_{sp}}]/2$ gives the same rounded value.
 - Check: $s/[Cl^-]_0=1.8\times10^{-8}\ll0.05$, so neglecting $s$ in $0.100+s$ is valid. Compare $Q$, not $K_{sp}$, to assess precipitation in a mixed solution.
+
+## Additional concepts and applications
+
+### $K_c$, $K_p$, reaction quotient and shifts
+
+- For $aA+bB\rightleftharpoons cC+dD$, write the equilibrium constants as:
+  $$
+  K_c=\frac{[C]^c[D]^d}{[A]^a[B]^b};\qquad
+  K_p=\frac{p_C^cp_D^d}{p_A^ap_B^b}.
+  $$
+  - Omit pure solids/liquids.
+  - Use equilibrium activities/concentrations, not initial values.
+  - For an ideal-gas mixture, $K_x=\dfrac{x_C^cx_D^d}{x_A^ax_B^b}$ and $K_p=K_xP^{\Delta n_g}=K_c(RT)^{\Delta n_g}$.
+  - $\Delta n_g=\sum\nu_{g,prod}-\sum\nu_{g,react}$.
+  - Compact relations require consistent standard states.
+  - Rigorous thermodynamics: dimensionless activities.
+- Reaction quotient $Q$: same form as $K$, using current amounts; system may be away from equilibrium.
+  - $Q<K$: net forward.
+  - $Q>K$: net reverse.
+  - $Q=K$: equilibrium.
+- **Example.** For $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$, $K_c=[NH_3]^2/([N_2][H_2]^3)$. If $[N_2]=0.10$ M, $[H_2]=0.50$ M and $[NH_3]=0.20$ M, then $Q=0.20^2/(0.10\times0.50^3)=3.2$. If $K_c=0.80$, $Q>K$: mixture shifts left.
+- **Le Chatelier's principle:** a system shifts to reduce an imposed change.
+  - Add reactant/remove product → forward; add product/remove reactant → reverse.
+  - Compression (lower volume) favours the side with fewer gas moles. If both sides have the same number of gas moles, ideal-gas pressure change does not shift equilibrium.
+  - Raise temperature → endothermic direction; temperature alone changes $K$ among these changes.
+  - Catalyst speeds both directions; $K$, equilibrium position and $\Delta G^\circ$ unchanged.
+  - Adding an inert gas at fixed volume does not change the reacting gases' partial pressures, so there is no ideal-gas shift.
+  - At fixed total pressure, adding an inert gas increases volume. The reaction may then shift toward the side with more gas moles.
+

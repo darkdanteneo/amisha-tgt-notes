@@ -257,3 +257,58 @@
 
 
 - **Key distinctions:** acetylide ions contain a `C₂²⁻` unit with a C≡C bond; calcium is the cation. Know pseudohalogens, atmospheric noble gases and boric-acid structure.
+
+
+## Non-aqueous solvents: sulfuric acid and liquid BrF₃
+
+- **Non-aqueous solvent:** water levels many strong acids/bases, reacts with some solutes and cannot stabilise every oxidation state/ligand. Solvent changes acid/base strength, redox potential, solubility, reaction path.
+
+**Liquid sulfuric acid**
+
+- H₂SO₄: colourless, oily, highly viscous, high-boiling; mixing with water strongly exothermic. Mobile self-ionisation products and proton transfer permit conductivity despite viscosity.
+- Self-ionization:
+
+$$2\mathrm{H_2SO_4}\rightleftharpoons\mathrm{H_3SO_4^++HSO_4^-}$$
+
+- Solvent-system acid: increases $\mathrm{H_3SO_4^+}$; solvent-system base: increases $\mathrm{HSO_4^-}$.
+- Strong acid, dehydrating agent and oxidant depending on concentration, temperature and substrate.
+- Solvent-system neutralization is the reverse of self-ionization:
+
+$$\mathrm{H_3SO_4^+ + HSO_4^- \to 2H_2SO_4}$$
+
+- Example oxidizing behavior:
+
+$$\mathrm{Cu+2H_2SO_4(conc)\to CuSO_4+SO_2+2H_2O}$$
+
+- Viscosity alone does not predict conductivity. **Leveling:** aqueous acids stronger than H₃O⁺ largely convert to H₃O⁺ → appear similarly strong. Less basic solvent can differentiate; ranking depends on solvent.
+
+**Liquid bromine trifluoride, BrF₃**
+
+- **BrF₃:** a T-shaped, polar, highly reactive fluorinating/oxidizing liquid near room temperature.
+  - NIST lists $T_{boil}=398.95\,\mathrm{K}$ (about 126 °C; ).
+  - Its compiled fusion datum is inconsistent, so no melting point is given here.
+- Self-ionization:
+
+$$2\mathrm{BrF_3}\rightleftharpoons\mathrm{BrF_2^++BrF_4^-}$$
+
+- Fluoride acceptors increase $\mathrm{BrF_2^+}$ (solvent-system acid behavior); fluoride donors increase $\mathrm{BrF_4^-}$ (base behavior).
+- **Fluoride-donor / solvolysis example:**
+
+$$\mathrm{KF+BrF_3\to KBrF_4}$$
+
+- **Fluoride-acceptor example:** $\mathrm{SbF_5}$ accepts $F^-$, giving the solvent acid salt $\mathrm{BrF_2SbF_6}$:
+
+$$\mathrm{SbF_5+BrF_3\to BrF_2SbF_6}$$
+
+- Neutralization of those ions regenerates solvent: $\mathrm{KBrF_4+BrF_2SbF_6\to 2BrF_3+KSbF_6}$.
+- Such solvolysis dissolves many metal fluorides and can form coordination/fluorometallate species; the exact product depends on cation, fluoride activity and solvent conditions.
+- BrF₃ is a highly reactive fluorinating/oxidizing liquid; reactions are discussed conceptually only. Never imply it is a routine teaching-lab solvent.
+
+## Industrial chemicals and environment
+
+
+| Process | Representative chemistry / use | Process and environmental cue |
+|---|---|---|
+| Haber–Bosch | $\mathrm{N_2+3H_2\rightleftharpoons2NH_3}$; promoted Fe catalyst; ammonia feeds fertilizer manufacture. | High pressure and temperature; hydrogen source drives much of the energy/CO₂ footprint; prevent NH₃ and NOₓ release. |
+| Contact | $\mathrm{2SO_2+O_2\rightleftharpoons2SO_3}$ over $\mathrm{V_2O_5}$; $\mathrm{SO_3+H_2SO_4\to H_2S_2O_7}$ then dilution gives sulfuric acid. | Recover SO₂; control acid mist, heat and corrosion. |
+| Solvay | Heating $\mathrm{2NaHCO_3\to Na_2CO_3+CO_2+H_2O}$ gives soda ash for glass/detergents; NH₃ is recycled. | Lime/limestone calcination emits CO₂; CaCl₂-rich brine and water handling are process concerns. |

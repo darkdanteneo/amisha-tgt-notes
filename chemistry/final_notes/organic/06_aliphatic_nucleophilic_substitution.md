@@ -124,3 +124,73 @@
 2. `2-bromobutane + H₂O/EtOH`: ionization is plausible; expect solvolysis with partial racemization and check for rearrangement/elimination.
 3. `1-bromo-2-methylpropane` vs neopentyl bromide with `CN⁻`: ordinary primary is faster; β-branching slows neopentyl `S_N2`.
 4. Chiral alcohol + `SOCl₂`: state solvent/base. Ether/no pyridine can retain by internal return; pyridine commonly switches to inversion by external `S_N2`.
+
+
+## Haloalkanes: properties and environmental impact
+
+  In the polar bond $C^{\delta+} X^{\delta }$, carbon is electrophilic and can be attacked by a nucleophile.
+  Bond strength and leaving group ability:
+    Bond strength: $C F>C Cl>C Br>C I$.
+    Leaving group/substitution reactivity usually: $RI>RBr>RCl\gg RF$.
+    Bond strength: resistance to cleavage; leaving group ability: ease of X departure. Orders differ.
+  Heavier halogen often ↑ b.p.; branching usually ↓ b.p. Haloalkanes: poorly soluble in water, soluble in many organic solvents.
+  Chiral substrate: $S_N2$ usually inversion; $S_N1$ planar carbocation → racemization/partial racemization.
+
+  $CH_2Cl_2$, dichloromethane
+    **Use:** Solvent, extraction, paint removal
+    **Hazard:** Volatile CNS depressant; avoid inhalation, use ventilation.
+  $CHCl_3$, chloroform
+    **Use:** Solvent; historical anaesthetic
+    **Hazard:** Hepato /nephrotoxic; light/air may form toxic phosgene; not modern anaesthetic.
+  $CCl_4$, carbon tetrachloride
+    **Use:** Historical solvent/fire extinguisher fluid
+    **Hazard:** Liver toxicity; persistent ozone depleting substance; tightly restricted.
+  $CHI_3$, iodoform
+    **Use:** Historical antiseptic; product in haloform test
+    **Hazard:** Limited modern use; odorous. A positive test does not establish sample safety.
+  CFC/HCFC freons
+    **Use:** Chlorofluorocarbons (CFCs) and hydrochlorofluorocarbons (HCFCs); refrigerants/propellants (many uses phased out)
+    **Hazard:** CFCs and HCFCs deplete stratospheric ozone.
+      Hydrofluorocarbons (HFCs) have zero ozone depletion potential, but some have high global warming potential.
+  DDT
+    **Use:** Persistent insecticide
+    **Hazard:** Listed under Stockholm Convention Annex B: production/use are restricted.
+      The acceptable purpose is disease vector control when no equally effective and efficient alternative is available, under WHO guidance.
+      National status/use requirements vary. DDT is lipophilic, persistent and bioaccumulative and can harm wildlife.
+
+
+## Alkyl and aryl halides
+
+  $S_N1, S_N2, S_Ni$
+    **Cue:** $S_N1$: stepwise carbocation; $S_N2$: one step backside attack/inversion; $S_Ni$: internal return/retention
+  Alkyl halides from alkenes / alcohols
+    **Cue:** $C=C+HX\to RX$ (regioselectivity depends on conditions); $ROH+HX\to RX+H_2O$
+  Hydrolysis
+    **Cue:** $RX+OH^- \to ROH+X^-$ (aqueous hydroxide)
+  Nitrite formation
+    **Cue:** $RX+KNO_2\to RONO$ (alkyl nitrite; O attack favoured by ionic nitrite)
+  Nitro formation
+    **Cue:** $RX+AgNO_2\to RNO_2$ (nitroalkane; ambident nitrite N attack)
+  Nitrile formation
+    **Cue:** $RX+KCN\to RCN$ (C attack; chain length +1)
+  Isonitrile formation
+    **Cue:** $RX+AgCN\to RNC$ (N attack by largely covalent AgCN)
+  Williamson ether synthesis
+    **Cue:** $RO^-+R'X\to ROR'+X^-$; primary/methyl $R'X$ favours $S_N2$
+  Aryl halide from phenol
+    **Cue:** Indirect route to chlorobenzene/bromobenzene: phenol $\xrightarrow{Zn,\Delta}$ benzene $\xrightarrow{Cl_2/FeCl_3\ or\ Br_2/FeBr_3}$ haloarene.
+      Iodobenzene: use diazonium + $I^-$.
+      Phenolic $OH$: usually no direct halide substitution.
+  Aryl chloride/bromide: Sandmeyer
+    **Cue:** $ArN_2^+X^- \xrightarrow{CuCl\ or\ CuBr}ArCl/ArBr+N_2$
+  Aryl chloride/bromide: Gattermann
+    **Cue:** $ArN_2^+X^- \xrightarrow{Cu,\ HX}ArX+N_2$ (distinct from Gattermann–Koch formylation)
+  Aryl iodide
+    **Cue:** $ArN_2^++I^- \to ArI+N_2$
+  Chlorobenzene → phenol; nitro effect
+    **Cue:** Activated case: $p\text{-}NO_2C_6H_4Cl+OH^- \to p\text{-}NO_2C_6H_4OH+Cl^-$ (addition–elimination); o/p $NO_2$ stabilizes the anionic intermediate.
+  Benzyne route
+    **Cue:** $C_6H_5Cl+NaNH_2\xrightarrow{liq.\ NH_3,\Delta}C_6H_5NH_2+NaCl$ via aryne; an ortho H is required
+  Relative C–X bond/reactivity: alkyl, allyl, benzyl, vinyl, aryl
+    **Cue:** Benzylic/allylic C–X is relatively labile in substitution; vinyl/aryl C(sp²)–X is stronger and resists ordinary $S_N1/S_N2$.
+      Alkyl rates depend on substitution/mechanism; qualitative cue, not universal bond dissociation ranking.

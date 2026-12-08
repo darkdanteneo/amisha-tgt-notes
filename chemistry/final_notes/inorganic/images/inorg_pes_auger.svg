@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="420" viewBox="0 0 1050 420" role="img" aria-labelledby="title desc">
+<title id="title">Photoelectron and Auger spectroscopy examples</title>
+<desc id="desc">Left panel shows qualitative photoelectron peaks and the HOMO ionization contrast between N2 and O2. Center panel lists the ten-electron isoelectronic sequence Ne, HF, H2O, NH3 and CH4. Right panel diagrams an Auger relaxation after a core hole forms.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:22px;font-weight:700}.head{font-size:18px;font-weight:700}.label{font-size:15px}.small{font-size:13px}.panel{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.axis{stroke:#334155;stroke-width:2}.peak{stroke:#2563eb;stroke-width:5;fill:none}.electron{fill:#fef3c7;stroke:#b45309;stroke-width:2}.arrow{stroke:#059669;stroke-width:3;marker-end:url(#arrow)}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="#059669"/></marker></defs>
+<text x="525" y="30" class="title" text-anchor="middle">PES links binding-energy peaks to occupied orbitals; Auger reports relaxation energy</text>
+<rect x="20" y="50" width="390" height="340" rx="14" class="panel"/><text x="215" y="82" class="head" text-anchor="middle">N₂ and O₂ · qualitative valence PES</text>
+<line x1="70" y1="330" x2="370" y2="330" class="axis"/><line x1="70" y1="330" x2="70" y2="115" class="axis"/><text x="215" y="366" class="label" text-anchor="middle">increasing binding energy →</text><text x="42" y="220" class="small" transform="rotate(-90 42 220)" text-anchor="middle">relative intensity</text>
+<path d="M95 330 L95 260 L102 260 L102 330 M135 330 L135 225 L142 225 L142 330 M184 330 L184 180 L191 180 L191 330 M245 330 L245 220 L252 220 L252 330 M305 330 L305 155 L312 155 L312 330 M347 330 L347 245 L354 245 L354 330" class="peak"/>
+<text x="135" y="150" class="small" text-anchor="middle">O₂ HOMO: π_g*(2p)</text><text x="305" y="130" class="small" text-anchor="middle">N₂ HOMO: σ_g(2p)</text>
+<text x="215" y="390" class="small" text-anchor="middle">Schematic only; first ionization removes the HOMO electron</text>
+<rect x="430" y="50" width="300" height="340" rx="14" class="panel"/><text x="580" y="82" class="head" text-anchor="middle">10-electron isoelectronic set</text>
+<text x="580" y="125" class="label" text-anchor="middle">Ne · HF · H₂O · NH₃ · CH₄</text>
+<text x="460" y="166" class="small">same total electrons</text><text x="460" y="193" class="small">different nuclear charge / bonding</text><text x="460" y="220" class="small">different point-group symmetry</text>
+<rect x="455" y="250" width="45" height="36" rx="8" class="panel"/><text x="477" y="274" class="small" text-anchor="middle">Ne</text>
+<rect x="505" y="250" width="45" height="36" rx="8" class="panel"/><text x="527" y="274" class="small" text-anchor="middle">HF</text>
+<rect x="555" y="250" width="45" height="36" rx="8" class="panel"/><text x="577" y="274" class="small" text-anchor="middle">H₂O</text>
+<rect x="605" y="250" width="45" height="36" rx="8" class="panel"/><text x="627" y="274" class="small" text-anchor="middle">NH₃</text>
+<rect x="655" y="250" width="45" height="36" rx="8" class="panel"/><text x="677" y="274" class="small" text-anchor="middle">CH₄</text>
+<text x="580" y="310" class="small" text-anchor="middle">Same electron count; different bonding and symmetry</text><text x="580" y="334" class="small" text-anchor="middle">Compare calibrated spectra, not a fixed peak order</text><text x="580" y="357" class="small" text-anchor="middle">to assign atomic-like, bonding and lone-pair MOs</text>
+<rect x="750" y="50" width="280" height="340" rx="14" class="panel"/><text x="890" y="82" class="head" text-anchor="middle">Auger sequence</text>
+<line x1="800" y1="145" x2="980" y2="145" class="axis"/><line x1="800" y1="210" x2="980" y2="210" class="axis"/><line x1="800" y1="275" x2="980" y2="275" class="axis"/>
+<text x="790" y="150" class="small" text-anchor="end">higher level</text><text x="790" y="215" class="small" text-anchor="end">core level</text><text x="790" y="280" class="small" text-anchor="end">lower level</text>
+<circle cx="835" cy="145" r="8" class="electron"/><circle cx="835" cy="210" r="8" fill="#ef4444" stroke="#991b1b" stroke-width="2"/><circle cx="835" cy="275" r="8" class="electron"/>
+<line x1="865" y1="145" x2="865" y2="210" class="arrow"/><line x1="900" y1="210" x2="900" y2="275" class="arrow"/><text x="928" y="195" class="small">fills core hole</text><text x="928" y="300" class="small">ejects Auger e⁻</text>
+<text x="890" y="340" class="small" text-anchor="middle">Eₖ depends on level spacings</text><text x="890" y="362" class="small" text-anchor="middle">more than photon energy</text>
+</svg>

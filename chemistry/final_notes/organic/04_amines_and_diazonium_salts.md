@@ -105,3 +105,15 @@
   - Para blocked (e.g. p-cresol) → mainly less hindered ortho coupling.
   - Example major product: `PhN₂⁺ + 4-methylphenoxide → 2-(phenyldiazenyl)-4-methylphenol`.
   - Check directing group/blocked positions; mixtures possible.
+
+
+## Amine routes, tests and diazonium selectivity
+
+| Goal | Route | Selectivity/check |
+| --- | --- |
+| 1° alkylamine | Gabriel: potassium phthalimide + primary $RX$, then hydrazinolysis/hydrolysis (cleavage using hydrazine or water) | Not suitable for aryl/tertiary halides. |
+| 1° amine, one C fewer | Hofmann bromamide: $RCONH_2+Br_2+4NaOH\to RNH_2+Na_2CO_3+2NaBr+2H_2O$ | Carbonyl C lost as carbonate. |
+| Aromatic amine | Reduce nitroarene: $ArNO_2\xrightarrow{Fe/HCl\ or\ Sn/HCl;\ workup}ArNH_2$ | Basify acid reduction mixture → free amine. |
+| Carbonyl → amine | Reductive amination: imine/iminium formation, then $NaBH_3CN$, $NaBH(OAc)_3$ or $H_2$/catalyst | Reagent/equivalents limit overalkylation. |
+| Identify 1°, 2°, 3° | Carbylamine and Hinsberg | Tests are complementary, not universal. |
+| Diazonium comparison | $NaNO_2/HCl, 0–5^\circ\mathrm{C}$ | Aryl diazonium persists cold and couples; aliphatic rapidly loses $N_2$ → often alcohol/alkene mixtures. |

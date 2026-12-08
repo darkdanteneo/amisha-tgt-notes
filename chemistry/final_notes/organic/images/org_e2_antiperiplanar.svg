@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="470" viewBox="0 0 980 470" role="img" aria-labelledby="title desc">
+  <title id="title">E2 anti-periplanar elimination and cyclohexane trans-diaxial rule</title>
+  <desc id="desc">Aligned beta hydrogen and leaving group are 180 degrees apart; in cyclohexane this is usually a trans-diaxial pair.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+    <style>.b{stroke:#334155;stroke-width:4}.a{stroke:#2563eb;stroke-width:3;marker-end:url(#arrow)}.t{font:700 21px Arial;fill:#0f172a}.s{font:17px Arial;fill:#334155}.red{font:700 18px Arial;fill:#be123c}</style>
+  </defs>
+  <rect width="980" height="470" fill="white"/>
+  <text x="490" y="38" text-anchor="middle" class="t">E2 geometry: anti-periplanar; cyclohexane usually trans-diaxial</text>
+  <text x="70" y="98" class="s">acyclic alignment</text>
+  <line x1="190" y1="210" x2="370" y2="210" class="b"/>
+  <circle cx="190" cy="210" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="370" cy="210" r="22" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <text x="190" y="217" text-anchor="middle" class="s">Cβ</text>
+  <text x="370" y="217" text-anchor="middle" class="s">Cα</text>
+  <line x1="190" y1="188" x2="190" y2="125" class="b"/>
+  <text x="190" y="115" text-anchor="middle" class="red">Hβ</text>
+  <line x1="370" y1="232" x2="370" y2="295" class="b"/>
+  <text x="370" y="325" text-anchor="middle" class="red">X</text>
+  <path d="M205 121 C260 84 320 90 355 123" class="a"/>
+  <text x="280" y="75" text-anchor="middle" class="s">B⁻ abstracts H</text>
+  <text x="280" y="355" text-anchor="middle" class="s">Hβ–Cβ and Cα–X bonds oppose (≈180°) → C=C forms as X leaves</text>
+  <line x1="515" y1="65" x2="515" y2="405" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="735" y="98" text-anchor="middle" class="s">cyclohexane chair (schematic)</text>
+  <path d="M600 205L680 160L770 200L770 300L680 345L600 300Z" fill="none" stroke="#334155" stroke-width="4"/>
+  <line x1="600" y1="205" x2="600" y2="285" class="b"/>
+  <text x="600" y="315" text-anchor="middle" class="red">LG axial ↓</text>
+  <line x1="680" y1="160" x2="680" y2="82" class="b"/>
+  <text x="680" y="67" text-anchor="middle" class="red">H axial ↑</text>
+  <path d="M620 176 C635 130 650 110 670 94" class="a"/>
+  <text x="790" y="175" class="s">adjacent β carbon</text>
+  <text x="790" y="205" class="s">opposite axial directions</text>
+  <text x="735" y="390" text-anchor="middle" class="t">trans-diaxial pair = anti geometry</text>
+  <text x="490" y="448" text-anchor="middle" class="s">Ring-flip if needed; up/down stays fixed while axial/equatorial swaps.</text>
+</svg>

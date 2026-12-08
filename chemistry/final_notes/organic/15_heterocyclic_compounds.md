@@ -94,7 +94,7 @@
   - Pyridine: N lone pair in `sp²` orbital.
   - Pyrrole: N lone pair supplies 2 aromatic electrons.
 
-## 4. Fused heterocycles and syllabus syntheses
+## 4. Fused heterocycles and syntheses
 
 - **Indole**
   - **Synthesis:** **Fischer indole:** arylhydrazine + aldehyde/ketone → hydrazone; acid/heat
@@ -159,7 +159,7 @@
 | 2-Methylindole (Fischer) | Phenylhydrazone of acetaldehyde; acid/heat | Tautomerize to enehydrazine; [3,3] shift creates the aryl–C bond; ortho cyclization closes five-membered ring; loss of NH₃/aromatization gives 2-methylindole |
 | Quinoline (Skraup) | Aniline + glycerol, conc. H₂SO₄, oxidant | Glycerol → acrolein; aniline adds, then an ortho ring carbon closes onto the side chain; dehydration gives dihydroquinoline; oxidation gives quinoline |
 | 1-Methylisoquinoline (Bischler–Napieralski) | N-phenethylacetamide, POCl₃ or P₂O₅; then oxidation | Amide activation/cyclodehydration closes at an ortho aryl carbon to form 1-methyl-3,4-dihydroisoquinoline; dehydrogenation gives 1-methylisoquinoline |
-- Related routes: Doebner–Miller/Friedländer syntheses can make quinolines; Pomeranz–Fritsch can make isoquinolines. The three bolded names are the syllabus anchors.
+- Related routes: Doebner–Miller/Friedländer syntheses can make quinolines; Pomeranz–Fritsch can make isoquinolines.
 
 ![Preferred electrophilic and nucleophilic sites on heterocycles](images/15_heterocycle_reactivity.svg)
 

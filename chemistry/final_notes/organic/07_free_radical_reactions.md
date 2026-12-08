@@ -71,7 +71,7 @@
 - Many chiral carbon radicals: near-planar; lose configuration before capture.
 - Rigid bridged radicals/NGP may retain stereochemical information.
 
-## Named syllabus reactions
+## Named reactions
 
 - Allylic halogenation (N-bromosuccinimide, NBS; Wohl–Ziegler)
   - **Reagents / net change:** Alkene + NBS, `hν`/peroxide/AIBN → allylic bromide

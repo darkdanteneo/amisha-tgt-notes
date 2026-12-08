@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Jablonski diagram for photophysical processes</title>
+  <desc id="desc">Ground, singlet and triplet states with absorption, fluorescence, intersystem crossing and phosphorescence.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#334155"/></marker>
+    <style>.level{stroke:#0f172a;stroke-width:4}.t{font:700 20px Arial;fill:#0f172a}.s{font:16px Arial;fill:#334155}.up{stroke:#2563eb;stroke-width:3;marker-end:url(#arrow)}.down{stroke:#db2777;stroke-width:3;marker-end:url(#arrow)}.isc{stroke:#16a34a;stroke-width:3;stroke-dasharray:7 5;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect width="900" height="520" fill="white"/>
+  <text x="450" y="38" text-anchor="middle" class="t">Jablonski diagram: absorb, relax, emit or react</text>
+  <text x="165" y="95" class="t">Singlet states</text>
+  <text x="650" y="95" class="t">Triplet state</text>
+  <line x1="120" y1="220" x2="350" y2="220" class="level"/>
+  <line x1="120" y1="150" x2="350" y2="150" class="level"/>
+  <line x1="120" y1="110" x2="350" y2="110" class="level"/>
+  <text x="83" y="225" class="s">S₀</text><text x="83" y="155" class="s">S₁</text><text x="83" y="115" class="s">Sₙ</text>
+  <line x1="550" y1="175" x2="790" y2="175" class="level"/>
+  <text x="810" y="180" class="s">T₁</text>
+  <line x1="235" y1="212" x2="235" y2="118" class="up"/>
+  <text x="245" y="177" class="s">absorb</text>
+  <line x1="285" y1="158" x2="285" y2="214" class="down"/>
+  <text x="292" y="195" class="s">fluorescence</text>
+  <path d="M350 142 C440 110 480 145 550 168" class="isc"/>
+  <text x="430" y="116" class="s">intersystem crossing</text>
+  <line x1="665" y1="182" x2="665" y2="265" class="down"/>
+  <text x="675" y="230" class="s">phosphorescence</text>
+  <line x1="120" y1="270" x2="350" y2="270" class="level"/>
+  <text x="83" y="275" class="s">S₀</text>
+  <text x="450" y="320" text-anchor="middle" class="s">Nonradiative relaxation and quenching compete with emission.</text>
+  <text x="450" y="355" text-anchor="middle" class="s">Excited states may transfer energy/electrons or undergo photochemistry.</text>
+  <text x="450" y="415" text-anchor="middle" class="s">Vertical arrows are transitions, not molecular trajectories.</text>
+</svg>

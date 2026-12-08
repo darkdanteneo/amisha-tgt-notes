@@ -367,3 +367,48 @@
 | Concentration cell / transport number | Identify what differs (electrode activity, gas pressure or electrolyte activity); orient the high/low side; for transference identify the ion to which the electrodes are reversible and use the matched cell convention. | Pressure-ratio EMF, §7.2; $t_-$ from matched HCl cells, §7.4 |
 | Junction potential | State the left/right convention and whether $E_j$ is defined directly or as a difference of matched EMFs; keep activity-product conventions consistent. | Sign, limiting assumptions and bridge treatment, §8.2–§8.3 |
 | pH from cell EMF | Write cell notation first; calculate $E_{\rm right}-E_{\rm left}$; then solve the matching SCE relation at 298 K. | Hydrogen–SCE, §9.1; quinhydrone–SCE, §9.2 |
+
+## Additional concepts and applications
+
+### Faraday laws
+
+- Electrolysis: electrical energy drives chemical change.
+- Which reaction occurs at an electrode depends on its potential, concentration and overpotential (the extra potential needed to drive the reaction at a useful rate).
+- **Faraday first law:** deposited/consumed mass $m\propto Q$.
+- **Faraday second law:** same charge → deposited masses proportional to equivalent weights.
+- Combined equation:
+  $$
+  Q=It,\qquad n_{e^-}=Q/F,\qquad m=\frac{ItM}{zF},
+  $$
+  where $F=96485\;\mathrm{C\,mol^{-1}}$, $M$ is molar mass, and $z$ is the number of electrons per formula unit deposited.
+- **Example.** Cu²⁺ + 2e⁻ → Cu, $I=1.93$ A for 1000 s:
+  $m=1.93(1000)(63.55)/(2\times96485)=0.636$ g Cu (ideal current efficiency).
+- Current efficiency $\eta_c$: actual mass = ideal mass × $\eta_c$ (fraction).
+- Gas volume: $n=It/(zF)$ → use stated gas conditions.
+
+### Representative cells
+
+| Cell | Main electrode reactions / total reaction | What to remember |
+|---|---|---|
+| Dry (Leclanché) cell | Anode: $\mathrm{Zn\to Zn^{2+}+2e^-}$. Simplified cathode: $\mathrm{2MnO_2+2NH_4^++2e^-\to Mn_2O_3+2NH_3+H_2O}$. Approximate net: $\mathrm{Zn+2MnO_2+2NH_4Cl\to ZnCl_2+Mn_2O_3+2NH_3+H_2O}$. | Zinc container is anode; carbon rod collects current; MnO$_2$ is depolarizer; NH$_4$Cl/ZnCl$_2$ paste is electrolyte. Primary, about 1.5 V; products vary by cell chemistry. |
+| Lead–acid accumulator, discharge | Anode: $\mathrm{Pb+SO_4^{2-}\to PbSO_4+2e^-}$. Cathode: $\mathrm{PbO_2+4H^++SO_4^{2-}+2e^-\to PbSO_4+2H_2O}$. Net: $\mathrm{Pb+PbO_2+2H_2SO_4\to2PbSO_4+2H_2O}$. | Secondary; ~2.0 V per cell; recharge reverses the net reaction; acid concentration falls on discharge. |
+| H₂–O₂ fuel cell (alkaline example) | Anode: $\mathrm{H_2+2OH^-\to2H_2O+2e^-}$. Cathode: $\mathrm{\tfrac12O_2+H_2O+2e^-\to2OH^-}$. Net: $\mathrm{H_2+\tfrac12O_2\to H_2O}$. | Reactants continuously fed; catalyst/electrolyte matter; efficiency is not limited by Carnot heat-engine conversion. |
+
+- The electrochemistry notes and cell/measurement figures show electron flow and the role of a salt bridge.
+- Dry/fuel-cell reactions depend on design; identify cell/electrolyte before half-reactions.
+
+### Corrosion: oxygenated neutral-water iron
+
+- Corrosion: electrochemical oxidation of a metal coupled with a reduction reaction at a cathodic region.
+- Wet metal surface: local anode/cathode regions.
+- Iron anode: $\mathrm{Fe\to Fe^{2+}+2e^-}$.
+- Neutral/alkaline oxygen cathode: $\mathrm{O_2+2H_2O+4e^-\to4OH^-}$.
+- Then $\mathrm{Fe^{2+}+2OH^-\to Fe(OH)_2}$.
+- Further oxidation/hydration → hydrated Fe(III) oxide mixture (rust); porous rust does not passivate underlying iron.
+- Faster corrosion: water/electrolytes, O₂, acid or different-metal contact.
+- Cracks/crevices trap electrolyte → faster local corrosion.
+- **Corrosion prevention:**
+  - Barrier coatings and galvanizing (a sacrificial Zn layer).
+  - Cathodic protection using sacrificial Mg/Zn or impressed current.
+  - Inhibitors and suitable alloys/passive films.
+- Paint blocks electrolyte; sacrificial metal oxidizes preferentially.

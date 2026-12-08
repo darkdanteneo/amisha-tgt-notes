@@ -122,3 +122,153 @@
 
 ![Boiling, freezing and osmotic effects in dilute solutions](images/08_colligative.svg)
 ![Chemical-potential diagram for freezing-point depression](images/08_freezing.svg)
+
+### Van't Hoff factor and molar mass
+
+- **Van't Hoff factor:** $i$ is the observed colligative effect divided by the ideal prediction for an undissociated solute.
+  - Dissociation into $\nu$ particles: $i=1+\alpha(\nu-1)$.
+  - Association into $n$-mers: $i=1-\alpha(1-1/n)$.
+- Real electrolytes may differ: ion interactions make effective particle count concentration-dependent.
+- $\Delta T_f=iK_fm$ molar-mass workflow:
+  1. Find $m=\Delta T_f/(iK_f)$.
+  2. Moles solute $=m\times kg$ solvent.
+  3. $M_r=mass_{solute}/n_{solute}$.
+- **Example:** dissolve 1.00 g of a nonelectrolyte in 100.0 g of water. Let $\Delta T_f=0.186$ K and $K_f=1.86$ K kg mol⁻¹.
+  - Then $m=0.100$, $n=0.0100$ mol and $M_r=100$ g mol⁻¹.
+  - If fully dissociated with $i=2$, $m=0.0500$ and $n=0.00500$ mol; apparent $M_r=200$ unless $i$ is included.
+
+
+
+
+## Additional concepts and applications
+
+### System, state variables and sign convention
+
+- **System:** the part being studied. **Surroundings:** everything outside it. The boundary may be real or imaginary.
+- **Types of system:**
+  - Open: exchanges matter + energy.
+  - Closed: exchanges energy, not matter.
+  - Isolated: exchanges neither matter nor energy.
+- **Intensive properties:** independent of material amount ($T,P,\rho$).
+- **Extensive properties:** depend on material amount ($V,U,H,S$).
+- Expansion: system does work, $w<0$; compression: $w>0$.
+- **Heat capacity:**
+  - Total: $C=q/\Delta T$.
+  - Specific heat: $c=C/m$.
+  - Molar heat capacity: $C_{m}=C/n$.
+- Calorimeter balance:
+  $$
+  q_{\rm rxn}+q_{\rm solution}+q_{\rm cal}=0,
+  \quad q_{\rm solution}=mc\Delta T,
+  \quad q_{\rm cal}=C_{\rm cal}\Delta T.
+  $$
+- **Sign check:** solution warms → $q_{\rm solution}>0$; reaction releases heat → $q_{\rm rxn}<0$.
+
+**Quick calorimetry example:** 50.0 g water warms by 2.00 K; ignore cup heat capacity.
+
+- $q_{\rm water}=50.0(4.184)(2.00)=418\,\mathrm J$.
+- Reaction heat $q_{\rm rxn}=-418\,\mathrm J$; divide by reacted moles for molar enthalpy.
+- Real calorimeter: include $C_{\rm cal}\Delta T$, especially in precise measurements.
+
+**Solution-calorimetry example:**
+- Dissolve 2.00 g KNO$_3$ ($M_r=101.10$ g mol$^{-1}$) in 100.0 g water.
+- Solution cools by 1.13 K; $C_{\rm cal}=20$ J K$^{-1}$.
+- Approximate solution heat capacity by water heat capacity:
+
+- $q_{\rm surr}=(100.0\times4.18+20)(-1.13)=-495$ J; therefore $q_{\rm rxn}=+495$ J.
+- $n=2.00/101.10=0.0198$ mol; observed $\Delta_{\rm sol}H\approx+25.0$ kJ mol$^{-1}$ at this final concentration.
+- Experimental value at finite concentration.
+- Result depends on heat loss, actual solution heat capacity and final concentration.
+
+### Standard enthalpy terms and Hess cycles
+
+| Quantity | Definition / exam cue |
+|---|---|
+| Formation, $\Delta_fH^\circ$ | Enthalpy change when 1 mol of a compound forms from its elements in their standard states. |
+| Combustion, $\Delta_cH^\circ$ | Enthalpy change when 1 mol of a substance is completely oxidized in oxygen. |
+| Atomization | Enthalpy change when 1 mol of gaseous atoms forms from an element or compound in its reference state. |
+| Bond dissociation, $D(A-B)$ | Enthalpy needed to split 1 mol of gaseous A–B bonds evenly into radicals (homolytic cleavage); it is positive. |
+| Solution / dilution | Enthalpy change when a stated amount dissolves, or when solvent is added to a stated solution. Give the amount and final concentration. |
+| Hydration / lattice | Hydration: gaseous ions become hydrated. Lattice formation: gaseous ions form an ionic solid. State the sign convention used. |
+| Neutralization | Enthalpy change for an acid–base reaction, often reported per mole of water formed. |
+| Phase transition / ionization | Phase transition: a substance changes phase. Ionization: an electron is removed from a gaseous atom or ion. State the phase and charge. |
+
+- **Hess's law:** the enthalpy change $\Delta H$ depends on the initial and final states, not on the path between them.
+  - Reverse reaction → reverse $\Delta H$ sign.
+  - Multiply equation → multiply $\Delta H$ by same factor.
+  - Add equations → add enthalpy changes.
+- Bond-enthalpy estimate:
+  $$
+  \Delta H_{\rm rxn}\approx\sum_{\text{bonds broken}}D-\sum_{\text{bonds formed}}D.
+  $$
+- Example $\mathrm{H_2+Cl_2\to2HCl(g)}$: using $D_{H-H}=436$, $D_{Cl-Cl}=243$, $D_{H-Cl}=431\;\mathrm{kJ\,mol^{-1}}$,
+  $\Delta H\approx436+243-2(431)=-183\;\mathrm{kJ\,mol^{-1}}$.
+- Estimate only: tabulated mean bond enthalpies are averages, not exact for each chemical environment.
+- **Formation-enthalpy Hess cycle:**
+  - Given $\Delta_fH^\circ[CO_2(g)]=-393.5$ kJ mol$^{-1}$ and $\Delta H^\circ[CO(g)+\tfrac12O_2(g)\to CO_2(g)]=-283.0$ kJ mol$^{-1}$.
+  - Combine $\mathrm{C(graphite)+O_2\to CO_2}$ with the reverse of $\mathrm{CO+\tfrac12O_2\to CO_2}$:
+  - $\Delta_fH^\circ[CO(g)]=-393.5-(-283.0)=-110.5$ kJ mol$^{-1}$.
+- **Resonance-energy estimate:**
+  - Benzene hydrogenation ≈ $-208$ kJ mol$^{-1}$.
+  - Three isolated cyclohexene-like C=C bonds predict ≈ $3(-120)=-360$ kJ mol$^{-1}$.
+  - Stabilization relative to localized-bond model ≈ $360-208=152$ kJ mol$^{-1}$.
+  - Reference-model estimate; not directly separable stored energy.
+- **Integral vs differential enthalpy of solution:**
+  - Integral enthalpy: per mole dissolved to stated final concentration.
+  - Differential enthalpy: heat per infinitesimal mole added at specified concentration.
+  - Diluting $n_s$ moles from $c_i$ to $c_f$: $\Delta H_{\rm dil}=n_s[\Delta_{\rm sol}H_{\rm int}(c_f)-\Delta_{\rm sol}H_{\rm int}(c_i)]$, using the same reference state and temperature.
+- Kirchhoff equation for temperature correction:
+  $$
+  \Delta_rH(T_2)=\Delta_rH(T_1)+\int_{T_1}^{T_2}\Delta_rC_p\,dT;
+  \quad \Delta C_p=\sum\nu C_{p,\,products}-\sum\nu C_{p,\,reactants}.
+  $$
+  - Nearly constant $\Delta C_p$: $\Delta H(T_2)\approx\Delta H(T_1)+\Delta C_p(T_2-T_1)$.
+  - Temperature differences: kelvin; match $\Delta C_p$ and $\Delta H$ units.
+
+### Derivation and degrees of freedom
+
+- **Phase:** physically distinct, uniform, mechanically separable region; ice + liquid water = two phases.
+- **Component $C$:** minimum independent substances describing all phases; reactions can make $C$ < species count.
+- **Degree of freedom $F$:** independent intensive variables changeable without changing phase count.
+- For $P$ phases and $C$ components:
+  - Before equilibrium constraints: $T,P$ + $P(C-1)$ independent compositions = $2+P(C-1)$ variables.
+- Each component: equal chemical potential across phases → $C(P-1)$ equalities.
+  - Therefore $F=[2+P(C-1)]-C(P-1)=2+C-P$ (Gibbs phase rule).
+- If pressure fixed: $F'=C-P+1$. If both $T,P$ are fixed: $F''=C-P$.
+- **Reacting system using species count:** $F=2+S-r-P$.
+  - $S$: number of species; $r$: number of independent reaction/other constraints.
+  - Equivalently, use independent components $C=S-r$.
+- **Examples for a pure substance:** phases are not components.
+  - Three phases: $C=1,P=3$, so $F=0$ at the invariant triple point.
+  - One phase: $F=2$.
+
+### Binary systems and lever rule
+
+- At fixed $P$, a binary system has $F'=3-P$: one phase → 2 variables; two phases → 1; three-phase invariant point → 0.
+- On a $T$–composition diagram at fixed pressure, horizontal tie-line endpoints give coexisting phase compositions $x_\alpha,x_\beta$; overall composition $z$ gives amounts:
+  $$
+  \frac{n_\alpha}{n_\beta}=\frac{x_\beta-z}{z-x_\alpha};\quad
+  f_\alpha=\frac{x_\beta-z}{x_\beta-x_\alpha};\quad
+  f_\beta=\frac{z-x_\alpha}{x_\beta-x_\alpha}.
+  $$
+- **Example.** $x_\alpha=0.20,x_\beta=0.80,z=0.50$: equal phase amounts. If total is 10 mol, each phase has 5 mol.
+- Lever rule: mass-balance ratio along tie line.
+- Determine equilibrium phase compositions before phase amounts.
+- This single tie-line form does not directly apply to ternary diagrams.
+
+
+![Schematic binary eutectic phase diagram](images/phys_binary_eutectic.svg)
+
+### Canonical diagrams and what to read
+
+| System / diagram | Phases and invariant/equilibrium cue |
+|---|---|
+| Pure water | $C=1$. Ice, liquid, vapour coexist at triple point: $P=3,F=0$. Fusion line slopes negatively because ice is less dense than liquid water. |
+| Sulphur | $C=1$; rhombic and monoclinic solid allotropes, liquid and vapour; diagram has transition/melting/boiling boundaries and triple points. At fixed P, apply $F'=2-P$. |
+| Pb–Ag / simple binary eutectic | Two liquidus curves meet at eutectic $E$; at $E$: $L+\alpha+\beta$, fixed $T,x_E$ at fixed $P$. Cooling curves show arrests at liquidus crossing and eutectic halt. |
+| NaCl–H₂O | Binary solution with ice/aqueous solution and salt-containing solids; eutectic (cryohydric) point is three-phase and invariant at fixed P. Some diagrams also include hydrate/peritectic regions; read the actual given diagram. |
+| Mg–Zn | Binary metallic system; inspect for terminal solid solutions/intermetallic compounds and liquidus/eutectic/peritectic features. Count only phases actually present at the stated point; use the diagram rather than assuming a simple eutectic. |
+| Partially miscible liquids | Two liquid phases in miscibility gap; tie-line ends are conjugate compositions. At fixed $T,P$, both phase compositions are fixed; overall composition changes relative amounts. UCST/LCST marks merging of liquid phases. |
+
+- Two-phase region: bulk composition differs from each phase composition.
+- Gibbs phase rule supports phase-diagram interpretation; apply it when the number of components, phases and variables are given.

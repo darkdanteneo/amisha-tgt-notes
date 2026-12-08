@@ -89,8 +89,8 @@
 2. Propagation: $Br\cdot+H_2\xrightarrow{k_2}HBr+H\cdot$; $H\cdot+Br_2\xrightarrow{k_3}HBr+Br\cdot$.
 3. Inhibition: $H\cdot+HBr\xrightarrow{k_4}H_2+Br\cdot$; consumes product; competes with second propagation step.
 4. Termination: $2Br\cdot\xrightarrow{k_t}Br_2$ (often wall/third-body assisted).
-- SSA for H atoms: $[H\cdot]=k_2Br\cdot/(k_3[Br_2]+k_4[HBr])$. With $[Br\cdot]\propto[Br_2]^{1/2}$ under bimolecular termination, the familiar rate form is
-  $$r_{HBr}\propto\frac{H_2^{1/2}}{1+K[HBr]/[Br_2]},\qquad K=k_4/k_3.$$
+- SSA for H atoms: $[H\cdot]=k_2[Br\cdot][H_2]/(k_3[Br_2]+k_4[HBr])$. With $[Br\cdot]\propto[Br_2]^{1/2}$ under bimolecular termination, the familiar rate form is
+  $$r_{HBr}\propto\frac{[H_2][Br_2]^{1/2}}{1+K[HBr]/[Br_2]},\qquad K=k_4/k_3.$$
   Ignore denominator only for small product inhibition. Bromine half-order and HBr inhibition → mechanistic clues.
 
 ### Photochemical $H_2+Cl_2\to2HCl$
@@ -141,7 +141,7 @@
 
 | System / product measured | Key steady-state / termination assumption | Predicted cue | What changes the result |
 |---|---|---|---|
-| $H_2+Br_2\to2HBr$ | H-atom SSA; $Br\cdot$ loss is bimolecular | $r_{HBr}\proptoH_2^{1/2}/(1+K[HBr]/[Br_2])$ | Product HBr inhibits; wall loss changes radical scaling |
+| $H_2+Br_2\to2HBr$ | H-atom SSA; $Br\cdot$ loss is bimolecular | $r_{HBr}\propto[H_2][Br_2]^{1/2}/(1+K[HBr]/[Br_2])$ | Product HBr inhibits; wall loss changes radical scaling |
 | Photochemical $H_2+Cl_2\to2HCl$ | Radical recombination; absorbed photons initiate chains | Large quantum yield; often radical pool $\propto I_{abs}^{1/2}$ | Different termination changes intensity exponent; state product-per-photon convention |
 | Ethane $\to C_2H_4$ (Rice–Herzfeld) | Long chain with H/ethyl cross-termination | $r_{C_2H_4}\propto[C_2H_6]^1$ | Ethyl self-termination can give half-order in the stated low-pressure limit |
 | Acetaldehyde $\to CH_4+CO$ | Methyl-radical recombination termination | Both propagation products have $3/2$ order | Acetyl self-termination gives $1/2$ order for CO; report the product-specific rate |
@@ -171,3 +171,71 @@
 - **Example:** $k_1=1.0\times10^{-3}$ and $k_2=4.0\times10^{-3}\ \mathrm{s^{-1}}$ at 300 and 320 K gives $E_a\approx55.3\ \mathrm{kJ\ mol^{-1}}$.
 
 ![Energy profiles for kinetic and thermodynamic control](images/07_control_profiles.svg)
+
+## Additional concepts and applications
+
+### Rate, order, molecularity and units
+
+
+- Experimental rate law: $r=k[A]^m[B]^n$.
+- Overall order $=m+n$; need not match stoichiometric coefficients.
+- **Molecularity:** reactant particles in one elementary step; whole number, not assigned to overall multistep reaction.
+- Rate-constant units depend on overall order:
+  - Order 0: mol L⁻¹ s⁻¹.
+  - Order 1: s⁻¹.
+  - Order 2: L mol⁻¹ s⁻¹.
+- Average rate over interval ≠ instantaneous rate (concentration–time tangent).
+- Compare initial rates → concentration exponents.
+
+**Initial-rates example.** Measured rates for $A+B\to P$:
+
+| Run | $[A]_0$ (M) | $[B]_0$ (M) | $r_0$ (M s$^{-1}$) |
+|---|---:|---:|---:|
+| 1 | 0.10 | 0.10 | $2.0\times10^{-4}$ |
+| 2 | 0.20 | 0.10 | $8.0\times10^{-4}$ |
+| 3 | 0.20 | 0.20 | $1.6\times10^{-3}$ |
+
+- Runs 1→2: doubling $[A]$ at fixed $[B]$ makes rate $4\times$; order in $A=2$.
+- Runs 2→3: doubling $[B]$ at fixed $[A]$ makes rate $2\times$; order in $B=1$.
+- $r=k[A]^2[B]$; $k=(2.0\times10^{-4})/(0.10^2\times0.10)=0.20$ M$^{-2}$ s$^{-1}$ (overall order 3).
+
+### Integrated laws and half-lives
+
+| Order for a single reactant $A\to P$ | Integrated law | Half-life | Diagnostic plot |
+|---|---|---|---|
+| Zero | $[A]_t=[A]_0-kt$ | $t_{1/2}=[A]_0/(2k)$ | $[A]$ vs $t$; slope $-k$ |
+| First | $\ln([A]_0/[A]_t)=kt$ | $t_{1/2}=\ln2/k$ | $\ln[A]$ vs $t$; slope $-k$ |
+| Second, $2A\to P$ convention $-d[A]/dt=k[A]^2$ | $1/[A]_t-1/[A]_0=kt$ | $t_{1/2}=1/(k[A]_0)$ | $1/[A]$ vs $t$; slope $k$ |
+
+- Check the second-order convention. If disappearance is written $-d[A]/dt=2k[A]^2$, the factor of 2 changes the integrated equation. Use the rate-law definition given in the question.
+- **First-order example.** 75% reacted in 20 min means 25% remains, so $\ln(4)=kt$, $k=0.0693\;\mathrm{min^{-1}}$, $t_{1/2}=10.0$ min.
+- Unequal initial $A,B$: do not use simple $1/[A]$ form; integrate actual rate law or use initial-rate/graphical methods.
+
+### Arrhenius, collision theory and factors
+
+- $\log_{10}k$ vs $1/T$: slope $-E_a/(2.303R)$.
+- **Temperature example.** $E_a=50.0\;\mathrm{kJ\,mol^{-1}}$, $T_1=300$ K, $T_2=310$ K:
+  $k_2/k_1=\exp[(50000/8.314)(1/300-1/310)]\approx1.91$.
+- **Collision theory:** rate depends on collision frequency, fraction with energy $\ge E_a$, orientation factor.
+- Activation energy alone omits orientation/solvent effects.
+- **Rate-affecting conditions:**
+  - Concentration/pressure: more particles per volume → more encounters.
+  - Temperature: larger high-energy fraction.
+  - Catalyst → alternative pathway, lower barrier.
+  - More surface area speeds heterogeneous reaction (reactants in different phases).
+  - Solvent/pH/light may alter mechanism/speciation.
+- Equilibrium constant $K$: equilibrium ratio; rate constant $k$: approach rate.
+
+
+### Advanced kinetics and catalysis
+
+- **Diffusion control:** $k_D=4\pi R(D_A+D_B)N_A$ in $\mathrm{m^3\,mol^{-1}\,s^{-1}}$ for a spherical encounter radius $R$ and fully reactive encounters in dilute solution.
+- Higher viscosity usually slows diffusion → lower limiting rate.
+- **Lindemann–Hinshelwood mechanism:** $A+M\rightleftharpoons A^*+M$, followed by $A^*\to P$.
+- Steady state: $v=k_1k_2[A][M]/(k_{-1}[M]+k_2)$.
+  - Low pressure: $v\propto[A][M]$.
+  - High pressure: $v\propto[A]$.
+- **Surface pathways:** Langmuir–Hinshelwood: two adsorbed reactants ($v\propto\theta_A\theta_B$ for an elementary surface step).
+- Eley–Rideal: one gas-phase and one adsorbed reactant ($v\propto p_A\theta_B$).
+- **Fast reactions:** stopped-flow mixes reagents rapidly → measures signal after flow stops.
+- Flash photolysis: short light pulse creates transient species → measure decay.

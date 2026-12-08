@@ -87,6 +87,70 @@ flowchart LR
 
 - **Coverage mini-example:** if code has `if score >= 40`, test one value below and one at/above 40 for branch coverage; test 39 and 40 to target the boundary.
 
+## 6. Paper applications: robustness and Git
+
+- **Robust input path:** validate at the boundary (type, range, length and authorization), return a useful error, preserve a safe state, and log diagnostic context without secrets or student personal data.
+- Validation rejects malformed input before the operation; exception/error handling manages expected operational failures (for example, database unavailable). A controlled failure stops the unsafe action, rolls back partial work where possible, and gives an actionable message. Logging records time, operation, error class and correlation ID; do not log passwords or full sensitive records.
+- Example: attendance score `105` is rejected as out of range; a database timeout is caught, the save is not reported as successful, and the user receives a retry message. A protected log records a request ID and timeout, not the student's whole record.
+- **Git command distinctions:** `git init` creates repository metadata in the current directory; `git clone URL` obtains a remote repository and working copy; `git fetch` downloads remote refs/objects without merging into the current branch; `git pull` fetches and then integrates the selected upstream (often merge, or rebase if configured). Inspect status/diff and resolve conflicts before committing.
+
+### School-system miniature trace
+
+| Requirement | Design response | Test evidence |
+|---|---|---|
+| Teacher records attendance for class/date | UI → authorization check → attendance service → database transaction | valid roster saves once; duplicate submit is handled; unauthorized edit denied |
+| Register opens within 2 seconds for 100 concurrent users | indexed class/date query + measured service objective | load test measures p95 response under stated load |
+| No partial save on outage | transaction and explicit error path | simulate failed write; verify no success message and no half-record |
+
+### Git: working tree, index, commits and remotes
+
+Git is a distributed version-control system. Each clone normally contains the repository's commit history; a remote such as `origin` is a named connection, not the central database that owns all history. A commit records a snapshot and metadata in the local repository. The **working tree** is the checked-out files; the **index/staging area** is the proposed content for the next commit; `HEAD` names the current commit (usually through the current branch).
+
+```text
+edit files → inspect diff → stage selected changes → inspect staged diff → commit
+                  working tree       index               local history
+```
+
+| Command | Effect / safe mental model |
+|---|---|
+| `git status` | Shows branch and differences among working tree, index and current commit. |
+| `git diff` | Shows unstaged working-tree changes; `git diff --staged` (also `--cached`) shows what the next commit would contain. |
+| `git add path` | Copies the current content of that path into the index; editing it again means the index and working tree differ. |
+| `git commit -m "..."` | Records the staged snapshot locally. Unstaged edits are not included. |
+| `git log --oneline --decorate --graph` | Compact view of local history and branch labels. |
+| `git switch -c feature/report` | Creates and checks out a branch at the current commit. A branch is a movable name for a commit. |
+| `git merge feature/report` | Integrates the named branch into the current branch, usually creating a merge commit when histories diverged. |
+| `git fetch origin` | Downloads remote objects and updates remote-tracking refs such as `origin/main`; does not update local branch/worktree by itself. |
+| `git pull` | Fetches then integrates the configured upstream; integration behavior depends on options/configuration (merge or rebase). |
+| `git push origin feature/report` | Requests that commits be sent to the remote and its branch ref updated; permissions and server policy can reject it. |
+
+**Worked selection example.** A developer edits `attendance.php` and `README.md`, but wants a focused code commit first:
+
+```sh
+git status
+git diff -- attendance.php
+git add attendance.php
+git diff --staged
+git commit -m "Validate attendance entries"
+git status
+```
+
+Only the version of `attendance.php` staged at `git add` time is included; the README edit stays unstaged. If attendance.php is edited after staging, inspect both `git diff` and `git diff --staged` before committing. This makes the index useful for building a deliberate commit from only part of the working tree.
+
+**Branch and collaboration trace.** Start from an updated base (`git fetch origin`, inspect `git log origin/main`, then `git switch -c feature/export origin/main` where appropriate). Commit coherent changes locally, fetch again before integration, and integrate current `origin/main` according to team policy. A merge preserves both lineages with a merge commit; rebase replays local commits on a new base and changes their commit IDs. Avoid rebasing commits other people already depend on unless the team explicitly coordinates it. Push the feature branch and open the team's review process; branch protection and pull-request rules are hosting-platform policies, not Git guarantees.
+
+**Conflict scenario.** Two branches change the same lines. `git merge` or `git pull` may stop with conflict markers. Inspect each file, decide the intended combined content, remove markers, run relevant checks, `git add` the resolved paths, then complete the merge commit (or continue the rebase with `git rebase --continue`). A conflict is a request for a human resolution; Git cannot infer product intent. Before pulling into a dirty working tree, inspect `git status` and commit, stash or otherwise safely handle local edits; exact safeguards and messages vary by Git version/configuration.
+
+- **Do not confuse:** `git add` stages; `git commit` records locally; `git push` publishes commits; `git fetch` obtains remote history; `git pull` integrates after fetching. A Git commit is not automatically backed up to a remote.
+- **Version and host caveat:** Core commands above are longstanding Git concepts; newer Git releases may add options, and defaults (notably `pull` reconciliation) vary by version and user/repository configuration. Hosting services add review, access-control and branch-protection behavior beyond Git itself. Check `git --version`, local `git help <command>`, and team policy before relying on a particular flag/default.
+
+- **Syllabus check:** lifecycle and model choices, requirements/feasibility, design/modularity, V&V, defect vocabulary, unit/integration and black-/white-box methods are covered above. Evolving needs enter through controlled change requests: assess impact on requirements, design, tests, cost and schedule, baseline/approve, update trace links, then regression-test. Maintenance continues after deployment: corrective (fix), adaptive (environment change), perfective (improve), preventive (reduce future risk).
+
+**July 2026 paper practice (Q22, Q55, Q11, Q62, Q73).** Choose a risk-driven spiral for a high-uncertainty, high-impact school rollout and incremental delivery for a stable core with prioritized add-ons; both choices should state assumptions. Write a measurable requirement, map it to a module and acceptance test. For invalid score `105`, reject and log safely; for service outage, handle the exception and fail without partial success. For a teammate's existing hosted project, clone; to inspect new remote commits without integration, fetch; to integrate upstream, pull.
+
+**Recall:** Name two feasibility dimensions; contrast verification with validation. **Scenario:** Show requirement→component→acceptance evidence for an offline-capable attendance form.
+
+**Sources:** [SWEBOK v4](https://www.computer.org/education/bodies-of-knowledge/software-engineering), Requirements, Design, Testing and Maintenance knowledge areas; local syllabus 1(f); paper evidence [C06](../final_notes_support/evidence/C06.md).
 ## Exam quick checks
 
 - Prototype is a learning aid; clarify whether it is **throwaway** or **evolutionary**.
@@ -94,20 +158,11 @@ flowchart LR
 - Functional = service; non-functional = quality/constraint.
 - Verification evaluates conformance to specification; validation evaluates fitness for user need.
 - Unit ≠ integration; white-box ≠ black-box.
-- **PYQ cue:** the 2026 memory-based index lists three Software Process items and one each on Design Concepts and Testing.
-  - Treat this as a single-paper practice signal, not a reliable future weighting.
 
-## Syllabus check
+## Worked practice — selecting a process and designing tests
 
-- [x] Software process and SE paradigm
-- [x] Waterfall, incremental, spiral, evolutionary, prototyping and object-oriented approaches
-- [x] Functional/non-functional requirements and feasibility
-- [x] Design process, principles and modular design
-- [x] Verification/validation, error/fault/bug/failure
-- [x] Unit/integration and white-box/black-box testing
+A school asks for an attendance system. Teachers need a usable register quickly, and later want reports and parent alerts after feedback. An **incremental** plan can release register entry first, then reporting and alerts, with tests and feedback at each release. A spiral model adds explicit repeated risk analysis, useful if a later release must integrate with an unfamiliar external service. A plan with stable, fully agreed requirements and strict phase sign-off may fit waterfall.
 
-## Sources
+For a marks field that accepts whole numbers 0–100, partition inputs into valid integers, below range, above range and non-integers/non-numeric values. Boundary tests include −1, 0, 1, 99, 100 and 101. Also try blank and `50.5`. State the specification for blank input. For `if (mark >= 0 && mark <= 100)`, test 0 for the true outcome, −1 for a false first comparison and 101 for a false second comparison. Branch coverage checks both outcomes of the decision, while the separate boundary tests exercise edge values.
 
-- [HPU B.Sc. Computer Science syllabus, 2018–19 (COMP308 Software Engineering)](https://hpuniv.ac.in/upload/syllabus/5b86416b64a6bB.Sc.WithComputerScience.pdf) — local historical course comparator; not the recruitment syllabus.
-- [IEEE Computer Society, SWEBOK Guide v4.0a](https://www.computer.org/education/bodies-of-knowledge/software-engineering) — requirements, design, construction, testing and maintenance knowledge areas.
-- [HPRCA Computer Teacher 2026 memory-based topic index](https://aipyqs.in/exams/hp-exams/computer-teacher/pyq) — one non-official paper index; use only as a practice cue.
+A developer misunderstands the upper bound (**error**) and writes `mark < 100` (**fault/bug**). A test with 100 returns rejection (**failure**). In integration testing, a stub simulates a called lower module and a driver calls the module under test. Top-down integration commonly uses stubs for missing lower modules, and bottom-up commonly uses drivers for missing callers.

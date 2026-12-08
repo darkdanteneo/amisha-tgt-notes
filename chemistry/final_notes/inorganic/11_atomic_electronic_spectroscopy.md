@@ -267,3 +267,94 @@
 
 
 - **Previous-paper practice:** light-atom L–S coupling (Q17), Mössbauer isomer shift (Q10), zero-field splitting (Q51), visible absorption/crystal-field shift (Q37), and spin crossover (Q53).
+
+
+## PES / ESCA / Auger spectroscopy
+
+- In photoelectron spectroscopy (PES), a photon ejects an electron. The measured kinetic energy helps determine its binding energy:
+
+$$E_B=h\nu-E_K-\Phi$$
+
+- **PES energy terms:** $h\nu$ is photon energy; $E_K$ is photoelectron kinetic energy; $\Phi$ corrects for the work function of the instrument/sample.
+- **Ultraviolet photoelectron spectroscopy (UPS):** usually uses UV photons to probe valence orbitals and ionization energies.
+- **X-ray photoelectron spectroscopy (XPS), also called electron spectroscopy for chemical analysis (ESCA):** X-rays eject core electrons; binding-energy shifts indicate elemental identity and chemical environment or oxidation state.
+- Peaks: occupied orbitals/core levels; spin–orbit splitting and molecular geometry affect splitting/shape.
+- **Koopmans:** closed-shell Hartree–Fock vertical ionisation $I_i\approx-\epsilon_i$; relaxation, correlation, satellite peaks cause deviations.
+- **Auger:** higher electron fills core hole → released energy ejects another electron. Auger $E_K$ reflects element/local environment, depends far less on photon energy than XPS photoelectron $E_K$.
+- Compare absolute binding energies only with calibration / charging reference; chemical shifts are not universal constants.
+
+**Named spectral examples**
+
+- **N₂:** outer-valence UV PES bands come from $\sigma_g(2p)$, $\pi_u(2p)$ and $\sigma_u(2s)$. The highest occupied molecular orbital (HOMO), $\sigma_g(2p)$, is ionised first. The degenerate $\pi_u$ pair gives one electronic band system, possibly with vibrational structure.
+- **O₂:** HOMO $\pi_g^*(2p)$; first ionisation removes antibonding electron, changing open-shell configuration.
+- **10-electron series:** Ne, HF, H₂O, NH₃, CH₄; different nuclear-charge distributions, bonding/lone pairs, symmetry → different PES patterns. Use calibrated spectra + MO symmetry; equal electron count ≠ equal energies.
+
+![Qualitative PES examples and Auger relaxation sequence](images/inorg_pes_auger.svg)
+
+```mermaid
+flowchart LR
+  P[Photon hν] -->|absorbed| C[Core / valence electron]
+  C -->|ejected with E_K| E[Photoelectron detector]
+  E --> B[Calculate E_B = hν − E_K − Φ]
+  H[Core hole] -->|higher electron fills hole| R[Relaxation energy]
+  R -->|second electron ejected| A[Auger electron]
+```
+
+## Nuclear binding, decay and reaction energy
+
+- Atomic mass defect (mass missing when nucleons bind together) for a neutral atom:
+
+$$\Delta m=Zm(^{1}\mathrm{H})+Nm_n-m_{\rm atom},\qquad E_b=\Delta m c^2$$
+
+- $1\,u\,c^2\approx931.5$ MeV.
+- $E_b/A$: broad stability measure, not a full decay predictor. Use atomic masses with H-atom masses, or nuclear masses with proton masses, to account correctly for electrons.
+- Reaction energy:
+
+$$Q=(\sum m_{initial}-\sum m_{final})c^2$$
+
+  $Q>0$: energy is released; $Q<0$: energy must be supplied. This does not yet include kinetic-threshold details.
+
+**Worked fusion Q-value:** $^{2}H+{}^{3}H\to{}^{4}He+n$.
+
+- $m_i=2.014102+3.016049=5.030151\,u$.
+- $m_f=4.002603+1.008665=5.011268\,u$.
+- Δm $=0.018883\,u$; $Q\approx0.018883\times931.5=17.6$ MeV.
+
+| Decay | Nuclear change | Charge / mass-number change |
+|---|---|---|
+| $\alpha$ | Emit $^{4}He^{2+}$ | $Z-2, A-4$ |
+| $\beta^-$ | $n\to p+e^-+\bar\nu_e$ | $Z+1, A$ |
+| $\beta^+$ | $p\to n+e^++\nu_e$ | $Z-1, A$ |
+| Electron capture | $p+e^-\to n+\nu_e$ | $Z-1, A$ |
+| $\gamma$ | Excited nucleus emits photon | $Z,A$ unchanged |
+
+- Radioactive decay follows first-order kinetics: $N=N_0e^{-\lambda t}$, $A_{activity}=\lambda N$, $t_{1/2}=\ln2/\lambda$.
+- Short-lived daughter of longer-lived parent can reach parent–daughter equilibrium; daughter activity is linked to parent, not a new independent constant.
+- **Fission:** heavy nucleus splits into fragments + neutrons; neutron economy/criticality governs a chain reaction.
+- **Fusion:** light nuclei combine; Coulomb-barrier/tunnelling and confinement conditions matter.
+- **Nuclear structure models:**
+  - Liquid-drop model captures bulk volume/surface/Coulomb/asymmetry/pairing contributions and explains gross binding trends/fission.
+  - Shell model adds quantized single-particle levels and magic proton/neutron numbers 2, 8, 20, 28, 50, 82, 126.
+  - Collective model couples shell motion to nuclear rotations/vibrations, especially in deformed nuclei.
+- **Cross-section (σ):** effective interaction measure per target nucleus; 1 barn = 10⁻²⁸ m². Depends on projectile energy, target, channel; not literal hard-sphere area.
+- **Fission yield:** the fraction of fissions that produce a certain fragment or mass range.
+  - **Independent yield:** the fragment forms directly in fission.
+  - **Cumulative yield:** includes fragments formed later by radioactive decay.
+  - Low-energy actinide fission often gives a mass-yield curve with two broad peaks. Yield is not the total $Q$-value.
+- Tracer: follows labelled atom/isotope. Neutron activation: identify element from characteristic decay radiation after capture.
+- **Detectors:** an ionisation chamber collects ion pairs; a proportional counter amplifies the signal in proportion to the number of ion pairs. A Geiger–Müller (GM) counter gives large pulses with little energy information.
+
+## NQR and advanced instrument cues
+
+- **Nuclear quadrupole resonance (NQR):** nuclei with $I\ge1$ and a nonzero quadrupole moment interact with the local electric-field gradient. No external magnetic field is required.
+- For $I=3/2$, asymmetry parameter $\eta\in[0,1]$:
+
+$$\nu_Q=\frac{eQ V_{zz}}{2h}\sqrt{1+\eta^2/3}$$
+
+- Sensitive to local bonding/crystal symmetry; absent for spin-½ nuclei e.g. $^{1}H$, $^{19}F$.
+- Instrumental methods to recognize:
+  - **Atomic absorption spectroscopy (AAS):** measures element-specific absorption by ground-state atoms.
+  - **Inductively coupled plasma optical emission spectroscopy (ICP-OES):** measures light emitted by excited atoms and ions in a plasma.
+  - **UV–visible colorimetry:** measures absorption by a colored species.
+  - **Flame photometry:** measures light emitted by easily excited metals in a flame.
+- Instrument results require standards, blanks, calibration range and matrix-interference checks; instrument name alone does not establish quantitation.

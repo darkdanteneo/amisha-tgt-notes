@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="410" viewBox="0 0 1120 410" role="img" aria-labelledby="title desc">
+<title id="title">Symmetry matching in BF3, ethylene and diborane</title>
+<desc id="desc">Three panels show matching ligand group orbitals and central atom orbitals in BF3, pi and pi-star combinations of ethylene p orbitals, and matching bridge hydrogen and boron SALCs in diborane forming three-center two-electron bonds.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.title{font-size:22px;font-weight:700}.head{font-size:19px;font-weight:700}.label{font-size:15px}.small{font-size:13px}.panel{fill:#f8fafc;stroke:#94a3b8;stroke-width:2}.orb{stroke:#334155;stroke-width:2}.bond{stroke:#2563eb;stroke-width:4}.mix{stroke:#059669;stroke-width:3;stroke-dasharray:7 5}.plus{fill:#dcfce7;stroke:#15803d}.minus{fill:#fee2e2;stroke:#b91c1c}</style>
+<text x="560" y="30" class="title" text-anchor="middle">Same symmetry permits mixing; matching does not guarantee equal energy</text>
+<rect x="20" y="50" width="350" height="335" rx="14" class="panel"/><text x="195" y="82" class="head" text-anchor="middle">BF₃ · D₃h</text>
+<text x="195" y="110" class="label" text-anchor="middle">F σ SALCs: A₁′ + E′</text>
+<rect x="55" y="132" width="112" height="45" rx="8" class="plus"/><text x="111" y="160" class="label" text-anchor="middle">A₁′</text>
+<rect x="222" y="132" width="112" height="45" rx="8" class="plus"/><text x="278" y="160" class="label" text-anchor="middle">E′ (pair)</text>
+<text x="195" y="203" class="small" text-anchor="middle">F σ-donor combinations</text>
+<line x1="111" y1="178" x2="111" y2="236" class="mix"/><line x1="278" y1="178" x2="278" y2="236" class="mix"/>
+<rect x="55" y="236" width="112" height="45" rx="8" class="panel"/><text x="111" y="264" class="label" text-anchor="middle">B 2s · A₁′</text>
+<rect x="222" y="236" width="112" height="45" rx="8" class="panel"/><text x="278" y="264" class="label" text-anchor="middle">B 2pₓ, 2pᵧ · E′</text>
+<text x="195" y="314" class="small" text-anchor="middle">σ bonding / antibonding pairs</text><text x="195" y="340" class="small" text-anchor="middle">B 2p_z has A₂″ symmetry; treat π separately</text>
+<rect x="385" y="50" width="350" height="335" rx="14" class="panel"/><text x="560" y="82" class="head" text-anchor="middle">Ethylene · C₂H₄</text>
+<text x="560" y="110" class="label" text-anchor="middle">C 2p_z orbitals overlap above/below C–C</text>
+<ellipse cx="500" cy="165" rx="42" ry="25" class="plus"/><ellipse cx="620" cy="165" rx="42" ry="25" class="plus"/><ellipse cx="500" cy="218" rx="42" ry="25" class="minus"/><ellipse cx="620" cy="218" rx="42" ry="25" class="minus"/>
+<line x1="500" y1="190" x2="620" y2="190" class="bond"/><text x="560" y="260" class="label" text-anchor="middle">in-phase → occupied π</text>
+<ellipse cx="500" cy="300" rx="42" ry="24" class="plus"/><ellipse cx="620" cy="300" rx="42" ry="24" class="minus"/><line x1="560" y1="278" x2="560" y2="322" stroke="#b91c1c" stroke-width="3" stroke-dasharray="5 4"/>
+<text x="560" y="354" class="label" text-anchor="middle">out-of-phase → empty π*; node between C atoms</text>
+<rect x="750" y="50" width="350" height="335" rx="14" class="panel"/><text x="925" y="82" class="head" text-anchor="middle">Diborane · B₂H₆</text>
+<text x="925" y="110" class="label" text-anchor="middle">Bridge-H 1s SALCs: A_g + B₂u</text>
+<rect x="790" y="132" width="125" height="45" rx="8" class="plus"/><text x="852" y="160" class="label" text-anchor="middle">A_g</text><rect x="935" y="132" width="125" height="45" rx="8" class="plus"/><text x="997" y="160" class="label" text-anchor="middle">B₂u</text>
+<text x="925" y="203" class="small" text-anchor="middle">match same-irrep B-pair SALCs</text>
+<line x1="852" y1="178" x2="852" y2="234" class="mix"/><line x1="997" y1="178" x2="997" y2="234" class="mix"/>
+<rect x="790" y="234" width="125" height="45" rx="8" class="panel"/><text x="852" y="262" class="label" text-anchor="middle">B orbitals · A_g</text><rect x="935" y="234" width="125" height="45" rx="8" class="panel"/><text x="997" y="262" class="label" text-anchor="middle">B orbitals · B₂u</text>
+<text x="925" y="314" class="small" text-anchor="middle">occupied bridge combinations:</text><text x="925" y="340" class="label" text-anchor="middle">two B–H–B 3-center, 2-electron bonds</text>
+</svg>

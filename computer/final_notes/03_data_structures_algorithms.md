@@ -1,6 +1,5 @@
 # 3. Data Structures and Algorithms
 
-> Syllabus anchor: structure types, algorithms/complexity/asymptotic notation; arrays, stacks, queues, linked lists, binary tree/BST/AVL; linear/binary search; bubble/selection/insertion/quick sort; BFS/DFS, shortest paths, Kruskal and Prim MST.
 
 ## 3.1 Foundations and complexity
 
@@ -28,11 +27,13 @@
 | Structure | Rule / operations | Typical cost |
 |---|---|---|
 | Array | Contiguous indexed sequence; access `A[i]` | Index `O(1)`; search `O(n)`; middle insert/delete `O(n)` shifts |
-| Stack | LIFO: `push`, `pop`, `peek` | `O(1)` with top pointer |
-| Queue | FIFO: `enqueue`, `dequeue`, `front` | `O(1)` with head/tail; circular array prevents wasted prefix |
+| Stack | Last in, first out (LIFO): `push` adds, `pop` removes and `peek` reads the top item | `O(1)` with top pointer |
+| Queue | First in, first out (FIFO): `enqueue` adds at rear; `dequeue` removes at front | `O(1)` with head/tail; circular array prevents wasted prefix |
 | Singly linked list | Node = data + next; traverse from head | Search/index `O(n)`; insert/delete `O(1)` when position/node link is known |
 | Doubly linked list | Node has `prev` and `next` | Two-way traversal/deletion easier; extra pointer space |
 - **Stack uses:** call stack/recursion, expression parsing, undo, DFS. **Queue uses:** scheduling, buffering, BFS, printer line.
+- **Stack with a singly linked list:** keep `top` at the head; `push(x)` prepends a node and `pop()` removes the head, both O(1). A `next` link is sufficient; a doubly linked list or array is not required for this LIFO behavior.
+- **Stack storage trade-off:** a fixed-capacity array has low per-item overhead and fast contiguous storage, but pushing at capacity causes overflow unless capacity is increased. A resizable array grows by allocating/copying (amortized O(1) push, occasional O(n) growth). A linked stack allocates one node per push, so it grows until allocation fails and has pointer/allocation overhead; it has no fixed array limit unless the program imposes one.
 - **Circular queue (array length `N`):** `front` and `rear` wrap using modulo `N`; empty/full must be disambiguated by a count or reserved slot.
 - **Linked-list caution:**
   - deleting a node in a singly linked list generally needs its predecessor
@@ -61,11 +62,11 @@ List: head → [data,next] → [data,next] → NULL
 
 - **Binary tree:** each node has at most two children; root has depth 0; height = maximum edge count from node to leaf (some texts count nodes—state convention).
 - For a binary tree of height `h`, maximum nodes `2^(h+1)−1`; in a perfect tree, leaves `2^h`.
-- **Traversals:** preorder `N-L-R`; inorder `L-N-R`; postorder `L-R-N`; level-order uses a queue.
+- **Traversals:** `N` = visit node, `L` = traverse its left subtree, `R` = traverse its right subtree. Preorder: `N-L-R`; inorder: `L-N-R`; postorder: `L-R-N`. Level-order uses a queue.
 - **Binary search tree (BST):** keys in left subtree `< node` and right subtree `> node` (duplicate policy must be defined).
   - Search/insert/delete are `O(h)`: average/balanced `O(log n)`, skewed worst `O(n)`.
   - Delete cases: leaf → remove; one child → splice child upward; two children → replace by inorder successor/predecessor, then delete replacement node.
-- **AVL tree:** self-balancing BST; balance factor `BF = height(left) − height(right)`; valid AVL node has `BF ∈ {−1,0,+1}`.
+- **AVL tree:** self-balancing BST named for Adelson-Velsky and Landis; balance factor `BF = height(left) − height(right)`; valid AVL node has `BF ∈ {−1,0,+1}`.
   - Imbalance repairs after insertion/deletion:
 
 ```text
@@ -123,8 +124,8 @@ QUICKSORT(A, lo, hi):
 ## 3.5 Graphs: BFS, DFS, shortest paths and MST
 
 - **Graph `G=(V,E)`:** vertices and edges; directed/undirected, weighted/unweighted. Adjacency list uses `O(V+E)` space; matrix uses `O(V²)`.
-- **BFS:** queue; explores by increasing edge count; shortest path in an unweighted graph; time `O(V+E)` with adjacency lists.
-- **DFS:** recursion or explicit stack; explores deeply before backtracking; components/cycle detection/traversal; time `O(V+E)`.
+- **Breadth-first search (BFS):** uses a queue and explores by increasing edge count. It finds shortest paths in an unweighted graph; time `O(V+E)` with adjacency lists.
+- **Depth-first search (DFS):** uses recursion or a stack to explore deeply before backtracking. It helps find components and cycles; time `O(V+E)`.
 - Mark vertices when enqueued/pushed to avoid repeated work. For disconnected graphs, restart traversal at each unvisited vertex.
 - **Weighted shortest paths:**
   - Dijkstra: nonnegative edge weights; greedy selection of nearest unsettled vertex; heap implementation `O((V+E)log V)`.
@@ -170,23 +171,54 @@ flowchart LR
 MST edges: A—1—B—2—C—4—D; total weight 7 (AC=3 is skipped to avoid a cycle).
 ```
 
-## Coverage check and exam traps
+## 3.6 Linked-list edge cases and queue traces
 
-- Every syllabus-listed structure, sort/search method, graph traversal, shortest-path family and MST algorithm is named and compared.
-- **Practice:** calculate `O/Θ`, trace a search/sort pass, perform BST delete, identify AVL rotation, run BFS/DFS with adjacency order stated, compute Dijkstra distances, and show why Kruskal skips a cycle-forming edge.
-- **PYQ cue (secondary memory-based index):**
-  - data-structure types (1), stack (3), queue (2), linked lists (1) are tagged in the 2026 recall index
-  - counts are unverified and do not reduce the need to study untagged syllabus topics.
-- **Traps:**
-  - binary search needs sorted data
-  - BFS—not DFS—gives unweighted shortest paths
-  - Dijkstra needs nonnegative weights
-  - a tree on `V` vertices has `V−1` edges
-  - BST can degrade to linear height without balancing.
+- **Singly linked-list insertion at head:** set `new.next = head`, then `head = new`; this also works for an empty list (`head = NULL`). If the tail pointer exists and the list was empty, set `tail = new` too.
+- **Delete head:** if empty, report no node; otherwise save old head, set `head = head.next`, free/remove old head, and if new head is null set tail null. Delete an interior node only after locating its predecessor: `prev.next = target.next`. Tail deletion in a singly linked list requires a predecessor search.
+- **Doubly linked list:** insert `x` between `a` and `b` by setting `x.prev=a`, `x.next=b`, then repairing `a.next=x` and `b.prev=x` when those neighbors exist. Removing `x` joins its neighbors and updates head/tail at boundaries. Circular lists connect tail to head (and in a doubly circular list, head.prev to tail); terminate traversal after returning to the starting node, not at null.
+- **Array implementation choices:** fixed arrays have predictable storage but fixed capacity; resizable arrays grow by allocating a larger block and copying, giving amortized O(1) append under geometric growth but O(n) on a resize; linked implementations grow node by node with pointer overhead and no contiguous indexing.
+- **Circular queue trace (`N=4`, count-based full/empty):** start `front=0,count=0`. Enqueue A,B,C → occupied indices 0,1,2. Dequeue A,B → `front=2,count=1`; enqueue D,E,F writes indices 3,0,1 (wraparound), resulting queue order `C,D,E,F`, count 4. One more enqueue is overflow; one more dequeue would then eventually expose empty.
+- **Interrupt FIFO model:** if several equal-priority interrupt requests are already pending, a FIFO queue services the earliest-arrived request first. Real interrupt controllers can use priority, masking, nesting or coalescing; FIFO is a model of pending order, not a universal hardware rule.
+
+| Operation | Logical queue | front | count |
+|---|---|---:|---:|
+| start | `[]` | 0 | 0 |
+| enqueue A,B,C | `[A,B,C]` | 0 | 3 |
+| dequeue A,B | `[C]` | 2 | 1 |
+| enqueue D,E,F | `[C,D,E,F]` | 2 | 4 |
+
+## 3.7 July 2026 paper practice
+
+- **Q7:** a stack is an ADT specified by LIFO operations; it may be implemented by a fixed array, resizable array or linked nodes.
+- **Q15:** inserting `X` before head `A` must first preserve the existing chain: `X.next=A`, then `head=X`. Reversing the order loses the old list.
+- **Q27/Q34–35/Q64/Q76:** trace push/pop or enqueue/dequeue from the stated end; check stack overflow/underflow and circular-queue full/empty convention. A fixed array stack has an explicit capacity; a linked stack grows node by node until memory allocation fails. A FIFO model does not override an explicitly higher-priority interrupt/service rule.
+- **Q27:** FIFO directly supports arrival-order service for pending, equal-priority interrupts; if priority or masking is specified, that policy can take precedence.
+- Candidate-response choices are not answer-key evidence; questions are used to set practice level only.
+
+## 3.8 Worked variants: AVL, sorting, search and queues
+
+- **AVL LR rotation:** insert `30,10,20`. Before repair:
+
+```text
+    30(z)             30(z)             20
+    /                 /                 / \\
+  10(y)     →        20(x)      →      10  30
+      \\              /
+      20(x)          10
+```
+
+  At `z=30`, `BF=+2`; its left child has `BF=−1`, so rotate left at 10, then right at 30. Inorder remains `10,20,30`.
+- **AVL RL rotation:** insert `10,30,20`. The root 10 has `BF=−2` and its right child 30 has `BF=+1`; rotate right at 30, then left at 10. The result is root 20 with children 10 and 30. Inorder remains `10,20,30`.
+- **Complete quicksort trace:** Lomuto partition uses the last item as pivot and moves values `≤ pivot` left. For `[4,2,7,3,1]`, pivot 1 swaps into index 0 → `[1,2,7,3,4]`; recurse right. Pivot 4 scans 2,7,3 and ends at index 3 → `[1,2,3,4,7]`; recurse on `[2,3]`, pivot 3 remains in place. Sorted result `[1,2,3,4,7]`. Each partition fixes its pivot; equal keys follow the stated `≤` rule.
+- **Binary-search failure:** in sorted `[2,5,8,12,16,23]`, search for 15 with inclusive `lo=0, hi=5`: mid 2 is 8, so `lo=3`; mid 4 is 16, so `hi=3`; mid 3 is 12, so `lo=4`. Now `lo>hi`, hence not found. The interval shrinks each iteration; unsorted data invalidates this reasoning.
+- **Circular queue underflow:** with count-based state and `N=4`, initial `(front,count)=(0,0)`. Dequeue reports underflow and leaves state unchanged. Enqueue A,B,C,D yields count 4; enqueue E reports overflow. Dequeue A,B,C,D advances front modulo 4 and returns to count 0; the next dequeue again underflows. Testing `count` avoids confusing full and empty when front equals rear.
+- **Prim on the chapter graph:** use `AB=1, BC=2, AC=3, CD=4, BD=5`, start at A. Cut choices are `AB(1)`, then `BC(2)` (the other crossing edge is `AC=3`), then `CD(4)` (crossing `BD=5`). Total `7`, with `V−1=3` edges. This matches Kruskal's MST; Prim grows one connected tree while Kruskal merges components.
+
+## Syllabus check
+
+- §1(c) is covered in §§3.1–3.8: ADTs, complexity, linear/nonlinear structures, stacks, queues, lists, trees/AVL, searching/sorting, graph traversals, shortest paths and MST.
 
 ## Sources
 
-- [HPRCA Computer Teacher syllabus](../raw_data/00_syllabus_and_pyqs/hprca_teacher_computer_syllabus.pdf) (heading 1(c)).
-- [OpenDSA interactive open textbook](https://opendsa.org/) and [Open Data Structures (CC-licensed)](https://opendatastructures.org/).
-- [HPU B.Sc. Computer Science syllabus](https://hpuniv.ac.in/upload/syllabus/5b86416b64a6bB.Sc.WithComputerScience.pdf), COMP302TH and programming/architecture units; [HPU M.Sc. Data Science syllabus](https://hpuniv.ac.in/upload/syllabus/6221b54ab1ea6MasterofScienceM.Sc.inDataScience.pdf), DSAI-104 (current course document includes a dedicated DSA section).
-- PYQ theme source and limits: [source map](../raw_data/source_notes_01-05.md#pyq-evidence-and-limits).
+- Pat Morin, [Open Data Structures](https://opendatastructures.org/), edition 0.1G, Chs. 1–3, 6–7 and 11–12 (local PDF/text are in `computer/raw_data/02_primary_references/`).
+- [OpenDSA](https://opendsa.org/home/books), AVL, sorting and graph modules; local syllabus §1(c), pp. 1–2; paper Q7, Q15, Q27, Q34–35, Q64, Q76. See [C03 evidence](../final_notes_support/evidence/C03.md).

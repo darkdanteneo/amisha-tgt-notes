@@ -146,3 +146,113 @@
 - Hydrocarboxylation uses `CO + H₂O`; hydroformylation uses `CO + H₂` and produces aldehydes.
 - Base-promoted ester hydrolysis yields a carboxylate; protonate in work-up to isolate the acid.
 - Peracid epoxidation preserves alkene cis/trans geometry; nucleophilic enone epoxidation proceeds through an enolate intermediate.
+
+
+## Aliphatic electrophilic substitution
+
+  Electrophile replaces weakly held group, often metal, at saturated C.
+  $S_E$ pathways often involve polar C–M bonds.
+
+| Path | Schematic | Rate/stereochemical cue |
+| --- | --- |
+| $S_E1$ | $R-M\to R^-+M^+$ slow ionization; $R^-+E^+\to R-E$ | First order if ionization limits; stabilized carbanion supports path; stereochemical memory may be lost. |
+| $S_E2$ front | $R M+E X\to[R\cdots E\cdots M\cdots X]^\ddagger\to R E+M X$ | Concerted front side path; often retention. |
+| $S_E2$ back | Electrophile approaches opposite the leaving group as C–M breaks | Concerted inversion at a stereogenic carbon. |
+| $S_Ei$ | Associated reagent delivers E internally as C–M cleaves | Bimolecular internal/cyclic delivery; often retention. |
+
+  $E^+$ is the electrophile. M is the electrofuge: it leaves without the bonding electron pair, which remains with carbon in the limiting ionic picture.
+    Mechanism depends on substrate, counterion, solvent, reagent; no universal diagram.
+  **Stork enamine alkylation:** ketone → enamine → electrophile capture at carbon → iminium salt → acid hydrolysis regenerates α alkylated ketone.
+    Primary/activated electrophiles preferred; tertiary halides often eliminate.
+    Unsymmetrical ketones → possible regioisomeric enamines.
+  Acid/base catalysed C=C migration: protonation/deprotonation; track proton transfers.
+
+
+## Elimination mechanisms
+
+  E1
+    **Sequence:** LG leaves → carbocation; base removes β H
+    **Conditions / selectivity:** $v=k[RX]$; rearrangement possible; weak base/polar protic; often Zaitsev.
+  E2
+    **Sequence:** Base removes β H as C–X breaks/C=C forms, one step
+    **Conditions / selectivity:** $v=kRX$; anti periplanar preferred; strong base; no carbocation rearrangement.
+  E1cB
+    **Sequence:** Base removes acidic α H → stabilized carbanion → LG departure
+    **Conditions / selectivity:** Base first; poor LG plus conjugation/EWG stabilization.
+  E2C
+    **Sequence:** E2 like limit: strong nucleophile/weak base interacts with C as C–H breaks and $\pi$ bond forms
+    **Conditions / selectivity:** Bimolecular.
+      Anti/product trends are reported for selected substrates, but the mechanism is debated. A separate free carbocation is not required.
+      Do not call ordinary bulky base E2 “E2C.”
+  Pyrolytic/Ei
+    **Sequence:** Intramolecular cyclic TS; no external strong base
+    **Conditions / selectivity:** Often syn/cis elimination; examples include Cope and ester pyrolysis (Chugaev type).
+
+  **E2 anti geometry:** the C–H and C–X bonds point in opposite directions and line up so their orbitals can overlap.
+    Cyclohexane: H/LG usually trans diaxial; ring flip changes β H availability.
+  **Eclipsing effect:** anti periplanar E2: staggered C–C conformation.
+    Syn periplanar: eclipsed, usually higher torsional energy.
+    Cyclic constraints may decide alignment; pyrolysis may use cyclic, often syn, TS.
+  **Zaitsev:** more substituted alkene often major with accessible sites/small base.
+  **Hofmann:** less substituted alkene may dominate with bulky base/quaternary ammonium elimination.
+    Geometry/sterics may override either rule.
+  **Cis / syn elimination:** H and LG depart same side when substrate/TS geometry requires (common in pyrolysis).
+    This names the pathway; a “cis product” alone does not prove syn elimination.
+
+~~~text
+E2 anti: H(beta) C(beta) C(alpha) X aligned on opposite faces.
+B   > H; C H electrons form C=C; C X electrons leave simultaneously.
+One concerted transition state; no carbocation rearrangement.
+~~~
+
+![Anti periplanar E2 geometry and the cyclohexane trans diaxial rule](images/org_e2_antiperiplanar.svg)
+
+## Named elimination routes
+
+  **Hofmann:** exhaustive methylation → quaternary ammonium hydroxide → heat → often least substituted alkene (steric access/orientation).
+  **Shapiro reaction:**
+  1. Ketone → tosylhydrazone; strong base → dianion.
+  2. N₂ loss → alkenyllithium.
+  3. Proton/electrophile quench → alkene/substituted alkene.
+    Regioselectivity: substrate/conditions.
+  **Oxime / nitrile wording:**
+    Acyclic aldoxime dehydration gives nitrile: $RCH=NOH\to RCN+H_2O$.
+    Ketoximes more commonly → Beckmann rearrangement → amides/lactams.
+
+    **Second type Beckmann fragmentation:** selected ketoximes → nitrile when C–C cleavage favourable (e.g. camphor oxime systems); not a general dehydration rule.
+    If structure / reagents are absent, flag the ambiguity; do not treat $R_2C=NOH\to RCN$ as universal. 
+  **E2C uncertainty:** its detailed transition state description is debated.
+    Bimolecular; consider substrate, leaving group, base and observed anti/product trend.
+    Do not invent an isolable intermediate.
+
+
+## Photochemistry
+
+  Grotthuss–Draper: only absorbed light can start photochemical reaction.
+  Stark–Einstein: one absorbed photon activates one molecule in primary photochemical event.
+  $E=h\nu=hc/\lambda$; molar photon energy $=N_Ahc/\lambda$. Shorter wavelength → higher energy.
+  Quantum yield $\Phi=(\text{molecules reacted/events})/(\text{photons absorbed})$.
+    May exceed 1 in chain reactions; below 1 with deactivation/side reactions.
+
+~~~text
+S0   absorption  > S1/Sn   internal conversion  > S1(v=0)
+                         |                            |   fluorescence   > S0
+                         |                            |   photochemistry
+                         +   intersystem crossing   > T1   phosphorescence   > S0
+                                                     +   nonradiative/quenching
+~~~
+
+![Jablonski diagram of singlet and triplet photophysical pathways](images/org_jablonski.svg)
+
+  **Kasha rule:** after rapid relaxation, emission usually from lowest excited state of given multiplicity; exceptions exist.
+  **Sensitization:** sensitizer absorbs light → energy/electron transfer. **Quenching:** excited state deactivation by collision/complex formation.
+  **Dynamic Stern–Volmer relation:** $I_0/I=\tau_0/\tau=1+K_{SV}[Q]$ for simple diffusion controlled quenching.
+    Static quenching may lower intensity without same lifetime change.
+  A **photostationary state** is steady state set by reaction rates, not thermal equilibrium; composition depends on wavelength, absorption, quantum yields.
+  **Excimer:** excited + identical ground state molecule. **Exciplex:** excited + different ground state molecule.
+  E type delayed fluorescence: reverse intersystem crossing (triplet → singlet); P type: triplet–triplet annihilation.
+  **Chemiluminescence:** light emission from excited species formed in chemical reaction.
+  **Representative photoreactions:**
+    trans Stilbene ↔ cis stilbene photoisomerization.
+    Excited alkenes may undergo photochemical $[2+2]$; thermal selection rules differ.
+    Carbonyl $n\to\pi^*$ excitation → possible Norrish I α cleavage (radicals) or Norrish II γ H abstraction/fragmentation if geometry permits.

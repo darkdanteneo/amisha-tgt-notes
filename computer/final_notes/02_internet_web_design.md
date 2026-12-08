@@ -1,11 +1,10 @@
 # 2. Internet Technology and Web Page Design
 
-> Syllabus anchor: WWW services and URLs; HTML structure, text, lists, images, tables, links and forms; CSS types and properties; JavaScript language, arrays, objects, DOM and events; PHP fundamentals, functions, arrays, regex and database operations.
 
 ## 2.1 Internet, WWW and web services
 
 - **Internet:** global network of interconnected IP networks.
-- **World Wide Web:** linked resources accessed over the Internet, commonly with HTTP/HTTPS.
+- **World Wide Web (WWW):** linked resources accessed over the Internet, commonly with Hypertext Transfer Protocol (HTTP) or its secure version, HTTPS.
 - Web content:
   - **Web page:** a resource/document.
   - **Website:** a related collection of pages/resources.
@@ -14,7 +13,7 @@
   - **Browser/client:** sends requests and renders responses.
   - **Web server:** receives requests and returns resources or generated output.
   - **Web host:** supplies server/storage/connectivity for publishing.
-- **Domain name** is a human-readable name resolved by DNS; **URL** identifies a resource.
+- A **domain name** is a human-readable name resolved to an address by the Domain Name System (DNS). A **Uniform Resource Locator (URL)** identifies a resource and how to reach it.
 - URL pattern: `scheme://host:port/path?query#fragment`.
   - Example: `https://example.org:443/course/page.html?unit=2#forms`.
   - Scheme = protocol; host = domain/IP; path = resource; query = parameters; fragment = in-document target.
@@ -45,7 +44,7 @@ Browser → DNS → IP → HTTPS request → web server/PHP ↔ database → HTM
 
 ## 2.2 HTML: structure and common elements
 
-- HTML describes **document structure/meaning**; it is markup, not a programming language.
+- HyperText Markup Language (HTML) describes **document structure and meaning**; it is markup, not a programming language.
 - A well-formed HTML document uses a doctype, root `<html>`, metadata `<head>` and visible `<body>`.
 - **Heading hierarchy:** `<h1>`–`<h6>` reflects structure; do not select a heading only for its visual size.
 - **Text:** paragraphs `<p>`, meaningful emphasis `<strong>/<em>`, line break `<br>` only when semantically needed; use semantic elements before styling.
@@ -95,7 +94,7 @@ Browser → DNS → IP → HTTPS request → web server/PHP ↔ database → HTM
 
 ## 2.3 CSS: style and presentation
 
-- CSS controls presentation; a **rule** = selector + declaration block; a declaration = `property: value;`.
+- Cascading Style Sheets (CSS) control presentation. A **rule** has a selector and a declaration block; a declaration has the form `property: value;`.
 - **Three ways to apply CSS:**
   - **Inline:** `style="..."` on one element; strongest local coupling, difficult to reuse.
   - **Internal/embedded:** `<style>` in document `<head>`; applies to that page.
@@ -173,7 +172,7 @@ console.log(sum(values), factorial(5)); // 20, 120
 | `Boolean` | Logical true/false; avoid accidental truthiness tests | `Boolean(0) === false` |
 | `window` | Browser window/global environment and browser APIs | `window.alert("Saved")` |
 | `document` | Current HTML document; entry point to DOM | `document.title` |
-| DOM | Tree representation of the parsed document | Find/update elements with DOM APIs |
+| Document Object Model (DOM) | Tree representation of the parsed document | Find/update elements with DOM APIs |
 | Event | User/browser action (click, input, submit, load, keydown) | `button.addEventListener("click", handler)` |
 | Cookie | Small name/value state sent under browser/server rules | `document.cookie` (restricted by flags/policy) |
 - **DOM update:** select → read/modify node → browser reflects change.
@@ -314,25 +313,144 @@ foreach ($rows as $row) {
 
 - **Do not confuse:** validation checks acceptable data; SQL parameterization prevents SQL injection; HTML escaping prevents markup/script injection in output.
 
-## Coverage check and PYQ practice
+## 2.9 Search workflow and JavaScript binding practice
 
-- Explicitly covers WWW, domain/URL, browser/server/hosting, HTML tags named in the syllabus, CSS types/properties, all listed JavaScript constructs/objects/DOM/events/cookies, and PHP setup/language/scope/functions/arrays/regex/form and DB operations.
-- **Practice:**
-  - predict loop output
-  - evaluate strict comparisons
-  - trace recursion
-  - identify DOM event target
-  - write a form + CSS rule
-  - classify regex functions
-  - map a form submission to safe `INSERT`/`SELECT`/`UPDATE`/`DELETE`.
-- PYQ tags: web terminology/URL, HTML/CSS, JavaScript fundamentals, PHP variables/arrays/regex/DB. See [source map](../raw_data/source_notes_01-05.md#pyq-evidence-and-limits):
-  - no unsupported frequency claims are made.
-- The memory-based 2026 topic index labels web services (5), JavaScript fundamentals (4) and JS objects/DOM/events (1); its unverified counts are practice cues only.
+- **Search engine stages:** discovery/crawling fetches known or linked URLs subject to access rules; indexing analyzes eligible content and may store it; serving ranks and returns results for a query. Crawling does not guarantee indexing, and indexing does not guarantee a particular rank.
+- **Discovery and crawl:** a crawler learns URLs from links, submitted sitemaps, prior knowledge and other discovery mechanisms, then schedules requests subject to crawl capacity and site/server responses. A sitemap is a discovery hint, not a command to crawl or index every listed URL. `robots.txt` (Robots Exclusion Protocol) can request that compliant crawlers not fetch paths; it is public and is not access control. Blocking crawl may also prevent a crawler from seeing a page-level `noindex` directive, so robots blocking and de-indexing are different controls.
+- **Indexing:** the engine may render and interpret content, consolidate duplicate/alternate URLs, select a canonical URL, and decide whether a crawled page is useful and eligible to appear. `noindex` is an indexing directive when the crawler can fetch and read it; it is not a guaranteed instant removal mechanism. Login restrictions, HTTP status, directives, duplicates, low-value content and resource limits can affect eligibility. Implementation details and signals are provider-specific and change over time.
+- **Serving/query time:** for a query, a search system retrieves candidate documents from its index and orders results using its own relevance, quality, freshness, location, language and other signals; it may show snippets or specialized results. Exact ranking formulas, weights, personalization and UI are proprietary and change. The instructional three-stage model (crawl → index → serve) is a useful abstraction, not a literal universal architecture; providers can use additional retrieval and ranking stages.
+- **Worked diagnosis.** A school publishes `/notices/exam.html` and adds it to a sitemap. If the URL is missing from results, check in order: (1) can the crawler discover and fetch it (valid URL, server response, robots rules); (2) does the returned page or header allow indexing (`noindex`, authentication, canonical/duplicate handling); (3) has enough time passed for recrawl and processing; and (4) is it indexed but simply not prominent for the tested query. A sitemap entry alone proves none of these. Use the search provider's current webmaster inspection tools for that provider; they report observations, not guaranteed indexing or ranking.
+- **Robust publishing scenario.** A temporary staging site should be access-controlled; `robots.txt` alone does not keep private material secret. For a public production page with an alternate URL, use a consistent canonical strategy and internal links, and verify the rendered page and status. When retiring a public page, choose an appropriate response such as a redirect or a meaningful not-found/gone status; do not expect a blocked crawl path to erase an existing result promptly.
+- **Caveat:** Google Search Central describes Google's systems and terminology; other engines can differ. Search features and indexing behavior evolve, so use current provider documentation for operational troubleshooting. Exam questions generally test the stable conceptual distinction among discovery/crawling, indexing and serving rather than vendor-specific ranking details.
+- **Dynamic page trace:** HTML supplies semantic structure; CSS changes presentation; JavaScript responds to events and updates the DOM. Server code can generate HTML/data and persists or retrieves records. Browser validation is feedback; server validation remains authoritative.
+- **Dynamic HTML (DHTML):** an older umbrella term for using HTML, CSS, the DOM and JavaScript together to change page content or presentation in response to events without fetching a whole new document. It is not a separate language or a single technology; modern notes usually describe the underlying DOM and browser APIs directly.
+- **`const` and shallow freezing:** `const` prevents assigning a new value to the variable binding, but does not freeze an object's contents. `Object.freeze()` is shallow: it prevents adding/removing/changing own properties of that object, but nested referenced objects remain mutable. In strict mode, assigning to a frozen property throws `TypeError`; in non-strict mode, the assignment is silently ignored.
+
+```js
+const profile = { name: "Asha", settings: { theme: "light" } };
+Object.freeze(profile);
+profile.name = "Ravi";              // ignored outside strict mode; TypeError in strict mode
+profile.settings.theme = "dark";    // nested object is not frozen
+// profile = {};                    // TypeError: const binding cannot be reassigned
+```
+
+| Operation | Binding | Object's own properties | Nested object |
+|---|---|---|---|
+| `const x = object` | Cannot reassign `x` | Mutable normally | Mutable normally |
+| `Object.freeze(x)` | Unchanged | Shallowly non-writable/non-extensible | Still mutable unless separately frozen |
+
+## July 2026 paper practice
+
+- **Q25:** identify whether a statement reassigns a `const` binding, changes a frozen own property, or mutates a nested object. Those are different operations; strict mode changes a failed frozen-property assignment from silent failure to `TypeError`.
+- **Q10/Q16/Q41/Q43/Q52:** follow URL → DNS → HTTP(S) request → server response → browser parse/render, and separate crawling, indexing and result serving.
+- **Q41:** DHTML's advantage is an interactive page whose content/style can change dynamically in the browser; HTML structures, CSS styles and JavaScript/DOM manipulates the rendered document.
+- **Q67:** In JavaScript, `// this is a comment` starts a single-line comment. A block comment uses `/* ... */`.
+- **Q57:** trace declaration scope, coercion and event-driven DOM updates. Validate again on the server because a client can bypass script checks. The local paper is a candidate-response copy; marked options are not treated as verified answers.
+
+## 2.10 Worked form, PHP CRUD, regex and JavaScript cases
+
+### Multi-field form: GET versus POST
+
+```html
+<form action="search.php" method="get">
+  <label>Query <input name="q" required></label>
+  <label>Category
+    <select name="category"><option value="all">All</option><option value="books">Books</option></select>
+  </label>
+  <label><input type="checkbox" name="available" value="1"> Available only</label>
+  <button type="submit">Search</button>
+</form>
+```
+
+Submitting `q=network`, `category=books`, and a checked `available` generates a URL like `search.php?q=network&category=books&available=1`. Unchecked checkboxes are omitted; repeated names can produce multiple values, whose parsing is framework/server-specific. GET places parameters in the URL, is suitable for safe/repeatable retrieval and can be bookmarked/cached; do not put secrets in it. POST sends form data in the request body and is generally used for state changes, but POST alone does not encrypt data—HTTPS does. Both methods require server-side validation and output escaping.
+
+### PHP request handling and CRUD with prepared statements
+
+This compact PDO pattern shows create/read/update/delete. In an actual application, initialize `$pdo` using credentials from protected configuration, handle exceptions, add authorization/CSRF protections for state changes, and use redirects after successful POST.
+
+```php
+<?php
+// CREATE: validate then insert; names come from form controls.
+$name = trim($_POST['name'] ?? '');
+$email = trim($_POST['email'] ?? '');
+if ($name === '' || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
+    http_response_code(400); exit('Invalid name or email');
+}
+$stmt = $pdo->prepare('INSERT INTO student(name, email) VALUES (:name, :email)');
+$stmt->execute(['name' => $name, 'email' => $email]);
+$id = (int)$pdo->lastInsertId();
+
+// READ: bind request value; render data with HTML-context escaping.
+$stmt = $pdo->prepare('SELECT id, name, email FROM student WHERE id = :id');
+$stmt->execute(['id' => $id]);
+$row = $stmt->fetch(PDO::FETCH_ASSOC);
+if ($row) {
+    echo htmlspecialchars($row['name'], ENT_QUOTES, 'UTF-8');
+}
+
+// UPDATE / DELETE: include a key predicate; inspect rowCount as appropriate.
+$stmt = $pdo->prepare('UPDATE student SET email = :email WHERE id = :id');
+$stmt->execute(['email' => $email, 'id' => $id]);
+$stmt = $pdo->prepare('DELETE FROM student WHERE id = :id');
+$stmt->execute(['id' => $id]);
+?>
+```
+
+Prepared-statement parameters represent values, not table/column identifiers; dynamic sort-column names need an allow-list. Validation rejects unsuitable data, placeholders keep data separate from SQL syntax, and `htmlspecialchars` encodes text for HTML output. These solve different problems.
+
+### Regex matching and replacement trace (PHP PCRE)
+
+Use a pattern delimited by `/`. For a simple date shape `2026-12-05`, `^\d{4}-\d{2}-\d{2}$` checks four digits, hyphen, two digits, hyphen, two digits, and anchors the whole string. It checks the shape only, not whether the date is a real calendar date.
+
+```php
+<?php
+$date = '2026-12-05';
+$shapeOK = preg_match('/^\d{4}-\d{2}-\d{2}$/', $date) === 1; // true
+$collapsed = preg_replace('/\s+/', ' ', 'web   page\tdesign'); // "web page design"
+$parts = preg_split('/\s*,\s*/', 'red, green ,blue'); // ["red", "green", "blue"]
+?>
+```
+
+In PHP single-quoted strings, backslash is generally preserved except for `\\` and `\'`; the regex engine receives `\d` and `\s`. Test whether `preg_match` returned 1 (match), 0 (no match), or `false` (pattern error) when diagnostics matter. Use `preg_quote` for untrusted text that should be matched literally.
+
+### JavaScript coercion trace
+
+```js
+console.log("5" + 2);   // "52": + concatenates when a string operand is present
+console.log("5" - 2);   // 3: subtraction converts numeric string to number
+console.log(0 == false); // true: loose equality coerces
+console.log(0 === false); // false: strict equality checks type and value
+console.log(Boolean("0")); // true: nonempty strings are truthy
+console.log(Boolean(0));   // false
+```
+
+Prefer `===`/`!==` unless coercion is intended. `+` can mean numeric addition or string concatenation; inspect operand types before tracing an expression. `Number("x")` yields `NaN`, which is not equal to itself; use `Number.isNaN` to test it.
+
+### DOM event propagation and submit validation
+
+```html
+<div id="panel"><button id="save" type="button">Save</button></div>
+```
+
+```js
+const panel = document.querySelector("#panel");
+const save = document.querySelector("#save");
+panel.addEventListener("click", () => console.log("panel bubble"));
+save.addEventListener("click", (event) => {
+  console.log("button target");
+  // event.stopPropagation(); // uncomment to prevent bubbling to panel
+});
+```
+
+On a normal click, capture listeners run from ancestors toward the target; target listeners run at the button; bubbling listeners then run from button toward ancestors. With the listeners above, output is `button target` then `panel bubble`. `stopPropagation()` stops travel to other nodes but does not cancel the default action; `preventDefault()` cancels a cancelable browser action such as form submission but does not stop propagation. For a form, validate fields in a `submit` listener and call `preventDefault()` on failure, then repeat checks on the server because browser code is user-controlled.
+
+## Syllabus check
+
+- §1(b) is covered in §§2.1–2.9: Internet/Web roles, HTML, CSS, JavaScript/browser objects and events, PHP/forms/database operations, and search stages.
 
 ## Sources
 
-- [HPRCA Computer Teacher syllabus](../raw_data/00_syllabus_and_pyqs/hprca_teacher_computer_syllabus.pdf) (heading 1(b)).
-- [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/); [MDN HTML guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content); [MDN CSS guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics); [MDN JavaScript guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide); [MDN DOM guide](https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model/Introduction).
-- [PHP Manual: language basics](https://www.php.net/manual/en/language.basic-syntax.php), [functions](https://www.php.net/manual/en/language.functions.php), [arrays](https://www.php.net/manual/en/language.types.array.php), [strings](https://www.php.net/manual/en/book.strings.php), [PCRE regex](https://www.php.net/manual/en/book.pcre.php), [PDO](https://www.php.net/manual/en/book.pdo.php).
-- [HPU B.Sc. Computer Science syllabus](https://hpuniv.ac.in/upload/syllabus/5b86416b64a6bB.Sc.WithComputerScience.pdf): COMP203TH PHP Programming and COMP304TH Web Technologies (2018–19 comparator).
-- [HPRCA PYQ source/limits](../raw_data/source_notes_01-05.md#pyq-evidence-and-limits).
+- [WHATWG HTML Living Standard](https://html.spec.whatwg.org/multipage/); [MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development); [MDN JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide); [MDN Object.freeze](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/freeze); [PHP Manual](https://www.php.net/manual/en/); [Google Search: How Search Works](https://developers.google.com/search/docs/fundamentals/how-search-works).
+- Search-specific references: [Google: how search works](https://developers.google.com/search/docs/fundamentals/how-search-works), [Google: robots.txt introduction](https://developers.google.com/search/docs/crawling-indexing/robots/intro), [Google: block indexing with noindex](https://developers.google.com/search/docs/crawling-indexing/block-indexing), and [RFC 9309, Robots Exclusion Protocol](https://www.rfc-editor.org/rfc/rfc9309.html). Google docs describe Google's current documented behavior, which can change; RFC 9309 standardizes robots.txt protocol semantics, not indexing or ranking.
+- Primary references for §2.10: [WHATWG form submission](https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#form-submission); [PHP PDO prepared statements](https://www.php.net/manual/en/pdo.prepared-statements.php), [PHP PCRE functions](https://www.php.net/manual/en/ref.pcre.php), and [PHP filter validation](https://www.php.net/manual/en/filter.examples.validation.php); [MDN event bubbling](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Event_bubbling) and [Event.stopPropagation](https://developer.mozilla.org/en-US/docs/Web/API/Event/stopPropagation).
+- Local syllabus §1(b), pp. 1–2; July 2026 paper Q10, Q16, Q25, Q41, Q43, Q52, Q57 and Q67. See [C02 evidence](../final_notes_support/evidence/C02.md).

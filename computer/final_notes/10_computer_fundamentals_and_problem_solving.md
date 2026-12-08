@@ -27,10 +27,11 @@ flowchart LR
   S[(Secondary storage)] <--> U
 ```
 
-- Plain-text block: Input/peripherals ↔ I/O interface ↔ CPU (control + ALU + registers) ↔ primary memory; secondary storage retains programs/data without power.
+- Plain-text block: Input/peripherals ↔ input/output (I/O) interface ↔ central processing unit (CPU: control unit + arithmetic logic unit (ALU) + registers) ↔ primary memory. Secondary storage retains programs/data without power.
 - **Instruction set** = operations the processor can execute; registers are small, fast CPU storage locations; processor speed depends on more than clock frequency alone.
+- **System software** manages hardware/resources and supports programs (OS, drivers, language tools); **application software** performs user tasks (browser, word processor, school attendance app). Utility tools support maintenance/security; classifications can overlap by packaging/context.
 - Processor examples: general-purpose CPU:
-  - many-core GPU for parallel data operations
+  - many-core graphics processing unit (GPU) for parallel data operations
   - microcontroller integrating CPU, memory and I/O for embedded control. Core count/architecture and workload affect performance.
 
 ## 2. Computer generations (conventional classification)
@@ -55,6 +56,7 @@ flowchart LR
   - PROM is programmed once.
   - EPROM is erased by ultraviolet exposure and reprogrammed.
   - EEPROM is electrically erasable/reprogrammable; flash is a block-erasable EEPROM technology.
+- **ROM as a combinational lookup (paper Q61):** model a fixed ROM's address lines as inputs and its stored word as output. The read result is a fixed function of the **current address**; with the same address, the same data appears regardless of earlier addresses, and no clock/state history is needed for this read. This is the combinational-circuit interpretation in the question. A clocked register or state element whose output depends on prior state is sequential. The classification describes the ROM's read behavior as a truth-table/lookup circuit; it does not claim every physical memory cell is a flip-flop.
 - **Cache:** small, fast memory holding likely reused instructions/data; locality helps reduce average access time.
 - Main-memory organization: addressed locations store bytes/words; address width, word width and access time describe different properties.
   - `k` address bits select `2ᵏ` locations.
@@ -79,11 +81,11 @@ flowchart LR
 - Clock rate = cycles/second (Hz); one cycle is not necessarily one completed instruction.
 - Useful idealized relation:
 
-\[
+$$
 \text{CPU time} = \frac{\text{instruction count} \times \text{average CPI}}{\text{clock rate}}
-\]
+$$
 
-- Example: `2×10⁹` instructions, CPI `1.5`, clock `3×10⁹ Hz` → CPU time ≈ `1 s` (ignores memory stalls/other system time unless included in CPI/model).
+- CPI means average clock cycles per instruction. Example: `2×10⁹` instructions, CPI `1.5`, clock `3×10⁹ Hz` → CPU time ≈ `1 s` (ignores memory stalls/other system time unless included in CPI/model).
 - Performance also depends on instruction count, CPI, parallelism, memory/I-O waits, workload and software; GHz alone is not a complete ranking.
 
 ## 5. Planning a computer program
@@ -147,26 +149,37 @@ flowchart TD
   - Technical documentation records design, data and maintenance.
   - Update docs when behavior changes.
 
+## 7. PC specification and end-to-end problem design
+
+- Read a PC specification as a set of related facts: processor model/architecture and core count; clock frequency; cache; instruction-set compatibility; register/word width where listed; RAM capacity/type; storage type/capacity; graphics; operating system and I/O. Clock rate is cycles/s, not instructions/s; instruction set lists supported operations/addressing conventions; registers hold current operands, addresses and state.
+- **Worked storage/capacity check:** a memory with 16 address lines and 8 bits per location has `2^16 × 8 = 524,288 bits = 65,536 bytes = 64 KiB`. This describes capacity, not access speed or storage technology.
+- **End-to-end example — class average:**
+  1. Requirements: input 0–100 marks for each learner; output each learner's mean and class mean; reject missing/out-of-range marks; preserve original scores.
+  2. Algorithm: validate → sum marks per learner → divide by count → aggregate class → display/export.
+  3. Pseudocode: `FOR each learner: IF any score invalid THEN report error ELSE mean=sum(scores)/count; OUTPUT learner,mean`.
+  4. Structure: top-down decomposition into input, validation, calculation, report; bottom-up reuse of tested `valid_score()` and `mean()` functions.
+  5. Test: 0 and 100 accepted, −1 and 101 rejected; single learner; empty class; missing score. For an empty class, report “no average available” and do not divide by zero. Check a known case `(80, 100) → 90`.
+  6. Document input range, missing-value policy, formula and output fields.
+- Cache quick link: see [Chapter 07 cache/timing practice](07_computer_system_architecture.md#7-cache-load-and-associative-memory-practice) for miss assumptions, latency units, multicycle loads and the Q21 ambiguity.
+
+- **Syllabus check:** evolution/types, computer blocks, system/application software, processor/specification terms, memory/storage, algorithms, pseudocode, flowcharts, decision tables, structured/top-down/bottom-up design, testing, debugging and documentation are covered above.
+
+**July 2026 paper practice (Q4, Q45, Q61; Q21/Q66 cross-reference).** Identify the CPU, clock, registers/ISA and memory/storage facts in a sample PC specification; explain why GHz alone cannot rank two systems. For Q61, treat a fixed ROM as a current-address-to-output lookup: no previous state or clock determines the read result. Classify SSD/flash/tape by access and volatility, and trace the 64 KiB example. For cache timing, use C07 and preserve the conflicting Q21 values for review.
+
+**Recall:** Distinguish processor clock from instruction completion rate. What is the edge case for an empty class? **Scenario:** Specify input, output, validation, test and documentation for class averages.
+
+**Sources:** [OpenStax §5.1](https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization); [OpenStax §3.2](https://openstax.org/books/introduction-computer-science/pages/3-2-algorithm-design-and-discovery); local syllabus 1(j); evidence [C10](../final_notes_support/evidence/C10.md).
 ## Exam quick checks
 
 - RAM is volatile; ROM/PROM/EPROM/EEPROM and storage technologies have different write/erase properties.
 - `2¹⁰ = 1024`; distinguish byte (`8 bits`) from bit; use KiB/MiB where binary capacity is intended.
 - Sequence/selection/iteration are the core structured-control forms.
 - Test boundaries `39` and `40` for a pass threshold of 40; test invalid range separately.
-- **PYQ cue:** memory-based index reports one Fundamentals introduction item and three Memory items. No count is a full exam blueprint.
 
-## Syllabus check
+## Worked problem-solving and size comparison
 
-- [x] Computer definition, traits, limitations, generations/types and block system
-- [x] I/O, instruction-set/register/processor-speed concepts
-- [x] RAM/ROM variants/cache and named secondary-storage media
-- [x] Problem planning, algorithms, pseudocode, flowchart and decision table
-- [x] Structured, top-down and bottom-up approaches
-- [x] Debugging, programming errors and documentation
+A program must accept a student's mark and report Pass for 40–100 and Fail for 0–39. Values outside 0–100 are invalid. For a decision table, the cases are `mark < 0 or mark > 100 → Invalid`, `0 ≤ mark < 40 → Fail`, and `40 ≤ mark ≤ 100 → Pass`. Test −1, 0, 39, 40, 100 and 101. In a flowchart, read the mark, test the valid range first, then test the pass threshold, print the result and stop. This order prevents 101 being accepted as Pass.
 
-## Sources
+A 32 GiB drive contains `32 × 2^30 = 34,359,738,368` bytes by the binary definition. A 32 GB advertised drive uses `32 × 10^9` bytes under decimal units. Both values describe capacity, and neither is a guarantee of free space. For an uncompressed 4 MiB file, an ideal 8 Mbit/s connection has a lower-bound transfer time of `(4 × 2^20 × 8)/(8 × 10^6) ≈ 4.19 s`; protocol overhead and throughput variations increase real time.
 
-- [HPBOSE Class XI Computer Science syllabus](https://hpbose.org/Admin/Upload/Syll.CS.11.17.05.2024.pdf) — official school-level source for fundamentals and supporting context.
-- [OpenStax, Introduction to Computer Science: Computer Systems Organization](https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization) — open overview of hardware/software organization.
-- [HPU M.Sc. Data Science & AI syllabus](https://hpuniv.ac.in/upload/syllabus/6221b54ab1ea6MasterofScienceM.Sc.inDataScience.pdf) — local advanced course comparator that includes algorithms/program planning; not an HPRCA requirement.
-- [HPRCA Computer Teacher 2026 memory-based topic index](https://aipyqs.in/exams/hp-exams/computer-teacher/pyq) — one non-official paper index.
+Clock rate alone is insufficient to rank processors: architecture, work per cycle, core count, memory behavior and workload matter. Similarly, SSD versus HDD comparison must name the workload and distinguish latency, throughput, endurance and cost per capacity.

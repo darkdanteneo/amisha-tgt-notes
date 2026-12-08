@@ -100,3 +100,16 @@
 - Spedding separation: EDTA stability generally ↑ with lanthanide atomic number; heavier ions preferentially complex / elute first: `Lu³⁺ → … → La³⁺`.
 - Elution also depends on pH, EDTA concentration, counterion and competing equilibria; do not transfer order to citrate/lactate or another resin without matching conditions.
 - Counterion, resin and direction follow collected description of Spedding's method.
+
+
+## Lanthanoids versus actinoids
+
+| Feature | Lanthanoids (4f) | Actinoids (5f) |
+|---|---|---|
+| Common oxidation states | +3 dominant; selected +2/+4. | +3 common; early +4/+5/+6, sometimes +7 accessible. |
+| Orbital participation | 4f shielded; contracts across series. | Early 5f more radially extended; greater covalency. |
+| Spectra / magnetism | Sharp f–f bands; many magnetic ions. | More complex spectra; strong spin–orbit effects, radioactive isotopes. |
+| Complexation | Less directional, often largely ionic. | Stronger/more variable complexation and redox. |
+| Contraction | Poor 4f shielding → contraction affecting size/separation. | 5f/6d/7s participation → less uniform actinoid contraction. |
+
+- Lanthanoid contraction: La³⁺ → Lu³⁺ ionic radii ↓. Consequences: similar Zr/Hf radii; difficult neighbouring-element separation; hydroxide basicity ↓, complex formation tendency ↑, small later-element size differences.

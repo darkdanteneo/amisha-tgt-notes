@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430" role="img" aria-labelledby="title desc">
+  <title id="title">Glycogen branching and rapid glucose mobilization</title>
+  <desc id="desc">Glucose units connected by alpha 1,4 links in chains and alpha 1,6 branch points.</desc>
+  <defs><style>.n{fill:#eff6ff;stroke:#2563eb;stroke-width:2}.l{stroke:#334155;stroke-width:3}.t{font:700 18px Arial;fill:#0f172a}.s{font:16px Arial;fill:#334155}</style></defs>
+  <rect width="850" height="430" fill="white"/>
+  <text x="425" y="38" text-anchor="middle" class="t">Glycogen: branched α-glucose storage polymer</text>
+  <g class="l">
+    <path d="M100 200H220M220 200H340M340 200H460M460 200H580M580 200H700"/>
+    <path d="M340 200L340 115M340 115H460M460 115H580"/>
+    <path d="M580 200L580 285M580 285H700M700 285H800"/>
+  </g>
+  <g class="n">
+    <circle cx="100" cy="200" r="28"/><circle cx="220" cy="200" r="28"/><circle cx="340" cy="200" r="28"/><circle cx="460" cy="200" r="28"/><circle cx="580" cy="200" r="28"/><circle cx="700" cy="200" r="28"/>
+    <circle cx="340" cy="115" r="28"/><circle cx="460" cy="115" r="28"/><circle cx="580" cy="115" r="28"/>
+    <circle cx="580" cy="285" r="28"/><circle cx="700" cy="285" r="28"/><circle cx="800" cy="285" r="28"/>
+  </g>
+  <g class="s" text-anchor="middle">
+    <text x="100" y="206">Glc</text><text x="220" y="206">Glc</text><text x="340" y="206">Glc</text><text x="460" y="206">Glc</text><text x="580" y="206">Glc</text><text x="700" y="206">Glc</text>
+    <text x="340" y="121">Glc</text><text x="460" y="121">Glc</text><text x="580" y="121">Glc</text>
+    <text x="580" y="291">Glc</text><text x="700" y="291">Glc</text><text x="800" y="291">Glc</text>
+  </g>
+  <text x="400" y="355" text-anchor="middle" class="s">Main chain: α(1→4) · branch point: α(1→6) · many nonreducing ends → fast enzyme access</text>
+  <text x="425" y="395" text-anchor="middle" class="s">Schematic only; branch frequency varies by organism/tissue.</text>
+</svg>

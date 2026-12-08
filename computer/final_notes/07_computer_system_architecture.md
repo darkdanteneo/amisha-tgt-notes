@@ -22,7 +22,7 @@
   - Idempotent: `A+A=A`, `AA=A`; complement: `A+Ā=1`, `AĀ=0`.
   - De Morgan: `¬(A+B)=ĀB̄`; `¬(AB)=Ā+B̄`.
   - Absorption: `A+AB=A`; `A(A+B)=A`.
-- **K-map simplification:**
+- **Karnaugh map (K-map) simplification:** a visual method for combining truth-table entries to simplify a Boolean expression.
   - place truth-table 1s in Gray-code order
   - combine adjacent groups of `1,2,4,8,…` cells, using the largest groups and wraparound edges. Each group removes variables that change.
 
@@ -32,6 +32,21 @@
 | `A=1` | 0 | 1 |
 
 - Here `F(A,B)=Σm(1,3)=B`; `A` changes within the group and drops out.
+
+### Four-variable K-map worked check
+
+For `F(A,B,C,D)=Σm(0,2,5,7,8,10,13,15)`, place minterms in Gray order (`00,01,11,10`) on both axes:
+
+| `AB \\ CD` | `00` | `01` | `11` | `10` |
+|---|---:|---:|---:|---:|
+| `00` | 1 | 0 | 0 | 1 |
+| `01` | 0 | 1 | 1 | 0 |
+| `11` | 0 | 1 | 1 | 0 |
+| `10` | 1 | 0 | 0 | 1 |
+
+- The four corner cells are adjacent through both map edges: `A` and `C` vary, leaving `B'D'`.
+- The central 2×2 block has `B=1,D=1`, leaving `BD`.
+- Therefore `F=B'D'+BD` (XNOR of `B` and `D`), which is 1 exactly when `B=D`.
 
 ## 2. Combinational and sequential circuits
 
@@ -132,6 +147,8 @@ flowchart LR
 - **Addressing modes:**
   - immediate (constant in instruction), direct (address supplied), indirect (address field points to address), register, register-indirect, indexed/base+offset, relative (`PC+offset`)
   - exact names depend on architecture.
+
+Worked comparison: with `PC=200`, displacement `+12`, `R2=1000`, and `M[1012]=44`, immediate `#12` means operand 12; direct address `1012` means read `M[1012]=44`; register-indirect `(R2)` means read `M[1000]`; base+offset `12(R2)` means read `M[1012]`; PC-relative `12(PC)` uses the architecture's defined PC point (often the already advanced PC), so identify that convention first. Indirect addressing uses the address field to locate a pointer, then reads the operand at that pointer.
 - **Memory-reference instructions** access an operand in memory:
   - non-memory-reference operations work on CPU state. I/O instructions exchange data/control with peripheral interfaces.
 - **Timing/control unit** sequences register transfers and enables the selected operation; hardwired or microprogrammed control are common implementation choices.
@@ -155,9 +172,26 @@ flowchart LR
 
 - Example control step `R3 ← R1 + R2`: select `R1`/`R2` as ALU inputs, set operation to ADD, then select `R3` for write-back; exact signal names/ports vary by design.
 
+### Multi-cycle instruction datapath trace
+
+Assume a simple CPU and instruction `ADD R3, [R1+8]` (add a memory operand to `R3`). Exact register names and cycle boundaries vary by ISA; this trace exposes the transfers:
+
+| Step | Register transfers / action |
+|---|---|
+| Fetch 1 | `MAR ← PC` |
+| Fetch 2 | `MDR ← M[MAR]`; `PC ← PC+1` |
+| Fetch 3 | `IR ← MDR` |
+| Decode | Decode opcode and fields; preserve `R1` and `R3` as source values |
+| Address | `MAR ← R1 + 8` (base plus displacement) |
+| Operand read | `MDR ← M[MAR]` |
+| Execute | `Y ← R3`; `Z ← Y + MDR` (temporary ALU result) |
+| Write-back | `R3 ← Z`; update arithmetic flags if this ISA specifies them |
+
+If `PC=400`, `R1=1000`, `R3=7`, and `M[1008]=5`, effective address is 1008 and write-back sets `R3=12`; fetch advanced `PC` to 401. A design with a different memory latency inserts wait cycles before read data is available. Do not treat these table rows as universal clock cycles unless the question defines each row as one cycle.
+
 ### 5.2 Stack organization and PUSH/POP
 
-- A **stack** is LIFO; the **stack pointer (SP)** identifies its top. A CPU may use a small register stack or a stack in memory.
+- A **stack** is last in, first out (LIFO): the newest item is removed first. The **stack pointer (SP)** identifies its top. A CPU may use a small register stack or a stack in memory.
 - Example, **downward-growing memory stack with SP pointing to the top**:
   - `PUSH X: SP ← SP−1; M[SP] ← X`.
   - `POP D: D ← M[SP]; SP ← SP+1`.
@@ -185,42 +219,32 @@ Lower addresses  ← PUSH grows this way
 |---|---|---|---|
 | Programmed/polling I/O | CPU | repeatedly checks ready flag | simple; wastes CPU time while waiting |
 | Interrupt-driven I/O | CPU on request | device interrupts when ready | less polling; context/interrupt overhead |
-| DMA | DMA controller | sets up block transfer and handles completion | efficient large transfers; needs bus arbitration |
+| Direct memory access (DMA) | DMA controller | sets up block transfer and handles completion | efficient large transfers; needs bus arbitration |
+
+**DMA vs interrupt trace:** for an input block, CPU programs DMA with device, starting memory address, direction and transfer count; DMA requests the bus and transfers data between device and memory, updating address/count; on completion (or configured error) it raises an interrupt; CPU saves context, handles status, acknowledges, then returns. The interrupt reports completion; the CPU does not copy each byte. In interrupt-driven programmed I/O, the CPU moves data in the handler.
 
 - **Priority interrupt:** when several requests occur, arbitration selects the highest priority; masking, priority encoder or daisy chain are common mechanisms.
 - **Serial communication:**
   - bits sent sequentially over one/few lines
   - can be synchronous (shared timing) or asynchronous (start/stop framing). Parallel sends multiple bits at once but uses more wires and can face skew.
 
+## 7. Cache, load and associative-memory practice
+
+- A **representative** multicore cache layout has private L1 instruction and data caches per core, often a private L2, and a shared last-level cache (LLC). Actual products vary: some share L2, some have separate/shared LLC slices. Cache copies are transparent to the instruction-set programmer, while coherence keeps shared-memory observations consistent.
+- If a problem states latency in nanoseconds and clock rate in GHz, convert carefully: `1 GHz = 1 cycle/ns`; thus `10 ns × 1 GHz = 10 cycles`. If it asks for *additional* access time over a baseline, subtract baseline only when the wording defines that baseline. Never silently reconcile contradictory given values.
+- Illustrative multicycle `LOAD R1, 12(R2)` with initial `PC=400`, `R2=1000`: fetch instruction from `M[400]` into IR and advance `PC=401`; decode base+offset; calculate `EA=1000+12=1012`; read `M[1012]` into MDR; write MDR to `R1`. If `M[1012]=73`, final `R1=73`. A memory fault before write-back leaves `R1` unchanged in this simple trace.
+- **CAM/key-mask trace:** argument `10110`, key `11100` means compare only first three bit positions. Stored word `10101` matches those selected bits; `10001` does not. A zero mask bit is “don't compare,” not a required zero.
+
+- **Syllabus check:** gates/Boolean/K-maps, combinational and sequential circuits, ICs, decoders/MUXes, registers/counters/memory, base conversion, register transfer/micro-operations and CPU/I-O are covered above.
+
+**July 2026 paper practice (Q21, Q28, Q66, Q82).** Q21 states DRAM access time `60 ns`, processor clock period `10 ns`, and CPU frequency `1 GHz`; period and frequency conflict (`10 ns` implies `100 MHz`; `1 GHz` implies `1 ns`). Access time divided by stated period gives `60/10=6` cycles (option C); using stated frequency gives `60/1=60` cycles (option D). Neither yields candidate-marked A (10 cycles) from the listed data without an unstated adjustment. Keep both interpretations visible; candidate selections are not an official key. Hand-trace the load above and sketch private split L1/shared LLC as one possible organization.
+
+**Recall:** What does the CAM key register mask? Why can cache levels differ across processors? **Scenario:** A load from `R2+offset` faults: which register should not yet receive the fetched value?
+
+**Sources:** [OpenStax §5.1](https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization); [Nand2Tetris](https://www.nand2tetris.org/); local syllabus 1(g); evidence [C07](../final_notes_support/evidence/C07.md).
 ## Exam quick checks
 
 - `k` address lines select `2ᵏ` distinct addresses; memory with `2ᵏ` words of `n` bits stores `n·2ᵏ` bits.
 - `4:1 MUX` has 2 select lines; `3-to-8 decoder` has 3 input lines and up to 8 outputs.
 - Flip-flop = state element; combinational logic has no memory of prior input.
 - DMA moves blocks with much less CPU data-copy work than programmed I/O.
-- **PYQ cue:**
-  - the single-paper memory-based index reports three items in basic computer organization/design and one in CPU
-  - it reports no item in logic or number systems. No “not asked yet” topic should be omitted from revision.
-
-## Syllabus check
-
-- [x] Logic gates, Boolean algebra/K-map, combinational and sequential circuits
-- [x] Flip-flops, ICs, decoders, multiplexers, registers, counters, memory
-- [x] Binary/octal/decimal/hex conversion examples
-- [x] RTL, bus, memory/arithmetic/logic/shift micro-operations
-- [x] Stored-program model, instruction codes/registers/cycle/control/interrupts
-- [x] CPU registers, stack, instruction format and addressing modes
-- [x] I/O interfaces, async modes, priority interrupts, DMA and serial transfer
-
-## Sources
-
-- [HPU B.Sc. Computer Science syllabus, 2018–19 (COMP201 Computer System Architecture)](https://hpuniv.ac.in/upload/syllabus/5b86416b64a6bB.Sc.WithComputerScience.pdf) — historical comparator; its data-representation unit includes fixed/floating-point and character representation (depth context beyond the HPRCA base-conversion clause).
-- [Nand2Tetris official course](https://www.nand2tetris.org/) — public project sequence for logic gates, chips, memory and the computer platform.
-- [OpenStax, Introduction to Computer Science, Computer Systems Organization](https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization) — open introductory system-organization overview.
-- [HPU PGDCA syllabus, DCS-104 Computer Organisation and Architecture](https://hpuniv.ac.in/upload/syllabus/596b0b70f1f71pgdca1.pdf) — advanced HPU comparator listing floating-point arithmetic and associative memory.
-- [IEEE 754-2019](https://standards.ieee.org/ieee/754/6210/) — standard for floating-point formats and arithmetic.
-- [Unicode Standard: Technical Introduction](https://www.unicode.org/standard/principles.html) — character codes, Unicode encoding forms and ASCII compatibility.
-- [Open Book Project: Cache Memory and Virtual Memory](https://open-book-project.github.io/courses/csa_course/cache-memory-and-virtual-memory.html) — concise CAM definition and fast parallel-search uses.
-- [HPRCA Computer Teacher 2026 paper, Q82 (local candidate-response copy)](../raw_data/00_syllabus_and_pyqs/hprca_computer_teacher_paper_26032_2026.pdf) — non-official copy:
-  - question cue only, not answer-key evidence.
-- [HPRCA Computer Teacher 2026 memory-based topic index](https://aipyqs.in/exams/hp-exams/computer-teacher/pyq) — one non-official paper index; not an official question-frequency forecast.

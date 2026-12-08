@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="460" viewBox="0 0 760 460" role="img" aria-labelledby="title desc">
+  <title id="title">Schematic Ellingham diagram comparison</title>
+  <desc id="desc">Standard Gibbs energy of oxide formation is plotted against temperature. A carbon to carbon monoxide oxidation line crosses a metal oxide formation line. Above the crossing the carbon line lies lower, so carbon oxidation can drive reduction in the standard-state comparison, subject to gas ratios, activities and kinetics.</desc>
+  <rect width="760" height="460" fill="#fff"/>
+  <style>
+    text{font-family:Arial,Helvetica,sans-serif;fill:#19344d}.title{font-size:21px;font-weight:700}.label{font-size:16px}.small{font-size:13px}.axis{stroke:#19344d;stroke-width:2}.metal{stroke:#a64b37;stroke-width:4;fill:none}.carbon{stroke:#287aa8;stroke-width:4;fill:none}.guide{stroke:#6f8391;stroke-width:1.5;stroke-dasharray:6 5}.fill{fill:#eaf5ec;opacity:.75}
+  </style>
+  <text x="380" y="34" text-anchor="middle" class="title">Reading an Ellingham crossing (schematic, per common O₂ basis)</text>
+  <line x1="100" y1="380" x2="690" y2="380" class="axis"/>
+  <line x1="100" y1="380" x2="100" y2="70" class="axis"/>
+  <text x="405" y="426" text-anchor="middle" class="label">temperature, T</text>
+  <text x="34" y="228" transform="rotate(-90 34,228)" text-anchor="middle" class="label">standard ΔG° of oxidation</text>
+  <text x="83" y="96" text-anchor="end" class="small">less negative</text>
+  <text x="83" y="367" text-anchor="end" class="small">more negative</text>
+  <path d="M390 230 L670 125 L670 335 Z" class="fill"/>
+  <path d="M110 335 L670 125" class="metal"/>
+  <path d="M110 125 L670 335" class="carbon"/>
+  <line x1="390" y1="230" x2="390" y2="380" class="guide"/>
+  <circle cx="390" cy="230" r="6" fill="#243c50"/>
+  <text x="405" y="222" class="label">crossing, T*</text>
+  <text x="170" y="296" class="label" fill="#a64b37">M + ½O₂ → MO</text>
+  <text x="170" y="152" class="label" fill="#287aa8">C + ½O₂ → CO</text>
+  <text x="510" y="286" class="small">above T*: carbon line lower</text>
+  <text x="510" y="306" class="small">reduction is favorable by ΔG°</text>
+  <text x="111" y="405" class="small">Line positions/slopes vary by reaction and standard states; this is a reading aid, not data for a particular ore.</text>
+</svg>

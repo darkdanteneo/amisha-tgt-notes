@@ -176,3 +176,66 @@
 ![Schematic harmonic and anharmonic vibrational levels](images/11_vibrational_levels.svg)
 ![How to distinguish overtone, combination and Fermi-resonance bands](images/11_band_diagnostics.svg)
 ![CO2 and H2O normal-mode activity](images/11_normal_modes_selection_rules.svg)
+
+## Additional concepts and applications
+
+### Rigid symmetric-top rotor
+
+- Symmetric top: two equal principal moments of inertia, one different.
+- Prolate: cigar-shaped; oblate: disk-shaped.
+- $J=0,1,2,...$; $K=-J,...,+J$ gives the angular-momentum projection along the unique symmetry axis.
+- For a prolate top with $A>B=C$, in wavenumber units:
+  $$
+  \tilde E_{J,K}=B J(J+1)+(A-B)K^2,\quad
+  A=\frac{h}{8\pi^2cI_a},\;B=\frac{h}{8\pi^2cI_b}.
+  $$
+- Oblate top: use its own rotational constant/convention; do not use prolate $A>B$ formula.
+- For an oblate top with $A=B>C$ and $K$ on the unique $c$ axis, $\tilde E_{J,K}=B J(J+1)+(C-B)K^2$.
+- **Parallel rotational spectrum:** dipole along symmetry axis; $\Delta J=\pm1,\Delta K=0$; gaps depend on $J$.
+- **Perpendicular transitions:** $\Delta K=\pm1$, usually $\Delta J=0,\pm1$; $J=0\leftrightarrow0$ excluded.
+- Apply molecule-specific symmetry restrictions.
+- **Rigid prolate top, parallel absorption:** $J,K\to J+1,K$ gives $\tilde\nu=2B(J+1)$, independent of $K$.
+  - If $B=1.00\ \mathrm{cm^{-1}}$, the first two lines are 2.00 and 4.00 cm$^{-1}$.
+- **Perpendicular transition:** $J,K\to J+1,K\pm1$ gives $\tilde\nu=2B(J+1)+(A-B)(\pm2K+1)$; retain only branches allowed by molecular symmetry.
+- Symmetric top without permanent dipole along allowed transition axis: no pure rotational microwave absorption.
+- Polarizability anisotropy can still give rotational Raman information.
+- **Example:** for a prolate top with $A=3B$, $E/B=J(J+1)+2K^2$.
+  - At $J=2$, the $K=0,1,2$ levels are $6B,8B,14B$.
+  - Each $K$ ladder: different energy.
+
+![Rigid symmetric-top energy ladders and parallel transitions](images/phys_symmetric_top_levels.svg)
+
+### Non-rigid diatomic rotation and vibration–rotation structure
+
+- Centrifugal stretching → smaller level spacing at high $J$.
+- With centrifugal distortion constant $D$:
+  $$
+  \tilde F(J)=BJ(J+1)-DJ^2(J+1)^2.
+  $$
+- Pure rotational transition $J\to J+1$:
+  $$
+  \tilde\nu_J=2B(J+1)-4D(J+1)^3.
+  $$
+- Low $J$: nearly equal line spacings; high-$J$ decrease → estimate $D$.
+- For a diatomic vibration–rotation band in the harmonic approximation, $Δv=+1$ and $Δ J=\pm1$.
+  - P branch: $ΔJ=-1$; R branch: $ΔJ=+1$.
+  - Simple diatomic electric-dipole band: Q branch ($ΔJ=0$) forbidden.
+- Symmetric-top band type depends on transition-dipole direction:
+  - Parallel band: $\Delta K=0$, P/R structure; selection rules and degeneracies differ from diatomic case.
+- Perpendicular band: $\Delta K=\pm1$; a Q branch with $\Delta J=0$ may occur, subject to symmetry/transition-moment constraints.
+- Line positions: separate rotational constants for upper/lower vibrational states.
+- Isotope substitution changes inertia → line shifts.
+
+### Rotational and vibrational Raman
+
+- Raman activity requires polarizability change, not permanent dipole.
+- Symmetric tops/vibrations may give strong Raman signals when IR inactive.
+- For a linear rotor or a parallel symmetric-top component, the main rotational Raman rule is $\Delta J=0,\pm2$.
+  - Stokes/anti-Stokes: O/S branches around Rayleigh; spacing → rotational constants.
+  - Additional $K$-selection depends on polarizability-tensor symmetry; state the model/component used.
+- Vibrational Raman activity requires $(\partial\alpha/\partial Q)_0\ne0$.
+- Rotational lines on allowed vibrational bands; compare Raman/IR selection rules and molecular symmetry.
+
+- **Homonuclear diatomic bond length:** no permanent dipole → no pure microwave rotational spectrum.
+- Find $B$ from rotational Raman spacing or resolved rotational lines in allowed electronic band.
+- Then $I=h/(8\pi^2cB)$ ($B$ in wavenumbers); $r=\sqrt{I/\mu}$.
